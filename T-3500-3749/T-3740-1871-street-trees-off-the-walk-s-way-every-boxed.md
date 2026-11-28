@@ -41,3 +41,16 @@ A loop slice built this a minute before the "Better Trees refinement" claim land
 
 
 **Owner follow-up, 2026-11-28:** after the completed Better Trees merge, the owner approved the proposed placement, natural forms, close detail, all-season progression and motion/distance refinement with “Go for it”. This is a related four-ticket group under T-3740, not a repeat of the completed T-3747/T-3748/T-3760 work.
+
+
+## Build qualification finding, 2026-11-28
+
+Official lap run 46168146885 left this PR unchanged because its clean blobless
+checkout lacked the two historical Charles coachman MASTER inputs required by
+the immutable-parent verifier. This group retains those reviewed CC0 inputs in
+`docs/RESEARCH/charles-coat-parent-inputs/`, with their original Git blob identities,
+SHA-256 hashes and byte lengths. Checkout supplies the same objects the unchanged
+verifier requires. A quarantine check reproduces both missing-parent refusals,
+then passes both exact offline reads after materializing the retained blobs.
+The complete combined source still requires fresh Native and published release
+qualification before merge.
