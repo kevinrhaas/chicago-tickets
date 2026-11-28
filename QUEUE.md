@@ -168,3 +168,4 @@ T-3502 — dev's content-build smoke is red on three legs (dev c891a26d7 + PR #1
 T-3745 — Jaunt background music starts straight away: take the clipped main-theme intro off the jaunt beds and openings
 T-3836 — Realistic human eyes: visible pupils, natural eyelids and convincing wet reflections
 T-3839 — Remove photo-face smears and duplicate facial hair
+T-3847 — Smooth anatomical points beneath fitted bodices
