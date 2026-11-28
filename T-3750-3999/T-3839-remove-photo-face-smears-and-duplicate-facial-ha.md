@@ -51,3 +51,7 @@ colored correctly". Keep the active T-3836 eye work.
 ## Owner review — nose shadows, 28 November 2026
 
 The owner identified the smudged dark marks under Martha Williamson’s nose in the actual app capture. Source inspection shows that preserving circular patches around nasal landmarks 98, 327 and 2 retained scan-cast shadows as extra dark nostril/philtrum dots. Remove that preservation, keep the original photograph/head landmarks/shape, add a regression against dark landmark dots, and verify the corrected nose in the actual app before dev merge. This extends the existing shared face-artifact scope; no additional ticket.
+
+## Owner visual benchmark — 28 November 2026
+
+The owner identifies the current Sarah Grey app render as the best technique/appearance seen and wants that quality to guide the rest. Sarah retains her existing full-head photographic skin; Martha Williamson uses the newer atlas and an older monochrome source. Both are photographed references, but their coverage, resolution and cleanup differ. Preserve the approved Grey mapping and compare atlas results against that benchmark; do not claim equal photographic fidelity or manufacture detail missing from archival sources. The owner’s latest John screenshot matches the retired black-smear candidate; the current native render uses the reviewed white-moustache silhouette. Continue the shared blending/eye scope and complete release qualification before dev merge.
