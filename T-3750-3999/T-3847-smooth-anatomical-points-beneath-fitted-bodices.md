@@ -11,12 +11,12 @@ parent: null
 opened: 2026-11-28
 closed: null
 pr: null
-claimed_by: Codex photo-face quality 11/28/2026, 1:59:41 PM CT
+claimed_by: Codex photo-face quality 11/28/2026, 2:54:53 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-11-28T19:59:43.060Z
+claimed_at: 2026-11-28T20:54:54.457Z
 decision: null
 decision_answer: null
 group: T-3836,T-3839,T-3847,T-3848
