@@ -73,7 +73,8 @@ T-1937 — Refine south-west service buildings and shared Rees coach house
 T-3783 — 213, 215 and 217 East Twentieth's cameras on the four 2009 photographs, the photo-match worked down and the image-gate sign-off (after the piece before it)
 T-3791 — 2008 Calumet's cameras on the 1883 plate and the engraving, the photo-match worked down and the image-gate sign-off (after the piece before it)
 T-1941 — Refine 2018 Calumet Wheeler-Kohn exterior
-T-1942 — Refine Second Presbyterian post-1900 exterior skyline
+T-3837 — Second Presbyterian's camera on Sloan's photograph and its tower and east front worked to it: the tower's angle buttresses, lancets, open belfry stage, corbelled parapet and slated spire with lucarnes and finial; the front's great window, roundels and doorways
+T-3838 — Second Presbyterian's camera on the 1901 Tribune cut, the south flank and the parish hall's gable worked to both pictures (flank buttresses and windows, clerestory gablets, the hall's rose and pinnacles off HABS sheet 4), the photo-match worked down and the image-gate sign-off (after the piece before it)
 T-1946 — Close side-street and rail-side background gaps
 T-2163 — Draft the district's grounds and walk the whole draft: walls, fences, gates, lawns, drives and street trees on all three blocks, measured on a phone
 T-1948 — Verify the completed 18th-20th Prairie streetscape
