@@ -24,3 +24,7 @@ decision_answer: null
 Smooth anatomical points beneath fitted bodices.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+## Acceptance before implementation
+
+Owner, 28 November 2026: the fitted bodice visibly prints nipple points; make it less pronounced with an easy clothing adjustment while continuing the face work. Smooth the garment’s small chest detail without changing the person’s head, identity, photographic mapping or overall body silhouette. Preserve garment openings, trim, topology, skinning and draw/texture budgets at every detail level. Verify Alice’s actual app bodice before/after and meaningful geometric checks; complete the original native and published desktop/mobile release gates before dev merge.
