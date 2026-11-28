@@ -66,7 +66,6 @@ T-3634 — 2017 Prairie onto K01 from its photograph: the stone front, the mansa
 T-3725 — 2123 Prairie's camera on the Armour photograph, the photo-match worked down and the image-gate sign-off (after the piece before it)
 T-1938 — Refine south-east service buildings
 T-3730 — 2130 Prairie's cameras on both 2140 photographs, the photo-match worked down and the image-gate sign-off (after the piece before it)
-T-3800 — 2140 Prairie's round tower stood at the Prairie and 22nd Street corner, where both photographs and the sheet put its axis: a K08 round tower across its corner (after the piece before it)
 T-3801 — 2140 Prairie's cameras on the 1898 plate, the second Chicagology photograph, the stereograph and the 1928 Tribune, the photo-match worked down and the image-gate sign-off (after the piece before it)
 T-1937 — Refine south-west service buildings and shared Rees coach house
 T-3783 — 213, 215 and 217 East Twentieth's cameras on the four 2009 photographs, the photo-match worked down and the image-gate sign-off (after the piece before it)
