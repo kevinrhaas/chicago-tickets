@@ -170,3 +170,4 @@ T-3839 — Remove photo-face smears and duplicate facial hair
 T-3847 — Smooth anatomical points beneath fitted bodices
 T-3848 — Update Dorothy and Alice from owner six-view likeness sheets
 T-3849 — Launch page year picker: choose the year first, then play here or from the cloud (Play from the cloud or Join the waitlist) on that year; play-here says plainly it runs on this computer
+T-3850 — Email through our own sending address: contact, bug reports, waitlist and cloud play invites by a Firebase function and Resend; verified password accounts; invite sign-in links
