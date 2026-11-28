@@ -97,6 +97,7 @@ T-3816 — 1871 fire-night crowd stream: hundreds fleeing, carrying and watching
 T-3817 — 1871 Great Fire stops: the scenes the accounts set there, the Court House prisoners let out, people standing in the lake on the North Side sands, men wetting roofs, the gunpowder at Harrison Street
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
 T-3831 — 1871 St. Paul's stop: the church, its priest's house and school, and Bateham's mills and kindling yard drawn as they were, not a brick block
+T-3843 — 1871 street walls finished: corner side walls, added fronts in the furniture lay, legible signs on the phone, McVicker's headroom
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.
