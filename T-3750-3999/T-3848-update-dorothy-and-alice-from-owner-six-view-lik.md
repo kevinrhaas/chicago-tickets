@@ -1,7 +1,7 @@
 ---
 id: T-3848
 title: Update Dorothy and Alice from owner six-view likeness sheets
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-11-28
 closed: null
 pr: null
-claimed_by: null
+claimed_by: Codex photo-face quality 11/28/2026, 11:46:07 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-11-28T17:46:09.090Z
 decision: null
 decision_answer: null
+group: T-3836,T-3839,T-3847,T-3848
 ---
 
 Update Dorothy and Alice from owner six-view likeness sheets.

@@ -19,7 +19,7 @@ claimed_run: null
 claimed_at: 2026-11-28T16:01:58.223Z
 decision: null
 decision_answer: null
-group: T-3836,T-3839,T-3847
+group: T-3836,T-3839,T-3847,T-3848
 ---
 
 Remove photo-face smears and duplicate facial hair.
