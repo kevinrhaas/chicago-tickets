@@ -1,7 +1,7 @@
 ---
 id: T-3740
 title: 1871 street trees off the walk's way: every boxed tree clear of corner crossings, doorways, gates and stoops, and the planter refuses one that is not
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-23
 closed: null
-pr: null
+pr: 2443
 claimed_by: Better Trees refinement 11/28/2026, 7:50:39 AM CT
 blocked_on: null
 needs_bake: false
