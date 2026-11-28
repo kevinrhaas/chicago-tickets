@@ -1,7 +1,7 @@
 ---
 id: T-3831
 title: 1871 St. Paul's stop: the church, its priest's house and school, and Bateham's mills and kindling yard drawn as they were, not a brick block
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-27
-closed: null
+closed: 2026-11-28
 pr: 2439
 claimed_by: run 11/28/2026, 1:19:52 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-28T15:05:32Z
 claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46118910918
 claimed_at: 2026-11-28T07:19:53.735Z
 decision: null
