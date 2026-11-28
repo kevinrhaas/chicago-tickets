@@ -23,4 +23,12 @@ decision_answer: null
 
 1871 West Side stops finished: the State and Kinzie view, St. Paul's corner fronts, Huntoon's trees.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+The owner, 2026-11-28, after the 1871 street PRs merged ("Each PR lists its small leftovers"): "Go ahead and fix those then".
+
+Leftovers of T-3831 (PR 2439), the 1871 West Side fire stops.
+
+- The State and Kinzie stop's own stand looks into a context building: clear or move it so Wright's stable is in view from the stop.
+- At St. Paul's, the drug store on the NW corner of Clinton and Mather and the row north of it are generic fill, and a warehouse stands south of Mather: draw them as the 1871 directory and Andreas have them, or record why they stay.
+- Huntoon's trees are not drawn on his lot.
+
+**Acceptance:** Each item done and shown before/after at its stop on desktop and phone; the Great Fire jaunt chain rerun if any stand or structure moves; gate green.

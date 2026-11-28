@@ -23,4 +23,14 @@ decision_answer: null
 
 1871 horse railways finished: bridles, cars on the single-track lines, fire-warped rails, Cottage Grove and Sedgwick, track on the phone.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+The owner, 2026-11-28, after the 1871 street PRs merged ("Each PR lists its small leftovers"): "Go ahead and fix those then".
+
+Leftovers of T-3806 (PR 2434), the 1871 horse railways.
+
+- The car horses have no bridles: give them headstalls, bits and reins to the driver, like the 1904 carriage horses.
+- No cars run on the single-track lines the sources name: run them, with turnouts or turn-backs as the lines had.
+- Fire-warped rails are not drawn: in the burnt district after the fire, the rails twist and lift where the fire passed (Andreas, the post-fire photographs).
+- Cottage Grove and Sedgwick lines are not drawn because the streets are missing from the 1871 plan: add the lines where the plan has the streets, and say plainly what stays out.
+- Track rarely reads on the phone tier at distance: make the rails legible at the stops on the light tier.
+
+**Acceptance:** Each item done or recorded as not drawable with why; before/after at the stops on desktop and phone; light-tier readings within the ceiling; gate green.
