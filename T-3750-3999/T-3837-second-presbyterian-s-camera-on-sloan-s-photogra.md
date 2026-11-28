@@ -1,7 +1,7 @@
 ---
 id: T-3837
 title: Second Presbyterian's camera on Sloan's photograph and its tower and east front worked to it: the tower's angle buttresses, lancets, open belfry stage, corbelled parapet and slated spire with lucarnes and finial; the front's great window, roundels and doorways
-state: open
+state: claimed
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1942
 opened: 2026-11-28
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 11/28/2026, 8:39:19 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: null
-claimed_at: null
+claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46154318843
+claimed_at: 2026-11-28T14:39:20.641Z
 decision: null
 decision_answer: null
 ---
