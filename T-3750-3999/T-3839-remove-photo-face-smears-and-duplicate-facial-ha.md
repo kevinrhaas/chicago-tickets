@@ -24,3 +24,25 @@ decision_answer: null
 Remove photo-face smears and duplicate facial hair.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+
+**Owner review, 28 November 2026:** John Glessner's side face is washed out and smudged;
+Martha Williamson shows the same; August Billings has misplaced facial hair; Marie Otis
+has a face/skin colour boundary. "No one's face should have those kinds of artifacts or
+problems" and "tune the skin color to the face color as long as you can keep the skin
+colored correctly". Keep the active T-3836 eye work.
+
+**Acceptance (before implementation):**
+
+- Fix the shared photo/skin blending and unsupported profile projection, preserving
+  each source's facial features, original source file, head fit and identity mapping.
+- Carry a calibrated complexion consistently across face, temples, ears, neck and hands.
+  Colour references retain their measured hue; monochrome sources use the existing
+  reconstructed complexion, with scan illumination/grain separated from skin albedo.
+- Prevent duplicate or misplaced default facial hair while retaining visitor choices.
+- Inspect actual-app front, oblique and profile views of the four reported people,
+  plus generic adults/children and Light/Balanced/Full; report any visible limits.
+- Retain the existing texture residency ceiling and bounded hair tiers, with no
+  claim that software stills establish physical-GPU crowd FPS.
+- Run meaningful source/blending/hair regressions, the complete original native gate
+  before a source commit, and published desktop/mobile checks before a dev merge.
