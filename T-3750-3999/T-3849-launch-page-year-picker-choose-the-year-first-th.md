@@ -23,7 +23,6 @@ decision_answer: null
 
 Launch page year picker: choose the year first, then play here or from the cloud (Play from the cloud or Join the waitlist) on that year; play-here says plainly it runs on this computer.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
 
 **Acceptance:** (a) The launch page's year tiles are the one picker: the separate cloud button above the years goes. (b) Choosing a year (click or tap; a resting mouse on desktop shows the same) opens that year's choices on its tile: Play here, and the cloud choice the player has: Play from the cloud with cloud access, Join the cloud waitlist without it (On the waitlist once joined). (c) Play here says in a few words that the town runs on this computer and may run slower on some machines; nothing reads as a warning not to. (d) Elegant and brief, in the page's temporal-departure look; no technical selling words. (e) Works on a phone by tap (no hover), 390x780 and 1280x800, no page errors, no sideways scroll; the browser test covers it. Before and after pictures at both widths.
 
