@@ -11,14 +11,15 @@ parent: null
 opened: 2026-11-28
 closed: null
 pr: null
-claimed_by: Codex photo-face quality 11/28/2026, 8:44:09 AM CT
+claimed_by: Codex photo-face quality 11/28/2026, 9:21:56 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-11-28T14:44:11.607Z
+claimed_at: 2026-11-28T15:21:57.207Z
 decision: null
 decision_answer: null
+group: T-3836,T-3839
 ---
 
 Remove photo-face smears and duplicate facial hair.

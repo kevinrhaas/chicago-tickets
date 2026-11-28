@@ -19,6 +19,7 @@ claimed_run: null
 claimed_at: 2026-11-28T14:22:50.347Z
 decision: null
 decision_answer: null
+group: T-3836,T-3839
 ---
 
 Realistic human eyes: visible pupils, natural eyelids and convincing wet reflections.
