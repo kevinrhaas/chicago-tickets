@@ -97,6 +97,7 @@ T-3816 — 1871 fire-night crowd stream: hundreds fleeing, carrying and watching
 T-3817 — 1871 Great Fire stops: the scenes the accounts set there, the Court House prisoners let out, people standing in the lake on the North Side sands, men wetting roofs, the gunpowder at Harrison Street
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
 T-3831 — 1871 St. Paul's stop: the church, its priest's house and school, and Bateham's mills and kindling yard drawn as they were, not a brick block
+T-3845 — 1871 street surfaces finished: wood block apart from setts in shade, Samuels blocks, yards beyond the business blocks, the steps view
 T-3844 — 1871 horse railways finished: bridles, cars on the single-track lines, fire-warped rails, Cottage Grove and Sedgwick, track on the phone
 T-3843 — 1871 street walls finished: corner side walls, added fronts in the furniture lay, legible signs on the phone, McVicker's headroom
 
