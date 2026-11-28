@@ -47,3 +47,7 @@ colored correctly". Keep the active T-3836 eye work.
   claim that software stills establish physical-GPU crowd FPS.
 - Run meaningful source/blending/hair regressions, the complete original native gate
   before a source commit, and published desktop/mobile checks before a dev merge.
+
+## Owner review — nose shadows, 28 November 2026
+
+The owner identified the smudged dark marks under Martha Williamson’s nose in the actual app capture. Source inspection shows that preserving circular patches around nasal landmarks 98, 327 and 2 retained scan-cast shadows as extra dark nostril/philtrum dots. Remove that preservation, keep the original photograph/head landmarks/shape, add a regression against dark landmark dots, and verify the corrected nose in the actual app before dev merge. This extends the existing shared face-artifact scope; no additional ticket.
