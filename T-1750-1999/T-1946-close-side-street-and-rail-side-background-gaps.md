@@ -1,7 +1,7 @@
 ---
 id: T-1946
 title: Close side-street and rail-side background gaps
-state: claimed
+state: split
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: T-1837
 opened: 2026-10-01
-closed: null
+closed: 2026-11-28
 pr: null
 claimed_by: run 11/28/2026, 8:36:08 AM CT
 blocked_on: null
 needs_bake: true
-closed_at: null
+closed_at: 2026-11-28T14:54:24.484Z
 claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46154326419
 claimed_at: 2026-11-28T14:36:09.100Z
 decision: null

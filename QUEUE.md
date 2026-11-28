@@ -74,7 +74,9 @@ T-3791 — 2008 Calumet's cameras on the 1883 plate and the engraving, the photo
 T-1941 — Refine 2018 Calumet Wheeler-Kohn exterior
 T-3837 — Second Presbyterian's camera on Sloan's photograph and its tower and east front worked to it: the tower's angle buttresses, lancets, open belfry stage, corbelled parapet and slated spire with lucarnes and finial; the front's great window, roundels and doorways
 T-3838 — Second Presbyterian's camera on the 1901 Tribune cut, the south flank and the parish hall's gable worked to both pictures (flank buttresses and windows, clerestory gablets, the hall's rose and pinnacles off HABS sheet 4), the photo-match worked down and the image-gate sign-off (after the piece before it)
-T-1946 — Close side-street and rail-side background gaps
+T-3840 — The background census's unruled seen ground given its 1904 rulings, and the 2133 Indiana corner stood: the five-storey block of stores and flats on 22nd Street, Rueckert's saloon on the corner, and the frame house at 212 behind it
+T-3841 — Refine the Indiana Avenue background drafts in place, 16th to 22nd Street (the T-3009, T-3019 and T-3151 houses and stables): property-specific silhouettes, openings and materials from their sheets, Robinson 1886 and the directories, each house's draft tier lifted
+T-3842 — Refine the Calumet Avenue and end-street background drafts in place (the T-3008 and T-3018 frontages and the 16th, 18th, 20th and 21st Street lots): property-specific silhouettes, openings and materials from their sheets and the directories, each house's draft tier lifted
 T-2163 — Draft the district's grounds and walk the whole draft: walls, fences, gates, lawns, drives and street trees on all three blocks, measured on a phone
 T-1948 — Verify the completed 18th-20th Prairie streetscape
 T-1947 — Verify the completed 16th-18th Prairie streetscape
