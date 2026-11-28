@@ -19,7 +19,6 @@ claimed_run: null
 claimed_at: 2026-11-28T15:10:00.271Z
 decision: null
 decision_answer: null
-group: T-3843,T-3844,T-3845,T-3846
 ---
 
 1871 street surfaces finished: wood block apart from setts in shade, Samuels blocks, yards beyond the business blocks, the steps view.

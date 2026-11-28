@@ -19,7 +19,6 @@ claimed_run: null
 claimed_at: 2026-11-28T15:10:00.267Z
 decision: null
 decision_answer: null
-group: T-3843,T-3844,T-3845,T-3846
 ---
 
 1871 street walls finished: corner side walls, added fronts in the furniture lay, legible signs on the phone, McVicker's headroom.

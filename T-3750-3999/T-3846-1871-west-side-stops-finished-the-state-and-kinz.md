@@ -19,7 +19,6 @@ claimed_run: null
 claimed_at: 2026-11-28T15:10:00.271Z
 decision: null
 decision_answer: null
-group: T-3843,T-3844,T-3845,T-3846
 ---
 
 1871 West Side stops finished: the State and Kinzie view, St. Paul's corner fronts, Huntoon's trees.
