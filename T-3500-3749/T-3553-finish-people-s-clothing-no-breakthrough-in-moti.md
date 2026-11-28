@@ -225,3 +225,9 @@ Before, and after (men; women):
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/3bd2584c/evidence/character-creator-T-3553/working-clothes/after-men-1904.png?raw=true" width="640">
 
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/3bd2584c/evidence/character-creator-T-3553/working-clothes/after-women-1904.png?raw=true" width="640">
+
+## Found 2026-11-28 — close-up people still coarse on the phone (Kevin: "Still a close up person problem", iPhone Chrome, 1904 at 1619 Prairie)
+
+The two maids beside the camera (Ella Feeney, Nora Leahy) were the crowd's coarse stand-in body. Their figures had been made but had no body yet. Every source (asset and level) is worked as cloth once (rounds 5 to 8), one at a time, and that queue was first come, first served. The crowd's lod3 bodies for every dress, and the figures at the start point, were ahead of the maids' lod2. PR #2447 (into dev) serves the queue nearest first. A figure ranks by its own distance; the crowd ranks each dress body by the nearest person it draws in it. In a phone-sized test browser, 80 s after arriving, the near people whole went from 0 of 10 to 4 of 9, with the far crowd drawn as before.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/db2a8ca94cf18d77db9ab95f2b7c98ae5ae45787/evidence/close-people-T-3553/phone-1619-prairie-close-before-after.jpg?raw=true" width="640">
