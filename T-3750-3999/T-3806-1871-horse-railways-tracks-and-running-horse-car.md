@@ -1,7 +1,7 @@
 ---
 id: T-3806
 title: 1871 horse railways: tracks and running horse cars on the State, Madison, Randolph and North Side lines
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-27
-closed: null
+closed: 2026-11-28
 pr: 2434
 claimed_by: run 11/27/2026, 1:25:43 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-28T14:34:37Z
 claimed_run: null
 claimed_at: 2026-11-27T19:25:44.427Z
 decision: null
