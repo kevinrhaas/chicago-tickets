@@ -1,7 +1,7 @@
 ---
 id: T-3832
 title: ticket.mjs claim --force overwrites a claim seconds old: two slices took T-1938 33 s apart (2026-11-28) and built 2021's stable twice (#2426, #2428); --force should clear stale litter branches, never a live claim under 3 h
-state: review
+state: done
 epic: META
 requested_by: loop
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-28
-closed: null
+closed: 2026-11-28
 pr: 2435
 claimed_by: run 11/28/2026, 4:12:12 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-28T14:41:57Z
 claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46129608998
 claimed_at: 2026-11-28T10:12:13.043Z
 decision: null
