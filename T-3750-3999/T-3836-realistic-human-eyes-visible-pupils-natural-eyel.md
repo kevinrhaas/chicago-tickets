@@ -1,7 +1,7 @@
 ---
 id: T-3836
 title: Realistic human eyes: visible pupils, natural eyelids and convincing wet reflections
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-28
 closed: null
-pr: null
+pr: 2453
 claimed_by: Codex photo-face quality 11/28/2026, 2:54:53 PM CT
 blocked_on: null
 needs_bake: false
