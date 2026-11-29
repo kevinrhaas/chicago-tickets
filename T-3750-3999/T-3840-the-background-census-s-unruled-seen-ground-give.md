@@ -1,7 +1,7 @@
 ---
 id: T-3840
 title: The background census's unruled seen ground given its 1904 rulings, and the 2133 Indiana corner stood: the five-storey block of stores and flats on 22nd Street, Rueckert's saloon on the corner, and the frame house at 212 behind it
-state: review
+state: done
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: T-1946
 opened: 2026-11-28
-closed: null
+closed: 2026-11-28
 pr: 2446
 claimed_by: run 11/28/2026, 8:54:29 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-29T04:38:29Z
 claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46154326419
 claimed_at: 2026-11-28T14:54:30.004Z
 decision: null
