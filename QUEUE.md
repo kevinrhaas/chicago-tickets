@@ -94,6 +94,7 @@ T-3817 — 1871 Great Fire stops: the scenes the accounts set there, the Court H
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
 T-3865 — 1871 and the Great Fire heard: fire roar and crackle by distance on the fire clock, crowd talk and fire-night shouting from the people around you, the Court House bell, and the wagon teams, river and lake as in other years
 T-3863 — 1871 after the fire: free roam through the burnt district on Wednesday 11 October, its ruins, people and sounds matched to the photographs, beside the other two 1871 roams on Home
+T-3870 — 1871 streets and walls finished: painted signs on party walls, fronts off the walk, Lake Street's 1871 relaid block, lot-by-lot yards, the Water Works ground, the Clinton and Mather occupants
 T-3869 — 1871 fire-night stops finished: the State and Washington fronts burn on time, St. Paul's legible at night, the North Side crowd flees north, the State Street viaduct at Kinzie
 T-3868 — 1871 horse cars finished: drivers and conductors drawn, the pole inside the team, no crowding at the State Street stub, Cottage Grove and Sedgwick lines on their streets
 
