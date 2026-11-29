@@ -1,7 +1,7 @@
 ---
 id: T-3880
 title: 1871 lumber district: the six slips cut into the South Branch's north bank west of Halsted (Stetson's, Sampson's, Throop's, Allen's, Mason's, Joy's canals)
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2502
 claimed_by: run 11/29/2026, 12:21:44 PM CT
 blocked_on: null
 needs_bake: false
