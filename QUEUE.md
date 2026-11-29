@@ -168,3 +168,4 @@ T-3877 — Vessels in the 1871 river and harbour: schooners, barks, propellers, 
 T-3874 — The Union Stock Yards south of the 1871 and 1904 context cities
 T-3879 — 1871 Union Depot at Canal and Madison and the Fort Wayne freight house on the river bank
 T-3882 — 1919 Prairie: join the Field Jr. house's round tower to its roof, as the Gatlin plates show
+T-3883 — Lift 1904 front walks out of the lawn so they show straight (1905 Prairie and the sweep)
