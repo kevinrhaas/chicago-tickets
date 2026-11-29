@@ -1,0 +1,32 @@
+---
+id: T-3872
+title: Dev's first-visit boot payload reads 50.121 MB, over its 49.9 MB budget, so every PR's desktop 1-2 smoke leg is red: cut it back under
+state: open
+epic: META
+requested_by: loop
+seen: false
+effort: S
+legacy_id: null
+parent: null
+opened: 2026-11-29
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+Dev's first-visit boot payload reads 50.121 MB, over its 49.9 MB budget, so every PR's desktop 1-2 smoke leg is red: cut it back under.
+
+## FILED ABOVE BAND 9, BECAUSE IT BLOCKS
+
+A follow-up goes to the foot of band 9 unless dev's gate is red on it or the build in hand cannot finish without it (owner, 2026-09-27). This one was placed above band 9 on this reason:
+
+> dev's gate is red: desktop smoke 1-2 fails 'BOOT PAYLOAD OVER BUDGET: 50.121 MB > 49.900 MB' on dev 7dae3b2 (job 141377384466) and on every open PR (#2482 job 141394171042)
+
+**Acceptance:** (state it before working — the definition of done, never weakened to pass)
