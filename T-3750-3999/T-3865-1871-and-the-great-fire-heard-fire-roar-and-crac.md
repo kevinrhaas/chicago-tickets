@@ -23,7 +23,6 @@ decision_answer: null
 
 1871 and the Great Fire heard: fire roar and crackle by distance on the fire clock, crowd talk and fire-night shouting from the people around you, the Court House bell, and the wagon teams, river and lake as in other years.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
 Kevin, 2026-11-29 (thread "Add 1871 and Great Fire ambient sound"): *"How are we on audio for the great fire and 1871 I would think we would have a lot of distance based ambiance, like the sound of fire lots of background street talk and horses noise, the sounds of the activity, you pulled some free Audio before for the ambiance we should have the same in 1871 pre and during the fire"*
 
 **Found:** 1871 played only its jaunts' narration and music and a faint leaf rustle. No fire, crowd or bell sound; the 13 driven wagons had no harness, wheel or hoof binding (those were only ever bound in 1812, 1835 and 1904); the audio catalogue's water zones had no 1871 entry, so the river and lake were silent.
