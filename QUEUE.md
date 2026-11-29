@@ -178,3 +178,4 @@ T-3889 — Arrival as a time portal: one time stream, swirling portal backdrop, 
 T-3890 — Steady the compass heading pill, size the bug key, trim the arrival sound key
 T-3891 — Great Fire: burnt buildings collapse in pieces (roofs fall in, walls topple by section, chimneys stand then drop) with dust, sparks and falling-wall sounds
 T-3892 — 1871 Kinzie Street depot at Canal and the Panhandle freight depot on Kinzie
+T-3893 — Turn the top-left year chip into a time navigator: date and time, run and speed the clock, one shared clock with jaunts and the fire
