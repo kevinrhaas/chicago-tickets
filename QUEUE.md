@@ -169,3 +169,4 @@ T-3745 — Jaunt background music starts straight away: take the clipped main-th
 T-3855 — Cloud play frame rate: the town skips the view-occlusion filter on the cloud machine and the stream is encoded as a game (steady 60, constant bitrate that follows the line)
 T-3857 — Frame rate: measure every per-frame pass on a real GPU (Mac, weak PC) and ship the passes that cost more than they give
 T-3856 — 1871 in every season: snow on its streets and plank walks, winter and summer dress for its townspeople
+T-3858 — Technicians: a Systems page explaining how the town works (sound, talk, people, graphics, cloud play, clocks) with animated diagrams
