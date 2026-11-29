@@ -1,7 +1,7 @@
 ---
 id: T-3870
 title: 1871 streets and walls finished: painted signs on party walls, fronts off the walk, Lake Street's 1871 relaid block, lot-by-lot yards, the Water Works ground, the Clinton and Mather occupants
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-11-29
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 11/29/2026, 9:46:09 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-11-29T15:46:09.925Z
 decision: null
 decision_answer: null
 ---
