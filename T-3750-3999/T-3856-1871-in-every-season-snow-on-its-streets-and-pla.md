@@ -1,7 +1,7 @@
 ---
 id: T-3856
 title: 1871 in every season: snow on its streets and plank walks, winter and summer dress for its townspeople
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-28
-closed: null
+closed: 2026-11-28
 pr: 2466
 claimed_by: run 11/28/2026, 7:33:39 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-29T05:34:26Z
 claimed_run: null
 claimed_at: 2026-11-29T01:33:40.487Z
 decision: null
