@@ -94,6 +94,7 @@ T-3817 — 1871 Great Fire stops: the scenes the accounts set there, the Court H
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
 T-3865 — 1871 and the Great Fire heard: fire roar and crackle by distance on the fire clock, crowd talk and fire-night shouting from the people around you, the Court House bell, and the wagon teams, river and lake as in other years
 T-3863 — 1871 after the fire: free roam through the burnt district on Wednesday 11 October, its ruins, people and sounds matched to the photographs, beside the other two 1871 roams on Home
+T-3868 — 1871 horse cars finished: drivers and conductors drawn, the pole inside the team, no crowding at the State Street stub, Cottage Grove and Sedgwick lines on their streets
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.
