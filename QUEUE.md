@@ -166,3 +166,4 @@ T-3745 — Jaunt background music starts straight away: take the clipped main-th
 T-3864 — Natural facial hair and smooth eyelid geometry
 T-3866 — Living gardens, seasonal vines and coherent plant wind
 T-3871 — Working ground at the 1871 and 1904 depots, docks, yards and shore
+T-3874 — The Union Stock Yards south of the 1871 and 1904 context cities
