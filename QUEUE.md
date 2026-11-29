@@ -180,3 +180,4 @@ T-3890 — Steady the compass heading pill, size the bug key, trim the arrival s
 T-3891 — Great Fire: burnt buildings collapse in pieces (roofs fall in, walls topple by section, chimneys stand then drop) with dust, sparks and falling-wall sounds
 T-3892 — 1871 Kinzie Street depot at Canal and the Panhandle freight depot on Kinzie
 T-3893 — Turn the top-left year chip into a time navigator: date and time, run and speed the clock, one shared clock with jaunts and the fire
+T-3896 — 1871 North Side streets from the 1870 map, Division to Fullerton, and 1871's own streets and houses on the minimap and Map
