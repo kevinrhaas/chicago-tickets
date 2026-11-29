@@ -1,7 +1,7 @@
 ---
 id: T-3863
 title: 1871 after the fire: free roam through the burnt district on Wednesday 11 October, its ruins, people and sounds matched to the photographs, beside the other two 1871 roams on Home
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2498
 claimed_by: run 11/29/2026, 7:29:19 AM CT
 blocked_on: null
 needs_bake: false
