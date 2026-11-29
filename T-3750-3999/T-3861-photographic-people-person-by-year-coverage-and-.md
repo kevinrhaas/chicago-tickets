@@ -1,7 +1,7 @@
 ---
 id: T-3861
 title: Photographic people: person-by-year coverage and a reusable six-view intake command and page
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-11-28
-closed: null
+closed: 2026-11-29
 pr: 2478
 claimed_by: interactive photo-likeness session (own claim renewal) 11/29/2026, 12:59:59 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-29T09:42:24Z
 claimed_run: null
 claimed_at: 2026-11-29T07:00:01.447Z
 decision: null
