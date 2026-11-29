@@ -32,3 +32,13 @@ Leftovers of T-3831 (PR 2439), the 1871 West Side fire stops.
 - Huntoon's trees are not drawn on his lot.
 
 **Acceptance:** Each item done and shown before/after at its stop on desktop and phone; the Great Fire jaunt chain rerun if any stand or structure moves; gate green.
+
+## Completion (PR 2472, merged in batch 2473)
+
+The State and Kinzie stand looks across the yard at Wright's livery stable burning; St. Paul's corners at Clinton and Mather carry a frame drug store, a frame row north of it and a frame row on the SE corner, all burning in the timeline; Huntoon's lot has 24 grounds trees.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ee381ccd69f8095506a50adc1d5c41d49884faa1/evidence/1871-streets/T-3846/T-3846-State-and-Kinzie-stop-0232-desktop.jpg?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ee381ccd69f8095506a50adc1d5c41d49884faa1/evidence/1871-streets/T-3846/T-3846-Clinton-and-Mather-NW-corner-drug-store-daylight-desktop.jpg?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ee381ccd69f8095506a50adc1d5c41d49884faa1/evidence/1871-streets/T-3846/T-3846-Huntoon-Place-trees-daylight-desktop.jpg?raw=true" width="900">

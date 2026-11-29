@@ -34,3 +34,13 @@ Leftovers of T-3806 (PR 2434), the 1871 horse railways.
 - Track rarely reads on the phone tier at distance: make the rails legible at the stops on the light tier.
 
 **Acceptance:** Each item done or recorded as not drawable with why; before/after at the stops on desktop and phone; light-tier readings within the ceiling; gate green.
+
+## Completion (PR 2470, merged in batch 2473)
+
+Car horses are bridled with reins to the driver; every single-track line runs cars at Edwards' headways with passing turnouts; rails warp after the fire passes; a horse-path band makes the track read on the phone. At the line ends nothing flips: the double-ended car stays put and the team walks round it (Andreas v.2 p.119, "run back and forth"). Cottage Grove and Sedgwick are left out until the street plan carries them.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/25602541414632015ba446c26a83e7adcff68509/evidence/1871-streets/T-3844/terminus-sequence-desktop.jpg?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/25602541414632015ba446c26a83e7adcff68509/evidence/1871-streets/T-3844/closeup-bridled-horse.jpg?raw=true" width="700">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/25602541414632015ba446c26a83e7adcff68509/evidence/1871-streets/T-3844/closeup-warped-rails-state-street.jpg?raw=true" width="900">
