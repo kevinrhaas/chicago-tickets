@@ -11,12 +11,12 @@ parent: null
 opened: 2026-11-28
 closed: null
 pr: null
-claimed_by: run 11/28/2026, 10:19:24 PM CT
+claimed_by: interactive photo-likeness session (own claim renewal) 11/29/2026, 12:59:59 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-11-29T04:19:25.964Z
+claimed_at: 2026-11-29T07:00:01.447Z
 decision: null
 decision_answer: null
 group: T-3860,T-3861
