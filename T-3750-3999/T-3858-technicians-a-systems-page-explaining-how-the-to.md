@@ -1,7 +1,7 @@
 ---
 id: T-3858
 title: Technicians: a Systems page explaining how the town works (sound, talk, people, graphics, cloud play, clocks) with animated diagrams
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-11-28
 closed: null
 pr: null
-claimed_by: null
+claimed_by: project thread 11/28/2026, 8:37:37 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-11-29T02:37:37.835Z
 decision: null
 decision_answer: null
 ---
