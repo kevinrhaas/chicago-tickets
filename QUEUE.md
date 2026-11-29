@@ -23,7 +23,6 @@
 #   where no lane reaches it: pass --after, or move the line into its area's band at once.
 
 # --- 1. PERFORMANCE AND GPU — the whole optimization group, cleared first (owner, 2026-10-16: "move all of those gpu and performance
-T-3867 — An in-town season change regrows the forest at the boot's 12 ms a frame, so trees take minutes to turn on a slow frame (Settings, jaunts, spot links)
 T-3872 — Dev's first-visit boot payload reads 50.121 MB, over its 49.9 MB budget, so every PR's desktop 1-2 smoke leg is red: cut it back under
 # ---    tickets above all of the house tickets let's clear those first"; earlier the same day: "clear all of the optimization tickets").
 # Owner, 2026-10-16: "in a browser on mobile we get memory crashes and it's getting jittery ... keep it simple and lightweight ... rely on the local cpu gpu". Mobile performance and memory group T-2546..T-2558 (not T-2552), dependency order: measure, cut CPU/geometry, cut textures, smooth frames, then the WebGPU spike (T-2558, ruled (a) 2026-10-16). Same day: "tap into local computing resources ... based on the browser and platform or ... a big package app download that happens up front" added T-2559 (device profile), T-2560 (prebuilt town), T-2561 (download the year to disk).
@@ -91,8 +90,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
 T-3817 — 1871 Great Fire stops: the scenes the accounts set there, the Court House prisoners let out, people standing in the lake on the North Side sands, men wetting roofs, the gunpowder at Harrison Street
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
-T-3865 — 1871 and the Great Fire heard: fire roar and crackle by distance on the fire clock, crowd talk and fire-night shouting from the people around you, the Court House bell, and the wagon teams, river and lake as in other years
-T-3863 — 1871 after the fire: free roam through the burnt district on Wednesday 11 October, its ruins, people and sounds matched to the photographs, beside the other two 1871 roams on Home
 T-3870 — 1871 streets and walls finished: painted signs on party walls, fronts off the walk, Lake Street's 1871 relaid block, lot-by-lot yards, the Water Works ground, the Clinton and Mather occupants
 T-3869 — 1871 fire-night stops finished: the State and Washington fronts burn on time, St. Paul's legible at night, the North Side crowd flees north, the State Street viaduct at Kinzie
 T-3868 — 1871 horse cars finished: drivers and conductors drawn, the pole inside the team, no crowding at the State Street stub, Cottage Grove and Sedgwick lines on their streets
@@ -166,7 +163,6 @@ T-3745 — Jaunt background music starts straight away: take the clipped main-th
 T-3864 — Natural facial hair and smooth eyelid geometry
 T-3881 — Moderate photographic skin mottling and join face to neck tone
 T-3866 — Living gardens, seasonal vines and coherent plant wind
-T-3871 — Working ground at the 1871 and 1904 depots, docks, yards and shore
 T-3880 — 1871 lumber district: the six slips cut into the South Branch's north bank west of Halsted (Stetson's, Sampson's, Throop's, Allen's, Mason's, Joy's canals)
 T-3877 — Vessels in the 1871 river and harbour: schooners, barks, propellers, tugs and canal boats
 T-3874 — The Union Stock Yards south of the 1871 and 1904 context cities
