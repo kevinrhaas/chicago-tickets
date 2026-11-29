@@ -11,12 +11,12 @@ parent: null
 opened: 2026-11-29
 closed: null
 pr: null
-claimed_by: interactive facial-hair and eyelid refinement 11/29/2026, 7:42:34 AM CT
+claimed_by: interactive facial-hair and eyelid refinement 11/29/2026, 9:55:54 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-11-29T13:42:36.399Z
+claimed_at: 2026-11-29T15:55:56.445Z
 decision: null
 decision_answer: null
 ---
