@@ -37,3 +37,5 @@ Kevin, 2026-11-29 (thread "Build the missing downtown 1871 landmarks"): bring th
 post_office_custom_house_1871, booksellers_row_1871, drake_block_1871, first_national_bank_1871, terrace_row_1871
 
 (The Bigelow House is pictured only in ruins, so it has no camera; it is built to the Tribune's description.)
+
+Added 2026-11-29 at Kevin's "work all these in parallel" (relayed from the landmarks list thread): no. 27, Sheridan's Head-quarters, the Merchants' Insurance Company's Building on the north-west corner of LaSalle and Washington (`merchants_insurance_building_1871`), built to the engraving in the company's advertisement opposite the title page of Edwards's 1871 directory. Its two fronts converge alike and the engraving is an advertiser's drawing, so no camera was fitted.
