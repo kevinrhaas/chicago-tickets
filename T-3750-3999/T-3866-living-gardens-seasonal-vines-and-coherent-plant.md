@@ -1,7 +1,7 @@
 ---
 id: T-3866
 title: Living gardens, seasonal vines and coherent plant wind
-state: claimed
+state: review
 epic: FLORA
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2500
 claimed_by: Living flora session 11/29/2026, 10:39:41 AM CT
 blocked_on: null
 needs_bake: false
