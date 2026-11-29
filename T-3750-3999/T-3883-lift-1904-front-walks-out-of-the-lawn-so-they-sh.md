@@ -1,7 +1,7 @@
 ---
 id: T-3883
 title: Lift 1904 front walks out of the lawn so they show straight (1905 Prairie and the sweep)
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2512
 claimed_by: run 11/29/2026, 2:51:19 PM CT
 blocked_on: null
 needs_bake: false
