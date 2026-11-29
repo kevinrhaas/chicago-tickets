@@ -166,6 +166,7 @@ T-3745 — Jaunt background music starts straight away: take the clipped main-th
 T-3864 — Natural facial hair and smooth eyelid geometry
 T-3866 — Living gardens, seasonal vines and coherent plant wind
 T-3871 — Working ground at the 1871 and 1904 depots, docks, yards and shore
+T-3880 — 1871 lumber district: the six slips cut into the South Branch's north bank west of Halsted (Stetson's, Sampson's, Throop's, Allen's, Mason's, Joy's canals)
 T-3877 — Vessels in the 1871 river and harbour: schooners, barks, propellers, tugs and canal boats
 T-3874 — The Union Stock Yards south of the 1871 and 1904 context cities
 T-3879 — 1871 Union Depot at Canal and Madison and the Fort Wayne freight house on the river bank
