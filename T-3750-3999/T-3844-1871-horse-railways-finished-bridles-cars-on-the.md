@@ -1,7 +1,7 @@
 ---
 id: T-3844
 title: 1871 horse railways finished: bridles, cars on the single-track lines, fire-warped rails, Cottage Grove and Sedgwick, track on the phone
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-28
 closed: null
-pr: null
+pr: 2470
 claimed_by: run 11/28/2026, 9:09:59 AM CT
 blocked_on: null
 needs_bake: false
