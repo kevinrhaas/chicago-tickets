@@ -1,7 +1,7 @@
 ---
 id: T-1937
 title: Refine south-west service buildings and shared Rees coach house
-state: open
+state: claimed
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1837
 opened: 2026-10-01
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 11/29/2026, 8:05:36 AM CT
 blocked_on: null
 needs_bake: true
 closed_at: null
-claimed_run: null
-claimed_at: null
+claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46269089664
+claimed_at: 2026-11-29T14:05:36.592Z
 decision: null
 decision_answer: null
 ---
