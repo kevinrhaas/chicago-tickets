@@ -1,7 +1,7 @@
 ---
 id: T-3867
 title: An in-town season change regrows the forest at the boot's 12 ms a frame, so trees take minutes to turn on a slow frame (Settings, jaunts, spot links)
-state: claimed
+state: review
 epic: META
 requested_by: loop
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2494
 claimed_by: run 11/29/2026, 9:29:37 AM CT
 blocked_on: null
 needs_bake: false
