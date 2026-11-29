@@ -33,3 +33,13 @@ Leftovers of T-3807 (PR 2433), the 1871 street surfaces.
 - The raised-walk steps view on Lake Street is half blocked by a post: re-shoot from a clear stand.
 
 **Acceptance:** Each item done and shown before/after on desktop and phone; light-tier readings within the ceiling; gate green.
+
+## Completion (PR 2469)
+
+The Nicholson block now reads as brown end-grain wood with tarred joints, Lake Street from Clark to Wabash has the 1870 Samuels blocks in buff gravel joints, and bare trodden yards reach the West Side, the North Side river blocks and Parmelee's.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/cc24f2039f1ce97ca8c51b93d2a4f9517e71912d/evidence/1871-streets/T-3845/T-3845-wood-block-close-shade-Clark-Street-desktop.jpg?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/cc24f2039f1ce97ca8c51b93d2a4f9517e71912d/evidence/1871-streets/T-3845/T-3845-Samuels-blocks-Lake-east-from-Clark-mobile.jpg?raw=true" width="600">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/cc24f2039f1ce97ca8c51b93d2a4f9517e71912d/evidence/1871-streets/T-3845/T-3845-yards-West-Side-OLeary-place-desktop.jpg?raw=true" width="900">
