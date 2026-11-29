@@ -1,7 +1,7 @@
 ---
 id: T-1934
 title: Refine Pullman stable, additions and conservatory estate
-state: done
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -9,14 +9,14 @@ effort: M
 legacy_id: null
 parent: T-1837
 opened: 2026-10-01
-closed: 2026-11-08
-pr: 1872
-claimed_by: run 11/8/2026, 12:29:34 AM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: true
-closed_at: 2026-11-08T08:07:48Z
-claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/42454002272
-claimed_at: 2026-11-08T06:29:34.842Z
+closed_at: null
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -174,3 +174,10 @@ This ticket's part, taken first by that thread (interactive):
 **Released 2026-11-06** (claim of run 11/6/2026, 1:17:32 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/42275101954): nothing of its own left to build: every estate record matches but conservatory/taylor_16555_west_front, whose one open item is the house's east wall 0.91 m off (T-1881's house record, claimed by a live sibling run now)
 
 **Released 2026-11-06** (claim of run 11/6/2026, 6:11:52 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/42314779278): nothing of its own left to build (re-checked 2026-11-07): every estate match record matches but conservatory/taylor_16555_west_front, whose one open item is the house's east wall 0.91 m off — T-1881's house record, held by live runs (PRs #1784, #1797)
+
+## Reopened (owner, 2026-11-29): the court east of the house
+
+Owner, 2026-11-29 (project thread "Simplify the Pullman courtyard to match photos"): *"On thing on 1904 the Pullman courtyard area that is east of his house, west of the stable. I think you have that overly complicated, with a bench and a walkway towards the east side and in looking at photos it was a much simpler configuration with a series of landings and wide stair walkways look closer at the photos of that and rematch all of it."*
+
+Reopened in place for the court (`host_wall.court` in `data/structures/pullman_house_1729_prairie_conservatory.json`, built 2026-11-02 under this ticket), not refiled: no new per-building ticket. Worked interactively in that thread, one PR into dev. Read the court again off Taylor's 16555 and the 1894 Inland plate themselves and rebuild it as they show it.
+
