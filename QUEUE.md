@@ -70,6 +70,7 @@ T-3634 — 2017 Prairie onto K01 from its photograph: the stone front, the mansa
 T-3725 — 2123 Prairie's camera on the Armour photograph, the photo-match worked down and the image-gate sign-off (after the piece before it)
 T-1938 — Refine south-east service buildings
 T-3730 — 2130 Prairie's cameras on both 2140 photographs, the photo-match worked down and the image-gate sign-off (after the piece before it)
+T-3873 — dev's 1835 boot payload is 50.121 MB over its 49.9 MB budget (SITE-BUDGET.md §4): every PR's smoke (desktop, 1-2) goes red on measure_boot_payload --check — #2482 and #2486 both measured the identical 50.121 MB on 1904-only diffs (dev 465e548de4); the dev gate runs no smoke, so dev itself reads green
 T-3801 — 2140 Prairie's cameras on the 1898 plate, the second Chicagology photograph, the stereograph and the 1928 Tribune, the photo-match worked down and the image-gate sign-off (after the piece before it)
 T-1937 — Refine south-west service buildings and shared Rees coach house
 T-3783 — 213, 215 and 217 East Twentieth's cameras on the four 2009 photographs, the photo-match worked down and the image-gate sign-off (after the piece before it)
