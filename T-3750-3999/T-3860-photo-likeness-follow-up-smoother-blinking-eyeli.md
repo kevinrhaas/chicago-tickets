@@ -37,3 +37,5 @@ Owner approved the photographic-likeness follow-up on 29 November 2026 after the
 ## Owner screenshot — Charles Nelson, cloud instance (28 November, Chicago time)
 
 During this work the owner supplied a cloud-instance screenshot: "charles nelsons face is all blotched". Dark disconnected patches around the nose and mouth need comparison with the retained Kalén stand-in photograph. Include Charles in the actual-app before/after review and inspect the other staff for the same albedo/facial-hair masking problem. Preserve the explicit stand-in label; no photograph of Charles himself has been identified.
+
+The owner then supplied George A. McKinlock beside Alex. Dumas Jr.: "looks like mckinlock has a problem with his face also". Include McKinlock in the actual-app comparison and expand the source review to the other moustached portraits. McKinlock's registered reference age is an estimate of 50; the canonical record states no age, so the runtime's approximately 29 is a seeded rendering estimate. Flag that uncertainty in the coverage audit; do not invent a birth date or silently change historical age claims.
