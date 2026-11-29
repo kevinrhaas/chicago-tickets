@@ -1,7 +1,7 @@
 ---
 id: T-3849
 title: Launch page year picker: choose the year first, then play here or from the cloud (Play from the cloud or Join the waitlist) on that year; play-here says plainly it runs on this computer
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-28
-closed: null
+closed: 2026-11-28
 pr: 2452
 claimed_by: run 11/28/2026, 4:00:35 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-29T00:16:12Z
 claimed_run: null
 claimed_at: 2026-11-28T22:00:36.862Z
 decision: null
