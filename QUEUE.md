@@ -174,3 +174,4 @@ T-3853 — Cloud play start-up screen: progress meter and green-screen step stat
 T-3855 — Cloud play frame rate: the town skips the view-occlusion filter on the cloud machine and the stream is encoded as a game (steady 60, constant bitrate that follows the line)
 T-3850 — Email through our own sending address: contact, bug reports, waitlist and cloud play invites by a Firebase function and Resend; verified password accounts; invite sign-in links
 T-3852 — Make Enter 4D Chicago more prominent on the home page, without shouting
+T-3856 — 1871 in every season: snow on its streets and plank walks, winter and summer dress for its townspeople
