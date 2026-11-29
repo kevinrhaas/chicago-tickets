@@ -1,7 +1,7 @@
 ---
 id: T-3838
 title: Second Presbyterian's camera on the 1901 Tribune cut, the south flank and the parish hall's gable worked to both pictures (flank buttresses and windows, clerestory gablets, the hall's rose and pinnacles off HABS sheet 4), the photo-match worked down and the image-gate sign-off (after the piece before it)
-state: open
+state: claimed
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1942
 opened: 2026-11-28
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 11/29/2026, 10:35:19 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: null
-claimed_at: null
+claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46282587313
+claimed_at: 2026-11-29T16:35:20.153Z
 decision: null
 decision_answer: null
 ---
