@@ -46,7 +46,6 @@ T-3872 — Dev's first-visit boot payload reads 50.121 MB, over its 49.9 MB budg
 # reopened, Glessner, then the owner's photo reworks already in hand. T-3273 (the Pullman conservatory, filed 2026-10-31) came up from 8b's foot.
 # Owner, 2026-10-28, thread "Rework Pullman estate photo match": 1729 Prairie "is still way off from a photographic match ... you need to reenter the photographic match". Reopened in place (they had closed through split pieces without their image gate, T-3235); worked interactively, one PR each.
 # Owner, 2026-11-29, thread "Simplify the Pullman courtyard to match photos": the court east of the house is "overly complicated ... a much simpler configuration with a series of landings and wide stair walkways ... rematch all of it". T-1934 reopened in place, worked interactively.
-T-1934 — Refine Pullman stable, additions and conservatory estate
 # Owner, 2026-11-05: "1801 prairie should also reenter photo matching the facade on prairie is still way off". Reopened in place (its ## Reopened section).
 # Glessner (owner photo markup, 2026-11-05), up from 8b's foot.
 # The owner's photo reworks of 1919, 1936 and 2009 Prairie (2026-11-03/04), already claimed, up from band 7.

@@ -1,7 +1,7 @@
 ---
 id: T-1934
 title: Refine Pullman stable, additions and conservatory estate
-state: review
+state: done
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: T-1837
 opened: 2026-10-01
-closed: null
+closed: 2026-11-29
 pr: 2491
 claimed_by: run 11/29/2026, 7:37:24 AM CT
 blocked_on: null
 needs_bake: true
-closed_at: null
+closed_at: 2026-11-29T18:01:04Z
 claimed_run: null
 claimed_at: 2026-11-29T13:37:25.182Z
 decision: null
