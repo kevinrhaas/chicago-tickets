@@ -24,3 +24,8 @@ decision_answer: null
 Cloud play on a Mac: holding a key (A to walk) opens the macOS accent picker over the stream.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+**Acceptance:** (a) On a computer with a fine pointer, the streamer's keyboard field (#overlayInput, Selkies 2.2.1 ws core) is read-only, so macOS offers no press-and-hold accents; every key still reaches the streamer (it reads keydown, not the field's text). (b) A touch screen keeps the editable field for its on-screen keyboard. (c) session.sh adds the script to the container's page after its web server starts.
+
+Owner, 2026-11-29: "when i use cloud i get this i think click a brings it up or something?" (screenshot of the macOS accent picker over the stream).
+
