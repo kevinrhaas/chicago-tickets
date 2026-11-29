@@ -94,10 +94,6 @@ T-3835 — Natural tree wind and steady detail transitions
 T-3816 — 1871 fire-night crowd stream: hundreds fleeing, carrying and watching in the streets round the fire front, on the instanced crowd at a phone's cost (running clip, flow along the streets, counter-currents)
 T-3817 — 1871 Great Fire stops: the scenes the accounts set there, the Court House prisoners let out, people standing in the lake on the North Side sands, men wetting roofs, the gunpowder at Harrison Street
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
-T-3846 — 1871 West Side stops finished: the State and Kinzie view, St. Paul's corner fronts, Huntoon's trees
-T-3845 — 1871 street surfaces finished: wood block apart from setts in shade, Samuels blocks, yards beyond the business blocks, the steps view
-T-3844 — 1871 horse railways finished: bridles, cars on the single-track lines, fire-warped rails, Cottage Grove and Sedgwick, track on the phone
-T-3843 — 1871 street walls finished: corner side walls, added fronts in the furniture lay, legible signs on the phone, McVicker's headroom
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.
@@ -167,5 +163,4 @@ T-3861 — Photographic people: person-by-year coverage and a reusable six-view 
 #     waits: a committed source giving an 1830s Great Lakes schooner her complement, and the Chief Engineer's 1835 harbour-works report. Neither is in the corpus.
 T-3502 — dev's content-build smoke is red on three legs (dev c891a26d7 + PR #1873's 1904-only diff, run 42469167608): 1835 boot payload 43.017 MB over its 40.2 MB budget, 1835 'balanced' detail at West prairie 2,654,960 tris over its 2,625,000 ceiling, and the Glessner People card's why reading 'Face reconstructed after a stand-in' where the T-3265 check wants 'Inferred…'
 T-3745 — Jaunt background music starts straight away: take the clipped main-theme intro off the jaunt beds and openings
-T-3857 — Frame rate: measure every per-frame pass on a real GPU (Mac, weak PC) and ship the passes that cost more than they give
 T-3859 — Skyline landmarks in the 1871 and 1904 context city: researched church steeples, grain elevators, gas works, mills and lumber yards, station and Auditorium towers
