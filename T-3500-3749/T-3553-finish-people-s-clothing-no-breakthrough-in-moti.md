@@ -231,3 +231,9 @@ Before, and after (men; women):
 The two maids beside the camera (Ella Feeney, Nora Leahy) were the crowd's coarse stand-in body. Their figures had been made but had no body yet. Every source (asset and level) is worked as cloth once (rounds 5 to 8), one at a time, and that queue was first come, first served. The crowd's lod3 bodies for every dress, and the figures at the start point, were ahead of the maids' lod2. PR #2447 (into dev) serves the queue nearest first. A figure ranks by its own distance; the crowd ranks each dress body by the nearest person it draws in it. In a phone-sized test browser, 80 s after arriving, the near people whole went from 0 of 10 to 4 of 9, with the far crowd drawn as before.
 
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/db2a8ca94cf18d77db9ab95f2b7c98ae5ae45787/evidence/close-people-T-3553/phone-1619-prairie-close-before-after.jpg?raw=true" width="640">
+
+## Found 2026-11-28 (evening) — triangles on cloud play at 1726 and 1729 Prairie (Kevin: "a box of triangles for about 20 secs", "the second i moved forward he rendered")
+
+A figure near the eye wants its finest level, whose source is worked as cloth slowest. Meanwhile it has no body, and the crowd draws its clustered middle body in its place. A coarser level of the same dress was ready already (the crowd built that stand-in from its lod3), and moving across a level band asked for it, so he appeared at once. PR #2458 (into dev): `HumanActor.interimFor` builds the ready coarser level first, and the wanted level replaces it when it comes. Phone test browser at 1619 Prairie, 80 s: 6 of 9 near people drawn as figures, against 1 of 9 on dev.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/bd3ae29f4d5468b769ee91ddc09cc82f4fd30a88/evidence/close-people-interim-T-3553/close-80s.jpg?raw=true" width="640">
