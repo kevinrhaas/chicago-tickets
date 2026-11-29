@@ -237,3 +237,9 @@ The two maids beside the camera (Ella Feeney, Nora Leahy) were the crowd's coars
 A figure near the eye wants its finest level, whose source is worked as cloth slowest. Meanwhile it has no body, and the crowd draws its clustered middle body in its place. A coarser level of the same dress was ready already (the crowd built that stand-in from its lod3), and moving across a level band asked for it, so he appeared at once. PR #2458 (into dev): `HumanActor.interimFor` builds the ready coarser level first, and the wanted level replaces it when it comes. Phone test browser at 1619 Prairie, 80 s: 6 of 9 near people drawn as figures, against 1 of 9 on dev.
 
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/bd3ae29f4d5468b769ee91ddc09cc82f4fd30a88/evidence/close-people-interim-T-3553/close-80s.jpg?raw=true" width="640">
+
+## Found 2026-11-29 — people at work stood still (Kevin: "ask them to garden and they maybe just stand there they should actually do what they need"; "time of day and season dependent activities so people don't garden at night in winter")
+- A work span or an asked activity ("Tend garden") only walked the person to the spot. PR #2468: `human-tasks.js` reads each span's words into one of 24 task motions with tools (`task-props.js`), idle place-and-hour spans take up the hour's chore, and work that needs light or a season (garden, wash, fish) gives way after dusk and in winter; the person card stops offering it then.
+- Five work spans still have no kind ("drill", "at the yard", "cooling a piece in the trough"…); tools sit a little off the hand at some frames close up.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/00c50de76ad6ca2854dff6da6a8f184ee6511431/evidence/people-at-work-T-3553/glessner-asked-to-tend-garden.jpg?raw=true" width="480">
