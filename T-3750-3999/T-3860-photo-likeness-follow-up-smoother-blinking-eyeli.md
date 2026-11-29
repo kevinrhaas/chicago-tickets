@@ -24,7 +24,7 @@ group: T-3860,T-3861
 
 Photo likeness follow-up: smoother blinking eyelids and consistent skin on primary faces.
 
-Owner approved the photographic-likeness follow-up on 29 November 2026 after the T-3836/T-3839/T-3848 assessment. This is one shared rendering pass, not a separate ticket for each person. Keep T-3553's clothing scope and T-3857's real-GPU measurements with their existing workers.
+Owner approved the photographic-likeness follow-up on 28 November 2026 after the T-3836/T-3839/T-3848 assessment. This is one shared rendering pass, not a separate ticket for each person. Keep T-3553's clothing scope and T-3857's real-GPU measurements with their existing workers.
 
 **Acceptance:**
 
