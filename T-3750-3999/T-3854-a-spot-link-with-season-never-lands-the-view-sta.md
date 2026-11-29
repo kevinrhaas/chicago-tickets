@@ -1,7 +1,7 @@
 ---
 id: T-3854
 title: A spot link with season= never lands: the view stays at the start spot
-state: open
+state: claimed
 epic: META
 requested_by: steward
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-11-28
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 11/29/2026, 7:52:25 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: null
-claimed_at: null
+claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46269082718
+claimed_at: 2026-11-29T13:52:25.723Z
 decision: null
 decision_answer: null
 ---
