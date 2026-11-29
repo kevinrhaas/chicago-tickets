@@ -1,7 +1,7 @@
 ---
 id: T-3865
 title: 1871 and the Great Fire heard: fire roar and crackle by distance on the fire clock, crowd talk and fire-night shouting from the people around you, the Court House bell, and the wagon teams, river and lake as in other years
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2484
 claimed_by: run 11/29/2026, 7:41:15 AM CT
 blocked_on: null
 needs_bake: false
