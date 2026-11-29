@@ -249,3 +249,11 @@ A figure near the eye wants its finest level, whose source is worked as cloth sl
 Owner on cloud play: a blob drawn over Miss R. S. Robinson at 1729 Prairie; May Hogan (1788 Prairie) and a man beside Arthur M. Walker (1726) blobs for seconds. Henry Windish's day stands him on Robinson's spot; crowd.js drew his waiting stand-in at `a.e/a.n`, not the spacing offset (`spaceE/N`). And the crowd released each dress's lod3 right after merging its shared body, so `interimFor` (PR 2458) rarely found a ready level. Fix: stand-in at the spacing offset; dresses drawn within 40 m keep lod3 loaded (`HOLD_M`); figures in range get a crowd entry. Phone test at 1729 Prairie: 4/4 figures by 70 s vs 3/4 at 90 s on dev.
 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/be2de428839d746a935da83b6bc3f5a188fb3554/evidence/close-people-overlap-T-3553/sbs-60s.jpg?raw=true" width="640">
+
+## Found 2026-11-29 (PR 2517) — people blink in and out (Kevin: "disappearing and reappearing with pink dresses ... pixely apparitions"; 1871: "materialize and fade in and out in front of me")
+
+- 1904: one person was drawn twice (the crowd's copy and a figure summoned at the door), figures handed back were dithered in from nothing, and the jaunt-locals area hid anyone walking out of it (36 people within 120 m vanished at Next). Now one person is drawn once, people come out of and go in by their own doors (`doorFor`), a figure let go is drawn on from where it stood (`lastOut`), and plain jaunt stops keep the whole town.
+- 1871: the fire crowd's loops dissolved in the open street, the running fire clock reshuffled them every read, and walkers faded out inside 28 m. Now walkers keep their lap, finish it when no longer listed, come and go 1.2 m inside the building line, and are never held near. Fire-roam groups come out of and go in at fronts, and a replanned stage drains as its people go. Headless count at Crosby's 02:20: 342 pops in 90 s before, none after.
+- Left: open lots still take the dissolve; fire walkers close up are middle-tier bodies; a staged stop's held people still fade at 28 m.
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/bd3c1cbf0bddce42deb178fde4651396a207fcc3/evidence/T-3553-no-pop/fire-pops.png?raw=true" width="640">
