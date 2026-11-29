@@ -1,7 +1,7 @@
 ---
 id: T-3872
 title: Dev's first-visit boot payload reads 50.121 MB, over its 49.9 MB budget, so every PR's desktop 1-2 smoke leg is red: cut it back under
-state: claimed
+state: review
 epic: META
 requested_by: loop
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2493
 claimed_by: run 11/29/2026, 10:31:35 AM CT
 blocked_on: null
 needs_bake: false
