@@ -91,6 +91,7 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 T-3817 — 1871 Great Fire stops: the scenes the accounts set there, the Court House prisoners let out, people standing in the lake on the North Side sands, men wetting roofs, the gunpowder at Harrison Street
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
 T-3870 — 1871 streets and walls finished: painted signs on party walls, fronts off the walk, Lake Street's 1871 relaid block, lot-by-lot yards, the Water Works ground, the Clinton and Mather occupants
+T-3885 — 1871 bird's-eye gaps: street trees across the North and West Sides, and the 1871 directory firms' fascia signs on downtown fronts outside the stops
 T-3869 — 1871 fire-night stops finished: the State and Washington fronts burn on time, St. Paul's legible at night, the North Side crowd flees north, the State Street viaduct at Kinzie
 T-3868 — 1871 horse cars finished: drivers and conductors drawn, the pole inside the team, no crowding at the State Street stub, Cottage Grove and Sedgwick lines on their streets
 
