@@ -1,7 +1,7 @@
 ---
 id: T-3855
 title: Cloud play frame rate: the town skips the view-occlusion filter on the cloud machine and the stream is encoded as a game (steady 60, constant bitrate that follows the line)
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-28
 closed: null
-pr: null
+pr: 2462
 claimed_by: run 11/28/2026, 6:24:41 PM CT
 blocked_on: null
 needs_bake: false
