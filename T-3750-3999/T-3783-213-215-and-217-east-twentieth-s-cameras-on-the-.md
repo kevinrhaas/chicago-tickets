@@ -1,7 +1,7 @@
 ---
 id: T-3783
 title: 213, 215 and 217 East Twentieth's cameras on the four 2009 photographs, the photo-match worked down and the image-gate sign-off (after the piece before it)
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1939
 opened: 2026-11-26
 closed: null
 pr: null
-claimed_by: run 11/29/2026, 8:02:25 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46269096497
-claimed_at: 2026-11-29T14:02:26.288Z
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -38,3 +38,5 @@ The run that split it (https://github.com/kevinrhaas/polecat-platform/actions/ru
 T-1939 carries an `## Image gate` section. The last of these pieces to close is refused (`done`) until every building it names matches every one of its reference views, so a slice that leaves a difference open says so in the match record.
 
 **Acceptance:** (state it before working — one demonstration, never weakened to pass)
+
+**Released 2026-11-29** (claim of run 11/29/2026, 8:02:25 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46269096497): PR #2485 fixes 217's flank window column (breadth, second sill) and round-headed ground light; 4 differences stay open and need K01 work: flank gable with finial and turret, oriel turning the corner to the wall head, third-storey head ~0.6 m under the photo's (K01 soffit clearance), the oriel in 220
