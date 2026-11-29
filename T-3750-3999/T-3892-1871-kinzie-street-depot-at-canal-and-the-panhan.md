@@ -24,3 +24,9 @@ decision_answer: null
 1871 Kinzie Street depot at Canal and the Panhandle freight depot on Kinzie.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Kevin, 2026-11-29 ("go ahead and work all these in parallel"): the West Side depot the Davis key in Harper's Weekly numbers 29, "C., Cin., and Ind. Cent. Depot", apart from 28, the Union Depot (T-3879).
+
+- The Pittsburgh, Cincinnati & St. Louis passenger depot stands at Kinzie and Canal (Edwards 1871, p. 720: "passenger depot Kinzie, cor. Canal"), beside the North-Western's line, where the North-Western's trains stopped the morning after the fire (Andreas v2 p. 753).
+- Its freight depot stands on Kinzie Street between Union and Halsted (Edwards 1871, same entry).
+- Neither stands on a carriageway or in the river; both open cards with their sources; neither burns on the fire clock.
+- `build_landmarks.py --check` and the gate pass; before/after pictures inline in the PR.
