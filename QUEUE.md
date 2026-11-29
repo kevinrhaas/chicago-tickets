@@ -175,3 +175,4 @@ T-3883 — Lift 1904 front walks out of the lawn so they show straight (1905 Pra
 T-3884 — Cloud play asks first on the launcher: the cost note, this computer's check, and Play here carries the recommendation
 T-3887 — 1871 river tunnels at Washington and LaSalle, and the lake crib with its walkable Lake Tunnel
 T-3889 — Arrival as a time portal: one time stream, swirling portal backdrop, era music, tile-swirl and card-flip transitions from the launch page and cloud launch
+T-3890 — Steady the compass heading pill, size the bug key, trim the arrival sound key
