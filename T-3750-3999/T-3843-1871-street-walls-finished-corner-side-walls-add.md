@@ -1,7 +1,7 @@
 ---
 id: T-3843
 title: 1871 street walls finished: corner side walls, added fronts in the furniture lay, legible signs on the phone, McVicker's headroom
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-28
 closed: null
-pr: null
+pr: 2463
 claimed_by: run 11/28/2026, 9:09:59 AM CT
 blocked_on: null
 needs_bake: false
