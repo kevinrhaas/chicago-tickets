@@ -23,4 +23,4 @@ decision_answer: null
 
 An in-town season change regrows the forest at the boot's 12 ms a frame, so trees take minutes to turn on a slow frame (Settings, jaunts, spot links).
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** a Season chosen once the town is up (Settings, a jaunt's hold and its restore, a spot link's `season=`, and the re-grow a Scene detail switch chains on) re-grows the three woody layers it rebuilds — the grown woods (trees.js `setSeason`), the parkway trees (street-trees.js `setMode`) and the front-yard plantings (front-yards.js `setSeason`) — on the in-town 40 ms-a-frame checkpoint the Scene detail switch already builds on, not the boot's 12 ms one; the two Seasons applied during boot keep the boot's checkpoint. Each layer takes a `checkpoint` per call and falls back to the one it was built with, and a Node check proves each layer yields on the checkpoint it was handed, and that main.js hands the in-town one on every in-town path and the boot one on the boot paths.
