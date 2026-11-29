@@ -31,3 +31,5 @@ Owner, 2026-11-28: "overall the cloud streaming works but its still very jumpy, 
 
 Measured 2026-11-29 on stream-mx10u1op-9296 (g2-standard-4, L4): the stream encodes on the GPU at 60 fps and is not the limit. The town is: 10.7 fps turning, main thread 99.9 %, GPU about 7 %; the view-occlusion filter (planeOccluded) was 26.5 % of the main thread's samples and left out about 6,000 of 5.08M triangles. With it off: 17 fps. A hidden stream tab in the player's browser drops the remote town to 4 fps.
 
+Owner, 2026-11-29: "I wonder if there is work you should do on that disable or make optional also when not cloud an it would make things better for everyone". Measured on the owner's Mac (Apple M5 Max, Chrome), 1904, walking eye height, filter on / off fps: Full: east down 18th 7.3 / 33.7, between Prairie's east houses 29 / 44.7, Calumet's east walk 15.7 / 31; Light: 8 / 39.7, 35.3 / 58.7, 18 / 39. So the filter is now off by default on every device (`?viewocclude=1` turns it on), and `?cloud=1` is no longer needed.
+
