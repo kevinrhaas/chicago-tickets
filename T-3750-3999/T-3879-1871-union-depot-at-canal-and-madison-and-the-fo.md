@@ -1,7 +1,7 @@
 ---
 id: T-3879
 title: 1871 Union Depot at Canal and Madison and the Fort Wayne freight house on the river bank
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2504
 claimed_by: run 11/29/2026, 12:21:11 PM CT
 blocked_on: null
 needs_bake: false
