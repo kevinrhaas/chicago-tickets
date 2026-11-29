@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-27
 closed: 2026-11-29
-pr: 2510
+pr: 2523
 claimed_by: run 11/28/2026, 6:03:19 AM CT
 blocked_on: null
 needs_bake: false
