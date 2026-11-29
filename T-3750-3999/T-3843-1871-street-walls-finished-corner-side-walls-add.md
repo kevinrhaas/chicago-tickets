@@ -33,3 +33,13 @@ Leftovers of T-3804 (PR 2436), the 1871 downtown street walls.
 - McVicker's stop reads 1.257M light triangles against the 1.305M ceiling: win back headroom (around 100k) without visible loss near the stop.
 
 **Acceptance:** Each item done and shown before/after at its stop on desktop 1280x800 and phone 390x780; McVicker's light reading at or under 1.20M; gate green.
+
+## Completion (PR 2463)
+
+Corner side walls are finished as second fronts or brick party walls, the added fronts are fed to the furniture lay, the near signs are larger on the phone, and McVicker's light reading is 1.169M triangles (was 1.329M).
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/b454ac4bac8673a28ac1835762c4056e9e09481a/evidence/1871-streets/T-3843/T-3843-Corner-LakeClark-desktop.jpg?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/b454ac4bac8673a28ac1835762c4056e9e09481a/evidence/1871-streets/T-3843/T-3843-StJames-mobile.jpg?raw=true" width="600">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/b454ac4bac8673a28ac1835762c4056e9e09481a/evidence/1871-streets/T-3843/T-3843-Corner-StateMadison-desktop.jpg?raw=true" width="900">
