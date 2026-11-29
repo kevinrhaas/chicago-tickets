@@ -1,7 +1,7 @@
 ---
 id: T-3834
 title: Gradual spring leaf-out and autumn leaf loss
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-11-28
-closed: null
+closed: 2026-11-29
 pr: 2443
 claimed_by: Better Trees refinement 11/28/2026, 7:50:39 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-29T13:40:52Z
 claimed_run: null
 claimed_at: 2026-11-28T13:50:40.214Z
 decision: null
