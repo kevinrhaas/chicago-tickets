@@ -1,7 +1,7 @@
 ---
 id: T-3864
 title: Natural facial hair and smooth eyelid geometry
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2495
 claimed_by: interactive facial-hair and eyelid refinement 11/29/2026, 9:55:54 AM CT
 blocked_on: null
 needs_bake: false
