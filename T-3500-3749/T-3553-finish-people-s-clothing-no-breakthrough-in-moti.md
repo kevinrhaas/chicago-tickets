@@ -243,3 +243,9 @@ A figure near the eye wants its finest level, whose source is worked as cloth sl
 - Five work spans still have no kind ("drill", "at the yard", "cooling a piece in the trough"…); tools sit a little off the hand at some frames close up.
 
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/00c50de76ad6ca2854dff6da6a8f184ee6511431/evidence/people-at-work-T-3553/glessner-asked-to-tend-garden.jpg?raw=true" width="480">
+
+## Found 2026-11-29 (PR 2474): a stand-in inside a figure, and blobs that still waited
+
+Owner on cloud play: a blob drawn over Miss R. S. Robinson at 1729 Prairie; May Hogan (1788 Prairie) and a man beside Arthur M. Walker (1726) blobs for seconds. Henry Windish's day stands him on Robinson's spot; crowd.js drew his waiting stand-in at `a.e/a.n`, not the spacing offset (`spaceE/N`). And the crowd released each dress's lod3 right after merging its shared body, so `interimFor` (PR 2458) rarely found a ready level. Fix: stand-in at the spacing offset; dresses drawn within 40 m keep lod3 loaded (`HOLD_M`); figures in range get a crowd entry. Phone test at 1729 Prairie: 4/4 figures by 70 s vs 3/4 at 90 s on dev.
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/be2de428839d746a935da83b6bc3f5a188fb3554/evidence/close-people-overlap-T-3553/sbs-60s.jpg?raw=true" width="640">
