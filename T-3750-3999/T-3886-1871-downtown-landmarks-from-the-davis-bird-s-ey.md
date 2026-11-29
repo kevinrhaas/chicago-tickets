@@ -34,4 +34,6 @@ Kevin, 2026-11-29 (thread "Build the missing downtown 1871 landmarks"): bring th
 
 ## Image gate
 
-post_office_custom_house_1871, booksellers_row_1871, bigelow_house_1871, drake_block_1871, first_national_bank_1871, terrace_row_1871
+post_office_custom_house_1871, booksellers_row_1871, drake_block_1871, first_national_bank_1871, terrace_row_1871
+
+(The Bigelow House is pictured only in ruins, so it has no camera; it is built to the Tribune's description.)
