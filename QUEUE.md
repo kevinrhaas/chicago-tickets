@@ -172,5 +172,6 @@ T-3847 — Smooth anatomical points beneath fitted bodices
 T-3848 — Update Dorothy and Alice from owner six-view likeness sheets
 T-3853 — Cloud play start-up screen: progress meter and green-screen step statuses from the starter and the machine, over a tunnel animation, instead of a black Connecting screen
 T-3855 — Cloud play frame rate: the town skips the view-occlusion filter on the cloud machine and the stream is encoded as a game (steady 60, constant bitrate that follows the line)
+T-3857 — Frame rate: measure every per-frame pass on a real GPU (Mac, weak PC) and ship the passes that cost more than they give
 T-3850 — Email through our own sending address: contact, bug reports, waitlist and cloud play invites by a Firebase function and Resend; verified password accounts; invite sign-in links
 T-3856 — 1871 in every season: snow on its streets and plank walks, winter and summer dress for its townspeople
