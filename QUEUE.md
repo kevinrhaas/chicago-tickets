@@ -169,4 +169,3 @@ T-3502 — dev's content-build smoke is red on three legs (dev c891a26d7 + PR #1
 T-3745 — Jaunt background music starts straight away: take the clipped main-theme intro off the jaunt beds and openings
 T-3857 — Frame rate: measure every per-frame pass on a real GPU (Mac, weak PC) and ship the passes that cost more than they give
 T-3859 — Skyline landmarks in the 1871 and 1904 context city: researched church steeples, grain elevators, gas works, mills and lumber yards, station and Auditorium towers
-T-3862 — Cloud play on a Mac: holding a key (A to walk) opens the macOS accent picker over the stream

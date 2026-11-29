@@ -1,7 +1,7 @@
 ---
 id: T-3862
 title: Cloud play on a Mac: holding a key (A to walk) opens the macOS accent picker over the stream
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-11-28
-closed: null
+closed: 2026-11-29
 pr: 2471
 claimed_by: run 11/28/2026, 10:40:23 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-29T06:07:40Z
 claimed_run: null
 claimed_at: 2026-11-29T04:40:24.671Z
 decision: null
