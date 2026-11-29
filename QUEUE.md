@@ -165,3 +165,4 @@ T-3502 — dev's content-build smoke is red on three legs (dev c891a26d7 + PR #1
 T-3745 — Jaunt background music starts straight away: take the clipped main-theme intro off the jaunt beds and openings
 T-3864 — Natural facial hair and smooth eyelid geometry
 T-3866 — Living gardens, seasonal vines and coherent plant wind
+T-3871 — Working ground at the 1871 and 1904 depots, docks, yards and shore
