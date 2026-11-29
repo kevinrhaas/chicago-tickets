@@ -23,4 +23,13 @@ decision_answer: null
 
 1871 bird's-eye gaps: street trees across the North and West Sides, and the 1871 directory firms' fascia signs on downtown fronts outside the stops.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Owner, 2026-11-29 (thread "List missing 1871 landmarks and features"): fill the gaps found against Davis's (Harper's Weekly 1871, LOC 74693213) and Ruger's (1868, LOC 73693350) bird's-eye views. Two of them here, one PR:
+
+1. **Street trees.** The views draw the North and West Sides as streets lined with trees; the model planted its street trees only on the house streets inside the core (about 6,700, plus 3,500 sparse context trees, for 1,126 km of street). Plant the house streets beyond the core too, by the same rule (a box at the kerb edge of the walk, never on a walk, crossing, drive or way in: the 1904 street-trees-off-paving ruling, T-3739).
+2. **Shop signs.** The 732 firms of Edwards' 1871 directory (data/context/1871/directory_fronts.json, T-3803) are lettered only inside the 9 detail rings. Put a flat fascia board on the downtown shop fronts outside the rings: the firm whose number falls on the front, else a trade the street's classified listings carry.
+
+**Acceptance:**
+- the tree planter's own check refuses any trunk on paving, for the new trees as for the old; the new trees are reconstructed and recorded in docs/LIBERTIES.md;
+- the trees keep every Season and burn bare on the fire clock; the signs go with their fronts on the fire night and stay gone after the fire;
+- a weak PC (UHD 630 class) and a phone pay little: the far trees are a cheap instanced canopy, not grown elms, and the signs are one atlas and a few draws; the triangle and draw readings are measured before and after on the light and full tiers;
+- before and after pictures, desktop and phone, inline in the PR.
