@@ -1,7 +1,7 @@
 ---
 id: T-1938
 title: Refine south-east service buildings
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1837
 opened: 2026-10-01
 closed: null
 pr: null
-claimed_by: run 11/29/2026, 10:27:47 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
-claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46282572339
-claimed_at: 2026-11-29T16:27:47.464Z
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -80,3 +80,5 @@ Pictures:
 **Released 2026-11-28** (claim of run 11/28/2026, 1:07:22 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46118889531): PR #2428 (resume: CI gate still queued, nothing red) refines 2021's alley building (high_house_2021_prairie_coach_house) in place onto K12 from the 1911 sheet: 9.24 m deep, a two-storey body 10.93 m along the alley with a one-storey south end 3.58 m more as the kit's range, free at its north gable, the window mark as a stable sash, and the body's south gable above the range's roof tin-clad (the sheet's 'TIN CL. 2ND'); the kit gained a range on a free-gabled brick building and gable_upper: tin; draft rules skip s35-2021-rear. Both viewports QA green. Still to do once it merges: 2013 (Reid, image gate), 2035 (brick first storey and frame above, two and three storeys, joined at the alley corner), 2101 (two-storey block on 21st Street with a one-storey range south of it; the kit's new free-gable range may now fit it if its north end is free), 2115, still the draft's. Not split: the gate stays on this ticket.
 
 **Released 2026-11-29** (claim of run 11/29/2026, 7:57:38 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46269070064): PR #2489 refines 2101's alley building (house_2101_prairie_coach_house) in place onto K12 from the 1911 sheet: 8.30 m deep, a two-storey body 16.69 m along the alley free at its north gable on the 21st Street lot line and a one-storey south end 6.32 m more as the kit's full-depth range against 2109's stable, the window mark as a stable sash, two carriage bays; no kit change; draft rules skip s35-2101-rear. Both viewports QA green. Still to do once it merges: 2013 (Reid, image gate), 2035 (brick first storey and frame above, two and three storeys, joined at the alley corner), 2115 (the largest), still the draft's. Not split: the gate stays on this ticket.
+
+**Released 2026-11-29** (claim of run 11/29/2026, 10:27:47 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46282572339): slice 5/8 resumed PR #2489 (2101 garage piece); gated locally, waiting on CI to merge; T-1938 stays open for 2013, 2035 and 2115
