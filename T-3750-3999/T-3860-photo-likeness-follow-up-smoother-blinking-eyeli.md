@@ -1,7 +1,7 @@
 ---
 id: T-3860
 title: Photo likeness follow-up: smoother blinking eyelids and consistent skin on primary faces
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-28
 closed: null
-pr: null
+pr: 2478
 claimed_by: interactive photo-likeness session (own claim renewal) 11/29/2026, 12:59:59 AM CT
 blocked_on: null
 needs_bake: false
