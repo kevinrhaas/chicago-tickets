@@ -171,6 +171,7 @@ T-3839 — Remove photo-face smears and duplicate facial hair
 T-3847 — Smooth anatomical points beneath fitted bodices
 T-3848 — Update Dorothy and Alice from owner six-view likeness sheets
 T-3853 — Cloud play start-up screen: progress meter and green-screen step statuses from the starter and the machine, over a tunnel animation, instead of a black Connecting screen
+T-3855 — Cloud play frame rate: the town skips the view-occlusion filter on the cloud machine and the stream is encoded as a game (steady 60, constant bitrate that follows the line)
 T-3850 — Email through our own sending address: contact, bug reports, waitlist and cloud play invites by a Firebase function and Resend; verified password accounts; invite sign-in links
 T-3851 — Technicians page: every URL parameter, grouped and collapsible, with examples and example views; kit images and links
 T-3852 — Make Enter 4D Chicago more prominent on the home page, without shouting
