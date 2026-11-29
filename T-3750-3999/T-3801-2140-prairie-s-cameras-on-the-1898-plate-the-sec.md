@@ -1,7 +1,7 @@
 ---
 id: T-3801
 title: 2140 Prairie's cameras on the 1898 plate, the second Chicagology photograph, the stereograph and the 1928 Tribune, the photo-match worked down and the image-gate sign-off (after the piece before it)
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1929
 opened: 2026-11-27
 closed: null
 pr: null
-claimed_by: run 11/29/2026, 8:05:00 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46269112686
-claimed_at: 2026-11-29T14:05:01.795Z
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -39,3 +39,5 @@ The run that split it (https://github.com/kevinrhaas/polecat-platform/actions/ru
 T-1929 carries an `## Image gate` section. The last of these pieces to close is refused (`done`) until every building it names matches every one of its reference views, so a slice that leaves a difference open says so in the match record.
 
 **Acceptance:** (state it before working — one demonstration, never weakened to pass)
+
+**Released 2026-11-29** (claim of run 11/29/2026, 8:05:00 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46269112686): Cameras on all four pictures solved and their match records written in PR #2487 (verdicts differs; caps' phase argued; the flank octagon found ~4 m east of the record on four pictures, recorded open). The image-gate sign-off for T-1929 needs geometry work beyond one run: the round tower's concave crested cap and dormer, the square tower's crown, the gabled dormers and wall gables, the octagon/flank refit, the fence and piers, the canopy. Photo-gated, so not split (T-3153); the next run builds against the six cameras now in place.
