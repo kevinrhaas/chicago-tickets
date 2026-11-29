@@ -172,3 +172,4 @@ T-3857 — Frame rate: measure every per-frame pass on a real GPU (Mac, weak PC)
 T-3856 — 1871 in every season: snow on its streets and plank walks, winter and summer dress for its townspeople
 T-3858 — Technicians: a Systems page explaining how the town works (sound, talk, people, graphics, cloud play, clocks) with animated diagrams
 T-3859 — Skyline landmarks in the 1871 and 1904 context city: researched church steeples, grain elevators, gas works, mills and lumber yards, station and Auditorium towers
+T-3862 — Cloud play on a Mac: holding a key (A to walk) opens the macOS accent picker over the stream
