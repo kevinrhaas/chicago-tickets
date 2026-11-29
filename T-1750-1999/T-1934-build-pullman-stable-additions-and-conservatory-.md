@@ -181,3 +181,13 @@ Owner, 2026-11-29 (project thread "Simplify the Pullman courtyard to match photo
 
 Reopened in place for the court (`host_wall.court` in `data/structures/pullman_house_1729_prairie_conservatory.json`, built 2026-11-02 under this ticket), not refiled: no new per-building ticket. Worked interactively in that thread, one PR into dev. Read the court again off Taylor's 16555 and the 1894 Inland plate themselves and rebuild it as they show it.
 
+
+## Shipped 2026-11-29 (PR 2491, merged to dev as ef5f9cf24)
+
+Court a flagged landing at +0.45 m with one broad flight across it, the east walk opened onto it by a wide flight, the bench withdrawn (the 1894 plate's view marked `owner ruling`), the awning's stripes 0.061 m. Before above, after below:
+
+![16555 before](https://github.com/kevinrhaas/chicago-evidence/blob/e045cdac677a15b7b6dafb2f32322963fc76ddc4/evidence/pullman-court-T-1934-2026-11-29/photo-match-16555-before.jpg?raw=true)
+![16555 after](https://github.com/kevinrhaas/chicago-evidence/blob/e045cdac677a15b7b6dafb2f32322963fc76ddc4/evidence/pullman-court-T-1934-2026-11-29/photo-match-16555-after.jpg?raw=true)
+![From the gate](https://github.com/kevinrhaas/chicago-evidence/blob/e045cdac677a15b7b6dafb2f32322963fc76ddc4/evidence/pullman-court-T-1934-2026-11-29/desktop-b-gate-in.jpg?raw=true)
+![From above](https://github.com/kevinrhaas/chicago-evidence/blob/e045cdac677a15b7b6dafb2f32322963fc76ddc4/evidence/pullman-court-T-1934-2026-11-29/desktop-f-air.jpg?raw=true)
+![Phone, from the gate](https://github.com/kevinrhaas/chicago-evidence/blob/e045cdac677a15b7b6dafb2f32322963fc76ddc4/evidence/pullman-court-T-1934-2026-11-29/mobile-b-gate-in.jpg?raw=true)
