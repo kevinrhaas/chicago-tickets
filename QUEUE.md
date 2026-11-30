@@ -168,5 +168,4 @@ T-3903 — Natural carrying thumbs and seated driver finger flexion
 T-3904 — Keep planted human shoes grounded through walking turns
 T-3905 — Fill interior scalp gaps while preserving natural hairlines
 T-3898 — 1871 transit network filled out: Parmelee's omnibuses between the hotels and the depots, and the rest of Edwards' 1871 routes the plan can carry
-T-3913 — Google sign-in names chicago.polecat.live, not chicago-61643.firebaseapp.com
 T-3914 — Make the Field Check tour match the simple Navigator
