@@ -171,7 +171,6 @@ T-3905 — Fill interior scalp gaps while preserving natural hairlines
 T-3881 — Moderate photographic skin mottling and join face to neck tone
 T-3866 — Living gardens, seasonal vines and coherent plant wind
 T-3880 — 1871 lumber district: the six slips cut into the South Branch's north bank west of Halsted (Stetson's, Sampson's, Throop's, Allen's, Mason's, Joy's canals)
-T-3894 — Dirty working riverbank joined to the quays along the 1871 river
 T-3874 — The Union Stock Yards south of the 1871 and 1904 context cities
 T-3887 — 1871 river tunnels at Washington and LaSalle, and the lake crib with its walkable Lake Tunnel
 T-3889 — Arrival as a time portal: one time stream, swirling portal backdrop, era music, tile-swirl and card-flip transitions from the launch page and cloud launch
