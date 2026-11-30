@@ -1,7 +1,7 @@
 ---
 id: T-3893
 title: Turn the top-left year chip into a time navigator: date and time, run and speed the clock, one shared clock with jaunts and the fire
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2535
 claimed_by: run 11/29/2026, 4:05:33 PM CT
 blocked_on: null
 needs_bake: false
