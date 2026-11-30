@@ -172,3 +172,4 @@ T-3904 — Keep planted human shoes grounded through walking turns
 T-3905 — Fill interior scalp gaps while preserving natural hairlines
 T-3898 — 1871 transit network filled out: Parmelee's omnibuses between the hotels and the depots, and the rest of Edwards' 1871 routes the plan can carry
 T-3914 — Make the Field Check tour match the simple Navigator
+T-3921 — Clouds: shadows on the ground, in the water, lit by the 1871 fire; the low-sun sky away from the sun
