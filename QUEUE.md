@@ -181,3 +181,4 @@ T-3914 — Make the Field Check tour match the simple Navigator
 T-3921 — Clouds: shadows on the ground, in the water, lit by the 1871 fire; the low-sun sky away from the sun
 T-3922 — iPhone jaunt audio comes back after an app switch, the lock screen or a call; Listen always restarts it
 T-3923 — Jaunts: cut the battle's closing before Wau-Bun; overture opening and finale crossfade under every jaunt
+T-3930 — Natural branching and foliage for clipped garden shrubs
