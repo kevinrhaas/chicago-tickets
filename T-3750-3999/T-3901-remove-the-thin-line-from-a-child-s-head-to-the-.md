@@ -1,7 +1,7 @@
 ---
 id: T-3901
 title: Remove the thin line from a child's head to the ground (John H. Hamline jr., Kevin, iPhone)
-state: claimed
+state: review
 epic: TOWN
 requested_by: steward
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2539
 claimed_by: run 11/29/2026, 9:38:30 PM CT
 blocked_on: null
 needs_bake: false
