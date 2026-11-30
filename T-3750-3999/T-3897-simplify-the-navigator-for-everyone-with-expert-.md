@@ -1,7 +1,7 @@
 ---
 id: T-3897
 title: Simplify the Navigator for everyone, with Expert mode bringing back confidence view, inspect tabs and extra settings
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2538
 claimed_by: run 11/29/2026, 6:27:01 PM CT
 blocked_on: null
 needs_bake: false
