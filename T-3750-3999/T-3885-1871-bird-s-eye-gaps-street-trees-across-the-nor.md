@@ -1,7 +1,7 @@
 ---
 id: T-3885
 title: 1871 bird's-eye gaps: street trees across the North and West Sides, and the 1871 directory firms' fascia signs on downtown fronts outside the stops
-state: open
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2527
 claimed_by: null
 blocked_on: null
 needs_bake: false
