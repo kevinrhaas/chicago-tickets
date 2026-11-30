@@ -31,3 +31,17 @@ Gaps left by T-3844 (PR 2470, 1871 horse railways):
 - Cottage Grove and Sedgwick (north of Division) lines are not laid because the 1871 context street plan lacks those streets and houses stand on their courses. Carry the streets in the plan where the 1869-71 maps show them (with a source), then lay the lines on them; if the plan cannot carry them without evidence, record why.
 
 **Acceptance:** each item shown before/after on desktop 1280x800 and phone 390x780 near a stop; drivers visible on every car at the stops; no overlapping cars over a whole timetable period (test); gate green.
+
+## Completion pictures (PR #2519, merged to dev in batch #2555; before is dev, after is the PR)
+
+Driver and conductor aboard, State and Lake:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/6973984e0ebfccad58a70fcabdc29f34bf12bca5/evidence/1871-streets/T-3868/crew_state_lake-desktop.jpg?raw=true" width="900">
+
+Cottage Grove Avenue line:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/6973984e0ebfccad58a70fcabdc29f34bf12bca5/evidence/1871-streets/T-3868/cottage_grove-desktop.jpg?raw=true" width="900">
+
+The pole ends at the neck yoke:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/6973984e0ebfccad58a70fcabdc29f34bf12bca5/evidence/1871-streets/T-3868/bridle_close-desktop.jpg?raw=true" width="900">
+
+Sedgwick Street (since the lap onto dev it runs on T-3896's platted street):
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/6973984e0ebfccad58a70fcabdc29f34bf12bca5/evidence/1871-streets/T-3868/sedgwick-desktop.jpg?raw=true" width="900">

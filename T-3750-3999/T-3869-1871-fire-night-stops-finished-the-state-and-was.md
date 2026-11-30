@@ -31,3 +31,14 @@ Gaps left by T-3844 and T-3846:
 - The State Street viaduct/bridge approach at Kinzie is not drawn: build it from the period maps and views (reconstructed tier where needed).
 
 **Acceptance:** each item shown before/after at its stop and hour on desktop and phone; check_fire_jaunt and build.py --check pass after any stand or structure change; gate green.
+
+## Completion pictures (PR #2529, merged to dev in batch #2555; before is dev, after is the PR)
+
+State and Washington, 08:02 Monday:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/16e99a0251752d6c6fe2d85ef6d44d8b6d709465/evidence/1871-streets/T-3869/T-3869-merge2-State-and-Washington-0802-desktop.jpg?raw=true" width="900">
+
+11:30, the fronts broken where the walls behind them fall:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/16e99a0251752d6c6fe2d85ef6d44d8b6d709465/evidence/1871-streets/T-3869/T-3869-merge2-State-and-Washington-1130-desktop.jpg?raw=true" width="900">
+
+Phone:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/16e99a0251752d6c6fe2d85ef6d44d8b6d709465/evidence/1871-streets/T-3869/T-3869-merge2-State-Street-north-to-Washington-1130-phone.jpg?raw=true" width="400">
