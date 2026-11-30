@@ -175,6 +175,7 @@ T-3745 — Jaunt background music starts straight away: take the clipped main-th
 T-3902 — Natural human expressions with coordinated eyes brows cheeks and mouth
 T-3931 — Reusable six-view photo templates fit and bake a portable face package
 T-3932 — Import and preview a fitted photo face on your own person across years
+T-3933 — Preview a photo appearance on an unnamed townsperson without replacing historical identities
 T-3903 — Natural carrying thumbs and seated driver finger flexion
 T-3904 — Keep planted human shoes grounded through walking turns
 T-3905 — Fill interior scalp gaps while preserving natural hairlines
