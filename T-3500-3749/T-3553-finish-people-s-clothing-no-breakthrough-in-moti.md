@@ -257,3 +257,13 @@ Owner on cloud play: a blob drawn over Miss R. S. Robinson at 1729 Prairie; May 
 - Left: open lots still take the dissolve; fire walkers close up are middle-tier bodies; a staged stop's held people still fade at 28 m.
 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/bd3c1cbf0bddce42deb178fde4651396a207fcc3/evidence/T-3553-no-pop/fire-pops.png?raw=true" width="640">
+
+## Found 2026-11-29 (PR 2532) — the men all look the same (Kevin: "vary the tie patterns, the shirt color or pattern if you can and the same with the jackets ... maybe even some cut differences")
+
+- 1904: every Prairie gentleman wore the same frock coat in four colours, a white shirt and one dark tie. Now each man is dealt his own outfit from his id at load (`human-menswear.js`, liberty L-menswear-3553, eleven Met garments in docs/RESEARCH/menswear-3553/): a frock coat or a hip-length sack coat, a plain, striped, herringbone, check or windowpane cloth, often his own waistcoat, striped, grey or matching trousers, a white, pale or striped shirt, a tie in plain, spotted, figured, plaid or check, and a derby, silk hat or summer boater where no hat is recorded. Servants stay in black.
+- 1871 and 1835 men keep their recorded colours, with a shade, a figure and their own tie or neckerchief colour; the lapel silk is split from the tie so the two can differ.
+- Left: 1812 men; bow ties, ascots and wing collars need new pieces; diagonal tie stripes.
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/71786c5ef5937b8343c1ae179d57af75e3a7ce30/evidence/T-3553-menswear-2026-11-29/1904-men-full-length.jpg?raw=true" width="640">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/71786c5ef5937b8343c1ae179d57af75e3a7ce30/evidence/T-3553-menswear-2026-11-29/1904-men-close.jpg?raw=true" width="640">
