@@ -92,6 +92,7 @@ T-3917 — 1871 Great Fire: people standing in the lake on the North Side sands,
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
 T-3915 — 1871 Lake Park as photographed: grass, the avenue's row of trees and rail fence, fill only on the made ground, no grass shards through the ground
 T-3918 — 1871 Palmer House and Field & Leiter refined to P. B. Greene's 1871 stereographs (windows, dormers, ground floors), and Second Presbyterian Church built from its 1866 Chicago Illustrated plate
+T-3919 — 1871 Tremont House and Crosby's Opera House: shop signs, iron balconies and roof furniture from their 1866 Chicago Illustrated plates
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.
