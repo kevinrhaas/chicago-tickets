@@ -34,3 +34,14 @@ Gaps left by T-3843, T-3845 and T-3846:
 - The Clinton and Mather drug store and the rows by it have no names: search Edwards 1871 and the other directories for the occupants of those corners; letter a sign only where a name is attested.
 
 **Acceptance:** each item shown before/after on desktop and phone at its stop; no invented names; gate green.
+
+## Completion pictures (PR #2530, before is dev, after is the PR)
+
+Painted party-wall ad, M. Campbell, State Street:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/e0f4130f4d54ac01cc3a39bb732999dff50ea0fd/evidence/1871-streets/T-3870/merge2-T-3870-wall-ad-M-Campbell-State-St-desktop.jpg?raw=true" width="900">
+
+D. A. Cashman, State at Madison:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/e0f4130f4d54ac01cc3a39bb732999dff50ea0fd/evidence/1871-streets/T-3870/merge2-T-3870-wall-ad-DA-Cashman-State-at-Madison-desktop.jpg?raw=true" width="900">
+
+Phone:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/e0f4130f4d54ac01cc3a39bb732999dff50ea0fd/evidence/1871-streets/T-3870/merge2-T-3870-wall-ad-M-Campbell-State-St-mobile.jpg?raw=true" width="400">
