@@ -1,7 +1,7 @@
 ---
 id: T-1937
 title: Refine south-west service buildings and shared Rees coach house
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1837
 opened: 2026-10-01
 closed: null
 pr: null
-claimed_by: run 11/30/2026, 1:52:04 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
-claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46498518860
-claimed_at: 2026-11-30T19:52:05.245Z
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -78,3 +78,5 @@ Pictures:
 **Released 2026-11-28** (claim of run 11/28/2026, 1:13:55 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46118916196): PR #2429 (resume: CI gate queued) refines 2112's alley building (rothschild_house_2112_prairie_coach_house) in place onto K12: one 8.62 x 14.75 m brick rectangle off sheet 35, party walls at both ends (fire-wall signs), kit gable, stable sash at the sheet's two window marks; north face carried 0.25 m onto 2108/2110's committed south face (L-k12-2112-barn-1937). Image gate: neither named picture shows it (street-front views), no camera solvable. Still to do: 2108's 2014-photograph camera and alley openings; 2036, 2120, 2126, 2130 and 2140's alley buildings.
 
 **Released 2026-11-29** (claim of run 11/29/2026, 8:05:36 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46269089664): PR #2482 (resume: CI gate still queued, no red) refines 2120's alley building (house_2120_prairie_coach_house) in place onto K12: one 15.21 x 9.53 m brick rectangle off sheet 35 with the key's stone-front strip on its yard face (K12 gains yard_face: stone; all 36 K12 GLBs byte-identical), party walls at both ends, stable sash at the alley wall's two window marks (L-k12-2120-stone-front-1937). Not in the image gate; no picture known. Still to do: 2108's 2014-photograph camera and alley openings; 2036, 2126, 2130 and 2140's alley buildings.
+
+**Released 2026-11-30** (claim of run 11/30/2026, 1:52:04 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46498518860): PR #2559 (resume: CI gate still queued, no red) refines 2130's alley building (murdoch_house_2130_prairie_coach_house) in place onto K12: one 13.35 x 9.56 m brick rectangle off sheet 35, crossed (stable), the key's stone-front strip on its yard face (yard_face: stone), party walls at both ends, a stable sash at the alley wall's one window mark (L-k12-2130-stable-1937). Not in the image gate; no picture known. Still to do: 2108's 2014-photograph camera and alley openings; 2036, 2126 and 2140's alley buildings. 2126 is an L on the sheet: its north part's alley wall stands about 7 px (1.3 m) back from the alley line, rows 1373-1432, and its south 5.5 m reaches the alley; the K12 kit has no alley-side step yet, so that building needs a kit option first.
