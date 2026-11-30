@@ -29,7 +29,6 @@
 
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
-T-3901 — Remove the thin line from a child's head to the ground (John H. Hamline jr., Kevin, iPhone)
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
@@ -90,11 +89,9 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
 T-3817 — 1871 Great Fire stops: the scenes the accounts set there, the Court House prisoners let out, people standing in the lake on the North Side sands, men wetting roofs, the gunpowder at Harrison Street
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
-T-3870 — 1871 streets and walls finished: painted signs on party walls, fronts off the walk, Lake Street's 1871 relaid block, lot-by-lot yards, the Water Works ground, the Clinton and Mather occupants
 T-3888 — 1871 bird's-eye gaps: the White Stockings' ball ground, the old University and its observatory, the Douglas tomb, the Historical Society, Rush Medical College, the canal entrance at Bridgeport and Sheridan's headquarters
 T-3869 — 1871 fire-night stops finished: the State and Washington fronts burn on time, St. Paul's legible at night, the North Side crowd flees north, the State Street viaduct at Kinzie
 T-3868 — 1871 horse cars finished: drivers and conductors drawn, the pole inside the team, no crowding at the State Street stub, Cottage Grove and Sedgwick lines on their streets
-T-3906 — Street-name signs on the corner gas lamps, 1871 and 1904: names lettered on the lantern glass as the city's ordinances and the 1871 Board of Public Works report record
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.
@@ -162,19 +159,10 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 #     waits: a committed source giving an 1830s Great Lakes schooner her complement, and the Chief Engineer's 1835 harbour-works report. Neither is in the corpus.
 T-3502 — dev's content-build smoke is red on three legs (dev c891a26d7 + PR #1873's 1904-only diff, run 42469167608): 1835 boot payload 43.017 MB over its 40.2 MB budget, 1835 'balanced' detail at West prairie 2,654,960 tris over its 2,625,000 ceiling, and the Glessner People card's why reading 'Face reconstructed after a stand-in' where the T-3265 check wants 'Inferred…'
 T-3745 — Jaunt background music starts straight away: take the clipped main-theme intro off the jaunt beds and openings
-T-3864 — Natural facial hair and smooth eyelid geometry
 T-3902 — Natural human expressions with coordinated eyes brows cheeks and mouth
 T-3903 — Natural carrying thumbs and seated driver finger flexion
 T-3904 — Keep planted human shoes grounded through walking turns
 T-3905 — Fill interior scalp gaps while preserving natural hairlines
-T-3881 — Moderate photographic skin mottling and join face to neck tone
 T-3866 — Living gardens, seasonal vines and coherent plant wind
 T-3880 — 1871 lumber district: the six slips cut into the South Branch's north bank west of Halsted (Stetson's, Sampson's, Throop's, Allen's, Mason's, Joy's canals)
-T-3874 — The Union Stock Yards south of the 1871 and 1904 context cities
-T-3887 — 1871 river tunnels at Washington and LaSalle, and the lake crib with its walkable Lake Tunnel
-T-3892 — 1871 Kinzie Street depot at Canal and the Panhandle freight depot on Kinzie
-T-3893 — Turn the top-left year chip into a time navigator: date and time, run and speed the clock, one shared clock with jaunts and the fire
-T-3897 — Simplify the Navigator for everyone, with Expert mode bringing back confidence view, inspect tabs and extra settings
-T-3896 — 1871 North Side streets from the 1870 map, Division to Fullerton, and 1871's own streets and houses on the minimap and Map
 T-3898 — 1871 transit network filled out: Parmelee's omnibuses between the hotels and the depots, and the rest of Edwards' 1871 routes the plan can carry
-T-3900 — Clouds in the sky: photographic at every hour and season, smooth on weak PCs

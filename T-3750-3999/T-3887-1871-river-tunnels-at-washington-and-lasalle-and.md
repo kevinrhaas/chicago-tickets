@@ -1,7 +1,7 @@
 ---
 id: T-3887
 title: 1871 river tunnels at Washington and LaSalle, and the lake crib with its walkable Lake Tunnel
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-29
-closed: null
+closed: 2026-11-30
 pr: 2536
 claimed_by: run 11/29/2026, 3:12:14 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-30T15:16:26Z
 claimed_run: null
 claimed_at: 2026-11-29T21:12:15.122Z
 decision: null
