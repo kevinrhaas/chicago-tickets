@@ -167,3 +167,4 @@ T-3866 — Living gardens, seasonal vines and coherent plant wind
 T-3880 — 1871 lumber district: the six slips cut into the South Branch's north bank west of Halsted (Stetson's, Sampson's, Throop's, Allen's, Mason's, Joy's canals)
 T-3898 — 1871 transit network filled out: Parmelee's omnibuses between the hotels and the depots, and the rest of Edwards' 1871 routes the plan can carry
 T-3907 — Make the Unreal Glessner block look better than the web: full-detail masters on Nanite, Lumen light and shade matched to the scene hour, real stone, brick, asphalt and grass surfaces
+T-3908 — Walk the exported web slice in the native Unreal app: the slice's ground, streets and buildings with collision, spawn at the web camera, packaged Mac build
