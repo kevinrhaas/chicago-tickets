@@ -1,7 +1,7 @@
 ---
 id: T-3868
 title: 1871 horse cars finished: drivers and conductors drawn, the pole inside the team, no crowding at the State Street stub, Cottage Grove and Sedgwick lines on their streets
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-29
-closed: null
+closed: 2026-11-30
 pr: 2519
 claimed_by: run 11/29/2026, 9:46:03 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-30T19:42:36Z
 claimed_run: null
 claimed_at: 2026-11-29T15:46:04.146Z
 decision: null

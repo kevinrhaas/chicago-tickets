@@ -1,7 +1,7 @@
 ---
 id: T-3869
 title: 1871 fire-night stops finished: the State and Washington fronts burn on time, St. Paul's legible at night, the North Side crowd flees north, the State Street viaduct at Kinzie
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-29
-closed: null
+closed: 2026-11-30
 pr: 2529
 claimed_by: run 11/29/2026, 9:46:06 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-30T19:42:36Z
 claimed_run: null
 claimed_at: 2026-11-29T15:46:07.024Z
 decision: null

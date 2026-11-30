@@ -1,7 +1,7 @@
 ---
 id: T-3888
 title: 1871 bird's-eye gaps: the White Stockings' ball ground, the old University and its observatory, the Douglas tomb, the Historical Society, Rush Medical College, the canal entrance at Bridgeport and Sheridan's headquarters
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-29
-closed: null
+closed: 2026-11-30
 pr: 2515
 claimed_by: run 11/29/2026, 3:16:19 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-30T19:42:36Z
 claimed_run: null
 claimed_at: 2026-11-29T21:16:20.837Z
 decision: null
