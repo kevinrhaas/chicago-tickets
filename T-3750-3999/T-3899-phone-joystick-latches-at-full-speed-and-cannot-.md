@@ -1,7 +1,7 @@
 ---
 id: T-3899
 title: Phone joystick latches at full speed and cannot be stopped (Kevin, iPhone Chrome)
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-11-29
-closed: null
+closed: 2026-11-30
 pr: 2541
 claimed_by: run 11/29/2026, 9:25:16 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-30T09:03:39Z
 claimed_run: null
 claimed_at: 2026-11-30T03:25:17.912Z
 decision: null
