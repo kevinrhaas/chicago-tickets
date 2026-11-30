@@ -33,3 +33,12 @@ The owner, 2026-11-30: *"to make it realistic if its possible to not drag things
 - On the 1871 fire night the clouds over the burning district glow orange from below.
 - The sky opposite a low sun reads pale blue, not navy or black, at 17:00-19:30 in July; daytime hours from 45° up unchanged.
 - Frame cost measured on and off; the switch Settings › Expert research › Clouds in the sky turns all of it off.
+
+**Done (PR #2574):** clouds cast soft drifting shadows (your own spot keeps the sun), the river and lake mirror them, the fire's heat lights their bases orange, and the sky away from a low sun stays pale blue. On the Intel UHD 630 PC the new parts cost about 1 fps in 1904 (12.6 → 13.6 fps with the shadows off) and nothing measurable in 1871. Before above, after below:
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/dfdea75a18c9bdfb4ad03b66553c143096fab267/evidence/2026-11-30-t3921-cloud-light/evening-anti.png?raw=true" width="640">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/dfdea75a18c9bdfb4ad03b66553c143096fab267/evidence/2026-11-30-t3921-cloud-light/evening-street.png?raw=true" width="640">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/dfdea75a18c9bdfb4ad03b66553c143096fab267/evidence/2026-11-30-t3921-cloud-light/shadow-air.png?raw=true" width="640">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/dfdea75a18c9bdfb4ad03b66553c143096fab267/evidence/2026-11-30-t3921-cloud-light/lake.png?raw=true" width="640">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/dfdea75a18c9bdfb4ad03b66553c143096fab267/evidence/2026-11-30-t3921-cloud-light/fire-night.png?raw=true" width="640">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/dfdea75a18c9bdfb4ad03b66553c143096fab267/evidence/2026-11-30-t3921-cloud-light/phone-390.png?raw=true" width="640">
