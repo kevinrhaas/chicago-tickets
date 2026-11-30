@@ -23,4 +23,7 @@ decision_answer: null
 
 Keep planted human shoes grounded through walking turns.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** During curved walking the planted shoe preserves its world contact heading while the body turns; the swing foot eases toward travel direction. Measure actual toe/ball/ankle contact on representative existing exports through both turn directions and stance phases, with no teleport or regression in straight gait. Show actual runtime before/after motion evidence. Preserve existing posture, phase and low-power animation scheduling; no new geometry, texture or draw.
+
+
+Owner request (2026-11-29, America/Chicago): improve human appearance and movement, including hands and coordinated facial expressions; parallel work explicitly authorized.
