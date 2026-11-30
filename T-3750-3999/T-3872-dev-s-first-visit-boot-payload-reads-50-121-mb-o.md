@@ -1,7 +1,7 @@
 ---
 id: T-3872
 title: Dev's first-visit boot payload reads 50.121 MB, over its 49.9 MB budget, so every PR's desktop 1-2 smoke leg is red: cut it back under
-state: review
+state: done
 epic: META
 requested_by: loop
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-11-29
-closed: null
+closed: 2026-11-30
 pr: 2493
 claimed_by: run 11/29/2026, 10:31:35 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-30T06:05:58Z
 claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46282565094
 claimed_at: 2026-11-29T16:31:36.531Z
 decision: null
