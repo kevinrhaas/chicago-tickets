@@ -1,7 +1,7 @@
 ---
 id: T-3877
 title: Vessels in the 1871 river and harbour: schooners, barks, propellers, tugs and canal boats
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-29
-closed: null
+closed: 2026-11-29
 pr: 2503
 claimed_by: run 11/29/2026, 12:20:52 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-29T23:52:51Z
 claimed_run: null
 claimed_at: 2026-11-29T18:20:53.278Z
 decision: null

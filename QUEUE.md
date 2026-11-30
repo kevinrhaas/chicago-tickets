@@ -167,13 +167,10 @@ T-3864 — Natural facial hair and smooth eyelid geometry
 T-3881 — Moderate photographic skin mottling and join face to neck tone
 T-3866 — Living gardens, seasonal vines and coherent plant wind
 T-3880 — 1871 lumber district: the six slips cut into the South Branch's north bank west of Halsted (Stetson's, Sampson's, Throop's, Allen's, Mason's, Joy's canals)
-T-3877 — Vessels in the 1871 river and harbour: schooners, barks, propellers, tugs and canal boats
 T-3894 — Dirty working riverbank joined to the quays along the 1871 river
 T-3874 — The Union Stock Yards south of the 1871 and 1904 context cities
-T-3879 — 1871 Union Depot at Canal and Madison and the Fort Wayne freight house on the river bank
 T-3886 — 1871 downtown landmarks from the Davis bird's-eye key: the Post Office and Custom House, Terrace Row, the Michigan Avenue Hotel, the Bigelow and Briggs Houses, the Times building, the Drake Block, Booksellers' Row and the First National Bank
 T-3882 — 1919 Prairie: join the Field Jr. house's round tower to its roof, as the Gatlin plates show
-T-3883 — Lift 1904 front walks out of the lawn so they show straight (1905 Prairie and the sweep)
 T-3887 — 1871 river tunnels at Washington and LaSalle, and the lake crib with its walkable Lake Tunnel
 T-3889 — Arrival as a time portal: one time stream, swirling portal backdrop, era music, tile-swirl and card-flip transitions from the launch page and cloud launch
 T-3890 — Steady the compass heading pill, size the bug key, trim the arrival sound key
