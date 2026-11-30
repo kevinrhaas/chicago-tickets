@@ -179,3 +179,4 @@ T-3892 — 1871 Kinzie Street depot at Canal and the Panhandle freight depot on 
 T-3893 — Turn the top-left year chip into a time navigator: date and time, run and speed the clock, one shared clock with jaunts and the fire
 T-3897 — Simplify the Navigator for everyone, with Expert mode bringing back confidence view, inspect tabs and extra settings
 T-3896 — 1871 North Side streets from the 1870 map, Division to Fullerton, and 1871's own streets and houses on the minimap and Map
+T-3898 — 1871 transit network filled out: Parmelee's omnibuses between the hotels and the depots, and the rest of Edwards' 1871 routes the plan can carry
