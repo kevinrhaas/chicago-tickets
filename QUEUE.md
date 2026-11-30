@@ -170,3 +170,4 @@ T-3907 — Make the Unreal Glessner block look better than the web: full-detail 
 T-3908 — Walk the exported web slice in the native Unreal app: the slice's ground, streets and buildings with collision, spawn at the web camera, packaged Mac build
 T-3909 — Animated people in Unreal: export portable humans with skeleton and clips, drive them from the web's day schedules
 T-3910 — Whole years in Unreal: export each scene in 200 m tiles into World Partition levels for 1812, 1835, 1871 and 1904, re-exported when the data changes
+T-3911 — A Linux x86-64 Unreal build runner for Pixel Streaming on the Stage 2 L4: Google Cloud build VM, engine from source, cooked Linux build staged in chicago-stream
