@@ -1,7 +1,7 @@
 ---
 id: T-3912
 title: Public site year links go through the launcher
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-30
 closed: null
-pr: null
+pr: 2552
 claimed_by: run 11/30/2026, 11:33:28 AM CT
 blocked_on: null
 needs_bake: false
