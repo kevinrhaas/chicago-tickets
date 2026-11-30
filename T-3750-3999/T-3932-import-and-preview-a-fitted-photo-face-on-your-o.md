@@ -23,4 +23,9 @@ decision_answer: null
 
 Import and preview a fitted photo face on your own person across years.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** In Settings → character creator → Face, a visitor imports a fitted .chicagoface.json package, previews the real 3D face from front/side/back, applies it to their avatar and restores library appearance. Verify hashes, decoded dimensions, finite morph ranges/body compatibility and capped per-tier memory before persistence/application. Store derived images in a bounded local vault and only the package ID in existing choice storage; disclose re-import on other devices. Invalid imports preserve the current person. All four years retain period outfits and the imported likeness through the shared fitting/skin renderer. Verify phone Light, desktop, tier switching, rebuild/reload, restore and stale texture cleanup. Raw image fitting requires the producer command; do not imply a hosted upload processor.
+
+
+## Owner request
+
+2026-11-30, interactive photo-matching thread: improve the reusable process from supplied or historical photos through a six-view template, fitting, mapping and actual-app review, then support the visitor and an unclaimed unnamed person. Prioritize a completed tested vertical slice and merge to dev by about midnight Chicago time. Subsequent eye/skin/head fidelity work follows this foundation.

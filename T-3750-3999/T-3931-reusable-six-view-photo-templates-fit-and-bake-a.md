@@ -23,4 +23,9 @@ decision_answer: null
 
 Reusable six-view photo templates fit and bake a portable face package.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** An operator can supply six original views or a labelled six-view sheet with six explicit crop rectangles, source rights and observed/reconstructed view lineage. One documented command uses the existing landmark fitting and likeness baking engine to produce a hash-verified portable head-shape/skin package with Full/Balanced/Light derivatives, without changing named historical records or the global kit. A dry run validates before writes. Export of an already reviewed named face is labelled as export. Verify real fit/bake and package export, metadata scaling, invalid sources/crops/hashes, and actual app import; do not call frontal-only fitting a profile fit. Raw photos remain local; generated unseen angles remain reconstructed.
+
+
+## Owner request
+
+2026-11-30, interactive photo-matching thread: improve the reusable process from supplied or historical photos through a six-view template, fitting, mapping and actual-app review, then support the visitor and an unclaimed unnamed person. Prioritize a completed tested vertical slice and merge to dev by about midnight Chicago time. Subsequent eye/skin/head fidelity work follows this foundation.

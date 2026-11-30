@@ -23,4 +23,9 @@ decision_answer: null
 
 Preview a photo appearance on an unnamed townsperson without replacing historical identities.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** A visitor may locally preview their imported fitted appearance on an exact eligible unnamed townsperson and restore it. Recheck anonymous identity, scene and absence of owner metadata before applying; refuse named historical people, occupied targets and incompatible bodies. Preserve the historical record, clothes, movement, identity and other people. Label the overlay as a preview on this device, not a shared claim. Verify real actor geometry/skin replacement and restore in app, reload binding and refusal paths; shared cross-device ownership remains future work until its separate server rules exist.
+
+
+## Owner request
+
+2026-11-30, interactive photo-matching thread: improve the reusable process from supplied or historical photos through a six-view template, fitting, mapping and actual-app review, then support the visitor and an unclaimed unnamed person. Prioritize a completed tested vertical slice and merge to dev by about midnight Chicago time. Subsequent eye/skin/head fidelity work follows this foundation.
