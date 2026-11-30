@@ -34,3 +34,14 @@ Design mockups: project files time-navigator-design/.
 - In a jaunt: the stops are the timeline, no run/speed, season locked; own time returns when it ends.
 - Fire / after-fire roams: the panel drives the same clock as the fire bar, within its range; season and year locked.
 - All four appearances, phone 390x780, zero pageerrors.
+
+**Built (PR #2535):** one time window at the bottom right. The chip shows the hour and opens it. Jaunt controls (with Read) and the 1871 fire and after-fire bars sit inside it. "15 min" skips; season keys show their dates; switching roams asks first. Before above, after below:
+
+![Before: the chip shows only the year and date](https://github.com/kevinrhaas/chicago-evidence/blob/94fa9f235a6db979383696ad998b1280d2c8f655/evidence/T-3893/0-before-desktop.jpg?raw=true)
+![After: desktop free roam](https://github.com/kevinrhaas/chicago-evidence/blob/94fa9f235a6db979383696ad998b1280d2c8f655/evidence/T-3893/1-desktop-1904-2-open.jpg?raw=true)
+![After: phone running at 60x](https://github.com/kevinrhaas/chicago-evidence/blob/94fa9f235a6db979383696ad998b1280d2c8f655/evidence/T-3893/2-phone-1904-3-running.jpg?raw=true)
+![After: folded to one line](https://github.com/kevinrhaas/chicago-evidence/blob/94fa9f235a6db979383696ad998b1280d2c8f655/evidence/T-3893/3-phone-1904-4b-folded.jpg?raw=true)
+![After: desktop jaunt](https://github.com/kevinrhaas/chicago-evidence/blob/94fa9f235a6db979383696ad998b1280d2c8f655/evidence/T-3893/4-desktop-1904-6-jaunt.jpg?raw=true)
+![After: a jaunt stop in Read](https://github.com/kevinrhaas/chicago-evidence/blob/94fa9f235a6db979383696ad998b1280d2c8f655/evidence/T-3893/5-phone-1904-6b-jaunt-read.jpg?raw=true)
+![After: the Great Fire roam](https://github.com/kevinrhaas/chicago-evidence/blob/94fa9f235a6db979383696ad998b1280d2c8f655/evidence/T-3893/6-phone-1871-7-fire.jpg?raw=true)
+![After: the roam-switch check](https://github.com/kevinrhaas/chicago-evidence/blob/94fa9f235a6db979383696ad998b1280d2c8f655/evidence/T-3893/7-phone-1871-8-roam-check.jpg?raw=true)
