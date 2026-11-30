@@ -116,6 +116,7 @@ T-3784 — pr-automerge merges blind: gh-rest api() folds gh's stderr 'hint: …
 # ---     routes, follow and classmates; each waits on the one it builds on. Worked interactively in thread "Plan server, cloud GPU and engine path".
 T-3779 — Shared teacher routes and hand-ins: routes saved to the teacher's account, assigned to a class, and answers handed in without a download (the rest of classroom feature 11)
 T-3780 — Follow the teacher and classmates in town: students go to the teacher's current stop, and classmates show as people in the town inside their own class only, with no chat (classroom features 13 and 19)
+T-3928 — Share with a class: Google Classroom and Microsoft Teams share buttons, and a link to paste into Canvas or Schoology, on teacher routes, saved routes and lesson guides (the first step of classroom feature 12)
 # --- Launch page and launch access (owner, 2026-11-27, in the Stage 2 thread).
 # --- Stage 2, GPU streaming (owner, 2026-11-27, decision card "File the Stage 2 GPU streaming tickets now?": "File the 3 Stage 2 tickets").
 
