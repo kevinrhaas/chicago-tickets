@@ -1,7 +1,7 @@
 ---
 id: T-3921
 title: Clouds: shadows on the ground, in the water, lit by the 1871 fire; the low-sun sky away from the sun
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-30
 closed: null
-pr: null
+pr: 2574
 claimed_by: run 11/30/2026, 3:33:32 PM CT
 blocked_on: null
 needs_bake: false
