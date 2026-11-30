@@ -1,7 +1,7 @@
 ---
 id: T-3904
 title: Keep planted human shoes grounded through walking turns
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2546
 claimed_by: human expressions hands grounded turns and scalp coverage 11/30/2026, 2:54:23 AM CT
 blocked_on: null
 needs_bake: false
