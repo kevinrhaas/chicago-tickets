@@ -93,7 +93,6 @@ T-3817 — 1871 Great Fire stops: the scenes the accounts set there, the Court H
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
 T-3870 — 1871 streets and walls finished: painted signs on party walls, fronts off the walk, Lake Street's 1871 relaid block, lot-by-lot yards, the Water Works ground, the Clinton and Mather occupants
 T-3895 — 1871 house lots furnished across the city: front fences and yards, back fences, privies, sheds, woodpiles, kitchen gardens, alleys and rigs standing in the yards, chosen per lot by neighbourhood, means and household
-T-3885 — 1871 bird's-eye gaps: street trees across the North and West Sides, and the 1871 directory firms' fascia signs on downtown fronts outside the stops
 T-3888 — 1871 bird's-eye gaps: the White Stockings' ball ground, the old University and its observatory, the Douglas tomb, the Historical Society, Rush Medical College, the canal entrance at Bridgeport and Sheridan's headquarters
 T-3869 — 1871 fire-night stops finished: the State and Washington fronts burn on time, St. Paul's legible at night, the North Side crowd flees north, the State Street viaduct at Kinzie
 T-3868 — 1871 horse cars finished: drivers and conductors drawn, the pole inside the team, no crowding at the State Street stub, Cottage Grove and Sedgwick lines on their streets
