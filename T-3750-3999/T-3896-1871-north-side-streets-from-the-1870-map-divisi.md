@@ -1,7 +1,7 @@
 ---
 id: T-3896
 title: 1871 North Side streets from the 1870 map, Division to Fullerton, and 1871's own streets and houses on the minimap and Map
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2537
 claimed_by: run 11/29/2026, 5:05:56 PM CT
 blocked_on: null
 needs_bake: false
