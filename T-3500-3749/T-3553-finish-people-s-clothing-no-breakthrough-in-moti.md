@@ -267,3 +267,11 @@ Owner on cloud play: a blob drawn over Miss R. S. Robinson at 1729 Prairie; May 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/71786c5ef5937b8343c1ae179d57af75e3a7ce30/evidence/T-3553-menswear-2026-11-29/1904-men-full-length.jpg?raw=true" width="640">
 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/71786c5ef5937b8343c1ae179d57af75e3a7ce30/evidence/T-3553-menswear-2026-11-29/1904-men-close.jpg?raw=true" width="640">
+
+## Found 2026-11-30 (PR 2575) — 1871 before the fire is empty, and a pair sounds like a crowd (Kevin: "there are not many people i would think there would be a much more crowded street ... i walk up to just a couple people i hear crowd noises not a discussion")
+
+- On a weekday every 1871 worker was "away" from about 7 to 18, so downtown held only its residents (about 130 out on a weekday afternoon, about 720 on the Sunday). Now 1,164 townspeople have a store, office or wholesale house on one of 14 business streets (State heaviest) and go down town on working days; ladies shop in the afternoon. The fire Sunday and every day from Oct 9 keep their old routines. State at Monroe, 3 pm weekday: 118 people out within 600 m before, 772 after.
+- The street murmur was about a third loud for two people. It is now silent up to four heard and full at eighteen. Pairs get 1871 street talk made only of lines already recorded for 1904 (no new voice spend); most downtown pairs, two gentlemen for example, have no recorded conversation and stay quiet.
+- Left: an 1871 conversation set for downtown pairs needs new recordings; the phone draws the far crowd a shorter way down the street.
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/64a878637a8142e0e116498480ed420ec90805ce/evidence/T-3553-1871-busy-streets/sbs-desktop-state-street-walk.jpg?raw=true" width="640">
