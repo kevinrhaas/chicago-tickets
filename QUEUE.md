@@ -94,6 +94,7 @@ T-3915 — 1871 Lake Park as photographed: grass, the avenue's row of trees and 
 T-3918 — 1871 Palmer House and Field & Leiter refined to P. B. Greene's 1871 stereographs (windows, dormers, ground floors), and Second Presbyterian Church built from its 1866 Chicago Illustrated plate
 T-3919 — 1871 Tremont House and Crosby's Opera House: shop signs, iron balconies and roof furniture from their 1866 Chicago Illustrated plates
 T-3920 — 1871 downtown buildings the scene lacks: the Grand Pacific Hotel (roofed, not yet open), McVicker's Theatre, Farwell Hall, the Academy of Design and the Illinois Central Land Department
+T-3924 — 1871 State Street neighbours of Field & Leiter and the Palmer House, reconstructed and photo-matched from the Clark, Greene and Andreas pictures
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.
