@@ -35,3 +35,10 @@ Owner, 2026-11-29 (thread "List missing 1871 landmarks and features"): fill the 
 - before and after pictures, desktop and phone, inline in the PR.
 
 **Reopened 2026-11-29:** PR #2528 was closed without merging.
+
+**Done 2026-11-30** (PR #2528, landed in batch #2527): 86,413 street and yard trees past the core (elm, silver maple, cottonwood, mixed in kind, size and spacing), the river districts planted, and a name board on every downtown shop front outside the stops' rings. Before above, after below:
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/36ca8fb3c3ab16a3f2dc201bdda74e9beb48a34b/evidence/1871-streets/T-3885/forks-aerial-before-after.jpg?raw=true" width="640">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/36ca8fb3c3ab16a3f2dc201bdda74e9beb48a34b/evidence/1871-streets/T-3885/south-branch-oblique-before-after.jpg?raw=true" width="640">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/36ca8fb3c3ab16a3f2dc201bdda74e9beb48a34b/evidence/1871-streets/T-3885/west-side-street-before-after.jpg?raw=true" width="640">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/36ca8fb3c3ab16a3f2dc201bdda74e9beb48a34b/evidence/1871-streets/T-3885/lake-at-wells-before-after.jpg?raw=true" width="640">
