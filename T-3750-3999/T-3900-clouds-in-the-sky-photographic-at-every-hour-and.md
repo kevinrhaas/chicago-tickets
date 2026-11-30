@@ -1,7 +1,7 @@
 ---
 id: T-3900
 title: Clouds in the sky: photographic at every hour and season, smooth on weak PCs
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2540
 claimed_by: run 11/29/2026, 9:37:46 PM CT
 blocked_on: null
 needs_bake: false
