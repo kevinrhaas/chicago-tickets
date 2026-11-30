@@ -1,7 +1,7 @@
 ---
 id: T-3905
 title: Fill interior scalp gaps while preserving natural hairlines
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-11-29
 closed: null
 pr: null
-claimed_by: null
+claimed_by: human expressions hands grounded turns and scalp coverage 11/29/2026, 11:54:00 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-11-30T05:54:03.833Z
 decision: null
 decision_answer: null
+group: T-3902,T-3903,T-3904,T-3905
 ---
 
 Fill interior scalp gaps while preserving natural hairlines.
