@@ -174,6 +174,7 @@ T-3502 — dev's content-build smoke is red on three legs (dev c891a26d7 + PR #1
 T-3745 — Jaunt background music starts straight away: take the clipped main-theme intro off the jaunt beds and openings
 T-3902 — Natural human expressions with coordinated eyes brows cheeks and mouth
 T-3931 — Reusable six-view photo templates fit and bake a portable face package
+T-3932 — Import and preview a fitted photo face on your own person across years
 T-3903 — Natural carrying thumbs and seated driver finger flexion
 T-3904 — Keep planted human shoes grounded through walking turns
 T-3905 — Fill interior scalp gaps while preserving natural hairlines
