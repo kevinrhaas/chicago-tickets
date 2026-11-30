@@ -42,3 +42,16 @@ role"), so nothing can clear it short of a reload.
 - Turning the backend off zeroes the walk it wrote.
 - Covered by a node test driving the real touch backend, and a phone-width (390x780) check
   with before/after pictures in the PR.
+
+## Done (PR #2541, merged to dev 2026-11-30)
+
+A held stick now ends on any lift signal, and a new thumb takes a held half, so a lost
+pointer end can no longer latch the walk. Before/after at 390x780 (real Chromium, real touches):
+
+**Pointer end lost, thumb lifted.** Before: still running at 1.00. After: stopped.
+
+![T-3899 scene A before/after](https://github.com/kevinrhaas/chicago-evidence/blob/6f2a0ca8c22487e3859179711ab398218c54a251/evidence/phone-joystick-latch-T-3899/phone-scene-A-before-after.jpg?raw=true)
+
+**Whole lift lost, stick touched again.** Before: the new thumb is ignored and it keeps running. After: stopped.
+
+![T-3899 scene B before/after](https://github.com/kevinrhaas/chicago-evidence/blob/6f2a0ca8c22487e3859179711ab398218c54a251/evidence/phone-joystick-latch-T-3899/phone-scene-B-before-after.jpg?raw=true)
