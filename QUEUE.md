@@ -169,3 +169,4 @@ T-3898 — 1871 transit network filled out: Parmelee's omnibuses between the hot
 T-3907 — Make the Unreal Glessner block look better than the web: full-detail masters on Nanite, Lumen light and shade matched to the scene hour, real stone, brick, asphalt and grass surfaces
 T-3908 — Walk the exported web slice in the native Unreal app: the slice's ground, streets and buildings with collision, spawn at the web camera, packaged Mac build
 T-3909 — Animated people in Unreal: export portable humans with skeleton and clips, drive them from the web's day schedules
+T-3910 — Whole years in Unreal: export each scene in 200 m tiles into World Partition levels for 1812, 1835, 1871 and 1904, re-exported when the data changes
