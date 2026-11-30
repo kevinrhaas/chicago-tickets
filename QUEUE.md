@@ -30,6 +30,7 @@ T-3872 — Dev's first-visit boot payload reads 50.121 MB, over its 49.9 MB budg
 
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
+T-3901 — Remove the thin line from a child's head to the ground (John H. Hamline jr., Kevin, iPhone)
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
