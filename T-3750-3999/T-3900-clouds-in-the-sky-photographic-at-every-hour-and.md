@@ -31,3 +31,17 @@ The owner, 2026-11-30: *"We don't have clouds in the sky, I don't want to blow t
 - The town's own lighting does not change (the clouds are a picture over the sky, never a fill), and the sun is never behind a cloud while the street is in full sun.
 - Frame cost measured on the UHD 630 PC (Bill's class): on vs off within noise when standing and walking; the background re-march's worst frame measured and stated.
 - If the look or the cost falls short: no ship; report pictures and numbers to the owner instead.
+
+## Result (PR #2540)
+
+On the Intel UHD 630 PC the clouds cost about 3% of frame rate, inside the run's drift (1904: 13.4 fps clouds off vs 13.0 baseline; 1871: 13.6 vs 13.2). Before left, after right:
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/041b236823d7b6b8e11c891604224a4b437fe813/evidence/2026-11-30-t3900-clouds/1904-noon.png?raw=true" width="640">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/041b236823d7b6b8e11c891604224a4b437fe813/evidence/2026-11-30-t3900-clouds/1904-golden.png?raw=true" width="640">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/041b236823d7b6b8e11c891604224a4b437fe813/evidence/2026-11-30-t3900-clouds/1904-sunset.png?raw=true" width="640">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/041b236823d7b6b8e11c891604224a4b437fe813/evidence/2026-11-30-t3900-clouds/dusk-1904-1871.png?raw=true" width="640">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/041b236823d7b6b8e11c891604224a4b437fe813/evidence/2026-11-30-t3900-clouds/1904-seasons.png?raw=true" width="640">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/041b236823d7b6b8e11c891604224a4b437fe813/evidence/2026-11-30-t3900-clouds/phone-390.png?raw=true" width="640">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/041b236823d7b6b8e11c891604224a4b437fe813/evidence/2026-11-30-t3900-clouds/1904-air.png?raw=true" width="640">
+
+Left as is (no tickets): no cloud shadows on the ground, water does not reflect clouds, fire-night clouds not lit by the fire, the existing sky opposite a low sun stays near-black at the horizon.
