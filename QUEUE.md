@@ -145,6 +145,11 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 # HOLD T-1475 — map/search/place inspection; runtime provenance and Unreal input/route validation.
 # HOLD T-1359 — streaming corruption; affected Mac/Unreal/browser access, after native priorities.
 # HOLD T-1361 — after T-1358/T-1359, approved licensed build runner, GPU host, budget and credentials.
+# HOLD T-3907 — Stage 3 engine, owner-approved 2026-11-30; local Mac/Unreal only (renderers/unreal/web_slice), worked from the Unreal thread.
+# HOLD T-3908 — Stage 3 engine, owner-approved 2026-11-30; local Mac/Unreal only (renderers/unreal/web_slice), worked from the Unreal thread.
+# HOLD T-3909 — Stage 3 engine, owner-approved 2026-11-30; local Mac/Unreal only (renderers/unreal/web_slice), worked from the Unreal thread.
+# HOLD T-3910 — Stage 3 engine, owner-approved 2026-11-30; local Mac/Unreal only (renderers/unreal/web_slice), worked from the Unreal thread.
+# HOLD T-3911 — Stage 3 engine, owner-approved 2026-11-30; local Mac/Unreal only (renderers/unreal/web_slice), worked from the Unreal thread.
 
 # --- 8F. PLAYTESTS — HELD (owner, 2026-10-19: "Let's put all of those playtest tickets in a common band below unreal and hold
 # ---     them for now"). Commented holds, never claimable; a run does not prepare their materials until the owner lifts the hold.
@@ -166,8 +171,3 @@ T-3905 — Fill interior scalp gaps while preserving natural hairlines
 T-3866 — Living gardens, seasonal vines and coherent plant wind
 T-3880 — 1871 lumber district: the six slips cut into the South Branch's north bank west of Halsted (Stetson's, Sampson's, Throop's, Allen's, Mason's, Joy's canals)
 T-3898 — 1871 transit network filled out: Parmelee's omnibuses between the hotels and the depots, and the rest of Edwards' 1871 routes the plan can carry
-T-3907 — Make the Unreal Glessner block look better than the web: full-detail masters on Nanite, Lumen light and shade matched to the scene hour, real stone, brick, asphalt and grass surfaces
-T-3908 — Walk the exported web slice in the native Unreal app: the slice's ground, streets and buildings with collision, spawn at the web camera, packaged Mac build
-T-3909 — Animated people in Unreal: export portable humans with skeleton and clips, drive them from the web's day schedules
-T-3910 — Whole years in Unreal: export each scene in 200 m tiles into World Partition levels for 1812, 1835, 1871 and 1904, re-exported when the data changes
-T-3911 — A Linux x86-64 Unreal build runner for Pixel Streaming on the Stage 2 L4: Google Cloud build VM, engine from source, cooked Linux build staged in chicago-stream
