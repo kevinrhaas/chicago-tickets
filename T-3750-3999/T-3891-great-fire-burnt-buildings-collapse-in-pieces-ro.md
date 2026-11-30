@@ -1,7 +1,7 @@
 ---
 id: T-3891
 title: Great Fire: burnt buildings collapse in pieces (roofs fall in, walls topple by section, chimneys stand then drop) with dust, sparks and falling-wall sounds
-state: open
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2527
 claimed_by: null
 blocked_on: null
 needs_bake: false
