@@ -1,7 +1,7 @@
 ---
 id: T-3816
 title: 1871 fire-night crowd stream: hundreds fleeing, carrying and watching in the streets round the fire front, on the instanced crowd at a phone's cost (running clip, flow along the streets, counter-currents)
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -14,7 +14,7 @@ pr: 2523
 claimed_by: run 11/28/2026, 6:03:19 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: 2026-11-29T16:53:19Z
+closed_at: 2026-11-30T05:18:49Z
 claimed_run: null
 claimed_at: 2026-11-28T12:03:20.665Z
 decision: null

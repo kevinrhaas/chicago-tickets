@@ -1,7 +1,7 @@
 ---
 id: T-3882
 title: 1919 Prairie: join the Field Jr. house's round tower to its roof, as the Gatlin plates show
-state: review
+state: done
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-29
-closed: null
+closed: 2026-11-29
 pr: 2514
 claimed_by: interactive tower-roof 11/29/2026, 2:23:27 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-30T05:18:48Z
 claimed_run: null
 claimed_at: 2026-11-29T20:23:28.593Z
 decision: null

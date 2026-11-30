@@ -1,7 +1,7 @@
 ---
 id: T-3885
 title: 1871 bird's-eye gaps: street trees across the North and West Sides, and the 1871 directory firms' fascia signs on downtown fronts outside the stops
-state: review
+state: open
 epic: META
 requested_by: owner
 seen: false
@@ -10,13 +10,13 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: 2528
-claimed_by: run 11/29/2026, 3:07:13 PM CT
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-11-29T21:07:14.302Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -33,3 +33,5 @@ Owner, 2026-11-29 (thread "List missing 1871 landmarks and features"): fill the 
 - the trees keep every Season and burn bare on the fire clock; the signs go with their fronts on the fire night and stay gone after the fire;
 - a weak PC (UHD 630 class) and a phone pay little: the far trees are a cheap instanced canopy, not grown elms, and the signs are one atlas and a few draws; the triangle and draw readings are measured before and after on the light and full tiers;
 - before and after pictures, desktop and phone, inline in the PR.
+
+**Reopened 2026-11-29:** PR #2528 was closed without merging.

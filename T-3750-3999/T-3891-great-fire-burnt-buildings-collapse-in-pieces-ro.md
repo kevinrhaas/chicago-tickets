@@ -1,7 +1,7 @@
 ---
 id: T-3891
 title: Great Fire: burnt buildings collapse in pieces (roofs fall in, walls topple by section, chimneys stand then drop) with dust, sparks and falling-wall sounds
-state: review
+state: open
 epic: META
 requested_by: owner
 seen: false
@@ -10,13 +10,13 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: 2522
-claimed_by: run 11/29/2026, 3:48:20 PM CT
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-11-29T21:48:21.822Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -32,3 +32,5 @@ The owner, 2026-11-29, on the Great Fire (jaunt, fire-night roam and fire clock)
 - Each falling piece throws dust and sparks where it lands, and is heard: a fire whoosh as a roof goes in, a timber crash for frame walls, a masonry crash for stone and brick walls and chimneys, with distance (CC0 recordings, catalogued and hosted).
 - Weak-PC budget held: falling pieces and sounds are capped per detail tier; the light tier stays within its frame cost.
 - Mobile (390x780) holds; gate green; before/after pictures and a short clip or audio sample in the PR.
+
+**Reopened 2026-11-29:** PR #2522 was closed without merging.

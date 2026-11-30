@@ -1,7 +1,7 @@
 ---
 id: T-3890
 title: Steady the compass heading pill, size the bug key, trim the arrival sound key
-state: review
+state: open
 epic: META
 requested_by: owner
 seen: true
@@ -10,13 +10,13 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: 2518
-claimed_by: run 11/29/2026, 3:39:31 PM CT
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-11-29T21:39:33.119Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -24,3 +24,5 @@ decision_answer: null
 Steady the compass heading pill, size the bug key, trim the arrival sound key.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+**Reopened 2026-11-29:** PR #2518 was closed without merging.
