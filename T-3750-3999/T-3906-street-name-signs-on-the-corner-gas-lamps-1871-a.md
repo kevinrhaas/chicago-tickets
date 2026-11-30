@@ -1,7 +1,7 @@
 ---
 id: T-3906
 title: Street-name signs on the corner gas lamps, 1871 and 1904: names lettered on the lantern glass as the city's ordinances and the 1871 Board of Public Works report record
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-30
 closed: null
-pr: null
+pr: 2544
 claimed_by: run 11/30/2026, 12:08:36 AM CT
 blocked_on: null
 needs_bake: false
@@ -34,3 +34,15 @@ Kevin, 2026-11-30 (project thread "Add period street signs to 1871 and 1904"): *
 - Photographs: the corner lamps are in Carbutt's 1860s stereographs (Tremont House, Lake and Dearborn) and in Taylor's Glessner photograph at 18th and Prairie (no. 2135), but the lettering is too small in every picture found to read: its letter, colour and band are reconstructed.
 
 **Acceptance:** every corner gas lamp in 1871 and 1904 whose two streets the data knows carries their names on its lantern glass (each street's name on the two panes that face along the other street, so a person coming down a street reads the cross street), in the period's abbreviations ("PRAIRIE AV.", "18TH ST."); readable from the walk at the corner, gone past a few dozen metres, one draw and one small atlas, on every tier including the phone; lit with the lantern at night; the lamp's card names them; sources recorded; the lettering a liberty. Before/after pictures, desktop and phone, both years.
+
+## Result (PR #2544)
+
+Every corner lamp the data can place carries its two streets' names on its glass: 2,241 lamps in 1871, 28 in 1904. Before and after:
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/529b441fe7d8fa78e5c1e5a2977a5d9fe637d48b/evidence/street-signs-T-3906-2026-11-30/lantern-closeups-before-after.jpg?raw=true" width=640>
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/529b441fe7d8fa78e5c1e5a2977a5d9fe637d48b/evidence/street-signs-T-3906-2026-11-30/1904-glessner-corner-up-prairie-desktop-before-after.jpg?raw=true" width=640>
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/529b441fe7d8fa78e5c1e5a2977a5d9fe637d48b/evidence/street-signs-T-3906-2026-11-30/1871-state-and-washington-desktop-before-after.jpg?raw=true" width=640>
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/529b441fe7d8fa78e5c1e5a2977a5d9fe637d48b/evidence/street-signs-T-3906-2026-11-30/1904-glessner-corner-close-mobile-before-after.jpg?raw=true" width=320> <img src="//github.com/kevinrhaas/chicago-evidence/blob/529b441fe7d8fa78e5c1e5a2977a5d9fe637d48b/evidence/street-signs-T-3906-2026-11-30/1871-state-and-washington-close-mobile-before-after.jpg?raw=true" width=320>
