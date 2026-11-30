@@ -1,7 +1,7 @@
 ---
 id: T-3916
 title: 1871 Great Fire stops: the Court House prisoners empty the clothing truck at Randolph Street, J. W. Parmelee and J. E. Sullivan run from the stable door, men with buckets on the Water Works roof
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-3817
 opened: 2026-11-30
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 11/30/2026, 2:07:04 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: null
-claimed_at: null
+claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46498472625
+claimed_at: 2026-11-30T20:07:04.691Z
 decision: null
 decision_answer: null
 ---
