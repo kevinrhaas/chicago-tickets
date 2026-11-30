@@ -165,6 +165,7 @@ T-3502 — dev's content-build smoke is red on three legs (dev c891a26d7 + PR #1
 T-3745 — Jaunt background music starts straight away: take the clipped main-theme intro off the jaunt beds and openings
 T-3864 — Natural facial hair and smooth eyelid geometry
 T-3902 — Natural human expressions with coordinated eyes brows cheeks and mouth
+T-3903 — Natural carrying thumbs and seated driver finger flexion
 T-3881 — Moderate photographic skin mottling and join face to neck tone
 T-3866 — Living gardens, seasonal vines and coherent plant wind
 T-3880 — 1871 lumber district: the six slips cut into the South Branch's north bank west of Halsted (Stetson's, Sampson's, Throop's, Allen's, Mason's, Joy's canals)
