@@ -1,6 +1,6 @@
 ---
 id: T-3905
-title: Fill interior scalp gaps while preserving natural hairlines
+title: Match scalp undercoats to their existing strand colours
 state: claimed
 epic: META
 requested_by: owner
@@ -28,3 +28,6 @@ Fill interior scalp gaps while preserving natural hairlines.
 
 
 Owner request (2026-11-29, America/Chicago): improve human appearance and movement, including hands and coordinated facial expressions; parallel work explicitly authorized.
+
+
+**Diagnosis and scope correction (2026-11-30):** The initial description above called the apparent holes exposed skin. A surface-ID render of the affected Charles Nelson/Shortall hair interior found zero skin pixels: the conspicuous checker pattern is pale strand cards over the near-black short04 cap. Preserve that original finding rather than fill alpha or enlarge the skull. Match the opaque undercoat to each existing strand palette through near and far levels, retaining the same masks, outer fringe/hairline, hats, bald regions, authored likenesses and explicit cap tints. The original matched-camera, Light-floor and geometry/draw/residency requirements still apply.
