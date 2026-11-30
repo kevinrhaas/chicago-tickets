@@ -171,5 +171,4 @@ T-3905 — Fill interior scalp gaps while preserving natural hairlines
 T-3866 — Living gardens, seasonal vines and coherent plant wind
 T-3880 — 1871 lumber district: the six slips cut into the South Branch's north bank west of Halsted (Stetson's, Sampson's, Throop's, Allen's, Mason's, Joy's canals)
 T-3898 — 1871 transit network filled out: Parmelee's omnibuses between the hotels and the depots, and the rest of Edwards' 1871 routes the plan can carry
-T-3912 — Public site year links go through the launcher
 T-3913 — Google sign-in names chicago.polecat.live, not chicago-61643.firebaseapp.com
