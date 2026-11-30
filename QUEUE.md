@@ -96,6 +96,7 @@ T-3895 — 1871 house lots furnished across the city: front fences and yards, ba
 T-3888 — 1871 bird's-eye gaps: the White Stockings' ball ground, the old University and its observatory, the Douglas tomb, the Historical Society, Rush Medical College, the canal entrance at Bridgeport and Sheridan's headquarters
 T-3869 — 1871 fire-night stops finished: the State and Washington fronts burn on time, St. Paul's legible at night, the North Side crowd flees north, the State Street viaduct at Kinzie
 T-3868 — 1871 horse cars finished: drivers and conductors drawn, the pole inside the team, no crowding at the State Street stub, Cottage Grove and Sedgwick lines on their streets
+T-3906 — Street-name signs on the corner gas lamps, 1871 and 1904: names lettered on the lantern glass as the city's ordinances and the 1871 Board of Public Works report record
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.
