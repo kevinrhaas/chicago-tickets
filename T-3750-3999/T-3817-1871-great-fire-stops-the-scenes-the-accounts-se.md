@@ -1,7 +1,7 @@
 ---
 id: T-3817
 title: 1871 Great Fire stops: the scenes the accounts set there, the Court House prisoners let out, people standing in the lake on the North Side sands, men wetting roofs, the gunpowder at Harrison Street
-state: claimed
+state: split
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-27
-closed: null
+closed: 2026-11-30
 pr: null
 claimed_by: run 11/30/2026, 1:53:41 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-30T20:06:59.605Z
 claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46498472625
 claimed_at: 2026-11-30T19:53:42.690Z
 decision: null

@@ -87,7 +87,8 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     "you can add a chunk of tickets below the south through time and start working them in parallel"). One band for its own
 # ---     agents, worked in parallel: streets and names, surfaces and walks, dense downtown, the fire, the landmarks, people and
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
-T-3817 — 1871 Great Fire stops: the scenes the accounts set there, the Court House prisoners let out, people standing in the lake on the North Side sands, men wetting roofs, the gunpowder at Harrison Street
+T-3916 — 1871 Great Fire stops: the Court House prisoners empty the clothing truck at Randolph Street, J. W. Parmelee and J. E. Sullivan run from the stable door, men with buckets on the Water Works roof
+T-3917 — 1871 Great Fire: people standing in the lake on the North Side sands, and the gunpowder at Harrison Street and Wabash Avenue on Monday (each needs a stop, or a view, that has the place in sight at its hour; no stop does today)
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
 T-3915 — 1871 Lake Park as photographed: grass, the avenue's row of trees and rail fence, fill only on the made ground, no grass shards through the ground
 
