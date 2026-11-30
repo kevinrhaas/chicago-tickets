@@ -1,7 +1,7 @@
 ---
 id: T-3886
 title: 1871 downtown landmarks from the Davis bird's-eye key: the Post Office and Custom House, Terrace Row, the Michigan Avenue Hotel, the Bigelow and Briggs Houses, the Times building, the Drake Block, Booksellers' Row and the First National Bank
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-29
 closed: null
-pr: null
+pr: 2533
 claimed_by: run 11/29/2026, 3:11:59 PM CT
 blocked_on: null
 needs_bake: false
