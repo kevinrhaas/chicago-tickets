@@ -1,7 +1,7 @@
 ---
 id: T-3783
 title: 213, 215 and 217 East Twentieth's cameras on the four 2009 photographs, the photo-match worked down and the image-gate sign-off (after the piece before it)
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1939
 opened: 2026-11-26
 closed: null
 pr: null
-claimed_by: run 11/30/2026, 1:55:01 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46498532263
-claimed_at: 2026-11-30T19:55:01.684Z
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -40,3 +40,5 @@ T-1939 carries an `## Image gate` section. The last of these pieces to close is 
 **Acceptance:** (state it before working — one demonstration, never weakened to pass)
 
 **Released 2026-11-29** (claim of run 11/29/2026, 8:02:25 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46269096497): PR #2485 fixes 217's flank window column (breadth, second sill) and round-headed ground light; 4 differences stay open and need K01 work: flank gable with finial and turret, oriel turning the corner to the wall head, third-storey head ~0.6 m under the photo's (K01 soffit clearance), the oriel in 220
+
+**Released 2026-11-30** (claim of run 11/30/2026, 1:55:01 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46498532263): PR #2562 (open, resume: CI gate still running) builds 217's corner oriel across its corner up to the wall head (match records 106/220: fixed). Still open on 217, so the image gate cannot close this last piece: the oriel's pierced copper cresting, the flank gable with its finial and turreted dormer (needs a K01 flank gable), and the flank's third-storey head about 0.6 m low (K01 soffit clearance).
