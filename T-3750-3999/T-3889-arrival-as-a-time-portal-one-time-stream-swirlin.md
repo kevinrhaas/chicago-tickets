@@ -1,7 +1,7 @@
 ---
 id: T-3889
 title: Arrival as a time portal: one time stream, swirling portal backdrop, era music, tile-swirl and card-flip transitions from the launch page and cloud launch
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-29
-closed: null
+closed: 2026-11-30
 pr: 2513
 claimed_by: run 11/29/2026, 3:23:07 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-11-30T13:28:37Z
 claimed_run: null
 claimed_at: 2026-11-29T21:23:08.134Z
 decision: null

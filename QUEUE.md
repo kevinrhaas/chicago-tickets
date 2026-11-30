@@ -172,7 +172,6 @@ T-3866 — Living gardens, seasonal vines and coherent plant wind
 T-3880 — 1871 lumber district: the six slips cut into the South Branch's north bank west of Halsted (Stetson's, Sampson's, Throop's, Allen's, Mason's, Joy's canals)
 T-3874 — The Union Stock Yards south of the 1871 and 1904 context cities
 T-3887 — 1871 river tunnels at Washington and LaSalle, and the lake crib with its walkable Lake Tunnel
-T-3889 — Arrival as a time portal: one time stream, swirling portal backdrop, era music, tile-swirl and card-flip transitions from the launch page and cloud launch
 T-3892 — 1871 Kinzie Street depot at Canal and the Panhandle freight depot on Kinzie
 T-3893 — Turn the top-left year chip into a time navigator: date and time, run and speed the clock, one shared clock with jaunts and the fire
 T-3897 — Simplify the Navigator for everyone, with Expert mode bringing back confidence view, inspect tabs and extra settings
