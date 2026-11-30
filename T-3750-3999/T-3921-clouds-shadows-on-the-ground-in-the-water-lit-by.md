@@ -24,3 +24,12 @@ decision_answer: null
 Clouds: shadows on the ground, in the water, lit by the 1871 fire; the low-sun sky away from the sun.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+The owner, 2026-11-30: *"to make it realistic if its possible to not drag things down lets fix these: clouds cast no shadows on the ground, water doesn't reflect them, and the 1871 fire doesn't light them. Separately, the existing sky (with or without clouds) stays near-black low on the horizon opposite a low sun, around 6:30 pm."*
+
+**Acceptance:**
+- Clouds cast soft shadows on the town and ground that drift with them, never popping; the spot the visitor stands in keeps the sun the sky shows.
+- The river and lake mirror the clouds over them at grazing angles.
+- On the 1871 fire night the clouds over the burning district glow orange from below.
+- The sky opposite a low sun reads pale blue, not navy or black, at 17:00-19:30 in July; daytime hours from 45° up unchanged.
+- Frame cost measured on and off; the switch Settings › Expert research › Clouds in the sky turns all of it off.
