@@ -1,7 +1,7 @@
 ---
 id: T-3915
 title: 1871 Lake Park as photographed: grass, the avenue's row of trees and rail fence, fill only on the made ground, no grass shards through the ground
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-30
 closed: null
-pr: null
+pr: 2567
 claimed_by: run 11/30/2026, 2:05:37 PM CT
 blocked_on: null
 needs_bake: false
