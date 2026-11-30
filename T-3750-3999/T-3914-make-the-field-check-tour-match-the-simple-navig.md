@@ -1,7 +1,7 @@
 ---
 id: T-3914
 title: Make the Field Check tour match the simple Navigator
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-30
 closed: null
-pr: null
+pr: 2556
 claimed_by: run 11/30/2026, 1:27:04 PM CT
 blocked_on: null
 needs_bake: false
