@@ -180,3 +180,4 @@ T-3897 — Simplify the Navigator for everyone, with Expert mode bringing back c
 T-3896 — 1871 North Side streets from the 1870 map, Division to Fullerton, and 1871's own streets and houses on the minimap and Map
 T-3898 — 1871 transit network filled out: Parmelee's omnibuses between the hotels and the depots, and the rest of Edwards' 1871 routes the plan can carry
 T-3899 — Phone joystick latches at full speed and cannot be stopped (Kevin, iPhone Chrome)
+T-3900 — Clouds in the sky: photographic at every hour and season, smooth on weak PCs
