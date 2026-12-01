@@ -76,7 +76,9 @@ T-3935 — 1623 Indiana, the brick cross-plan house the 1911 sheet and Robinson 
 T-3936 — Refine the other Indiana Avenue 16th-18th Street drafts in place (sheet 20, Robinson 1886 plate 10, the Blue Book): 1601, 1615, 1619, 1637, 1641, 1703, 1713, 1727, 1735, 209 E. 16th, the ice-cream works and the alley buildings
 T-3937 — Refine the Indiana Avenue 18th-20th Street drafts in place (sheet 27, the T-3151 census, the Blue Book): 1801-1839 and 1901-1931 and their alley buildings
 T-3938 — Refine the Indiana Avenue 20th-22nd Street drafts in place (sheet 35, the T-3009 census, the Blue Book): 2007-2027, 2107-2119, the two liveries and the 2133 corner block, and their alley buildings
-T-3842 — Refine the Calumet Avenue and end-street background drafts in place (the T-3008 and T-3018 frontages and the 16th, 18th, 20th and 21st Street lots): property-specific silhouettes, openings and materials from their sheets and the directories, each house's draft tier lifted
+T-3940 — Calumet Avenue's background drafts, 18th to 22nd Street, name their 1904 households from the Blue Book (the directories half, nineteen houses)
+T-3941 — Calumet Avenue's background drafts, 18th to 22nd Street (the T-3008 and T-3018 frontages), refined in place from their sheets: the porches, canted bays, stone fronts and frame strips the draft left to the refining ticket, each house's draft tier lifted
+T-3942 — The 16th, 18th, 20th and 21st Street background lots refined in place from their sheets and the directories: property-specific silhouettes, openings and materials, each house's draft tier lifted
 T-2163 — Draft the district's grounds and walk the whole draft: walls, fences, gates, lawns, drives and street trees on all three blocks, measured on a phone
 T-1948 — Verify the completed 18th-20th Prairie streetscape
 T-1947 — Verify the completed 16th-18th Prairie streetscape
