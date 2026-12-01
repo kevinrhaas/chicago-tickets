@@ -1,7 +1,7 @@
 ---
 id: T-3945
 title: 1871 trains: wood-burning American-type locomotives with their tenders, coaches, baggage, box and flat cars standing in the yards and running in and out of the depots
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-30
 closed: null
-pr: null
+pr: 2613
 claimed_by: run 11/30/2026, 10:48:23 PM CT
 blocked_on: null
 needs_bake: false
