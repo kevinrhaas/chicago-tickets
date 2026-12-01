@@ -1,7 +1,7 @@
 ---
 id: T-3933
 title: Preview a photo appearance on an unnamed townsperson without replacing historical identities
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-11-30
-closed: null
+closed: 2026-12-01
 pr: 2602
 claimed_by: interactive-photo-template 11/30/2026, 11:22:27 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-01T14:14:58Z
 claimed_run: null
 claimed_at: 2026-12-01T05:22:28.298Z
 decision: null
