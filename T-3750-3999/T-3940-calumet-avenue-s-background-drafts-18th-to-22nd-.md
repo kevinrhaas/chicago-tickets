@@ -1,7 +1,7 @@
 ---
 id: T-3940
 title: Calumet Avenue's background drafts, 18th to 22nd Street, name their 1904 households from the Blue Book (the directories half, nineteen houses)
-state: claimed
+state: review
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: T-3842
 opened: 2026-11-30
 closed: null
-pr: null
+pr: 2599
 claimed_by: run 11/30/2026, 10:30:02 PM CT
 blocked_on: null
 needs_bake: false
