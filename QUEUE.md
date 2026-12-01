@@ -187,6 +187,7 @@ T-3898 — 1871 transit network filled out: Parmelee's omnibuses between the hot
 T-3930 — Natural branching and foliage for clipped garden shrubs
 T-3939 — Ring the minimap buttons: heading pill under the map, keys on a ring around it, Mute, Settings to choose the ring
 T-3956 — Mac and PC preview downloads behind a waitlist: request access on the site, approve and track in the console, hour-long download links from a private bucket
-T-3958 — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded beside the Mac build
 # BLOCKED-OWNER T-3957 (opened 2026-11-30, PIPELINE) — Sign and notarize the Mac preview with the owner's Apple Developer ID, so a downloaded app opens with a normal double-c…
 #     waits: The owner's Apple Developer Program membership and Developer ID certificate (his Apple ID)
+# BLOCKED-TECH T-3958 (opened 2026-11-30, PIPELINE) — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded besi…
+#     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread

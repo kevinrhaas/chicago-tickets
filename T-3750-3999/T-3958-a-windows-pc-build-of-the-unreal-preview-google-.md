@@ -1,7 +1,7 @@
 ---
 id: T-3958
 title: A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded beside the Mac build
-state: open
+state: blocked-tech
 epic: PIPELINE
 requested_by: owner
 seen: false
@@ -12,7 +12,7 @@ opened: 2026-11-30
 closed: null
 pr: null
 claimed_by: null
-blocked_on: null
+blocked_on: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 needs_bake: false
 closed_at: null
 claimed_run: null
