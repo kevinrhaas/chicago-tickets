@@ -11,12 +11,12 @@ parent: null
 opened: 2026-11-30
 closed: null
 pr: null
-claimed_by: interactive-photo-template 11/30/2026, 8:21:46 PM CT
+claimed_by: interactive-photo-template 11/30/2026, 11:22:27 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-01T02:21:48.256Z
+claimed_at: 2026-12-01T05:22:28.298Z
 decision: null
 decision_answer: null
 group: T-3931,T-3932,T-3933
