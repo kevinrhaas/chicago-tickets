@@ -1,7 +1,7 @@
 ---
 id: T-3939
 title: Ring the minimap buttons: heading pill under the map, keys on a ring around it, Mute, Settings to choose the ring
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-30
-closed: null
+closed: 2026-12-01
 pr: 2596
 claimed_by: run 11/30/2026, 9:53:12 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-01T09:08:24Z
 claimed_run: null
 claimed_at: 2026-12-01T03:53:13.060Z
 decision: null

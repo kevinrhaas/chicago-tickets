@@ -178,7 +178,6 @@ T-3932 — Import and preview a fitted photo face on your own person across year
 T-3933 — Preview a photo appearance on an unnamed townsperson without replacing historical identities
 T-3898 — 1871 transit network filled out: Parmelee's omnibuses between the hotels and the depots, and the rest of Edwards' 1871 routes the plan can carry
 T-3930 — Natural branching and foliage for clipped garden shrubs
-T-3939 — Ring the minimap buttons: heading pill under the map, keys on a ring around it, Mute, Settings to choose the ring
 T-3956 — Mac and PC preview downloads behind a waitlist: request access on the site, approve and track in the console, hour-long download links from a private bucket
 # BLOCKED-OWNER T-3957 (opened 2026-11-30, PIPELINE) — Sign and notarize the Mac preview with the owner's Apple Developer ID, so a downloaded app opens with a normal double-c…
 #     waits: The owner's Apple Developer Program membership and Developer ID certificate (his Apple ID)
