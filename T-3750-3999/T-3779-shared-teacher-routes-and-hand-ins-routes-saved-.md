@@ -1,7 +1,7 @@
 ---
 id: T-3779
 title: Shared teacher routes and hand-ins: routes saved to the teacher's account, assigned to a class, and answers handed in without a download (the rest of classroom feature 11)
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-26
-closed: null
+closed: 2026-11-30
 pr: 2578
 claimed_by: run 11/30/2026, 4:54:05 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-01T02:30:07Z
 claimed_run: null
 claimed_at: 2026-11-30T22:54:07.085Z
 decision: null

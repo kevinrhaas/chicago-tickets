@@ -67,13 +67,11 @@ T-3634 — 2017 Prairie onto K01 from its photograph: the stone front, the mansa
 T-3725 — 2123 Prairie's camera on the Armour photograph, the photo-match worked down and the image-gate sign-off (after the piece before it)
 T-1938 — Refine south-east service buildings
 T-3730 — 2130 Prairie's cameras on both 2140 photographs, the photo-match worked down and the image-gate sign-off (after the piece before it)
-T-3873 — dev's 1835 boot payload is 50.121 MB over its 49.9 MB budget (SITE-BUDGET.md §4): every PR's smoke (desktop, 1-2) goes red on measure_boot_payload --check — #2482 and #2486 both measured the identical 50.121 MB on 1904-only diffs (dev 465e548de4); the dev gate runs no smoke, so dev itself reads green
 T-3801 — 2140 Prairie's cameras on the 1898 plate, the second Chicagology photograph, the stereograph and the 1928 Tribune, the photo-match worked down and the image-gate sign-off (after the piece before it)
 T-1937 — Refine south-west service buildings and shared Rees coach house
 T-3783 — 213, 215 and 217 East Twentieth's cameras on the four 2009 photographs, the photo-match worked down and the image-gate sign-off (after the piece before it)
 T-3791 — 2008 Calumet's cameras on the 1883 plate and the engraving, the photo-match worked down and the image-gate sign-off (after the piece before it)
 T-1941 — Refine 2018 Calumet Wheeler-Kohn exterior
-T-3838 — Second Presbyterian's camera on the 1901 Tribune cut, the south flank and the parish hall's gable worked to both pictures (flank buttresses and windows, clerestory gablets, the hall's rose and pinnacles off HABS sheet 4), the photo-match worked down and the image-gate sign-off (after the piece before it)
 T-3841 — Refine the Indiana Avenue background drafts in place, 16th to 22nd Street (the T-3009, T-3019 and T-3151 houses and stables): property-specific silhouettes, openings and materials from their sheets, Robinson 1886 and the directories, each house's draft tier lifted
 T-3842 — Refine the Calumet Avenue and end-street background drafts in place (the T-3008 and T-3018 frontages and the 16th, 18th, 20th and 21st Street lots): property-specific silhouettes, openings and materials from their sheets and the directories, each house's draft tier lifted
 T-2163 — Draft the district's grounds and walk the whole draft: walls, fences, gates, lawns, drives and street trees on all three blocks, measured on a phone
@@ -87,10 +85,8 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     "you can add a chunk of tickets below the south through time and start working them in parallel"). One band for its own
 # ---     agents, worked in parallel: streets and names, surfaces and walks, dense downtown, the fire, the landmarks, people and
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
-T-3916 — 1871 Great Fire stops: the Court House prisoners empty the clothing truck at Randolph Street, J. W. Parmelee and J. E. Sullivan run from the stable door, men with buckets on the Water Works roof
 T-3917 — 1871 Great Fire: people standing in the lake on the North Side sands, and the gunpowder at Harrison Street and Wabash Avenue on Monday (each needs a stop, or a view, that has the place in sight at its hour; no stop does today)
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
-T-3915 — 1871 Lake Park as photographed: grass, the avenue's row of trees and rail fence, fill only on the made ground, no grass shards through the ground
 T-3918 — 1871 Palmer House and Field & Leiter refined to P. B. Greene's 1871 stereographs (windows, dormers, ground floors), and Second Presbyterian Church built from its 1866 Chicago Illustrated plate
 T-3919 — 1871 Tremont House and Crosby's Opera House: shop signs, iron balconies and roof furniture from their 1866 Chicago Illustrated plates
 T-3920 — 1871 downtown buildings the scene lacks: the Grand Pacific Hotel (roofed, not yet open), McVicker's Theatre, Farwell Hall, the Academy of Design and the Illinois Central Land Department
@@ -114,11 +110,8 @@ T-3784 — pr-automerge merges blind: gh-rest api() folds gh's stderr 'hint: …
 # --- 3B. STAGE 1 — CLASSROOM DATABASE ON FIREBASE (owner, 2026-11-26, decision card "File which Stage 1 tickets now?": "All five
 # ---     Stage 1 tickets"; plan "Server, cloud GPU and engine plan"). The data policy first, then cloud save, class codes, shared
 # ---     routes, follow and classmates; each waits on the one it builds on. Worked interactively in thread "Plan server, cloud GPU and engine path".
-T-3779 — Shared teacher routes and hand-ins: routes saved to the teacher's account, assigned to a class, and answers handed in without a download (the rest of classroom feature 11)
 T-3780 — Follow the teacher and classmates in town: students go to the teacher's current stop, and classmates show as people in the town inside their own class only, with no chat (classroom features 13 and 19)
 T-3934 — Teachers you approve: a teacher right, Ask to teach on the classes page, and the owner approves from the Admin sheet before anyone can make a class
-T-3929 — Ask your own question: a person card takes a typed question and answers only with lines from the cited record, says when the record does not say, and shows the sources (classroom feature 18, the search half)
-T-3928 — Share with a class: Google Classroom and Microsoft Teams share buttons, and a link to paste into Canvas or Schoology, on teacher routes, saved routes and lesson guides (the first step of classroom feature 12)
 # --- Launch page and launch access (owner, 2026-11-27, in the Stage 2 thread).
 # --- Stage 2, GPU streaming (owner, 2026-11-27, decision card "File the Stage 2 GPU streaming tickets now?": "File the 3 Stage 2 tickets").
 
@@ -177,8 +170,5 @@ T-3931 — Reusable six-view photo templates fit and bake a portable face packag
 T-3932 — Import and preview a fitted photo face on your own person across years
 T-3933 — Preview a photo appearance on an unnamed townsperson without replacing historical identities
 T-3898 — 1871 transit network filled out: Parmelee's omnibuses between the hotels and the depots, and the rest of Edwards' 1871 routes the plan can carry
-T-3914 — Make the Field Check tour match the simple Navigator
-T-3921 — Clouds: shadows on the ground, in the water, lit by the 1871 fire; the low-sun sky away from the sun
 T-3922 — iPhone jaunt audio comes back after an app switch, the lock screen or a call; Listen always restarts it
-T-3923 — Jaunts: cut the battle's closing before Wau-Bun; overture opening and finale crossfade under every jaunt
 T-3930 — Natural branching and foliage for clipped garden shrubs
