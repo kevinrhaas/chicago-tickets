@@ -298,3 +298,15 @@ Owner on cloud play: a blob drawn over Miss R. S. Robinson at 1729 Prairie; May 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/3fb8143084e0962c2d5436da33ace00be06a8e2f/wagon-jitter-T-3553/media/balanced-tail-top-4-frames-before.png?raw=true" width="640">
 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/3fb8143084e0962c2d5436da33ace00be06a8e2f/wagon-jitter-T-3553/media/balanced-tail-top-4-frames-after.png?raw=true" width="640">
+
+## Found 2026-12-01 (PR 2607) — the 1871 river front at work (Kevin: "i see almost no people along the riverfront, not on boats or tending boats or working outside in any of the buildings")
+
+- The 219 moored hulls of the 1871 fleet had nobody aboard, and figureGround did not know a deck afloat. Now their decks and gangways are ground (fleet-decks.js). 885 carded river hands work them: mates, sailors, tugmen, canallers, longshoremen, freight handlers trucking goods up the dock, lumber shovers, and day and night bridge tenders. There are 64 more hands at the South Water Street houses. They keep the river's hours and seasons and go in and out by the hull's way below.
+- Distant crowd figures now walk a long haul to and fro instead of standing at one end of it.
+- Left (no tickets): the empty grey dock between the river and South Water Street's buildings is ground work for T-3947. At Kevin's exact ESE view only a few figures show, because the hulls sit just outside it. Cargo is the town's crate or boards, not sacks or barrels.
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/fc205ad9f4b96240b85d7a61a5413823aac1eb5e/evidence/river-work-1871-T-3553/desktop-hulls-from-river.jpg?raw=true" width="640">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/fc205ad9f4b96240b85d7a61a5413823aac1eb5e/evidence/river-work-1871-T-3553/zoom-after-hulls-from-river.jpg?raw=true" width="640">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/fc205ad9f4b96240b85d7a61a5413823aac1eb5e/evidence/river-work-1871-T-3553/desktop-quay-to-hulls.jpg?raw=true" width="640">
