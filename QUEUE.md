@@ -182,3 +182,4 @@ T-3939 — Ring the minimap buttons: heading pill under the map, keys on a ring 
 T-3945 — 1871 trains: wood-burning American-type locomotives with their tenders, coaches, baggage, box and flat cars standing in the yards and running in and out of the depots
 T-3946 — 1871 grain elevators photo-matched: Central A and B, the river elevators and Rock Island A and B as tall cribbed bins with cupolas, marine legs, rail sidings and ships alongside
 T-3947 — 1871 river front facelift: warehouses, commission houses and freight houses, docks and quays, coal and lumber stacks, and the swing bridges from the photographs
+T-3949 — 1871 photo-matched buildings, second detail pass: cornices, sash, shop signs, ironwork, chimneys and roof furniture checked against more views of each
