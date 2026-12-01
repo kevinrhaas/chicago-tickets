@@ -1,7 +1,7 @@
 ---
 id: T-3943
 title: A class holds its students' reading age at its grade, never 18+
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-11-30
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 11/30/2026, 10:30:56 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-01T04:30:58.111Z
 decision: null
 decision_answer: null
 ---
