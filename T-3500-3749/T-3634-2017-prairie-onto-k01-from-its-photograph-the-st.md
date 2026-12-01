@@ -1,7 +1,7 @@
 ---
 id: T-3634
 title: 2017 Prairie onto K01 from its photograph: the stone front, the mansard with gabled dormers and cresting, the gabled projecting bay, the columned porch with its balcony and balusters, the basement grilles
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1917
 opened: 2026-11-17
 closed: null
 pr: null
-claimed_by: run 11/30/2026, 4:59:25 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46525153267
-claimed_at: 2026-11-30T22:59:25.990Z
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -74,3 +74,5 @@ T-1917 carries an `## Image gate` section. The last of these pieces to close is 
 **Released 2026-11-28** (claim of run 11/28/2026, 6:01:20 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46139552324): PR #2440 (finishing salvage draft #2431, closed: same branch) builds 2021 Prairie's stoop as its photograph shows it: straight out of the arch, foot about 3.6 m before the front (was 4.8 m), cheeks falling in one straight rake to a 0.9 m foot block (K07 swept-straight); dev merged in, check.sh 8/8 parts green locally, smoke mobile 1 PASS 96/0, desktop 3 PASS 107/0; handed on with resume after two 540 s merge laps while CI's gate was queued (0 red). done stays refused by T-1917's image gate: 3 differences open on 2021 (porch behind the arch, the south wing's cut corner, the side yard's fall toward the street). Next run: confirm #2440 merged, then take the next kit gap
 
 **Released 2026-11-29** (claim of run 11/29/2026, 9:50:47 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46279870464): PR #2496 opens 2021 Prairie's arched porch (K01 loggia behind a brick round door, a light in its back wall); match record marks it fixed. Handed on with resume while CI's gate was queued. done stays refused by T-1917's image gate: 2021 still has 2 open differences (the wing's cut SW corner, the side yard's fall) and 2017's record wants a photo_match rerun after a flora change
+
+**Released 2026-11-30** (claim of run 11/30/2026, 4:59:25 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46525153267): PR #2579 builds 2021 Prairie's south wing's cut south-west corner (K01 rear_wings[].cut_corner: 1.0 x 1.8 m off the print through its camera, the photograph's light on the cut, the gable square over it); every other K01-family mesh re-stamped byte-identical; check.sh 8/8 parts green locally; handed on with resume because the smoke leg did not fit the run's clock. done stays refused by T-1917's image gate: 2021 still has 2 open differences (the side yard's fall toward the street; the floor-line courses at about 2.2, 5.9 and 9 m on the south flank and the wing, newly recorded). Next run: confirm #2579 merged, then take the next kit gap
