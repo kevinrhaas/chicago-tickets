@@ -275,3 +275,13 @@ Owner on cloud play: a blob drawn over Miss R. S. Robinson at 1729 Prairie; May 
 - Left: an 1871 conversation set for downtown pairs needs new recordings; the phone draws the far crowd a shorter way down the street.
 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/64a878637a8142e0e116498480ed420ec90805ce/evidence/T-3553-1871-busy-streets/sbs-desktop-state-street-walk.jpg?raw=true" width="640">
+
+## Found 2026-11-30 (PR 2577) — brooms through dresses (Kevin: "in 1904 i saw people holding brooms and they penetrated through their dresses")
+
+- Walking in a full skirt, a broom, hoe or rake is now carried on the shoulder, a pestle up over it, a long ladle or stave upright before her, small things at the waist; a pail hangs out from her side. Before, the broom head, hoe, pail and pestle sat 0.2–0.35 m inside the maid's skirt.
+- At work every tool point is measured against the skirt's outer surface each frame: the long tool's head goes out until the handle clears, fist tools turn out, pails and loads move out. The cook stands with a long hearth ladle; eating, sewing and whittling sat hold the work over the lap. Eat's bowl hand never gripped (the bowl lay on the ground): fixed.
+- Survey after: 14 bodies × 22 tasks, at most 0.12 m, mostly 0. Left (no tickets): the armful or crate picked up off the pile sits briefly in the skirt; men's small tools brush their coat skirts; a knee can show through a seated or crouched skirt.
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/2daa598e/evidence/skirt-tools-T-3553/skirt-tools-carry.jpg?raw=true" width="640">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/2daa598e/evidence/skirt-tools-T-3553/skirt-tools-work.jpg?raw=true" width="640">
