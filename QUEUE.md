@@ -187,3 +187,4 @@ T-3951 — 1871 surfaces made photographic everywhere: stone, brick, cast iron, 
 T-3953 — 1871 named buildings still without a photograph matched to one: Grand Pacific, Farwell Hall, Bigelow, Briggs, the Times, Michigan Avenue Hotel, Merchants' Insurance, Rush Medical, the Historical Society, the University and St. Paul's
 T-3955 — 1871 buildings still missing, from Chicago Illustrated (Jevne & Almini), the Clark album and Carbutt's stereographs: churches, schools, halls, hotels and works the city had
 T-3956 — Mac and PC preview downloads behind a waitlist: request access on the site, approve and track in the console, hour-long download links from a private bucket
+T-3957 — Sign and notarize the Mac preview with the owner's Apple Developer ID, so a downloaded app opens with a normal double-click
