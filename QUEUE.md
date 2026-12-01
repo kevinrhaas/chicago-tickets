@@ -116,9 +116,6 @@ T-3784 — pr-automerge merges blind: gh-rest api() folds gh's stderr 'hint: …
 # --- 3B. STAGE 1 — CLASSROOM DATABASE ON FIREBASE (owner, 2026-11-26, decision card "File which Stage 1 tickets now?": "All five
 # ---     Stage 1 tickets"; plan "Server, cloud GPU and engine plan"). The data policy first, then cloud save, class codes, shared
 # ---     routes, follow and classmates; each waits on the one it builds on. Worked interactively in thread "Plan server, cloud GPU and engine path".
-T-3780 — Follow the teacher and classmates in town: students go to the teacher's current stop, and classmates show as people in the town inside their own class only, with no chat (classroom features 13 and 19)
-T-3934 — Teachers you approve: a teacher right, Ask to teach on the classes page, and the owner approves from the Admin sheet before anyone can make a class
-T-3943 — A class holds its students' reading age at its grade, never 18+
 # --- Launch page and launch access (owner, 2026-11-27, in the Stage 2 thread).
 # --- Stage 2, GPU streaming (owner, 2026-11-27, decision card "File the Stage 2 GPU streaming tickets now?": "File the 3 Stage 2 tickets").
 
