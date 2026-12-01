@@ -179,3 +179,4 @@ T-3933 — Preview a photo appearance on an unnamed townsperson without replacin
 T-3898 — 1871 transit network filled out: Parmelee's omnibuses between the hotels and the depots, and the rest of Edwards' 1871 routes the plan can carry
 T-3930 — Natural branching and foliage for clipped garden shrubs
 T-3939 — Ring the minimap buttons: heading pill under the map, keys on a ring around it, Mute, Settings to choose the ring
+T-3945 — 1871 trains: wood-burning American-type locomotives with their tenders, coaches, baggage, box and flat cars standing in the yards and running in and out of the depots
