@@ -1,7 +1,7 @@
 ---
 id: T-3957
 title: Sign and notarize the Mac preview with the owner's Apple Developer ID, so a downloaded app opens with a normal double-click
-state: open
+state: blocked-owner
 epic: PIPELINE
 requested_by: owner
 seen: false
@@ -12,7 +12,7 @@ opened: 2026-11-30
 closed: null
 pr: null
 claimed_by: null
-blocked_on: null
+blocked_on: The owner's Apple Developer Program membership and Developer ID certificate (his Apple ID)
 needs_bake: false
 closed_at: null
 claimed_run: null
