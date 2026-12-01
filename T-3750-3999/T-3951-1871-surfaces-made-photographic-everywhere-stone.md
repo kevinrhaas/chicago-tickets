@@ -23,4 +23,13 @@ decision_answer: null
 
 1871 surfaces made photographic everywhere: stone, brick, cast iron, painted wood, shingle and tin roofs, wood-block and boulder pavement, dirt and plank walks, within the site budget.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Kevin, 2026-12-01: "there have to be a lot more buildings and other structures and components and assets of the city that are missing and or need a facelift like the grain silos, warehouse structures, the train lines seem not great and there are not trains ... make 1871 perfect" and "Like better surfaces on everything".
+
+Kevin: "Like better surfaces on everything."
+
+**Acceptance:**
+- Photographic PBR surfaces (colour, normal, roughness) for 1871's stone, brick, cast iron, painted wood siding, shingle, tin and tar roofs, on the named buildings and the generic city alike, with weathering and soot.
+- Streets: wood-block (Nicolson), boulder, dirt and plank walks as photographed.
+- CC0 or public-domain sources only, listed in assets/LICENSES.md; reuse existing texture sets first; the site budget held.
+- No frame-rate loss on the weak-PC class.
+- Before and after pictures in the PR.

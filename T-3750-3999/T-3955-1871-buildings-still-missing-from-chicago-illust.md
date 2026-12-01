@@ -23,4 +23,9 @@ decision_answer: null
 
 1871 buildings still missing, from Chicago Illustrated (Jevne & Almini), the Clark album and Carbutt's stereographs: churches, schools, halls, hotels and works the city had.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Kevin, 2026-12-01: "there have to be a lot more buildings and other structures and components and assets of the city that are missing and or need a facelift like the grain silos, warehouse structures, the train lines seem not great and there are not trains ... make 1871 perfect" and "Like better surfaces on everything".
+
+**Acceptance:**
+- A list of the 1871 buildings the period picture books and stereograph sets show that the scene lacks (churches, schools, halls, hotels, works), checked against the 1870 map for place.
+- Each built and photo-matched as a named structure, with its neighbours where the pictures show them.
+- Before and after pictures in the PR.

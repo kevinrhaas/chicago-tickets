@@ -23,4 +23,12 @@ decision_answer: null
 
 1871 trains: wood-burning American-type locomotives with their tenders, coaches, baggage, box and flat cars standing in the yards and running in and out of the depots.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Kevin, 2026-12-01: "there have to be a lot more buildings and other structures and components and assets of the city that are missing and or need a facelift like the grain silos, warehouse structures, the train lines seem not great and there are not trains ... make 1871 perfect" and "Like better surfaces on everything".
+
+There are no trains anywhere in the app today.
+
+**Acceptance:**
+- 1871 American-type (4-4-0) wood-burning locomotives with tenders, wooden coaches, baggage, box and flat cars, modelled from period photographs and builders' drawings, lettered for the roads that ran into Chicago.
+- Cars standing in the yards and at the platforms; trains running in and out of the depots on a reconstructed timetable, never popping in or out of sight.
+- Cheap enough for the weak-PC class (Bill's UHD 630) and phones; trains are core like carriages, lower detail not dropped.
+- Before and after pictures in the PR.
