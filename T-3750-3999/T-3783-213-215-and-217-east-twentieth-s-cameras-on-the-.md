@@ -1,7 +1,7 @@
 ---
 id: T-3783
 title: 213, 215 and 217 East Twentieth's cameras on the four 2009 photographs, the photo-match worked down and the image-gate sign-off (after the piece before it)
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1939
 opened: 2026-11-26
 closed: null
 pr: null
-claimed_by: run 11/30/2026, 9:22:38 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46561933707
-claimed_at: 2026-12-01T03:22:39.149Z
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -42,3 +42,5 @@ T-1939 carries an `## Image gate` section. The last of these pieces to close is 
 **Released 2026-11-29** (claim of run 11/29/2026, 8:02:25 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46269096497): PR #2485 fixes 217's flank window column (breadth, second sill) and round-headed ground light; 4 differences stay open and need K01 work: flank gable with finial and turret, oriel turning the corner to the wall head, third-storey head ~0.6 m under the photo's (K01 soffit clearance), the oriel in 220
 
 **Released 2026-11-30** (claim of run 11/30/2026, 1:55:01 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46498532263): PR #2562 (open, resume: CI gate still running) builds 217's corner oriel across its corner up to the wall head (match records 106/220: fixed). Still open on 217, so the image gate cannot close this last piece: the oriel's pierced copper cresting, the flank gable with its finial and turreted dormer (needs a K01 flank gable), and the flank's third-storey head about 0.6 m low (K01 soffit clearance).
+
+**Released 2026-11-30** (claim of run 11/30/2026, 9:22:38 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46561933707): PR #2591 builds 217's oriel cresting (match record 106: fixed) and its turreted dormer, and fixes the lathed cap's shadowed points (2140's tower cresting floated at 27.9 m). Still open on 217, so the image gate cannot close this last piece: the flank gable with its finial (a trial street-front shaped gable read edge-on from 106's camera, so its face is the flank's; K01 lays no gable over a side slope), and the photograph's ~1 m red-brick band over the flank's copper cornice — the build's wall head sits at that cornice, so its hip, the new dormer (~1 m low) and the third-storey light (~0.6 m low) all start low. Raising the flank's wall head with the oriel kept at the lower cornice is the next step.
