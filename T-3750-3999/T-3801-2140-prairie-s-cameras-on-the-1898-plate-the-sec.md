@@ -1,7 +1,7 @@
 ---
 id: T-3801
 title: 2140 Prairie's cameras on the 1898 plate, the second Chicagology photograph, the stereograph and the 1928 Tribune, the photo-match worked down and the image-gate sign-off (after the piece before it)
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1929
 opened: 2026-11-27
 closed: null
 pr: null
-claimed_by: run 11/30/2026, 8:57:40 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46561914826
-claimed_at: 2026-12-01T02:57:40.372Z
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -43,3 +43,5 @@ T-1929 carries an `## Image gate` section. The last of these pieces to close is 
 **Released 2026-11-29** (claim of run 11/29/2026, 8:05:00 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46269112686): Cameras on all four pictures solved and their match records written in PR #2487 (verdicts differs; caps' phase argued; the flank octagon found ~4 m east of the record on four pictures, recorded open). The image-gate sign-off for T-1929 needs geometry work beyond one run: the round tower's concave crested cap and dormer, the square tower's crown, the gabled dormers and wall gables, the octagon/flank refit, the fence and piers, the canopy. Photo-gated, so not split (T-3153); the next run builds against the six cameras now in place.
 
 **Released 2026-11-30** (claim of run 11/30/2026, 1:59:25 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46498503873): PR #2558 lathes the round tower's cap to the pictures (concave cap, moulded ring, open-crested deck; fixed on the plate, print B and Van Osdel) and raises the square tower's crown 1.0 m (on Van Osdel and the plate). Still open in the match records, beyond this run: the 22nd Street octagon ~4 m east (wants the flank refit as a whole), the gabled dormers/wall gables (incl. the cap's dormer), the drum's deep bracketed entablature (0.6-1.0 m taller than the build's, newly recorded), the fence/piers and canopy (T-3786's boundaries). Build on #2558 once it lands.
+
+**Released 2026-11-30** (claim of run 11/30/2026, 8:57:40 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46561914826): PR #2592 (resume: its CI gate was still queued) builds the round tower's drum entablature from print B and the 1898 plate (K01 eaves.frieze: the moulding on a 0.8 m stone frieze, a band and a corbel row; within ~0.2 m on both, which disagree by ~0.4 m), re-reads the cap's silhouette from that raised foot, and fixes the cap's cresting, which floated ~11 m over the deck on dev. Still open in the match records: the gabled dormers/wall gables (incl. the cap's dormer), the 22nd Street octagon ~4 m east (flank refit), the drum's colonnettes and string courses (newly recorded), the fence/piers and canopy. Build on #2592 once it lands.
