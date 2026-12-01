@@ -1,7 +1,7 @@
 ---
 id: T-3791
 title: 2008 Calumet's cameras on the 1883 plate and the engraving, the photo-match worked down and the image-gate sign-off (after the piece before it)
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1940
 opened: 2026-11-27
 closed: null
 pr: null
-claimed_by: run 11/30/2026, 9:21:12 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46561943635
-claimed_at: 2026-12-01T03:21:13.190Z
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -41,3 +41,5 @@ T-1940 carries an `## Image gate` section. The last of these pieces to close is 
 **Acceptance:** (state it before working — one demonstration, never weakened to pass)
 
 **Released 2026-11-27** (claim of run 11/27/2026, 1:01:13 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46047887285): Cameras solved on the 1883 plate and the blog's copy (same drawing) and the house re-read through them in PR #2410 (verified green locally; on resume while CI's gate runs). Both match records 'differs' with 5 open, 4 of which need new K01 capability, not more reading: (1) the pointed roof's two gabled dormers (street face over the window bay, south face) — K01's hipped crown carries no dormer; (2) its apex ~0.8 m behind the plate's — end pitch capped at K05's 65 degrees; (3) the pavilion's 4.05 m face with the front stepped back north of it — a pointed crown stands only on its own pavilion's full width, so the record stands a 6.0 m corner block; (4) one chamber light over the flank's three narrow principal lights — K01 side bays run one set of centres up every storey, and the bay kit refuses a 0.15-0.3 m K08 projection's recesses; plus (5) the stoop's north-running flight, which K01's side stoop refuses. A sign-off may not split, so released for a run that can take the K01 crown work whole.
+
+**Released 2026-11-30** (claim of run 11/30/2026, 9:21:12 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46561943635): PR #2597 builds K01 hipped-crown dormers and the plate's two on 2008's pointed roof (both within the camera's rms; on resume for its smoke legs). Four match-record differences stay open and need K01 work: chamber-storey single light over three, the crown's apex ~0.8 m behind the plate's, the pavilion's 4.05 m face with the step, and the stoop's north-running flight.
