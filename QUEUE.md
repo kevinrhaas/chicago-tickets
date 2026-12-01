@@ -100,6 +100,13 @@ T-3926 — 1871 Washington Street and Wabash Avenue neighbours of Crosby's Opera
 T-3925 — 1871 Madison Street neighbours of McVicker's Theatre and the Tribune, reconstructed and photo-matched from Andreas's engravings
 T-3924 — 1871 State Street neighbours of Field & Leiter and the Palmer House, reconstructed and photo-matched from the Clark, Greene and Andreas pictures
 T-3944 — 1871 railways rebuilt to the period pictures: ballast, ties and iron at 1904's standard, switches and yard ladders, the Illinois Central's lake trestle, the depots' train sheds, platforms, roundhouses and turntables
+T-3945 — 1871 trains: wood-burning American-type locomotives with their tenders, coaches, baggage, box and flat cars standing in the yards and running in and out of the depots
+T-3946 — 1871 grain elevators photo-matched: Central A and B, the river elevators and Rock Island A and B as tall cribbed bins with cupolas, marine legs, rail sidings and ships alongside
+T-3947 — 1871 river front facelift: warehouses, commission houses and freight houses, docks and quays, coal and lumber stacks, and the swing bridges from the photographs
+T-3949 — 1871 photo-matched buildings, second detail pass: cornices, sash, shop signs, ironwork, chimneys and roof furniture checked against more views of each
+T-3951 — 1871 surfaces made photographic everywhere: stone, brick, cast iron, painted wood, shingle and tin roofs, wood-block and boulder pavement, dirt and plank walks, within the site budget
+T-3953 — 1871 named buildings still without a photograph matched to one: Grand Pacific, Farwell Hall, Bigelow, Briggs, the Times, Michigan Avenue Hotel, Merchants' Insurance, Rush Medical, the Historical Society, the University and St. Paul's
+T-3955 — 1871 buildings still missing, from Chicago Illustrated (Jevne & Almini), the Clark album and Carbutt's stereographs: churches, schools, halls, hotels and works the city had
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.
@@ -179,13 +186,6 @@ T-3933 — Preview a photo appearance on an unnamed townsperson without replacin
 T-3898 — 1871 transit network filled out: Parmelee's omnibuses between the hotels and the depots, and the rest of Edwards' 1871 routes the plan can carry
 T-3930 — Natural branching and foliage for clipped garden shrubs
 T-3939 — Ring the minimap buttons: heading pill under the map, keys on a ring around it, Mute, Settings to choose the ring
-T-3945 — 1871 trains: wood-burning American-type locomotives with their tenders, coaches, baggage, box and flat cars standing in the yards and running in and out of the depots
-T-3946 — 1871 grain elevators photo-matched: Central A and B, the river elevators and Rock Island A and B as tall cribbed bins with cupolas, marine legs, rail sidings and ships alongside
-T-3947 — 1871 river front facelift: warehouses, commission houses and freight houses, docks and quays, coal and lumber stacks, and the swing bridges from the photographs
-T-3949 — 1871 photo-matched buildings, second detail pass: cornices, sash, shop signs, ironwork, chimneys and roof furniture checked against more views of each
-T-3951 — 1871 surfaces made photographic everywhere: stone, brick, cast iron, painted wood, shingle and tin roofs, wood-block and boulder pavement, dirt and plank walks, within the site budget
-T-3953 — 1871 named buildings still without a photograph matched to one: Grand Pacific, Farwell Hall, Bigelow, Briggs, the Times, Michigan Avenue Hotel, Merchants' Insurance, Rush Medical, the Historical Society, the University and St. Paul's
-T-3955 — 1871 buildings still missing, from Chicago Illustrated (Jevne & Almini), the Clark album and Carbutt's stereographs: churches, schools, halls, hotels and works the city had
 T-3956 — Mac and PC preview downloads behind a waitlist: request access on the site, approve and track in the console, hour-long download links from a private bucket
 T-3957 — Sign and notarize the Mac preview with the owner's Apple Developer ID, so a downloaded app opens with a normal double-click
 T-3958 — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded beside the Mac build
