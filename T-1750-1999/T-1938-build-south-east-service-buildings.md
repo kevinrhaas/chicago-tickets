@@ -1,7 +1,7 @@
 ---
 id: T-1938
 title: Refine south-east service buildings
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1837
 opened: 2026-10-01
 closed: null
 pr: null
-claimed_by: run 11/30/2026, 8:52:21 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
-claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46561888065
-claimed_at: 2026-12-01T02:52:22.096Z
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -84,3 +84,5 @@ Pictures:
 **Released 2026-11-29** (claim of run 11/29/2026, 10:27:47 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46282572339): slice 5/8 resumed PR #2489 (2101 garage piece); gated locally, waiting on CI to merge; T-1938 stays open for 2013, 2035 and 2115
 
 **Released 2026-11-30** (claim of run 11/30/2026, 1:50:56 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46498445116): PR #2560 refines 2115's alley building (armour_house_2115_prairie_coach_house) in place onto K12 from the 1911 sheet: 15.39 x 18.26 m, the largest on the alley, mirror with its party wall north against 2109's stable and its open gable south toward 2123's, two carriage bays, the alley and south-gable marks as stable sash (the north-wall mark not built: party wall), 30-degree roof; draft rules skip s35-2115-rear. Both viewports QA green. Still to do once it merges: 2013 (Reid, image gate) and 2035 (brick first storey and frame above, two and three storeys, joined at the alley corner: the kit needs a mixed-construction fitting), still the draft's. Not split: the gate stays on this ticket.
+
+**Released 2026-11-30** (claim of run 11/30/2026, 8:52:21 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46561888065): PR #2594 refines 2035's rear building (stone_house_2035_prairie_rear_building) in place onto K12 from the 1911 sheet: the two-storey brick block on the alley, 12.24 x 7.46 m, mirror with its party wall north against 2033's garage and its open gable to 21st Street; and the 'BRICK 1ST' range behind it as the kit's wing, which gained end: wall and upper: frame (brick to 3.2 m, clapboard to 5.6 m, closed against the house's rear range 8.43 m back); every other K12 asset byte-identical; draft rules skip s35-2035-rear. Gate 8/8 green, both viewports QA green. Still to do once it merges: 2013 (Reid, the image gate), the last alley building still the draft's. Not split: the gate stays on this ticket.
