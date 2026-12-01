@@ -1,7 +1,7 @@
 ---
 id: T-3956
 title: Mac and PC preview downloads behind a waitlist: request access on the site, approve and track in the console, hour-long download links from a private bucket
-state: open
+state: claimed
 epic: PIPELINE
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-11-30
 closed: null
 pr: null
-claimed_by: null
+claimed_by: unreal-thread 11/30/2026, 10:48:02 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-01T04:48:04.365Z
 decision: null
 decision_answer: null
 ---
