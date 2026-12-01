@@ -1,7 +1,7 @@
 ---
 id: T-3842
 title: Refine the Calumet Avenue and end-street background drafts in place (the T-3008 and T-3018 frontages and the 16th, 18th, 20th and 21st Street lots): property-specific silhouettes, openings and materials from their sheets and the directories, each house's draft tier lifted
-state: open
+state: claimed
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1946
 opened: 2026-11-28
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 11/30/2026, 9:07:58 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: null
-claimed_at: null
+claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46561924450
+claimed_at: 2026-12-01T03:07:59.462Z
 decision: null
 decision_answer: null
 ---
