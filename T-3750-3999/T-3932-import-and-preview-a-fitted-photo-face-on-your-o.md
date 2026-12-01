@@ -1,7 +1,7 @@
 ---
 id: T-3932
 title: Import and preview a fitted photo face on your own person across years
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-30
 closed: null
-pr: null
+pr: 2602
 claimed_by: interactive-photo-template 11/30/2026, 11:22:27 PM CT
 blocked_on: null
 needs_bake: false
