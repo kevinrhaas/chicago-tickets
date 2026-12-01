@@ -90,13 +90,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
 T-3917 — 1871 Great Fire: people standing in the lake on the North Side sands, and the gunpowder at Harrison Street and Wabash Avenue on Monday (each needs a stop, or a view, that has the place in sight at its hour; no stop does today)
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
-T-3944 — 1871 railways rebuilt to the period pictures: ballast, ties and iron at 1904's standard, switches and yard ladders, the Illinois Central's lake trestle, the depots' train sheds, platforms, roundhouses and turntables
-T-3945 — 1871 trains: wood-burning American-type locomotives with their tenders, coaches, baggage, box and flat cars standing in the yards and running in and out of the depots
-T-3946 — 1871 grain elevators photo-matched: Central A and B, the river elevators and Rock Island A and B as tall cribbed bins with cupolas, marine legs, rail sidings and ships alongside
-T-3947 — 1871 river front facelift: warehouses, commission houses and freight houses, docks and quays, coal and lumber stacks, and the swing bridges from the photographs
-T-3949 — 1871 photo-matched buildings, second detail pass: cornices, sash, shop signs, ironwork, chimneys and roof furniture checked against more views of each
-T-3951 — 1871 surfaces made photographic everywhere: stone, brick, cast iron, painted wood, shingle and tin roofs, wood-block and boulder pavement, dirt and plank walks, within the site budget
-T-3953 — 1871 named buildings still without a photograph matched to one: Grand Pacific, Farwell Hall, Bigelow, Briggs, the Times, Michigan Avenue Hotel, Merchants' Insurance, Rush Medical, the Historical Society, the University and St. Paul's
 T-3955 — 1871 buildings still missing, from Chicago Illustrated (Jevne & Almini), the Clark album and Carbutt's stereographs: churches, schools, halls, hotels and works the city had
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this

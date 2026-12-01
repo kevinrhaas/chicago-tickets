@@ -1,7 +1,7 @@
 ---
 id: T-3953
 title: 1871 named buildings still without a photograph matched to one: Grand Pacific, Farwell Hall, Bigelow, Briggs, the Times, Michigan Avenue Hotel, Merchants' Insurance, Rush Medical, the Historical Society, the University and St. Paul's
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-30
-closed: null
+closed: 2026-12-01
 pr: 2615
 claimed_by: run 11/30/2026, 10:48:23 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-01T20:39:03Z
 claimed_run: null
 claimed_at: 2026-12-01T04:48:24.187Z
 decision: null

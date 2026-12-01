@@ -1,7 +1,7 @@
 ---
 id: T-3944
 title: 1871 railways rebuilt to the period pictures: ballast, ties and iron at 1904's standard, switches and yard ladders, the Illinois Central's lake trestle, the depots' train sheds, platforms, roundhouses and turntables
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-30
-closed: null
+closed: 2026-12-01
 pr: 2615
 claimed_by: run 11/30/2026, 10:48:23 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-01T20:39:03Z
 claimed_run: null
 claimed_at: 2026-12-01T04:48:24.185Z
 decision: null
