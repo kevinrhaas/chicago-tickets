@@ -185,3 +185,4 @@ T-3947 — 1871 river front facelift: warehouses, commission houses and freight 
 T-3949 — 1871 photo-matched buildings, second detail pass: cornices, sash, shop signs, ironwork, chimneys and roof furniture checked against more views of each
 T-3951 — 1871 surfaces made photographic everywhere: stone, brick, cast iron, painted wood, shingle and tin roofs, wood-block and boulder pavement, dirt and plank walks, within the site budget
 T-3953 — 1871 named buildings still without a photograph matched to one: Grand Pacific, Farwell Hall, Bigelow, Briggs, the Times, Michigan Avenue Hotel, Merchants' Insurance, Rush Medical, the Historical Society, the University and St. Paul's
+T-3955 — 1871 buildings still missing, from Chicago Illustrated (Jevne & Almini), the Clark album and Carbutt's stereographs: churches, schools, halls, hotels and works the city had
