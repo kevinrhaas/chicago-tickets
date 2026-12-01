@@ -286,3 +286,15 @@ Owner on cloud play: a blob drawn over Miss R. S. Robinson at 1729 Prairie; May 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/2daa598e/evidence/skirt-tools-T-3553/skirt-tools-carry.jpg?raw=true" width="640">
 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/2daa598e/evidence/skirt-tools-T-3553/skirt-tools-work.jpg?raw=true" width="640">
+
+## Found 2026-12-01 (PR 2606) — a steady team when you ride (Kevin: "the horse leader and the top of the tails and part of the horses are jittery")
+
+- Aboard Nolan's wagon (1871, North Canal) the horses, tails and teamster held still in camera space (measured on a Mac GPU). What flickered was their shadows. The shadow box snaps to a world texel lattice (R-BUG6), so a team that travels with the eye re-quantised its shadow each texel step. On Balanced, Light and weak computers the governor also redrew shadows only every second moving frame, so the tail-top shadow came and went.
+- Fix: while the visitor is carried (team ride, crossings, pilot, saddle), the shadow box follows the eye exactly and every frame gets a fresh shadow on every tier. The team's walk/trot blend now runs on the wagon's journey clock, not performance.now. Horses and people are kept on every device.
+- Flicker on the tail tops, Balanced, before → after: 6.6% → 1.0% (right) and 7.9% → 1.5% (left). Leader: 11.2% → 5.8%. Left (no tickets): while riding, static street shadow edges re-quantise, and weak PCs and phones redraw shadows every frame while aboard. Not measured on a phone.
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/3fb8143084e0962c2d5436da33ace00be06a8e2f/wagon-jitter-T-3553/media/balanced-ride-before-after.gif?raw=true" width="640">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/3fb8143084e0962c2d5436da33ace00be06a8e2f/wagon-jitter-T-3553/media/balanced-tail-top-4-frames-before.png?raw=true" width="640">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/3fb8143084e0962c2d5436da33ace00be06a8e2f/wagon-jitter-T-3553/media/balanced-tail-top-4-frames-after.png?raw=true" width="640">
