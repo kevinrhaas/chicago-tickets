@@ -1,7 +1,7 @@
 ---
 id: T-3898
 title: 1871 transit network filled out: Parmelee's omnibuses between the hotels and the depots, and the rest of Edwards' 1871 routes the plan can carry
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-29
-closed: null
+closed: 2026-12-01
 pr: 2603
 claimed_by: run 11/30/2026, 8:25:40 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-01T09:21:46Z
 claimed_run: null
 claimed_at: 2026-12-01T02:25:42.311Z
 decision: null

@@ -176,7 +176,6 @@ T-3745 — Jaunt background music starts straight away: take the clipped main-th
 T-3931 — Reusable six-view photo templates fit and bake a portable face package
 T-3932 — Import and preview a fitted photo face on your own person across years
 T-3933 — Preview a photo appearance on an unnamed townsperson without replacing historical identities
-T-3898 — 1871 transit network filled out: Parmelee's omnibuses between the hotels and the depots, and the rest of Edwards' 1871 routes the plan can carry
 T-3930 — Natural branching and foliage for clipped garden shrubs
 T-3956 — Mac and PC preview downloads behind a waitlist: request access on the site, approve and track in the console, hour-long download links from a private bucket
 # BLOCKED-OWNER T-3957 (opened 2026-11-30, PIPELINE) — Sign and notarize the Mac preview with the owner's Apple Developer ID, so a downloaded app opens with a normal double-c…
