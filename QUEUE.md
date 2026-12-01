@@ -99,6 +99,7 @@ T-3927 — 1871 Lake, Dearborn and Adams Street neighbours of the Tremont House 
 T-3926 — 1871 Washington Street and Wabash Avenue neighbours of Crosby's Opera House and Second Presbyterian, reconstructed and photo-matched from the Clark and Carbutt pictures
 T-3925 — 1871 Madison Street neighbours of McVicker's Theatre and the Tribune, reconstructed and photo-matched from Andreas's engravings
 T-3924 — 1871 State Street neighbours of Field & Leiter and the Palmer House, reconstructed and photo-matched from the Clark, Greene and Andreas pictures
+T-3944 — 1871 railways rebuilt to the period pictures: ballast, ties and iron at 1904's standard, switches and yard ladders, the Illinois Central's lake trestle, the depots' train sheds, platforms, roundhouses and turntables
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.
