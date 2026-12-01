@@ -92,13 +92,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
 T-3917 — 1871 Great Fire: people standing in the lake on the North Side sands, and the gunpowder at Harrison Street and Wabash Avenue on Monday (each needs a stop, or a view, that has the place in sight at its hour; no stop does today)
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
-T-3918 — 1871 Palmer House and Field & Leiter refined to P. B. Greene's 1871 stereographs (windows, dormers, ground floors), and Second Presbyterian Church built from its 1866 Chicago Illustrated plate
-T-3919 — 1871 Tremont House and Crosby's Opera House: shop signs, iron balconies and roof furniture from their 1866 Chicago Illustrated plates
-T-3920 — 1871 downtown buildings the scene lacks: the Grand Pacific Hotel (roofed, not yet open), McVicker's Theatre, Farwell Hall, the Academy of Design and the Illinois Central Land Department
-T-3927 — 1871 Lake, Dearborn and Adams Street neighbours of the Tremont House and the Academy of Design, reconstructed and photo-matched from Carbutt's stereograph and Andreas's engraving
-T-3926 — 1871 Washington Street and Wabash Avenue neighbours of Crosby's Opera House and Second Presbyterian, reconstructed and photo-matched from the Clark and Carbutt pictures
-T-3925 — 1871 Madison Street neighbours of McVicker's Theatre and the Tribune, reconstructed and photo-matched from Andreas's engravings
-T-3924 — 1871 State Street neighbours of Field & Leiter and the Palmer House, reconstructed and photo-matched from the Clark, Greene and Andreas pictures
 T-3944 — 1871 railways rebuilt to the period pictures: ballast, ties and iron at 1904's standard, switches and yard ladders, the Illinois Central's lake trestle, the depots' train sheds, platforms, roundhouses and turntables
 T-3945 — 1871 trains: wood-burning American-type locomotives with their tenders, coaches, baggage, box and flat cars standing in the yards and running in and out of the depots
 T-3946 — 1871 grain elevators photo-matched: Central A and B, the river elevators and Rock Island A and B as tall cribbed bins with cupolas, marine legs, rail sidings and ships alongside

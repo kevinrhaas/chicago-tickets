@@ -1,7 +1,7 @@
 ---
 id: T-3919
 title: 1871 Tremont House and Crosby's Opera House: shop signs, iron balconies and roof furniture from their 1866 Chicago Illustrated plates
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-11-30
-closed: null
+closed: 2026-11-30
 pr: 2582
 claimed_by: run 11/30/2026, 3:28:29 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-01T05:48:12Z
 claimed_run: null
 claimed_at: 2026-11-30T21:28:30.845Z
 decision: null

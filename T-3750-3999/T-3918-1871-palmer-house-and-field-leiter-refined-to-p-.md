@@ -1,7 +1,7 @@
 ---
 id: T-3918
 title: 1871 Palmer House and Field & Leiter refined to P. B. Greene's 1871 stereographs (windows, dormers, ground floors), and Second Presbyterian Church built from its 1866 Chicago Illustrated plate
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-30
-closed: null
+closed: 2026-11-30
 pr: 2582
 claimed_by: run 11/30/2026, 3:28:29 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-01T05:48:12Z
 claimed_run: null
 claimed_at: 2026-11-30T21:28:30.843Z
 decision: null
