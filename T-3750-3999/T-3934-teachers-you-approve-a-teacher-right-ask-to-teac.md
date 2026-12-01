@@ -1,7 +1,7 @@
 ---
 id: T-3934
 title: Teachers you approve: a teacher right, Ask to teach on the classes page, and the owner approves from the Admin sheet before anyone can make a class
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-30
 closed: null
-pr: null
+pr: 2586
 claimed_by: run 11/30/2026, 7:30:54 PM CT
 blocked_on: null
 needs_bake: false
