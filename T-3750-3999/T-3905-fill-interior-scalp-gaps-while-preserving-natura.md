@@ -1,7 +1,7 @@
 ---
 id: T-3905
 title: Match scalp undercoats to their existing strand colours
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-11-29
-closed: null
+closed: 2026-11-30
 pr: 2546
 claimed_by: human expressions hands grounded turns and scalp coverage 11/30/2026, 2:54:23 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-01T00:26:01Z
 claimed_run: null
 claimed_at: 2026-11-30T08:54:24.373Z
 decision: null
