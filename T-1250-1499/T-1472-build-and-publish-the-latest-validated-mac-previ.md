@@ -31,3 +31,5 @@ Owner request, 2026-09-20: after a round of updates, kick off a build using the 
 5. Demonstrate the command/dispatch against one newer dev snapshot and a failing-input case. Document exact runner setup, invocation, output/release discovery, retention, rollback and who can trigger it. Existing GitHub Releases is the destination; no new paid host is implied. Keep T-1357 source bundles and T-1361 streaming deployment separate. Public Mac notarization remains explicit work, not a claim made by uploading locally signed builds.
 
 **Budget exception:** Owner explicitly requested these four independently verifiable follow-ups in the existing programme; reuse T-1360 for roads rather than duplicate it.
+
+**Owner, 2026-12-01 (Unreal thread):** the Mac and PC preview is downloaded by people let in from a waitlist (T-3956), so the publish destination is the private Google Cloud Storage bucket in chicago-stream with hour-long signed links, not a public GitHub release. Signing: T-3957. PC build: T-3958. Builds come from `renderers/unreal/web_slice/build_slice_app.py` (one walkable slice per year) until the whole-year build (T-3910).
