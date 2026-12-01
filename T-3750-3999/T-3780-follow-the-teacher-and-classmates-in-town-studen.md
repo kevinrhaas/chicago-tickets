@@ -1,7 +1,7 @@
 ---
 id: T-3780
 title: Follow the teacher and classmates in town: students go to the teacher's current stop, and classmates show as people in the town inside their own class only, with no chat (classroom features 13 and 19)
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-26
 closed: null
-pr: null
+pr: 2586
 claimed_by: run 11/30/2026, 4:54:10 PM CT
 blocked_on: null
 needs_bake: false
