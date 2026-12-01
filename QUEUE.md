@@ -179,3 +179,4 @@ T-3956 — Mac and PC preview downloads behind a waitlist: request access on the
 #     waits: The owner's Apple Developer Program membership and Developer ID certificate (his Apple ID)
 # BLOCKED-TECH T-3958 (opened 2026-11-30, PIPELINE) — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded besi…
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
+T-3959 — Clouds: softer, diffused reflection in the water; more wispy clouds
