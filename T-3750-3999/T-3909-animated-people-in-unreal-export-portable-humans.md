@@ -1,7 +1,7 @@
 ---
 id: T-3909
 title: Animated people in Unreal: export portable humans with skeleton and clips, drive them from the web's day schedules
-state: blocked-tech
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-30
 closed: null
-pr: null
+pr: 2593
 claimed_by: null
 blocked_on: Unreal on the owner's Mac only (UE 5.8.2, renderers/unreal/web_slice); worked from the Unreal thread, not by the remote web worker
 needs_bake: false
