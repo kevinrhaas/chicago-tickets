@@ -1,7 +1,7 @@
 ---
 id: T-3930
 title: Natural branching and foliage for clipped garden shrubs
-state: claimed
+state: review
 epic: FLORA
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-30
 closed: null
-pr: null
+pr: 2588
 claimed_by: Living flora shrub refinement 11/30/2026, 7:22:26 PM CT
 blocked_on: null
 needs_bake: false
