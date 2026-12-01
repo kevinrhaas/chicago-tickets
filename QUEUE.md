@@ -173,6 +173,5 @@ T-3931 — Reusable six-view photo templates fit and bake a portable face packag
 T-3932 — Import and preview a fitted photo face on your own person across years
 T-3933 — Preview a photo appearance on an unnamed townsperson without replacing historical identities
 T-3898 — 1871 transit network filled out: Parmelee's omnibuses between the hotels and the depots, and the rest of Edwards' 1871 routes the plan can carry
-T-3922 — iPhone jaunt audio comes back after an app switch, the lock screen or a call; Listen always restarts it
 T-3930 — Natural branching and foliage for clipped garden shrubs
 T-3939 — Ring the minimap buttons: heading pill under the map, keys on a ring around it, Mute, Settings to choose the ring
