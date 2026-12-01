@@ -184,3 +184,4 @@ T-3946 — 1871 grain elevators photo-matched: Central A and B, the river elevat
 T-3947 — 1871 river front facelift: warehouses, commission houses and freight houses, docks and quays, coal and lumber stacks, and the swing bridges from the photographs
 T-3949 — 1871 photo-matched buildings, second detail pass: cornices, sash, shop signs, ironwork, chimneys and roof furniture checked against more views of each
 T-3951 — 1871 surfaces made photographic everywhere: stone, brick, cast iron, painted wood, shingle and tin roofs, wood-block and boulder pavement, dirt and plank walks, within the site budget
+T-3953 — 1871 named buildings still without a photograph matched to one: Grand Pacific, Farwell Hall, Bigelow, Briggs, the Times, Michigan Avenue Hotel, Merchants' Insurance, Rush Medical, the Historical Society, the University and St. Paul's
