@@ -1,7 +1,7 @@
 ---
 id: T-3928
 title: Share with a class: Google Classroom and Microsoft Teams share buttons, and a link to paste into Canvas or Schoology, on teacher routes, saved routes and lesson guides (the first step of classroom feature 12)
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-30
 closed: null
-pr: null
+pr: 2578
 claimed_by: run 11/30/2026, 5:05:12 PM CT
 blocked_on: null
 needs_bake: false
