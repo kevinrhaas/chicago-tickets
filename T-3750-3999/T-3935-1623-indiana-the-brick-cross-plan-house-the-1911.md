@@ -1,7 +1,7 @@
 ---
 id: T-3935
 title: 1623 Indiana, the brick cross-plan house the 1911 sheet and Robinson 1886 both draw, refined from the district draft onto K01 (its arms, north-west piece and canted front bay on K08)
-state: open
+state: claimed
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-3841
 opened: 2026-11-30
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 11/30/2026, 9:14:38 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: null
-claimed_at: null
+claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46561905768
+claimed_at: 2026-12-01T03:14:39.450Z
 decision: null
 decision_answer: null
 ---
