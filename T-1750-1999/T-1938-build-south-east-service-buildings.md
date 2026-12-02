@@ -90,3 +90,9 @@ Pictures:
 ## Queue audit, December 2, 2026
 
 [PR #2594](https://github.com/kevinrhaas/chicago/pull/2594) merged into dev. The detached Reid coach house at 2013 Prairie is still represented by the district draft `reid_house_2013_prairie_coach_house`, from sheet 35 polygon `s35-2013-rear`. Refine that record in place and run this ticket’s image gate to finish the east-alley package.
+
+## Reid rear lot, December 2, 2026
+
+The National Register nomination dates the detached coach house to 1910 (section 7, page 1). The 1911 Sanborn sheet traces it at the alley. Nomination photo 9 is of the 1894 residence, and photo 23 shows the later garage. The dated exclusion keeps the garage out of July 1904 and records the historical evidence. The July 1904 yard layout is reconstructed.
+
+[Draft PR #2631](https://github.com/kevinrhaas/chicago/pull/2631) carries the date ruling, source credits and regenerated scene data. The ticket remains claimed while verification runs.
