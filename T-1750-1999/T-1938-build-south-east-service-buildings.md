@@ -1,7 +1,7 @@
 ---
 id: T-1938
 title: Refine south-east service buildings
-state: claimed
+state: review
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: T-1837
 opened: 2026-10-01
 closed: null
-pr: null
+pr: 2631
 claimed_by: Codex 12/2/2026, 12:00:33 PM CT
 blocked_on: null
 needs_bake: true
@@ -95,4 +95,4 @@ Pictures:
 
 The National Register nomination dates the detached coach house to 1910 (section 7, page 1). The 1911 Sanborn sheet traces it at the alley. Nomination photo 9 is of the 1894 residence, and photo 23 shows the later garage. The dated exclusion keeps the garage out of July 1904 and records the historical evidence. The July 1904 yard layout is reconstructed.
 
-[Draft PR #2631](https://github.com/kevinrhaas/chicago/pull/2631) carries the date ruling, source credits and regenerated scene data. The ticket remains claimed while verification runs.
+[PR #2631](https://github.com/kevinrhaas/chicago/pull/2631) carries the dated exclusion, source credits and regenerated scene data. The documented construction date resolves the coach house photo requirement for July 1904. [Browser comparisons and measurements](../evidence/T-1938-reid-rear-lot-1904/README.md) cover desktop and mobile.

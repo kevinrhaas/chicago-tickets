@@ -1,0 +1,386 @@
+{
+  "base_commit": "cfa5d26dba9a0d028d4c82b9aa1fc25b14df122a",
+  "pr_commit": "50efd46707580e6fffe40ddc0baa5d59a9af8a1a",
+  "viewports": {
+    "desktop": {
+      "before": {
+        "testedAt": "2026-12-02T20:26:18.476701+00:00",
+        "mode": "light, shadows off, Chromium SwiftShader",
+        "readyMs": 62518,
+        "geometry": {
+          "scene": "1904",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "detail": "light",
+          "lowMemory": true,
+          "residence": true,
+          "stables": 14,
+          "missing": [],
+          "garage": true,
+          "garageCollision": true
+        },
+        "resources": {
+          "mesh": {
+            "count": 326,
+            "encodedBodyBytes": 95927700
+          },
+          "image": {
+            "count": 908,
+            "encodedBodyBytes": 164353134
+          },
+          "other": {
+            "count": 652,
+            "encodedBodyBytes": 34490293
+          }
+        },
+        "views": {
+          "front": {
+            "calls": 311,
+            "triangles": 616332,
+            "geometries": 1021,
+            "textures": 2768,
+            "medianFrameMs": 32.84999999962747
+          },
+          "oblique": {
+            "calls": 1016,
+            "triangles": 2818801,
+            "geometries": 1128,
+            "textures": 3180,
+            "medianFrameMs": 165.44999999925494
+          },
+          "rear": {
+            "calls": 489,
+            "triangles": 1034603,
+            "geometries": 1146,
+            "textures": 3237,
+            "medianFrameMs": 64.44999999925494
+          },
+          "roof": {
+            "calls": 332,
+            "triangles": 457727,
+            "geometries": 1151,
+            "textures": 3242,
+            "medianFrameMs": 91.5
+          }
+        },
+        "poses": {
+          "front": {
+            "local_e": 1405.0,
+            "local_n": -3523.9,
+            "altitude_m": 2.4,
+            "yaw_deg": 90,
+            "pitch_deg": 13
+          },
+          "oblique": {
+            "local_e": 1480.0,
+            "local_n": -3537.0,
+            "altitude_m": 8.5,
+            "yaw_deg": 314,
+            "pitch_deg": -14
+          },
+          "rear": {
+            "local_e": 1473.4,
+            "local_n": -3523.9,
+            "altitude_m": 2.6,
+            "yaw_deg": 270,
+            "pitch_deg": 0
+          },
+          "roof": {
+            "local_e": 1472.0,
+            "local_n": -3524.0,
+            "altitude_m": 37.0,
+            "yaw_deg": 270,
+            "pitch_deg": -66
+          }
+        },
+        "errors": []
+      },
+      "after": {
+        "testedAt": "2026-12-02T20:23:48.694989+00:00",
+        "mode": "light, shadows off, Chromium SwiftShader",
+        "readyMs": 58621,
+        "geometry": {
+          "scene": "1904",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "detail": "light",
+          "lowMemory": true,
+          "residence": true,
+          "stables": 14,
+          "missing": [],
+          "garage": false,
+          "garageCollision": false
+        },
+        "resources": {
+          "mesh": {
+            "count": 325,
+            "encodedBodyBytes": 95910444
+          },
+          "image": {
+            "count": 912,
+            "encodedBodyBytes": 164235533
+          },
+          "other": {
+            "count": 652,
+            "encodedBodyBytes": 34193992
+          }
+        },
+        "views": {
+          "front": {
+            "calls": 309,
+            "triangles": 615118,
+            "geometries": 1023,
+            "textures": 2769,
+            "medianFrameMs": 44.90000000037253
+          },
+          "oblique": {
+            "calls": 1016,
+            "triangles": 2820807,
+            "geometries": 1130,
+            "textures": 3186,
+            "medianFrameMs": 124.75
+          },
+          "rear": {
+            "calls": 489,
+            "triangles": 1035602,
+            "geometries": 1148,
+            "textures": 3244,
+            "medianFrameMs": 74.45000000111759
+          },
+          "roof": {
+            "calls": 328,
+            "triangles": 436265,
+            "geometries": 1153,
+            "textures": 3249,
+            "medianFrameMs": 94.34999999962747
+          }
+        },
+        "poses": {
+          "front": {
+            "local_e": 1405.0,
+            "local_n": -3523.9,
+            "altitude_m": 2.4,
+            "yaw_deg": 90,
+            "pitch_deg": 13
+          },
+          "oblique": {
+            "local_e": 1480.0,
+            "local_n": -3537.0,
+            "altitude_m": 8.5,
+            "yaw_deg": 314,
+            "pitch_deg": -14
+          },
+          "rear": {
+            "local_e": 1473.4,
+            "local_n": -3523.9,
+            "altitude_m": 2.6,
+            "yaw_deg": 270,
+            "pitch_deg": 0
+          },
+          "roof": {
+            "local_e": 1472.0,
+            "local_n": -3524.0,
+            "altitude_m": 37.0,
+            "yaw_deg": 270,
+            "pitch_deg": -66
+          }
+        },
+        "errors": []
+      }
+    },
+    "mobile": {
+      "before": {
+        "testedAt": "2026-12-02T20:30:00.621351+00:00",
+        "mode": "light, shadows off, Chromium SwiftShader",
+        "readyMs": 48534,
+        "geometry": {
+          "scene": "1904",
+          "viewport": {
+            "width": 390,
+            "height": 780
+          },
+          "detail": "light",
+          "lowMemory": true,
+          "residence": true,
+          "stables": 14,
+          "missing": [],
+          "garage": true,
+          "garageCollision": true
+        },
+        "resources": {
+          "mesh": {
+            "count": 326,
+            "encodedBodyBytes": 95927700
+          },
+          "image": {
+            "count": 880,
+            "encodedBodyBytes": 162317747
+          },
+          "other": {
+            "count": 652,
+            "encodedBodyBytes": 34490293
+          }
+        },
+        "views": {
+          "front": {
+            "calls": 275,
+            "triangles": 533142,
+            "geometries": 1017,
+            "textures": 2723,
+            "medianFrameMs": 46.5
+          },
+          "oblique": {
+            "calls": 609,
+            "triangles": 1397443,
+            "geometries": 1063,
+            "textures": 2984,
+            "medianFrameMs": 54.100000001490116
+          },
+          "rear": {
+            "calls": 408,
+            "triangles": 795759,
+            "geometries": 1081,
+            "textures": 3034,
+            "medianFrameMs": 57.20000000111759
+          },
+          "roof": {
+            "calls": 410,
+            "triangles": 656885,
+            "geometries": 1086,
+            "textures": 3039,
+            "medianFrameMs": 84.85000000149012
+          }
+        },
+        "poses": {
+          "front": {
+            "local_e": 1405.0,
+            "local_n": -3523.9,
+            "altitude_m": 2.4,
+            "yaw_deg": 90,
+            "pitch_deg": 13
+          },
+          "oblique": {
+            "local_e": 1480.0,
+            "local_n": -3537.0,
+            "altitude_m": 8.5,
+            "yaw_deg": 314,
+            "pitch_deg": -14
+          },
+          "rear": {
+            "local_e": 1473.4,
+            "local_n": -3523.9,
+            "altitude_m": 2.6,
+            "yaw_deg": 270,
+            "pitch_deg": 0
+          },
+          "roof": {
+            "local_e": 1472.0,
+            "local_n": -3524.0,
+            "altitude_m": 37.0,
+            "yaw_deg": 270,
+            "pitch_deg": -66
+          }
+        },
+        "errors": []
+      },
+      "after": {
+        "testedAt": "2026-12-02T20:28:11.578997+00:00",
+        "mode": "light, shadows off, Chromium SwiftShader",
+        "readyMs": 52235,
+        "geometry": {
+          "scene": "1904",
+          "viewport": {
+            "width": 390,
+            "height": 780
+          },
+          "detail": "light",
+          "lowMemory": true,
+          "residence": true,
+          "stables": 14,
+          "missing": [],
+          "garage": false,
+          "garageCollision": false
+        },
+        "resources": {
+          "mesh": {
+            "count": 325,
+            "encodedBodyBytes": 95910444
+          },
+          "image": {
+            "count": 887,
+            "encodedBodyBytes": 163048455
+          },
+          "other": {
+            "count": 652,
+            "encodedBodyBytes": 34193992
+          }
+        },
+        "views": {
+          "front": {
+            "calls": 275,
+            "triangles": 531928,
+            "geometries": 1016,
+            "textures": 2720,
+            "medianFrameMs": 47
+          },
+          "oblique": {
+            "calls": 612,
+            "triangles": 1399534,
+            "geometries": 1062,
+            "textures": 2980,
+            "medianFrameMs": 56.44999999925494
+          },
+          "rear": {
+            "calls": 410,
+            "triangles": 797953,
+            "geometries": 1080,
+            "textures": 3030,
+            "medianFrameMs": 33.29999999888241
+          },
+          "roof": {
+            "calls": 410,
+            "triangles": 659079,
+            "geometries": 1085,
+            "textures": 3035,
+            "medianFrameMs": 37.30000000074506
+          }
+        },
+        "poses": {
+          "front": {
+            "local_e": 1405.0,
+            "local_n": -3523.9,
+            "altitude_m": 2.4,
+            "yaw_deg": 90,
+            "pitch_deg": 13
+          },
+          "oblique": {
+            "local_e": 1480.0,
+            "local_n": -3537.0,
+            "altitude_m": 8.5,
+            "yaw_deg": 314,
+            "pitch_deg": -14
+          },
+          "rear": {
+            "local_e": 1473.4,
+            "local_n": -3523.9,
+            "altitude_m": 2.6,
+            "yaw_deg": 270,
+            "pitch_deg": 0
+          },
+          "roof": {
+            "local_e": 1472.0,
+            "local_n": -3524.0,
+            "altitude_m": 37.0,
+            "yaw_deg": 270,
+            "pitch_deg": -66
+          }
+        },
+        "errors": []
+      }
+    }
+  }
+}
