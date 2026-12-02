@@ -93,7 +93,6 @@ T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts a
 T-3955 — 1871 buildings still missing, from Chicago Illustrated (Jevne & Almini), the Clark album and Carbutt's stereographs: churches, schools, halls, hotels and works the city had
 T-3961 — 1871 rooftop flags flutter in the wind with period-correct 37-star colours
 T-3962 — 1871 horsecar conductor: stop skin flashing through the jacket from behind
-T-3964 — 1871 omnibuses use street and yard openings without clipping fences or walls
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.
