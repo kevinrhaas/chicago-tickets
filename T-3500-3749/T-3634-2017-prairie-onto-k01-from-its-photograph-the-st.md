@@ -84,6 +84,17 @@ T-1917 carries an `## Image gate` section. The last of these pieces to close is 
 
 [Chicago PR #2634](https://github.com/kevinrhaas/chicago/pull/2634) restores the south-flank courses at 2.2 and 6.0 m, returns the middle course around the wing's cut corner and restores the 9 m band on the cut and south faces. The shared wing kit preserves the old default and mitres the new returns. Both archived photograph comparisons were rendered again. The image gate accepts 2017 Prairie and leaves the 2021 Prairie yard open.
 
-The focused K01 checks pass. Rebuilt 140 shared-kit assets, with byte changes limited to 2021 Prairie. The compressed web model rendered at two sizes in Chromium. [Repository gate](https://github.com/kevinrhaas/chicago/actions/runs/46974499545) and [published build and smoke](https://github.com/kevinrhaas/chicago/actions/runs/46974909775) track the branch validation.
+The focused K01 checks pass. Rebuilt 140 shared-kit assets, with byte changes limited to 2021 Prairie. The compressed web model rendered at two sizes in Chromium. [Repository gate](https://github.com/kevinrhaas/chicago/actions/runs/46977385047) and [published build and smoke](https://github.com/kevinrhaas/chicago/actions/runs/46974909775) track the branch validation.
 
-The remaining shape is the yard's grade. At the first fence post, the photograph shows the picket top at about y 1630 px, versus about y 1565 in the render. At the solved camera distance, that puts the picket foot about 0.5 m below the house datum. The fence height is already close to the print. A grade change needs to carry the walking surface and fence feet together along the south side and tie back into the house and street approaches. Use the existing below-field pavement system as a reference and check the tie-in at the neighboring lot.
+The revised branch documents the model's existing floor levels as the basis for the reconstructed bands. The photograph is a visual cross-check. The source-rights gate passes without a baseline change. Both GLBs are byte-identical to the reviewed files and the published bundle built.
+
+The remaining shape is the yard's grade. The photograph shows the first post top at about (1325, 1630) px, versus about y 1565 in the flat-grade render. Inverting the solved camera at s = 14.85 m and using the modeled post height of 0.88 m gives approximate foot heights relative to the house base:
+
+| Photo x, y (px) | u (m) | Foot relative to datum (m) |
+| --- | ---: | ---: |
+| 1325, 1630 | 10.95 | -0.51 |
+| 1495, 1608 | 7.46 | -0.34 |
+| 1607, 1597 | 4.85 | -0.25 |
+| 1811, 1580 | -0.72 | -0.09 |
+
+The snow hides the feet, so the table is an inference conditional on fence height and alignment. The committed terrain along the same line is roughly 0.01 m above the house datum. The entrance check passes and the flagstones have 5.8 cm of clearance over that terrain. Keep the house, stoop and public walk tied together while grading the side strip and seating the pickets. Check the transition to the neighboring lot. Glessner already occupies all eight slots in the below-field pavement shader, so a yard cut needs its own supported terrain treatment or a shared capacity change with a Glessner regression check.
