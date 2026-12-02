@@ -32,3 +32,7 @@ Owner approved 2026-12-02: broaden the generic storefront selection and weight t
 ## In progress — 2026-12-02
 
 Draft PR #2633 implements uncapped extraction of deduplicated classified counts on researched faces, weighted deterministic selection with adjacency guard, and regression assertions. Standalone sampling smoke with 8:1:1 fixture yielded 2429/290/281 in 3000 draws. Original Internet Archive OCR text is not available in this execution session; regenerate and audit the dataset, validate citywide fallback scope and run browser and CI gates before readiness. Existing dataset is unchanged, so this draft must not be treated as complete.
+
+## Work in progress — 2026-12-02
+
+[Draft PR #2633](https://github.com/kevinrhaas/chicago/pull/2633). Recovered existing draft PR #2633, with deduplicated classified counts on researched faces and weighted deterministic selection. Local DNS and direct web retrieval of the Internet Archive OCR were unavailable. Added temporary, read-only CI extraction job (head fdf443f, run 46963892758) to fetch the public-domain original, regenerate the dataset, verify unchanged firms/faces/numbering and emit observed counts plus artifact. Still queued; no weights or data changes claimed yet. Review source quality, expand fallback beyond sampled downtown streets as supported, fix adjacency for off-face rows, and remove the temporary workflow before ready/merge. Desktop/phone and gate still pending.
