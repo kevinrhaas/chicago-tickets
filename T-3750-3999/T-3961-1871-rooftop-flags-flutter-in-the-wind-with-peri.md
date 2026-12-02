@@ -1,7 +1,7 @@
 ---
 id: T-3961
 title: 1871 rooftop flags flutter in the wind with period-correct 37-star colours
-state: blocked-tech
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -12,10 +12,10 @@ opened: 2026-12-02
 closed: null
 closed_at: null
 pr: null
-claimed_by: run 12/2/2026, 9:48:07 AM CT
+claimed_by: run 12/2/2026, 11:08:47 AM CT
 claimed_run: null
-blocked_on: A complete Cloud runner, or owner approval to use full GitHub CI instead of the mandatory local pre-commit gate
-claimed_at: 2026-12-02T15:48:07.993Z
+blocked_on: null
+claimed_at: 2026-12-02T17:08:47.639Z
 needs_bake: false
 ---
 
@@ -40,3 +40,7 @@ Durable recovery patch, base SHA, completed checks and exact remaining work: [T-
 Original master and compressed models reproduce byte for byte; baseline input hashes match. New geometry has no rigid cloth; the actual flag factory receives each anchor, advances/holds its shader uniform, and performs no position uploads. Canvas was stubbed for this wiring check.
 
 **Not done:** complete project gate and published desktop/mobile rendering. Local HTTP binding is denied and Chromium startup fails before an app frame; Cloud runtime tools are absent. No code PR, merge or deployment is claimed. A local pre-commit-gate exception for full GitHub CI was requested; the input control returned no answer, which is not approval. This is a technical hold, not a completed ticket or a live unattended claim.
+
+## Owner-approved continuation — 2026-12-02
+
+Kevin explicitly approved using GitHub CI in place of the unavailable local pre-commit gate and instructed: "merge to dev when green"; then confirmed "yes you May use GitHub CI for those checks, then merge to dev when green". Reclaimed to open the focused code PR, validate it in CI, and merge only after passing checks. The approval does not waive assertions or authorize production promotion.
