@@ -45,3 +45,7 @@ The pole ends at the neck yoke:
 
 Sedgwick Street (since the lap onto dev it runs on T-3896's platted street):
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/6973984e0ebfccad58a70fcabdc29f34bf12bca5/evidence/1871-streets/T-3868/sedgwick-desktop.jpg?raw=true" width="900">
+
+## Follow-up reported 2026-12-02
+
+The owner saw intermittent skin flashing through the rear rider’s jacket when moving behind the car. Tracked in T-3962.
