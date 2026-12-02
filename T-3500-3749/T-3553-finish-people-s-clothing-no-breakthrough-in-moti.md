@@ -322,3 +322,5 @@ The owner saw Mrs. Glessner’s knees break through her skirt while she was knee
 The dressed actor reproduced visible knee skin in the weeding pose at each detail level. The clothing pass now omits that hidden skin only when the matching opaque gored skirt is present. Published-asset tests sampled ten viewing directions through weeding, rising and walking. Peak exposed knee samples went from 882, 773, 536 and 210 pixels at levels 0–3 to zero at every level. The phone and desktop runs drew the skirt and shoes with identical triangle counts, and all desktop levels exercised the cloth worker. The load-time regression fails on the old renderer and passes with the change.
 
 The tested code and regression are staged in tree `0a259034d87a6bc16c93fb0189cbdc9c0cd06bc0` against `chicago@65aeb951d690abbf4398806db11f64207c3e7452`. Repository preflight is in progress. This checkpoint covers the kneeling report in the existing clothing ticket.
+
+The gardening repair is included in [PR #2625](https://github.com/kevinrhaas/chicago/pull/2625) with the 1871 jacket repair. [Combined repository gate](https://github.com/kevinrhaas/chicago/actions/runs/46952487074)
