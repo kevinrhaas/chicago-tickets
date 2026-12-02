@@ -37,3 +37,7 @@ Draft PR [#2632](https://github.com/kevinrhaas/chicago/pull/2632) adds card prov
 ## In progress — 2026-12-02
 
 Draft PR #2632 implements clearer attested listing versus inferred location, generic trade, upstairs tenant and wall advertiser provenance in the existing Inspect card, with regression assertions. Still needs all input/discovery paths checked (coordinate T-3967), desktop and phone visual checks and performance evidence. CI queued; not ready to merge.
+
+## Work in progress — 2026-12-02
+
+[Draft PR #2632](https://github.com/kevinrhaas/chicago/pull/2632). Added direct ray-picking of actual visible batched sign quads (including projecting signs, upstairs boards and wall advertisements), click-specific business titles, hidden/burnt sign exclusion, and filtering of undrawn sign plans. No new draw meshes or textures; added vertex-range metadata and regression assertions. Latest head 37eb2eb; real CI and browser/memory evidence pending. Controller/Navigator integration still depends on T-3967 draft PR #2630: existing hitUnderAim/nearbyTargets already discovers a context hit, but inspectHit still falls back to the floating card for dynamic records. Integrate with the existing Navigator after #2630 lands, then verify all four inputs.
