@@ -48,3 +48,9 @@ Kevin explicitly approved using GitHub CI in place of the unavailable local pre-
 ## In review
 
 Code PR: https://github.com/kevinrhaas/chicago/pull/2626 . Full CI and applicable published smoke are required before the owner-authorized dev merge; no production promotion.
+
+## CI evidence — 2 December 2026
+
+- [All eight native gate parts passed on the prepared flag source](https://github.com/kevinrhaas/chicago/actions/runs/46933591862), commit `5a2722266d5b5195214e7cf68cc2af1b22d1ebb0`.
+- [Real Chromium moving-frame probe passed](https://github.com/kevinrhaas/chicago/actions/runs/46933942636): all four compressed rooftop GLBs at 1280×800 and 390×780; one 37-star/13-stripe cloth each; held canvas frames identical, moving frames different; no position-attribute uploads; zero page errors. Input hashes pin the unchanged flag runtime and assets to the fix. [Sixteen before/after PNGs](https://github.com/kevinrhaas/chicago/actions/runs/46933942636/artifacts/15635517014) are retained by Actions (ZIP SHA-256 `7f32fbc2b32087e76c5c3471d2426622043944a9a96073bb3c4a1faffb7dba76`). The validation-only draft PR is #2627 and is not for merging.
+- Merged current dev `dda0c11467400fbc1d2acf008245e8084e52d408` into the fix, keeping its omnibus/tunnel changes and both status notes. PR #2626 head is now `94ce1bb8f966daff365b5cd505936668d1a07b8f`; its [full gate](https://github.com/kevinrhaas/chicago/actions/runs/46934251157) and [published desktop/mobile core smoke](https://github.com/kevinrhaas/chicago/actions/runs/46933386048) remain pending. State stays review until the authorized green dev merge.
