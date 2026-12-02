@@ -1,7 +1,7 @@
 ---
 id: T-3967
 title: Controller setup and button guide, quiet nearby choices and object details in the Navigator
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-02
 closed: null
-pr: null
+pr: 2630
 claimed_by: steward 12/2/2026, 11:39:26 AM CT
 blocked_on: null
 needs_bake: false
