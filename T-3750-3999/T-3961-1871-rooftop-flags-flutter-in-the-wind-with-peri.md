@@ -1,7 +1,7 @@
 ---
 id: T-3961
 title: 1871 rooftop flags flutter in the wind with period-correct 37-star colours
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,8 +9,8 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-02
-closed: null
-closed_at: null
+closed: 2026-12-02
+closed_at: 2026-12-02T19:09:25Z
 pr: 2626
 claimed_by: run 12/2/2026, 11:08:47 AM CT
 claimed_run: null
@@ -54,3 +54,11 @@ Code PR: https://github.com/kevinrhaas/chicago/pull/2626 . Full CI and applicabl
 - [All eight native gate parts passed on the prepared flag source](https://github.com/kevinrhaas/chicago/actions/runs/46933591862), commit `5a2722266d5b5195214e7cf68cc2af1b22d1ebb0`.
 - [Real Chromium moving-frame probe passed](https://github.com/kevinrhaas/chicago/actions/runs/46933942636): all four compressed rooftop GLBs at 1280×800 and 390×780; one 37-star/13-stripe cloth each; held canvas frames identical, moving frames different; no position-attribute uploads; zero page errors. Input hashes pin the unchanged flag runtime and assets to the fix. [Sixteen before/after PNGs](https://github.com/kevinrhaas/chicago/actions/runs/46933942636/artifacts/15635517014) are retained by Actions (ZIP SHA-256 `7f32fbc2b32087e76c5c3471d2426622043944a9a96073bb3c4a1faffb7dba76`). The validation-only draft PR is #2627 and is not for merging.
 - Merged current dev `dda0c11467400fbc1d2acf008245e8084e52d408` into the fix, keeping its omnibus/tunnel changes and both status notes. PR #2626 head is now `94ce1bb8f966daff365b5cd505936668d1a07b8f`; its [full gate](https://github.com/kevinrhaas/chicago/actions/runs/46934251157) and [published desktop/mobile core smoke](https://github.com/kevinrhaas/chicago/actions/runs/46933386048) remain pending. State stays review until the authorized green dev merge.
+
+## Completed — 2 December 2026
+
+[PR #2626](https://github.com/kevinrhaas/chicago/pull/2626) merged into `dev` at 2026-12-02T19:09:25Z as [`878edaa`](https://github.com/kevinrhaas/chicago/commit/878edaa74156542a38ba83e4fce3407b518eacbf).
+
+[All eight native gate parts and their aggregate passed](https://github.com/kevinrhaas/chicago/actions/runs/46935220092) on the validated source head `f0650a3b83bd858ba56498a1e768dd048dcade7c`. [Published core smoke](https://github.com/kevinrhaas/chicago/actions/runs/46933386048) passed 190 checks at desktop and 390×780, with no failures or page errors. [Real compressed-model motion checks and PR-only preflight](https://github.com/kevinrhaas/chicago/actions/runs/46935240312) passed: all four flags move, hold reproducibly, use 37 stars and 13 stripes, and do not upload CPU position geometry. The normal PR workflow repeats the same gate on the same head; no assertion was omitted from the completed CI validation. Validation-only PR #2627 is closed unmerged.
+
+Settlement follows `ticket.mjs settle`: retain the claim receipt, set the merged timestamp, and remove this ticket's queue line. Production promotion was not performed.
