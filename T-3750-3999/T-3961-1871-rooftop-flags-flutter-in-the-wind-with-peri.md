@@ -1,7 +1,7 @@
 ---
 id: T-3961
 title: 1871 rooftop flags flutter in the wind with period-correct 37-star colours
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -12,9 +12,10 @@ opened: 2026-12-02
 closed: null
 closed_at: null
 pr: null
-claimed_by: null
+claimed_by: run 12/2/2026, 9:48:07 AM CT
 claimed_run: null
 blocked_on: null
+claimed_at: 2026-12-02T15:48:07.993Z
 needs_bake: false
 ---
 
