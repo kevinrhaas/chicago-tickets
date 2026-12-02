@@ -1,7 +1,7 @@
 ---
 id: T-3969
 title: "1871 generic storefronts: expand trades and weight assignments by historical directory frequency"
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-3803
 opened: 2026-12-02
 closed: null
 pr: null
-claimed_by: null
+claimed_by: interactive ChatGPT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-02T20:25:00Z
 decision: null
 decision_answer: null
 ---
