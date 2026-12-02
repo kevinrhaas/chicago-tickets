@@ -1,7 +1,7 @@
 ---
 id: T-3961
 title: 1871 rooftop flags flutter in the wind with period-correct 37-star colours
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,7 +11,7 @@ parent: null
 opened: 2026-12-02
 closed: null
 closed_at: null
-pr: null
+pr: 2626
 claimed_by: run 12/2/2026, 11:08:47 AM CT
 claimed_run: null
 blocked_on: null
@@ -44,3 +44,7 @@ Original master and compressed models reproduce byte for byte; baseline input ha
 ## Owner-approved continuation — 2026-12-02
 
 Kevin explicitly approved using GitHub CI in place of the unavailable local pre-commit gate and instructed: "merge to dev when green"; then confirmed "yes you May use GitHub CI for those checks, then merge to dev when green". Reclaimed to open the focused code PR, validate it in CI, and merge only after passing checks. The approval does not waive assertions or authorize production promotion.
+
+## In review
+
+Code PR: https://github.com/kevinrhaas/chicago/pull/2626 . Full CI and applicable published smoke are required before the owner-authorized dev merge; no production promotion.
