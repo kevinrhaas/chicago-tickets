@@ -10,7 +10,7 @@ legacy_id: null
 parent: T-3803
 opened: 2026-12-02
 closed: null
-pr: null
+pr: 2632
 claimed_by: interactive ChatGPT
 blocked_on: null
 needs_bake: false
@@ -33,3 +33,7 @@ Owner approved 2026-12-02: make historical business signs clickable and show the
 ## Work in progress — 2026-12-02
 
 Draft PR [#2632](https://github.com/kevinrhaas/chicago/pull/2632) adds card provenance and separates advertisers, generic storefronts and upstairs tenants. Tests added, not yet verified. Interaction discovery across mouse/touch/keyboard/controller, desktop/phone evidence and performance gates remain outstanding. Do not merge before all acceptance is satisfied.
+
+## In progress — 2026-12-02
+
+Draft PR #2632 implements clearer attested listing versus inferred location, generic trade, upstairs tenant and wall advertiser provenance in the existing Inspect card, with regression assertions. Still needs all input/discovery paths checked (coordinate T-3967), desktop and phone visual checks and performance evidence. CI queued; not ready to merge.
