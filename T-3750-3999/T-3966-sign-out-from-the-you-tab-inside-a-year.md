@@ -1,7 +1,7 @@
 ---
 id: T-3966
 title: Sign out from the You tab inside a year
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-02
-closed: null
+closed: 2026-12-02
 pr: 2628
 claimed_by: Chicago 4D Steward 12/2/2026, 11:30:08 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-02T17:54:57Z
 claimed_run: null
 claimed_at: 2026-12-02T17:30:17.404Z
 decision: null
