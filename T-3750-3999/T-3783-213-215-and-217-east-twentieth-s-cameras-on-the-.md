@@ -1,7 +1,7 @@
 ---
 id: T-3783
 title: 213, 215 and 217 East Twentieth's cameras on the four 2009 photographs, the photo-match worked down and the image-gate sign-off (after the piece before it)
-state: open
+state: claimed
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1939
 opened: 2026-11-26
 closed: null
 pr: null
-claimed_by: null
+claimed_by: Codex 12/2/2026, 3:45:36 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-02T21:45:36.755Z
 decision: null
 decision_answer: null
 ---
