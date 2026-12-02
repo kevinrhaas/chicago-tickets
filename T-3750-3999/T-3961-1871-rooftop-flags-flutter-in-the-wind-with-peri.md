@@ -1,7 +1,7 @@
 ---
 id: T-3961
 title: 1871 rooftop flags flutter in the wind with period-correct 37-star colours
-state: claimed
+state: blocked-tech
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -14,7 +14,7 @@ closed_at: null
 pr: null
 claimed_by: run 12/2/2026, 9:48:07 AM CT
 claimed_run: null
-blocked_on: null
+blocked_on: A complete Cloud runner, or owner approval to use full GitHub CI instead of the mandatory local pre-commit gate
 claimed_at: 2026-12-02T15:48:07.993Z
 needs_bake: false
 ---
@@ -30,3 +30,13 @@ Kevin reports the flags above 1871 buildings appear rigid (Madison Street betwee
 Existing flag work: T-2124 / PR #459 (fort flutter), T-2333 / PR #672 (cloth and halyards). These are done; no open flag-specific ticket or open flag PR was found.
 
 Operational note: the Cloud runtime tools are not attached to this chat, and the local shell cannot resolve GitHub. Ticket writes use the connected GitHub API with an expected-head lease, keeping the same separate-repository, atomic-main-commit claim semantics.
+
+## Prepared fix and validation — 2026-12-02
+
+Four rigid rooftop flags converted: McVicker’s Theatre, Crosby’s Opera House, Tremont House and the Merchants’ Insurance Building. Source records, phase sidecars, master/compressed GLBs and manifests are prepared, using the existing Fort Dearborn cloth shader and the period 37-star/13-stripe pattern.
+
+Durable recovery patch, base SHA, completed checks and exact remaining work: [T-3961 checkpoint](https://github.com/kevinrhaas/chicago-evidence/tree/44cae4614762aafe773087ecbde81f8bf92b058f/evidence/t-3961-rooftop-flags-2026-12-02). The patch readback matches and its `git apply --check` passed.
+
+Original master and compressed models reproduce byte for byte; baseline input hashes match. New geometry has no rigid cloth; the actual flag factory receives each anchor, advances/holds its shader uniform, and performs no position uploads. Canvas was stubbed for this wiring check.
+
+**Not done:** complete project gate and published desktop/mobile rendering. Local HTTP binding is denied and Chromium startup fails before an app frame; Cloud runtime tools are absent. No code PR, merge or deployment is claimed. A local pre-commit-gate exception for full GitHub CI was requested; the input control returned no answer, which is not approval. This is a technical hold, not a completed ticket or a live unattended claim.
