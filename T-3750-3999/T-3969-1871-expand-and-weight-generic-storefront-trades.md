@@ -1,0 +1,30 @@
+---
+id: T-3969
+title: "1871 generic storefronts: expand trades and weight assignments by historical directory frequency"
+state: open
+epic: RENDERING
+requested_by: owner
+seen: true
+effort: M
+legacy_id: null
+parent: T-3803
+opened: 2026-12-02
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+Owner approved 2026-12-02: broaden the generic storefront selection and weight the distribution by actual frequency in Edwards' 1871 directory. Existing directory_fronts.json has 65 unique generic trade headings, 16 per street; build_1871_directory_fronts.py truncates the classified counts and city-signs-1871.js chooses uniformly from them.
+
+**Acceptance**
+
+- Re-extract classified commercial entries from Edwards' 1871 directory (edwardsannualdir141871chic OCR), keeping observed counts by trade and street and a citywide fallback for unlisted faces. Audit OCR, duplicates, malformed headings and address parsing; normalize equivalent categories and retain source provenance and reproducible counts. Use genuine directory categories, including crockery/queensware where supported; do not force unsupported trades or fabricate weights.
+- Remove the arbitrary 16-per-street cap, substantially increase the legitimate diversity beyond 65 if source evidence permits, and document before/after category counts and frequency distributions. Use deterministic weighted selection based on the observed counts, with clearly documented fallback for sparse streets and a guard against identical adjacent signs. Avoid visually implausible non-storefront classifications; preserve the actual named business assignments and historical numbering.
+- Regenerate the committed dataset through its generator; cover near and far signs and full/balanced/light. Test weighted sampling against known fixtures, deterministic repeatability, fallback, adjacency, preservation of documented businesses and representative actual scene counts. Include desktop/phone views and verify no material memory/draw regression.

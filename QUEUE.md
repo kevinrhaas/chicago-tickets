@@ -92,6 +92,8 @@ T-3917 — 1871 Great Fire: people standing in the lake on the North Side sands,
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
 T-3955 — 1871 buildings still missing, from Chicago Illustrated (Jevne & Almini), the Clark album and Carbutt's stereographs: churches, schools, halls, hotels and works the city had
 T-3962 — 1871 horsecar conductor: stop skin flashing through the jacket from behind
+T-3968 — 1871 storefront businesses: discoverable Inspect, directory citations and historical confidence
+T-3969 — 1871 generic storefronts: expand trades and weight assignments by historical directory frequency
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.

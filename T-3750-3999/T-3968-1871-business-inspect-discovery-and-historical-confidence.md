@@ -1,0 +1,31 @@
+---
+id: T-3968
+title: "1871 storefront businesses: discoverable Inspect, directory citations and historical confidence"
+state: open
+epic: RENDERING
+requested_by: owner
+seen: true
+effort: M
+legacy_id: null
+parent: T-3803
+opened: 2026-12-02
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+Owner approved 2026-12-02: make historical business signs clickable and show the original address, directory citation, description and historical location confidence. T-3803 already delivered an Inspect card; extend and audit it rather than invent a second interaction system. T-3885 extended signage beyond detail rings; use the actual resolved sign plan for the front.
+
+**Acceptance**
+
+- In free exploration and jaunts, a named street-level or upstairs business can be discovered and deliberately inspected via mouse, touch, keyboard and controller through the existing Navigator; reuse T-3967 input and nearby-object conventions, no duplicate panel or unsolicited focus.
+- Display name, trade/description grounded in the source, original pre-1909 address, directory edition, printed page and entry text with source link when available. Distinguish attested listing, inferred block/side and approximate front position, reconstructed sign design. If the sign is a wall advertisement for a nearby firm, distinguish advertiser from occupant. No invented biographies or exact-location claims.
+- Generic signs identify a reconstructed trade only, without suggesting a verified proprietor or address. Where a building has multiple tenants, identify each without attributing one to another. Near and far signs must agree with the visible lettering; support all tiers and avoid per-sign heavy geometry or texture overhead.
+- Test named, generic, upstairs, wall advertisement, distant frontage, and landmark cases, plus desktop/phone and controller interaction; record evidence and no material performance regression.
