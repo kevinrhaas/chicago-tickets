@@ -316,3 +316,9 @@ Owner on cloud play: a blob drawn over Miss R. S. Robinson at 1729 Prairie; May 
 ## Owner observation, 2026-12-02
 
 The owner saw Mrs. Glessner’s knees break through her skirt while she was kneeling to garden in 1904. This is the kneeling case of the skirt breakthrough already recorded above. Check Frances M. Glessner’s weeding pose throughout the cycle and as she stands back up. Her knee and thigh skin should stay covered, and the visible skirt shape and ordinary walking motion should remain intact.
+
+## Gardening regression checkpoint, 2026-12-02
+
+The dressed actor reproduced visible knee skin in the weeding pose at each detail level. The clothing pass now omits that hidden skin only when the matching opaque gored skirt is present. Published-asset tests sampled ten viewing directions through weeding, rising and walking. Peak exposed knee samples went from 882, 773, 536 and 210 pixels at levels 0–3 to zero at every level. The phone and desktop runs drew the skirt and shoes with identical triangle counts, and all desktop levels exercised the cloth worker. The load-time regression fails on the old renderer and passes with the change.
+
+The tested code and regression are staged in tree `0a259034d87a6bc16c93fb0189cbdc9c0cd06bc0` against `chicago@65aeb951d690abbf4398806db11f64207c3e7452`. Repository preflight is in progress. This checkpoint covers the kneeling report in the existing clothing ticket.
