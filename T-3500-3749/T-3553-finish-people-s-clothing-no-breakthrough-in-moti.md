@@ -1,7 +1,7 @@
 ---
 id: T-3553
 title: Finish people's clothing: no breakthrough in motion, better collars and seats, the six-role wardrobe reviewed beside period photographs, coat tails that sway
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-11-12
 closed: null
 pr: null
-claimed_by: run 11/16/2026, 8:41:16 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-11-17T02:41:17.593Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -310,3 +310,5 @@ Owner on cloud play: a blob drawn over Miss R. S. Robinson at 1729 Prairie; May 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/fc205ad9f4b96240b85d7a61a5413823aac1eb5e/evidence/river-work-1871-T-3553/zoom-after-hulls-from-river.jpg?raw=true" width="640">
 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/fc205ad9f4b96240b85d7a61a5413823aac1eb5e/evidence/river-work-1871-T-3553/desktop-quay-to-hulls.jpg?raw=true" width="640">
+
+**Released 2026-12-02** (claim of run 11/16/2026, 8:41:16 PM CT): The November 16 claim expired, and there is no active branch or PR for the ticket. The paired desktop and phone scene evidence and the phone memory check are still open.

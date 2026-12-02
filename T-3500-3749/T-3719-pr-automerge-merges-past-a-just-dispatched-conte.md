@@ -35,3 +35,7 @@ pr-automerge merges past a just-dispatched content build: a workflow_dispatch ru
 ## Fix wanted
 
 When it reads the gate, `pr-automerge` should treat a workflow run on the head SHA that is queued, pending or in progress as `pending` (exit 4), even when that run has no check runs yet. It should look at the Actions runs API (`/actions/runs?head_sha=`) as well as check-runs. A cancelled run superseded by a newer run on the same head should defer to the newer run.
+
+## Queue audit, December 2, 2026
+
+[PR #226](https://github.com/kevinrhaas/polecat-platform/pull/226) is in review, and its current head `8e53265` passed [GitHub CI](https://github.com/kevinrhaas/polecat-platform/actions/runs/46007413240). The earlier janitor run timed out while waiting for network idle on the launcher. The same head passed the existing launcher and shell smoke in desktop and mobile Chromium on December 2, including the mobile drawer, and all 108 GH REST self-tests passed. WebKit was unavailable for the rerun.
