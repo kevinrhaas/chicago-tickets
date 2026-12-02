@@ -312,3 +312,7 @@ Owner on cloud play: a blob drawn over Miss R. S. Robinson at 1729 Prairie; May 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/fc205ad9f4b96240b85d7a61a5413823aac1eb5e/evidence/river-work-1871-T-3553/desktop-quay-to-hulls.jpg?raw=true" width="640">
 
 **Released 2026-12-02** (claim of run 11/16/2026, 8:41:16 PM CT): The November 16 claim expired, and there is no active branch or PR for the ticket. The paired desktop and phone scene evidence and the phone memory check are still open.
+
+## Owner observation, 2026-12-02
+
+The owner saw Mrs. Glessner’s knees break through her skirt while she was kneeling to garden in 1904. This is the kneeling case of the skirt breakthrough already recorded above. Check Frances M. Glessner’s weeding pose throughout the cycle and as she stands back up. Her knee and thigh skin should stay covered, and the visible skirt shape and ordinary walking motion should remain intact.
