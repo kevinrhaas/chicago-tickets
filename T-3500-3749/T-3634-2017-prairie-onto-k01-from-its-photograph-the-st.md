@@ -1,7 +1,7 @@
 ---
 id: T-3634
 title: 2017 Prairie onto K01 from its photograph: the stone front, the mansard with gabled dormers and cresting, the gabled projecting bay, the columned porch with its balcony and balusters, the basement grilles
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1917
 opened: 2026-11-17
 closed: null
 pr: null
-claimed_by: Codex 12/2/2026, 3:08:58 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-02T21:09:03.320Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -98,3 +98,5 @@ The remaining shape is the yard's grade. The photograph shows the first post top
 | 1811, 1580 | -0.72 | -0.09 |
 
 The snow hides the feet, so the table is an inference conditional on fence height and alignment. The committed terrain along the same line is roughly 0.01 m above the house datum. The entrance check passes and the flagstones have 5.8 cm of clearance over that terrain. Keep the house, stoop and public walk tied together while grading the side strip and seating the pickets. Check the transition to the neighboring lot. Glessner already occupies all eight slots in the below-field pavement shader, so a yard cut needs its own supported terrain treatment or a shared capacity change with a Glessner regression check.
+
+**Released 2026-12-02** (claim of Codex 12/2/2026, 3:08:58 PM CT): PR [#2634](https://github.com/kevinrhaas/chicago/pull/2634) has the finished masonry change and both comparisons. It is a draft with `resume` while the revised repository gate and desktop and mobile smoke await runners. Pick up that PR before changing the yard. T-1917's image gate still needs 2021 Prairie's yard grading.
