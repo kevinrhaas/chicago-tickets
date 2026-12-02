@@ -29,3 +29,7 @@ Owner approved 2026-12-02: make historical business signs clickable and show the
 - Display name, trade/description grounded in the source, original pre-1909 address, directory edition, printed page and entry text with source link when available. Distinguish attested listing, inferred block/side and approximate front position, reconstructed sign design. If the sign is a wall advertisement for a nearby firm, distinguish advertiser from occupant. No invented biographies or exact-location claims.
 - Generic signs identify a reconstructed trade only, without suggesting a verified proprietor or address. Where a building has multiple tenants, identify each without attributing one to another. Near and far signs must agree with the visible lettering; support all tiers and avoid per-sign heavy geometry or texture overhead.
 - Test named, generic, upstairs, wall advertisement, distant frontage, and landmark cases, plus desktop/phone and controller interaction; record evidence and no material performance regression.
+
+## Work in progress — 2026-12-02
+
+Draft PR [#2632](https://github.com/kevinrhaas/chicago/pull/2632) adds card provenance and separates advertisers, generic storefronts and upstairs tenants. Tests added, not yet verified. Interaction discovery across mouse/touch/keyboard/controller, desktop/phone evidence and performance gates remain outstanding. Do not merge before all acceptance is satisfied.
