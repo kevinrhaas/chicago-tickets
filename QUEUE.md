@@ -103,9 +103,7 @@ T-3962 — 1871 horsecar conductor: stop skin flashing through the jacket from b
 # evidence/navigator-mk2-2026-10-16/DESIGN.md. NAV-1006 (student playtest, T-2670) is held in band 8F.
 # Owner, 2026-10-20: sound off by default; the gaze tag to the right nav under the address, smaller, fading by default (T-2941, T-2942, one PR).
 # Owner, 2026-11-05 re-rank: band 3 moves below the balance of Prairie Avenue ("finish prairie Ave first"); T-3043 came up from 8b's foot.
-T-3043 — Guide's glossary tap check finds no locked term on Home since its Confidence view tile became a button
 T-3719 — pr-automerge merges past a just-dispatched content build: a workflow_dispatch run that has no check runs yet reads as 'nothing missing'
-T-3784 — pr-automerge merges blind: gh-rest api() folds gh's stderr 'hint: … gh event listen' notice into the PR JSON, so node id and head sha read empty and it falls back to pr-merge with no gate (hit on #2379, 2026-11-27)
 # --- 3B. STAGE 1 — CLASSROOM DATABASE ON FIREBASE (owner, 2026-11-26, decision card "File which Stage 1 tickets now?": "All five
 # ---     Stage 1 tickets"; plan "Server, cloud GPU and engine plan"). The data policy first, then cloud save, class codes, shared
 # ---     routes, follow and classmates; each waits on the one it builds on. Worked interactively in thread "Plan server, cloud GPU and engine path".
@@ -161,7 +159,6 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 # refuses a blocked ticket that is missing from this band (T-1518, T-1541).
 # BLOCKED-TECH T-1407 (opened 2026-09-19, META) — The crews of the vessels in port and the harbour-works gang seated, once a committed source gives a schooner her comp…
 #     waits: a committed source giving an 1830s Great Lakes schooner her complement, and the Chief Engineer's 1835 harbour-works report. Neither is in the corpus.
-T-3502 — dev's content-build smoke is red on three legs (dev c891a26d7 + PR #1873's 1904-only diff, run 42469167608): 1835 boot payload 43.017 MB over its 40.2 MB budget, 1835 'balanced' detail at West prairie 2,654,960 tris over its 2,625,000 ceiling, and the Glessner People card's why reading 'Face reconstructed after a stand-in' where the T-3265 check wants 'Inferred…'
 T-3745 — Jaunt background music starts straight away: take the clipped main-theme intro off the jaunt beds and openings
 # BLOCKED-OWNER T-3957 (opened 2026-11-30, PIPELINE) — Sign and notarize the Mac preview with the owner's Apple Developer ID, so a downloaded app opens with a normal double-c…
 #     waits: The owner's Apple Developer Program membership and Developer ID certificate (his Apple ID)

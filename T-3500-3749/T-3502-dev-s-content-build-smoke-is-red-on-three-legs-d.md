@@ -1,7 +1,7 @@
 ---
 id: T-3502
 title: dev's content-build smoke is red on three legs (dev c891a26d7 + PR #1873's 1904-only diff, run 42469167608): 1835 boot payload 43.017 MB over its 40.2 MB budget, 1835 'balanced' detail at West prairie 2,654,960 tris over its 2,625,000 ceiling, and the Glessner People card's why reading 'Face reconstructed after a stand-in' where the T-3265 check wants 'Inferred…'
-state: open
+state: withdrawn
 epic: META
 requested_by: loop
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-08
-closed: null
+closed: 2026-12-02
 pr: null
 claimed_by: null
-blocked_on: null
+blocked_on: Superseded by the current smoke contracts. All three named checks passed in content build 46826592864 and PR #1873 merged.
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-02T17:33:21.054Z
 claimed_run: null
 claimed_at: null
 decision: null
@@ -65,3 +65,13 @@ another ticket or independently raising the ordinary Balanced ceiling. Its final
 integrated checks remain pending. This is partial work on this ticket: the
 separate first-visit boot payload measurement is not covered by manual stage 1-2
 smoke, and neither this finding nor the rendering repair closes all three legs.
+
+## Queue sweep, December 2, 2026
+
+The [December 2 content build](https://github.com/kevinrhaas/chicago/actions/runs/46826592864) passed all three checks under their current contracts.
+
+- [First-visit payload](https://github.com/kevinrhaas/chicago/actions/runs/46826592864/job/143279279357) measured 50.110 MB against the 50.300 MB budget documented in T-3872.
+- [Desktop Balanced at West prairie](https://github.com/kevinrhaas/chicago/actions/runs/46826592864/job/143279279386) used 2,695,961 triangles against the current 2,750,000 ceiling documented in T-3622.
+- The provenance and Back to the household check passed on [desktop](https://github.com/kevinrhaas/chicago/actions/runs/46826592864/job/143279279347) and [phone](https://github.com/kevinrhaas/chicago/actions/runs/46826592864/job/143279279338). The assertion now checks the reconstructed face explanation.
+
+PR #1873 has merged. The separate desktop part 6–7 failure in this run is on opening the time panel from the year badge.

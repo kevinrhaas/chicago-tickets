@@ -1,7 +1,7 @@
 ---
 id: T-3043
 title: Guide's glossary tap check finds no locked term on Home since its Confidence view tile became a button
-state: open
+state: withdrawn
 epic: META
 requested_by: loop
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-10-22
-closed: null
+closed: 2026-12-02
 pr: 1227
 claimed_by: run 10/22/2026, 9:04:47 PM CT
-blocked_on: null
+blocked_on: Duplicate of T-3022, merged into dev in PR #1228. The Navigator smoke checks the Confidence view tooltip on Home.
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-02T17:30:31.172Z
 claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/39886206584
 claimed_at: 2026-10-23T02:04:47.939Z
 decision: null
