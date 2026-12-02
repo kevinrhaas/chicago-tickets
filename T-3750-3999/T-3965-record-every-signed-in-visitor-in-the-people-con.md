@@ -1,7 +1,7 @@
 ---
 id: T-3965
 title: Record every signed-in visitor in the People console
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-02
-closed: null
+closed: 2026-12-02
 pr: 2629
 claimed_by: Codex 12/2/2026, 11:25:47 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-02T19:08:43Z
 claimed_run: null
 claimed_at: 2026-12-02T17:25:59.916Z
 decision: null
