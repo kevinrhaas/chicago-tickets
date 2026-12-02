@@ -166,3 +166,4 @@ T-3745 — Jaunt background music starts straight away: take the clipped main-th
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-3965 — Record every signed-in visitor in the People console
 T-3966 — Sign out from the You tab inside a year
+T-3967 — Controller setup and button guide, quiet nearby choices and object details in the Navigator
