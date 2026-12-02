@@ -1,7 +1,7 @@
 ---
 id: T-3963
 title: 1871 river tunnels: stop grey blocks flashing at the entrances
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-02
-closed: null
+closed: 2026-12-02
 pr: 2623
 claimed_by: Codex 12/2/2026, 10:08:07 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-02T17:08:45Z
 claimed_run: null
 claimed_at: 2026-12-02T16:08:16.802Z
 decision: null
