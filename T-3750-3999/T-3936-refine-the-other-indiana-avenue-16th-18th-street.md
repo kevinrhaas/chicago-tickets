@@ -1,7 +1,7 @@
 ---
 id: T-3936
 title: Refine the other Indiana Avenue 16th-18th Street drafts in place (sheet 20, Robinson 1886 plate 10, the Blue Book): 1601, 1615, 1619, 1637, 1641, 1703, 1713, 1727, 1735, 209 E. 16th, the ice-cream works and the alley buildings
-state: open
+state: claimed
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-3841
 opened: 2026-11-30
 closed: null
 pr: null
-claimed_by: null
+claimed_by: interactive queue session 2026-12-03 12/2/2026, 9:43:34 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-03T03:43:37.592Z
 decision: null
 decision_answer: null
 ---
