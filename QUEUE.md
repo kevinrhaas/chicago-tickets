@@ -163,3 +163,5 @@ T-3745 — Jaunt background music starts straight away: take the clipped main-th
 T-3972 — Places phone Navigator responsive layout, safe exit confirmation and Explore wording
 T-3973 — Wine Store semantic object cleanup, person removal and walkable route
 T-3974 — Wine Store clickable object catalog with concise descriptions
+T-3975 — Bring Window view to Places
+T-3976 — Bring headset VR view to Places
