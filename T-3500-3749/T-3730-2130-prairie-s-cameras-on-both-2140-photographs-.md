@@ -1,7 +1,7 @@
 ---
 id: T-3730
 title: 2130 Prairie's cameras on both 2140 photographs, the photo-match worked down and the image-gate sign-off (after the piece before it)
-state: review
+state: done
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: T-1927
 opened: 2026-11-22
-closed: null
+closed: 2026-12-03
 pr: 2486
 claimed_by: run 11/29/2026, 7:58:34 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-03T15:44:58Z
 claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46269104977
 claimed_at: 2026-11-29T13:58:34.843Z
 decision: null
