@@ -34,4 +34,6 @@ When T-3841 was split (2026-12-01T03:14:21.024Z), this was already on it. Read i
 
 The run that split it (https://github.com/kevinrhaas/polecat-platform/actions/runs/46561905768) may be working one of the pieces now.
 
-**Acceptance:** (state it before working — one demonstration, never weakened to pass)
+**Acceptance:** Refine the named houses, row, works and alley buildings under their existing IDs, with a per-building account of the July 1904 outline, storeys, materials and openings supported by the two maps and directory. Retain explicit reconstruction where the sources end. Compare front, oblique, rear and roof views through the published 1904 entry point at 1280×800 and 390×780, record load and rendering costs, and pass the project gate.
+
+**Source reading, 3 December:** At 1703 Indiana the alley shed's two wings are one brick footprint. Sheet 20, columns 1810–2160 and rows 3850–4490, shows the narrow northern range marked 1, the wider southern range marked 2 and SHED, and the circle roof symbol on both. The existing draft gives both ranges two storeys and gables. Its local v axis points south, so r2 is the low northern range. At the 1601 corner the five-storey 1911 tin shop postdates the scene. Preserve the Robinson row at that corner.
