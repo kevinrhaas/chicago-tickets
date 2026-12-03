@@ -1,7 +1,7 @@
 ---
 id: T-3936
 title: Refine the other Indiana Avenue 16th-18th Street drafts in place (sheet 20, Robinson 1886 plate 10, the Blue Book): 1601, 1615, 1619, 1637, 1641, 1703, 1713, 1727, 1735, 209 E. 16th, the ice-cream works and the alley buildings
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-3841
 opened: 2026-11-30
 closed: null
 pr: null
-claimed_by: interactive queue session 2026-12-03 12/2/2026, 9:27:13 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-03T03:27:14.759Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -37,3 +37,5 @@ The run that split it (https://github.com/kevinrhaas/polecat-platform/actions/ru
 **Acceptance:** Refine the named houses, row, works and alley buildings under their existing IDs, with a per-building account of the July 1904 outline, storeys, materials and openings supported by the two maps and directory. Retain explicit reconstruction where the sources end. Compare front, oblique, rear and roof views through the published 1904 entry point at 1280×800 and 390×780, record load and rendering costs, and pass the project gate.
 
 **Source reading, 3 December:** At 1703 Indiana the alley shed's two wings are one brick footprint. Sheet 20, columns 1810–2160 and rows 3850–4490, shows the narrow northern range marked 1, the wider southern range marked 2 and SHED, and the circle roof symbol on both. The existing draft gives both ranges two storeys and gables. Its local v axis points south, so r2 is the low northern range. At the 1601 corner the five-storey 1911 tin shop postdates the scene. Preserve the Robinson row at that corner.
+
+**Released 2026-12-02** (claim of interactive queue session 2026-12-03 12/2/2026, 9:27:13 PM CT): Sheet 20 inspection confirmed the 1703 alley shed north wing is one storey and the south two. The local correction regenerated its 23,976-byte web GLB and the draft consistency check passed. Mobile /1904/ scene readiness timed out at 240 seconds on two attempts. No code committed or PR opened. The block-wide refinements and required browser and full-gate evidence remain outstanding.
