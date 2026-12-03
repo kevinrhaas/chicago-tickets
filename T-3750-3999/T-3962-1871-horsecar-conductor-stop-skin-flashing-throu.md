@@ -1,7 +1,7 @@
 ---
 id: T-3962
 title: 1871 horsecar conductor: stop skin flashing through the jacket from behind
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-02
-closed: null
+closed: 2026-12-02
 pr: 2625
 claimed_by: interactive Chicago 4D session
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-03T04:37:34Z
 claimed_run: null
 claimed_at: 2026-12-02T17:09:11.201Z
 decision: null

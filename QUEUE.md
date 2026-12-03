@@ -90,7 +90,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 T-3917 — 1871 Great Fire: people standing in the lake on the North Side sands, and the gunpowder at Harrison Street and Wabash Avenue on Monday (each needs a stop, or a view, that has the place in sight at its hour; no stop does today)
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
 T-3955 — 1871 buildings still missing, from Chicago Illustrated (Jevne & Almini), the Clark album and Carbutt's stereographs: churches, schools, halls, hotels and works the city had
-T-3962 — 1871 horsecar conductor: stop skin flashing through the jacket from behind
 T-3968 — 1871 storefront businesses: discoverable Inspect, directory citations and historical confidence
 T-3969 — 1871 generic storefronts: expand trades and weight assignments by historical directory frequency
 
