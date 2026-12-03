@@ -1,7 +1,7 @@
 ---
 id: T-3976
 title: Bring headset VR view to Places
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-03
 closed: null
-pr: null
+pr: 2647
 claimed_by: codex 12/3/2026, 2:04:45 PM CT
 blocked_on: null
 needs_bake: false
