@@ -1,7 +1,7 @@
 ---
 id: T-3791
 title: 2008 Calumet's cameras on the 1883 plate and the engraving, the photo-match worked down and the image-gate sign-off (after the piece before it)
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1940
 opened: 2026-11-27
 closed: null
 pr: null
-claimed_by: Chicago 4D Hanford study 12/2/2026, 8:07:20 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-03T02:07:45.273Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -49,3 +49,9 @@ T-1940 carries an `## Image gate` section. The last of these pieces to close is 
 The working model now has one chamber window above three narrow principal-floor windows and three basement windows on the south wall between the oriel and the Calumet corner. The patch uses individual openings in the existing K01 kit. I checked the rebuilt model against both registered views. The blog view is a crop of the same 1883 engraving.
 
 The master rebuilt byte-for-byte, the 12 hipped-crown dormer tests passed, and the compressed web asset rendered at 1280 and 390 pixels wide. Both reference views still report three open differences: the pointed roof apex, the width and setback of the front pavilion, and the direction of the porch stairs. The window changes are saved as a reproducible patch against dev commit `0f6bb5b4b`. [Patch, rendering comparison and reproduction steps](https://github.com/kevinrhaas/chicago-evidence/tree/4e86c30c6f5b5517e008d0239bb81dd9102b4c68/evidence/t3791-hanford-south-windows-2026-12-02)
+
+## South window changes merged to dev
+
+The single chamber window, three narrow principal windows and three basement openings landed in dev on December 2, 2026. The same PR updates the 1904 inspection card and both reference views. All eight gate parts, the aggregate and the 1904 desktop and phone smoke checks passed on the reviewed head. [PR #2637](https://github.com/kevinrhaas/chicago/pull/2637) · [Dev merge d677a103](https://github.com/kevinrhaas/chicago/commit/d677a1032400ae5f5fb40f0ea0c7915685ad96f7)
+
+The roof apex, pavilion setback and direction of the porch stairs remain open. The ticket returns to the queue at its existing rank.
