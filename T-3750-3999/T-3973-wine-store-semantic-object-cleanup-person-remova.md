@@ -1,7 +1,7 @@
 ---
 id: T-3973
 title: Wine Store semantic object cleanup, person removal and walkable route
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-03
-closed: null
+closed: 2026-12-03
 pr: 2643
 claimed_by: codex 12/3/2026, 1:22:16 PM CT
 blocked_on: null
 needs_bake: true
-closed_at: null
+closed_at: 2026-12-03T20:53:59Z
 claimed_run: null
 claimed_at: 2026-12-03T19:22:16.000Z
 decision: null
