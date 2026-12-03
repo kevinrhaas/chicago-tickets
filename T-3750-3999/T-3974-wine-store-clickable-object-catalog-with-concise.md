@@ -1,0 +1,26 @@
+---
+id: T-3974
+title: Wine Store clickable object catalog with concise descriptions
+state: open
+epic: META
+requested_by: owner
+seen: true
+effort: M
+legacy_id: null
+parent: null
+opened: 2026-12-03
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+Wine Store clickable object catalog with concise descriptions.
+
+**Acceptance:** Add a package-owned object catalog for the Wine Store with stable identifiers, names, locations or bounds, and careful descriptions of roughly 50 words for the objects that can be identified from the scan. A visitor can select a cataloged object with mouse or touch and open its description without confusing nearby scan geometry; the same inspection path is reachable by keyboard and controller. The card clearly identifies the object, closes without moving the visitor, and makes no unsupported product, vintage or ownership claims. Published desktop and phone checks exercise at least the computer/register area, one chair, one table and the sign/easel, and package validation rejects missing identifiers, unusable bounds and empty descriptions.
