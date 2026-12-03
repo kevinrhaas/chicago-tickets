@@ -1,7 +1,7 @@
 ---
 id: T-3972
 title: Places phone Navigator responsive layout, safe exit confirmation and Explore wording
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-03
 closed: null
 pr: null
-claimed_by: null
+claimed_by: codex 12/3/2026, 1:04:57 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-03T19:05:05.119Z
 decision: null
 decision_answer: null
 ---
