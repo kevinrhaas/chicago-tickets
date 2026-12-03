@@ -1,7 +1,7 @@
 ---
 id: T-3969
 title: "1871 generic storefronts: expand trades and weight assignments by historical directory frequency"
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
