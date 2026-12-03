@@ -1,7 +1,7 @@
 ---
 id: T-3791
 title: 2008 Calumet's cameras on the 1883 plate and the engraving, the photo-match worked down and the image-gate sign-off (after the piece before it)
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1940
 opened: 2026-11-27
 closed: null
 pr: null
-claimed_by: Chicago 4D Hanford study 12/2/2026, 9:35:37 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-03T03:35:46.714Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -55,3 +55,5 @@ The master rebuilt byte-for-byte, the 12 hipped-crown dormer tests passed, and t
 The single chamber window, three narrow principal windows and three basement openings landed in dev on December 2, 2026. The same PR updates the 1904 inspection card and both reference views. All eight gate parts, the aggregate and the 1904 desktop and phone smoke checks passed on the reviewed head. [PR #2637](https://github.com/kevinrhaas/chicago/pull/2637) · [Dev merge d677a103](https://github.com/kevinrhaas/chicago/commit/d677a1032400ae5f5fb40f0ea0c7915685ad96f7)
 
 The roof apex, pavilion setback and direction of the porch stairs remain open. The ticket returns to the queue at its existing rank.
+
+**Released 2026-12-03** (claim of Chicago 4D Hanford study 12/2/2026, 9:35:37 PM CT): [PR #2638](https://github.com/kevinrhaas/chicago/pull/2638) landed in dev as [a16b9fa3](https://github.com/kevinrhaas/chicago/commit/a16b9fa336be2261265c858af97be125e3ac9023). The pointed crown follows the fitted view of the 1883 engraving and spans the 4.05 m pavilion and recessed bay. The stairs face Calumet Avenue with sloping stone cheeks and capped newels. The regenerated Hanford yard, walk join and rear stoop records follow the model. Both reference views retain the square-headed opening below the south side of the porch landing as the sole open difference. T-3791 keeps its position in the queue and T-1940 retains the image gate.
