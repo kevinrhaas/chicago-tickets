@@ -165,3 +165,4 @@ T-3973 — Wine Store semantic object cleanup, person removal and walkable route
 T-3974 — Wine Store clickable object catalog with concise descriptions
 T-3975 — Bring Window view to Places
 T-3976 — Bring headset VR view to Places
+T-3977 — Places first-visit walkthrough and Bluetooth controls
