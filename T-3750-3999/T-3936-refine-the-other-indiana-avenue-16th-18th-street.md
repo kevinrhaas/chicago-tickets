@@ -1,7 +1,7 @@
 ---
 id: T-3936
 title: Refine the other Indiana Avenue 16th-18th Street drafts in place (sheet 20, Robinson 1886 plate 10, the Blue Book): 1601, 1615, 1619, 1637, 1641, 1703, 1713, 1727, 1735, 209 E. 16th, the ice-cream works and the alley buildings
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-3841
 opened: 2026-11-30
 closed: null
 pr: null
-claimed_by: interactive queue session 2026-12-03 12/2/2026, 9:43:34 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-03T03:43:37.592Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -39,3 +39,5 @@ The run that split it (https://github.com/kevinrhaas/polecat-platform/actions/ru
 **Source reading, 3 December:** At 1703 Indiana the alley shed's two wings are one brick footprint. Sheet 20, columns 1810–2160 and rows 3850–4490, shows the narrow northern range marked 1, the wider southern range marked 2 and SHED, and the circle roof symbol on both. The existing draft gives both ranges two storeys and gables. Its local v axis points south, so r2 is the low northern range. At the 1601 corner the five-storey 1911 tin shop postdates the scene. Preserve the Robinson row at that corner.
 
 **Released 2026-12-02** (claim of interactive queue session 2026-12-03 12/2/2026, 9:27:13 PM CT): Sheet 20 inspection confirmed the 1703 alley shed north wing is one storey and the south two. The local correction regenerated its 23,976-byte web GLB and the draft consistency check passed. Mobile /1904/ scene readiness timed out at 240 seconds on two attempts. No code committed or PR opened. The block-wide refinements and required browser and full-gate evidence remain outstanding.
+
+**Released 2026-12-02** (claim of interactive queue session 2026-12-03 12/2/2026, 9:43:34 PM CT): Rechecked on dev 1fd4ad2. Playwright 1.56.1 and Chromium 141 entered the published 1904 scene at Light on 390x780. A corrected alley camera at local (1332,-3083,5) looking toward (1326,-3103,3) visibly shows the low north wing and taller southern body at 1703. The desktop 1280x800 Full run reached scene readiness at 189 s but did not deliver a usable view within the 600 s project command budget. The native smoke accepts a pushed Git ref and stage/viewport only; its stage 14 checks the buildings in the registry and does not record the required house views. The local liberty correction passes dataset validation (0 errors), compiled liberties and the independent map check. The full gate and remaining block refinements are incomplete. Original and updated patches preserved in workspace scratch; updated patch SHA256 3dad5512f0519452ae7c3fb16c30a1a69e9da176d7a18e3e56f9ffa9cecc66f9. No code push or merge.
