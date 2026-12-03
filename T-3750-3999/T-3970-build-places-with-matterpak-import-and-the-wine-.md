@@ -1,7 +1,7 @@
 ---
 id: T-3970
 title: Build Places with MatterPak import and the Wine Store walkthrough
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-02
-closed: null
+closed: 2026-12-03
 pr: 2639
 claimed_by: codex 12/2/2026, 10:40:48 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-03T17:22:09Z
 claimed_run: null
 claimed_at: 2026-12-03T04:40:48.959Z
 decision: null
