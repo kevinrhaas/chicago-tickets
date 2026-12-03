@@ -1,7 +1,7 @@
 ---
 id: T-3971
 title: 1871 Full and Balanced triangle ceilings priced from 1871's own stands; Light floor unchanged
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-03
 closed: null
-pr: null
+pr: 2640
 claimed_by: run 12/3/2026, 10:21:31 AM CT
 blocked_on: null
 needs_bake: false
