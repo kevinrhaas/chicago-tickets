@@ -1,7 +1,7 @@
 ---
 id: T-3917
 title: 1871 Great Fire: people standing in the lake on the North Side sands, and the gunpowder at Harrison Street and Wabash Avenue on Monday (each needs a stop, or a view, that has the place in sight at its hour; no stop does today)
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: T-3817
 opened: 2026-11-30
-closed: null
+closed: 2026-12-04
 pr: 2676
 claimed_by: run 12/4/2026, 8:41:20 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-04T18:13:48Z
 claimed_run: null
 claimed_at: 2026-12-04T14:41:21.846Z
 decision: null
