@@ -1,7 +1,7 @@
 ---
 id: T-3634
 title: 2017 Prairie onto K01 from its photograph: the stone front, the mansard with gabled dormers and cresting, the gabled projecting bay, the columned porch with its balcony and balusters, the basement grilles
-state: review
+state: done
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: T-1917
 opened: 2026-11-17
-closed: null
+closed: 2026-12-04
 pr: 2677
 claimed_by: run 12/4/2026, 10:18:10 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-04T21:52:52Z
 claimed_run: null
 claimed_at: 2026-12-04T16:18:10.714Z
 decision: null
