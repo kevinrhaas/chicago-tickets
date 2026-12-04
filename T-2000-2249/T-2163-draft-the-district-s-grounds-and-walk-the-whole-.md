@@ -85,3 +85,42 @@ No picture of this building was found by address in the Prairie library on 2026-
 ## Street trees and the street section moved out (2026-10-13)
 
 The owner asked for the parkway trees, the curb reveal, carriage blocks and carriage walks and soft surface edges directly (thread "Prairie Avenue streetscape"): **T-2473** (parkway elms and the Trees setting), **T-2474** (curb, carriage blocks, carriage walks), **T-2475** (soft edges). This ticket's grounds pass keeps walls, fences, gates, lawns and drives inside the lots and builds on those three rather than re-planting the parkway.
+
+## Done (2026-12-04, PR #2675)
+
+Owner, 2026-12-04: the Prairie building photo matches wait for later; this pass draws no house differently.
+
+**Walk.** Both Prairie sidewalks 16th to 22nd every 40 m and every alley of the three blocks, phone view at Light: no blank frontage, no duplicated address building, no missing service roof, 0 page errors. The only gaps were two lots with nothing on the street line, now built (liberty L-prairie-draft-grounds-2163):
+
+- 1635 Prairie (Forsyth row): iron railing on a stone curb, stone piers, open gate at the front walk.
+- 2126 Prairie (Robbins, razed): builder's board fence with shut wagon gates where the front walk met the street. A dated photograph or permit replaces it (T-1926).
+
+Before (left) and after (right):
+
+![1635 from the street](https://github.com/kevinrhaas/chicago-evidence/blob/f003c7cbe0e75e74c56ed0596542560ff8de563a/evidence/prairie-walk-2163-2026-12-04/sbs-desktop-lot-1635-from-street.jpg?raw=true)
+![1635 oblique](https://github.com/kevinrhaas/chicago-evidence/blob/f003c7cbe0e75e74c56ed0596542560ff8de563a/evidence/prairie-walk-2163-2026-12-04/sbs-desktop-lot-1635-oblique.jpg?raw=true)
+![2126 from the street](https://github.com/kevinrhaas/chicago-evidence/blob/f003c7cbe0e75e74c56ed0596542560ff8de563a/evidence/prairie-walk-2163-2026-12-04/sbs-desktop-lot-2126-from-street.jpg?raw=true)
+![2126 oblique](https://github.com/kevinrhaas/chicago-evidence/blob/f003c7cbe0e75e74c56ed0596542560ff8de563a/evidence/prairie-walk-2163-2026-12-04/sbs-desktop-lot-2126-oblique.jpg?raw=true)
+![1635 on a phone](https://github.com/kevinrhaas/chicago-evidence/blob/f003c7cbe0e75e74c56ed0596542560ff8de563a/evidence/prairie-walk-2163-2026-12-04/sbs-mobile-lot-1635-from-street.jpg?raw=true)
+![2126 on a phone](https://github.com/kevinrhaas/chicago-evidence/blob/f003c7cbe0e75e74c56ed0596542560ff8de563a/evidence/prairie-walk-2163-2026-12-04/sbs-mobile-lot-2126-from-street.jpg?raw=true)
+
+Phone walk sheets:
+
+![east walk](https://github.com/kevinrhaas/chicago-evidence/blob/f003c7cbe0e75e74c56ed0596542560ff8de563a/evidence/prairie-walk-2163-2026-12-04/sheet-phone-east-walk.jpg?raw=true)
+![west walk](https://github.com/kevinrhaas/chicago-evidence/blob/f003c7cbe0e75e74c56ed0596542560ff8de563a/evidence/prairie-walk-2163-2026-12-04/sheet-phone-west-walk.jpg?raw=true)
+![alleys](https://github.com/kevinrhaas/chicago-evidence/blob/f003c7cbe0e75e74c56ed0596542560ff8de563a/evidence/prairie-walk-2163-2026-12-04/sheet-phone-alleys.jpg?raw=true)
+
+**Numbers for the refinement tickets to stay under** (cloud SwiftShader; render times are not phone GPU times):
+
+| Device · tier | JS heap max | ArrayBuffers | JS ms/frame median | Triangles max |
+|---|---|---|---|---|
+| Phone · Light (boot) | 182.1 MB | 204.3 MB | 3.3 | 3,438,711 |
+| Phone · Balanced | 261.3 MB | 383.0 MB | 4.6 | 7,013,389 |
+| Phone · Full | 205.2 MB | 287.4 MB | 6.0 | 7,283,878 |
+| Desktop · Light | 245.2 MB | 1,039.1 MB | n/a | 4,842,607 |
+| Desktop · Balanced | 256.1 MB | 1,066.4 MB | 7.2 | 7,429,025 |
+| Desktop · Full (boot) | 232.5 MB | 1,519.3 MB | 14.5 | 9,400,619 |
+
+Load: phone ready 77 s / entered 80 s, desktop ready 86 s / entered 99 s. Phone resident memory on the Prairie walk (26 stations): max 769.9 MB, GPU textures 100.2 MB, none over the residency budget; recorded as the `prairie-street` phone ceiling (850 MiB) in tools/memory_ceilings.json. Raw: docs/measurements/T-2163-prairie-walk.json, T-2163-memory-walk-mobile.json.
+
+**Finding, not fixed:** looking south down the whole avenue from 16th, phone Light draws up to 3.44M triangles (shadow passes included), above the 1.27M Light floor noted in main.js.
