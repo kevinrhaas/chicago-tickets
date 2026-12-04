@@ -1,7 +1,7 @@
 ---
 id: T-3982
 title: Review individual Places cleanup choices against the scan
-state: claimed
+state: review
 epic: PIPELINE
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-03
 closed: null
-pr: null
+pr: 2651
 claimed_by: Codex Places 2026-12-03 06:27 PM CT
 blocked_on: null
 needs_bake: true
