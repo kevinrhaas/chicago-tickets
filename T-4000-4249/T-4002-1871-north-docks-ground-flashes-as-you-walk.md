@@ -1,7 +1,7 @@
 ---
 id: T-4002
 title: 1871 north docks ground flashes as you walk
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-04
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/4/2026, 9:23:00 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-04T15:23:01.335Z
 decision: null
 decision_answer: null
 ---
