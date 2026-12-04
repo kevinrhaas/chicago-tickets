@@ -172,4 +172,3 @@ T-3977 — Places first-visit walkthrough and Bluetooth controls
 T-3986 — Refine and compare the Wine Store front lounge
 T-3987 — Arrange Places furniture directly and check the walk
 T-3988 — Save Places arrangements and prepare the next MatterPak
-T-3994 — Trains, horse cars and yard goods weathered: soot, rust, faded and chipped paint, spoked wheels
