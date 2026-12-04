@@ -24,3 +24,7 @@ decision_answer: null
 Import a checked MatterPak from Places into a private preview and library.
 
 **Acceptance:** From the Places launcher, inspect a selected MatterPak locally and explain missing dependencies before upload or job creation. Use the starter authentication boundary and a bounded private CPU worker to re-import a textured synthetic fixture, view its scan and fragment inventory, review it visually, and save it to the importing account’s library. Demonstrate isolation from a second account and from existing public Places and historical years. Preserve source texture and rights information. Live paid infrastructure, semantic object confirmation, destructive cleanup and additional export formats are follow-on work.
+
+Kevin’s invitation update (2026-12-04): add an independent Places Import waitlist, explicit approval and server-enforced entitlement. Waiting grants no uploads. Only approved accounts on a ready service see Import Model. Verify sign-in, pending/reload, admin approval, denied direct API requests and library ownership with fixtures. Keep public Places available.
+
+Recovery checkpoint on dev base bf2a37e065ec070e07b621b5e62dabafbe93ba34: [pre-waitlist source patch](https://github.com/kevinrhaas/chicago-evidence/blob/7beefff81312fdce84af69be35f35ba63a9732d8/evidence/t4003-places-import-2026-12-04/recovered.patch), SHA-256 5deed784881f14e2ca74e283cf799a0ae1d4663f052453a69413518f605113cb. This checkpoint predates invitation enforcement.
