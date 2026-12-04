@@ -1,7 +1,7 @@
 ---
 id: T-3993
 title: Fill out the Go to list with every notable place in each year
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-04
-closed: null
+closed: 2026-12-04
 pr: 2661
 claimed_by: run 12/4/2026, 12:33:48 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-04T08:22:46Z
 claimed_run: null
 claimed_at: 2026-12-04T06:33:49.387Z
 decision: null
