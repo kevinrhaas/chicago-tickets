@@ -1,7 +1,7 @@
 ---
 id: T-3980
 title: Rebuild the Wine Store furnishings room by room from the scan
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-03
 closed: null
-pr: null
+pr: 2648
 claimed_by: Codex Places 2026-12-03 05:40 PM CT
 blocked_on: null
 needs_bake: true
