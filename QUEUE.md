@@ -92,6 +92,10 @@ T-3955 — 1871 buildings still missing, from Chicago Illustrated (Jevne & Almin
 T-3984 — 1871 Michigan Avenue along Lake Park lined with houses, not shops: row houses, mansard houses and villas behind yards from Washington to Twelfth (Carbutt, Whitefield, Chicago Illustrated, Ruger, Edwards 1871); Dearborn Park left open between Randolph and Washington
 T-3985 — 1871 parks and squares drawn as the sources show them: Dearborn Park, Washington Square, Union, Jefferson, Vernon and Wicker parks, Lincoln Park and the old City Cemetery, with grass, walks, fences and trees
 T-3968 — 1871 storefront businesses: discoverable Inspect, directory citations and historical confidence
+T-3989 — 1871 expand documented businesses beyond the eight downtown streets
+T-3990 — 1871 refine business locations from period maps, photographs and address anchors
+T-3991 — 1871 searchable historical businesses in Go-to, Map and Navigator
+T-3992 — 1871 link historical business proprietors to documented people
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.

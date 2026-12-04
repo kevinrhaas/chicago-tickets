@@ -1,0 +1,32 @@
+---
+id: T-3989
+title: "1871 expand documented businesses beyond the eight downtown streets"
+state: open
+epic: RENDERING
+requested_by: owner
+seen: true
+effort: M
+legacy_id: null
+parent: T-3803
+opened: 2026-12-04
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+Owner approved 2026-12-04, interactive business improvements #3. Work in parallel with T-3990, T-3991 and T-3992; own directory ingestion and catalog records, not geometry, UI or person identity. Preserve T-3968/3969's 732 named firms and current placements; do not overwrite the historical trade weights.
+
+**Initial research (2026-12-04):** current dev directory_fronts.json has 732 firms, 74 block faces and eight local streets. The retained citywide classified audit already records candidates outside those limits, e.g. Bradley & Banks at 40 and 48 W. Lake (Edwards p.977 OCR line 260040); Bader E. at 174 Cottage Grove av. (p.981 line 260835); Bagley Burton at 686 Archer av. (p.981 line 260836); Binninger Jacob at 241 W. Randolph (p.981 line 260846); Clark & Parish at 115 W. Madison (p.981 line 260861); Crowley & Kennedy at 259 Randolph (p.979 line 260386). These are candidate transcriptions, not yet independently verified firms or geocoded lots. Source edwards_chicago_directory_1871, original OCR SHA and locators in trade_weight_audit. Distinguish W. Lake from Lake; retain old numbers.
+
+**Acceptance**
+- Re-extract alphabetical/classified entries citywide from original Edwards OCR, retaining stable IDs, multiple occupants, addresses, raw entries, page/line, source IDs, trade and date. Deduplicate conservatively, audit ambiguous OCR and street aliases, preserve unresolved addresses rather than inventing places.
+- Deliver a reproducible first expanded cohort on West Lake, West Randolph, West Madison, South Water and North Clark where evidence permits; count all accepted/ambiguous/rejected candidates per street and document remaining citywide coverage. Use original directory scans to verify a stratified sample. Do not impose an arbitrary target by inventing firms.
+- Publish engine-neutral catalog rows for both located and unlocated firms; map placement is a separate crosswalk (T-3990). Search consumers T-3991 and proprietor T-3992 use stable IDs. Keep current 732 entries/locations intact; new signage only where location supports it. Avoid assigning shop signs to documented residential/park frontage (T-3984/3985).
+- Generator reproducibility, schema/source validation, named assignment regression and desktop/mobile budgets; report exact before/after coverage and independent evidence.

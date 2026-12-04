@@ -1,0 +1,32 @@
+---
+id: T-3991
+title: "1871 searchable historical businesses in Go-to, Map and Navigator"
+state: open
+epic: RENDERING
+requested_by: owner
+seen: true
+effort: M
+legacy_id: null
+parent: T-3803
+opened: 2026-12-04
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+Owner approved 2026-12-04, improvement #5. Own UI/index integration, not extraction or placement. Reuse existing data and flows while T-3989/T-3990 extend them.
+
+**Initial code audit:** renderers/web/js/destinations.js createDestinations already accepts businesses and emits kind business/group businesses. goto.js has a searchable business filter and card-only path for unknown addresses. apps/map-view.js uses existing ctx.api.registry/navigation and ctx.actions.goTo; no need for a new search panel. Audit actual 1871 loader and current business index coverage; use existing 732 directory rows first. T-3968 sign Inspect and T-3978 Nearby are already merged; use their stable role IDs and existing input patterns.
+
+**Acceptance**
+- Expose named historical firms in existing Go-to/Navigator search by name, trade, old address, alias and proprietor if linked; filter documented versus reconstructed. Search multiple locations separately; unlocated firm opens cited record, never jumps to arbitrary coordinates.
+- Map optional business layer with clustered/filtered pins, accurate confidence, source links, inspect and safe walk/Go-to actions. Distinguish business listing and rendered storefront location; map approximate positions honestly, no claim of exact lot. No generic fictive shop presented as attested firm.
+- Reuse current 732 records and accept new catalog/crosswalk without UI changes. Stable IDs and deep links; keyboard, mouse, touch and controller parity, accessible layout and return to active jaunt. Avoid existing mobile Inspect overlap; coordinate rather than duplicate T-3968's remaining acceptance.
+- Test search and map for named firm, multi-address firm, upstairs office, unlocated firm, generic trade and no results; desktop/phone, all tiers, memory/draw budgets, no new heavy geometry.

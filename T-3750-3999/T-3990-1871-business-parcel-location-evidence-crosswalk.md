@@ -1,0 +1,31 @@
+---
+id: T-3990
+title: "1871 refine business locations from period maps, photographs and address anchors"
+state: open
+epic: RENDERING
+requested_by: owner
+seen: true
+effort: M
+legacy_id: null
+parent: T-3803
+opened: 2026-12-04
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+Owner approved 2026-12-04, improvement #4. Independent research/placement lane, coordinated with T-3989 catalog IDs and T-3738 old-number atlas. Do not rewrite existing geometry indiscriminately.
+
+**Initial research:** directory_fronts.json already distinguishes listing, inferred face/position and reconstructed sign. Pilot north Lake between Dearborn and Clark: Bassett & Hammond 124 Lake (Edwards p.103 OCR line 19223) and Cogswell & Co. 120 Lake (p.1109 line 288397); the existing numbering evidence cites nypl_carbutt_lake_street_east_from_clark_stereo with numbers 124, 120 and 118 visible. Opposite corner B. F. Norris & Co. 123 Lake and 35 Clark (p.671 line 176589; p.1038 line 273625). Re-read actual photo and directory pages; do not upgrade exact coordinates merely from this summary. Other existing source candidates: nypl_carbutt_booksellers_row_state_street_stereo, nypl_carbutt_clark_street_north_from_washington_stereo, ruger_1868_chicago_panorama, jevne_almini_1866_chicago_illustrated, andreas_1885_v2_downtown_plates. Check date, rights, camera and spatial precision before use.
+
+**Acceptance**
+- Build reusable, source-cited business/address-to-frontage crosswalk distinguishing attested address, corroborated block/corner, inferred interval and surveyed/photographically solved lot (only if justified). Use independent anchors, historical numbering, actual period map/photo comparisons, residuals and conflicts; record unknowns and no false precision.
+- Pilot Lake/Clark then Lake/State/Washington landmarks and subsequent commercial corridors supported by sources. Report per-grade before/after counts, evidence images/locators and unresolved cases; maintain stable firm IDs and don't treat a painted ad as occupancy.
+- Renderer consumes optional crosswalk, preserves existing assignments unless an explicit evidence-backed correction is recorded. Coordinate safe walking approach points with T-3991, respect T-3984/3985 residential and open-land constraints. Visual compare desktop/phone and regression/budget gates.
