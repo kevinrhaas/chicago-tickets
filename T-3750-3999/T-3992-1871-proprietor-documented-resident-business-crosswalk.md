@@ -57,3 +57,16 @@ Of 134 possible alphabetical affiliations found mechanically in the original 732
 | Charles J. Hull | A resident of Clarendon House with his own real-estate office; no evidence here that he owned the hotel. | Edwards alphabetical OCR 116455–116457, explicitly distinguishes room 20, 183 Clark from “r. Clarendon House.” |
 
 Four accepted **role links** comprise one proprietor, two partners and one employee. Of these only Baird and Schmidt enter the documented Chicago resident count. The first cohort of 25 documented owners/partners is incomplete: three owner/partner identities are supported so far; at least 22 more supported identities would reach 25. Confirm a broader cohort (including women where evidence supports the role) with individual entries, firm or advertisement evidence and independent corroboration where available. Exact home and scene-date placements remain unasserted.
+
+### Six additional identity leads among existing women-named listings
+
+All six legacy frontage names explicitly styled “Miss” or “Mrs.” were cross-checked in the Edwards alphabetical/classified OCR. These additional six reach **14 individually reviewed leads** altogether (four accepted role links, ten held). The citywide automated 134 remains a separate measure.
+
+| Frontage | Primary evidence (Edwards OCR line numbers) | Individual ruling |
+| --- | --- | --- |
+| `miss_j_farmer_142_clark` | 75683 and 267069 both record Miss J. Farmer, 142 Clark; the alphabetical entry says dress and cloak maker. | Initial only and no stated owner role. |
+| `miss_jane_baldwin_130_dearborn` | 261931 has Jane Baldwin, 130 Dearborn, in the booksellers and stationers section. | Full name, but the classified listing alone does not document ownership or residence. |
+| `mrs_w_k_stow_145_lake` | 228411 describes millinery at 145 Lake; 276883 repeats Mrs. W. K. Stow there. Rachel Stow at 487 Clark is a distinct listing (228409). | No expansion of W. K., no match to Rachel and no owner role. |
+| `mrs_m_j_bates_181_madison` | 19553–19555 lists an intelligence office at 181 Madison and separately residence at 10 Peck Court; classified 268077 repeats business address. | Initials and a business listing cannot resolve ownership. Retain the residential address only as research evidence. |
+| `jackson_d_a_mrs_50_state` | 119155–119157 distinguishes millinery at 50 State from a residence OCR renders “El'jin”; 276758 repeats Mrs. D. A. Jackson. | No expanded name, proprietor role or Chicago residence established. |
+| `miss_catherine_holmes_152_state` | 282049 lists Miss Catherine Holmes at 152 State in the classified text, while 112825 says Catherine Holmes, widow of Austin, laundry at 152 State. 112827 names a further Catherine Holmes, widow of William, at another address. | Title/trade conflict. Do not assign either widow to a restaurant from the flattened classified page; reread both original columns and corroborate independently. |
