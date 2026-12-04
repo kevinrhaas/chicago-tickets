@@ -163,6 +163,7 @@ T-4003 — Import a checked MatterPak from Places into a private preview and lib
 T-4004 — Attribute signed-in public Places visits in the Visitors console
 T-4005 — 1871 photo-matched to the bird's-eye views (Davis 1871, Ruger 1868, Flint 1872): Lake Park, the ball ground, the Illinois Central yard and breakwater, the Great Central Depot, and the churches and blocks the views draw that the scene lacks or draws wrong
 T-4006 — Switch among four Places views in an expandable Navigator and resume mouse look from the room
+T-4011 — Set a slower indoor Walk speed in Places and remember the visitor’s choice
 T-4007 — 1871: every building type placed, assigned and counted (Kevin's 75-type list)
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign and Water Tower Map on cold and switched tiers
