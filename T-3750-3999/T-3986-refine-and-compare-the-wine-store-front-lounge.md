@@ -1,7 +1,7 @@
 ---
 id: T-3986
 title: Refine and compare the Wine Store front lounge
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-03
 closed: null
-pr: null
+pr: 2662
 claimed_by: Codex Places 12/3/2026, 11:36:23 PM CT
 blocked_on: null
 needs_bake: true
