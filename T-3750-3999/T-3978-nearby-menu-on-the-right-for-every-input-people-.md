@@ -33,3 +33,18 @@ Follows T-3967 (PR 2630), which moved the Nearby choices into the Navigator (lef
 - Every person and every building has at least Examine, which opens its detail card; people also get their actions (Greet, Tell me a story, Ask a question, Go home …); a building gets its door when in reach.
 - After an action (Ask a question, Greet, Open door …) the menu stays at the same level with focus on that row; closing a story or question card returns focus to the menu, so the controller keeps interacting. Back (B / Esc) steps up one level and closes from the top.
 - Desktop 1280x800 and phone 390x780 screenshots before and after.
+
+**Completion (PR #2652, 2026-12-04):** the Nearby menu is on the right for every input, with people and buildings first (Examine leads each), then Around you. Actions keep the menu on their row, and Esc from Examine's card comes back to it. Story and question cards fold and drag. Kevin's added asks are in the same PR: a moving 1871 train, horse car or omnibus offers Board within 6 m of its side (Interact key, menu, or a click on it), you ride its platform or box, and Get off sets you down beside it. Omnibus wheels turn.
+
+Before (an action dropped you at the Navigator on the left):
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/dac7b37623ce66e726d49e0936cd98cedb234752/evidence/T-3978-nearby-menu/before-desktop-back.png?raw=true" width=640>
+
+After:
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/dac7b37623ce66e726d49e0936cd98cedb234752/evidence/T-3978-nearby-menu/after-desktop-person.png?raw=true" width=640>
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/dac7b37623ce66e726d49e0936cd98cedb234752/evidence/T-3978-nearby-menu/after-desktop-around.png?raw=true" width=640>
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/dac7b37623ce66e726d49e0936cd98cedb234752/evidence/T-3978-nearby-menu/after-desktop-back.png?raw=true" width=640>
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/dac7b37623ce66e726d49e0936cd98cedb234752/evidence/T-3978-nearby-menu/after-phone-person.png?raw=true" width=320> <img src="//github.com/kevinrhaas/chicago-evidence/blob/dac7b37623ce66e726d49e0936cd98cedb234752/evidence/T-3978-nearby-menu/after-phone-around.png?raw=true" width=320>
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/dac7b37623ce66e726d49e0936cd98cedb234752/evidence/T-3978-nearby-menu/after-desktop-omnibus-menu.png?raw=true" width=640>
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/dac7b37623ce66e726d49e0936cd98cedb234752/evidence/T-3978-nearby-menu/after-desktop-train-aboard.png?raw=true" width=640>
