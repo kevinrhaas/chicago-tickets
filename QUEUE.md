@@ -163,3 +163,4 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4001 — 1871 under the phone limits: Light triangles to 1.305M and downtown phone memory under 900 MB
 T-4003 — Import a checked MatterPak from Places into a private preview and library
+T-4004 — Attribute signed-in public Places visits in the Visitors console
