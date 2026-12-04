@@ -165,3 +165,6 @@ T-3745 — Jaunt background music starts straight away: take the clipped main-th
 T-3975 — Bring Window view to Places
 T-3976 — Bring headset VR view to Places
 T-3977 — Places first-visit walkthrough and Bluetooth controls
+T-3986 — Refine and compare the Wine Store front lounge
+T-3987 — Arrange Places furniture directly and check the walk
+T-3988 — Save Places arrangements and prepare the next MatterPak
