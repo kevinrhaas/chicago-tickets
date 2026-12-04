@@ -33,3 +33,7 @@ Owner approved 2026-12-04, improvement #4. Independent research/placement lane, 
 ## Resumed dev data audit — 2026-12-04
 
 Confirmed actual stable frontage IDs in data/context/1871/directory_fronts.json (blob d534302e4ba17b1a4e067a0c180185dc2e34bf79): bassett_hammond_124_lake (lake_n_dearborn_clark, along 0.971), cogswell_co_120_lake (same face, 0.857), b_f_norris_co_123_lake (lake_s_dearborn_clark, 0.943), b_f_norris_co_35_clark (clark_e_lake_randolph, 0.026). The two Norris rows share the same alphabetical listing at line 176589; the Lake row also has classified line 273625. Treat the two premises keys as separate address views, not necessarily distinct firms. Existing along values are interpolated, not photographically solved coordinates. Source registry resolves nypl_carbutt_lake_street_east_from_clark_stereo (G90F179_027F), but the image endpoint could not be retrieved in this session; no confidence upgrade or geometry correction made. Preserve the existing face coordinates and keep a separately sourced placement crosswalk.
+
+## Cloud integration verification — 2026-12-04
+
+Seven existing address records were checked against directory pages, maps and photographs. Three have corroborated corners, one a corroborated block, two inferred intervals and one only an attested address. No lot was solved and no geometry moved. The photographed numbers 124 and 118 support the north Lake block; the intermediate reading does not establish Cogswell at an exact entrance. The crosswalk and historical-number residual checks passed.
