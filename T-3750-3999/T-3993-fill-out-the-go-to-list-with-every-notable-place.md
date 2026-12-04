@@ -1,7 +1,7 @@
 ---
 id: T-3993
 title: Fill out the Go to list with every notable place in each year
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-04
 closed: null
-pr: null
+pr: 2661
 claimed_by: run 12/4/2026, 12:33:48 AM CT
 blocked_on: null
 needs_bake: false
@@ -33,3 +33,37 @@ Audit (Home > Go to lists viewpoints, corners, the scene's structure records, pe
 - A generated per-scene places file lists each of those as a Go to row with a short name, kind line and glyph, under the Places filter and All.
 - Every row's stand is on dry modelled ground or a deck, outside every building footprint (structure records, the 1871 city's lots, landmark footprints), facing the place; a gate step re-derives the file and refuses a stand in a wall or the water.
 - Go to (walk, fly and instantly) arrives at a tunnel entrance, a depot, the north-bank docks and a bridge outside buildings, desktop and phone, with before/after pictures.
+
+## Completion (PR #2661)
+
+Go to now lists 100 more places in 1871 and Sinai Temple in 1904. They appear under Places and All, each with its own icon:
+- Every tunnel entrance: both ends of LaSalle Street and Washington Street, Washington Street's two foot-passage stairs, and the Lake Tunnel shaft.
+- The depots and freight houses.
+- The docks on each bank, including "Docks north of the river" at Cass and Water Streets.
+- All 22 swing bridges.
+- The lumber slips, piers, parks, churches, mills and works.
+
+Every stand is on dry ground or a deck, clear of every footprint. A building is seen from across its street. A gate step re-derives the list and refuses any stand that is in a wall or in the water.
+
+The water crib is not a row. It lies beyond the ground Go to can route over, so you reach it from the Lake Tunnel shaft, by the cage and the ride out.
+
+Checked in the published app on desktop and phone:
+- All 100 places resolve, and every arrival lands outside.
+- A walked ride and a flown ride both arrive.
+- No page errors.
+
+Before and after, searching "tunnel":
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/b893f358e2207d7c3ff051b6d7de2cbf214bd1c7/goto-places-T-3993/goto-tunnel-before-after.jpg?raw=true" width="900">
+
+After, searching "dock" and "station":
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/b893f358e2207d7c3ff051b6d7de2cbf214bd1c7/goto-places-T-3993/goto-docks-stations-after.jpg?raw=true" width="900">
+
+Arrivals:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/b893f358e2207d7c3ff051b6d7de2cbf214bd1c7/goto-places-T-3993/goto-arrivals-after.jpg?raw=true" width="900">
+
+Phone:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/b893f358e2207d7c3ff051b6d7de2cbf214bd1c7/goto-places-T-3993/goto-phone-after.jpg?raw=true" width="500">
