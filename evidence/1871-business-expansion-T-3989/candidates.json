@@ -1,0 +1,1275 @@
+{
+  "source_id": "edwards_chicago_directory_1871",
+  "not_a_reading": "Triage of previously read trade-weight audit examples, not a fresh reading of the directory or an identity/location adjudication.",
+  "ocr_sha256": "411b10581b7a34d28d2fcee5c4b526ac724debbc4088f232bcd72804d9cb0aed",
+  "review_status": "unverified candidate transcription; match against original pages and catalog before assigning identity or location",
+  "original_count": 452,
+  "candidate_count": 158,
+  "selection_note": "Regex street mentions in retained samples, not proof of an address outside the core; OCR errors, repeat businesses, and false matches remain possible. Not a census.",
+  "candidates": [
+    {
+      "candidate_id": "edwards1871_ocr_260040",
+      "page": 977,
+      "line": 260040,
+      "trade": "Agricultural Implements",
+      "heading": "Agricultural Implements",
+      "text": "BRADLEY & BANKS, 40and48 W. Lake"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_260068",
+      "page": 978,
+      "line": 260068,
+      "trade": "Agricultural Implements",
+      "heading": "Agricultural Implements",
+      "text": "Gammon &, Deeriug. 57 W. Lake"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_260070",
+      "page": 978,
+      "line": 260070,
+      "trade": "Agricultural Implements",
+      "heading": "Agricultural Implements",
+      "text": "HUNT & CO. 47 W. Lake"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_260079",
+      "page": 978,
+      "line": 260079,
+      "trade": "Agricultural Implements",
+      "heading": "Agricultural Implements",
+      "text": "PITTS H. A. SONS, 108 W. Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_260621",
+      "page": 980,
+      "line": 260621,
+      "trade": "Bankers",
+      "heading": "Bankers",
+      "text": "Gilmore A. W 107 W. Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_260835",
+      "page": 981,
+      "line": 260835,
+      "trade": "Barbers",
+      "heading": "Barbers",
+      "text": "Bader E. 174 Cottage Grove av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_260836",
+      "page": 981,
+      "line": 260836,
+      "trade": "Barbers",
+      "heading": "Barbers",
+      "text": "Bagley Burton, 686 Archer av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_260846",
+      "page": 981,
+      "line": 260846,
+      "trade": "Barbers",
+      "heading": "Barbers",
+      "text": "Binninger Jacob, 241 W. Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_260851",
+      "page": 981,
+      "line": 260851,
+      "trade": "Barbers",
+      "heading": "Barbers",
+      "text": "Button C. 133 W. Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_260861",
+      "page": 981,
+      "line": 260861,
+      "trade": "Barbers",
+      "heading": "Barbers",
+      "text": "Clark & Parish, 115 W. Madison"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261166",
+      "page": 982,
+      "line": 261166,
+      "trade": "Baths",
+      "heading": "Baths",
+      "text": "Ribolla Alexander, 111 Monroe"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261272",
+      "page": 982,
+      "line": 261272,
+      "trade": "Billiard Halls",
+      "heading": "Billiard Halls",
+      "text": "Aiken O. R. 118 W. Washington"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261278",
+      "page": 982,
+      "line": 261278,
+      "trade": "Billiard Halls",
+      "heading": "Billiard Halls",
+      "text": "Bovee & Howe 449 W. Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261341",
+      "page": 982,
+      "line": 261341,
+      "trade": "Billiard Halls",
+      "heading": "Billiard Halls",
+      "text": "EDWARDS' OFFICIAL BUSINESS DIRECTORY. Buckley E. G. 32 and 34 W. Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261361",
+      "page": 984,
+      "line": 261361,
+      "trade": "Billiard Halls",
+      "heading": "Billiard Halls",
+      "text": "Edward Henry J. 362 W. Lake"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261365",
+      "page": 984,
+      "line": 261365,
+      "trade": "Billiard Halls",
+      "heading": "Billiard Halls",
+      "text": "Flynn William, 127 and 129 N. Halsted"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261369",
+      "page": 984,
+      "line": 261369,
+      "trade": "Billiard Halls",
+      "heading": "Billiard Halls",
+      "text": "Forhan Simon J. 181 and 183 W. Washington"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261471",
+      "page": 984,
+      "line": 261471,
+      "trade": "Blacksmiths",
+      "heading": "Blacksmiths",
+      "text": "Becher F. W. 664 Archer av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261472",
+      "page": 984,
+      "line": 261472,
+      "trade": "Blacksmiths",
+      "heading": "Blacksmiths",
+      "text": "Becher & St. Onge. 469 Blue Island av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261476",
+      "page": 984,
+      "line": 261476,
+      "trade": "Blacksmiths",
+      "heading": "Blacksmiths",
+      "text": "BOLTER ANDREW, 172 and 174 Van Buren"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261479",
+      "page": 984,
+      "line": 261479,
+      "trade": "Blacksmiths",
+      "heading": "Blacksmiths",
+      "text": "Bourke Henry, 12 Archer av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261480",
+      "page": 984,
+      "line": 261480,
+      "trade": "Blacksmiths",
+      "heading": "Blacksmiths",
+      "text": "Britt, Brain & Co. 143 S. Canal"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261481",
+      "page": 984,
+      "line": 261481,
+      "trade": "Blacksmiths",
+      "heading": "Blacksmiths",
+      "text": "Burns Patrick. 259 Cottage Grove av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261487",
+      "page": 984,
+      "line": 261487,
+      "trade": "Blacksmiths",
+      "heading": "Blacksmiths",
+      "text": "Denvir J. 729 S. Canal"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261925",
+      "page": 986,
+      "line": 261925,
+      "trade": "Booksellers and Stationers",
+      "heading": "Booksellers and Stationers",
+      "text": "AMERICAN TRACT SOCIETY, John Fairbanks, depositary. 68 Adams"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261928",
+      "page": 986,
+      "line": 261928,
+      "trade": "Booksellers and Stationers",
+      "heading": "Booksellers and Stationers",
+      "text": "Anderson Charles. 140 S. Halsted"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261934",
+      "page": 986,
+      "line": 261934,
+      "trade": "Booksellers and Stationers",
+      "heading": "Booksellers and Stationers",
+      "text": "Buehler Edward, 111 Monroe"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261936",
+      "page": 986,
+      "line": 261936,
+      "trade": "Booksellers and Stationers",
+      "heading": "Booksellers and Stationers",
+      "text": "Cotter Edward. 214 W. Lake"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_261944",
+      "page": 986,
+      "line": 261944,
+      "trade": "Booksellers and Stationers",
+      "heading": "Booksellers and Stationers",
+      "text": "Enderis U. & Wollaeger, 14 and 10 W. Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_262552",
+      "page": 989,
+      "line": 262552,
+      "trade": "Boots and Shoes",
+      "heading": "Boots and Shoes (wholesale)",
+      "text": "G R E E NS F E L D E R, ROSEN- THAL & CO. 42, 44 and 46 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_262555",
+      "page": 989,
+      "line": 262555,
+      "trade": "Boots and Shoes",
+      "heading": "Boots and Shoes (wholesale)",
+      "text": "McAulev, Yoe & Co. 60 and 62 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_262564",
+      "page": 989,
+      "line": 262564,
+      "trade": "Boots and Shoes",
+      "heading": "Boots and Shoes (wholesale)",
+      "text": "PHELPS, DODGE & PALMER, 48 and 50 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_262578",
+      "page": 989,
+      "line": 262578,
+      "trade": "Boots and Shoes",
+      "heading": "Boots and Shoes (wholesale)",
+      "text": "WELLS M. D. & CO. 114 and 116 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_263795",
+      "page": 995,
+      "line": 263795,
+      "trade": "China, Glass and Queensware",
+      "heading": "China, Glass and Queensware",
+      "text": ".JAEGER F. & E. 73 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_264055",
+      "page": 996,
+      "line": 264055,
+      "trade": "Cigars and Tobacco",
+      "heading": "Cigars and Tobacco",
+      "text": "HIBBEN & CO. 83 Michigan av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_264416",
+      "page": 997,
+      "line": 264416,
+      "trade": "Clocks, Wholesale",
+      "heading": "Clocks, Wholesale (retail)",
+      "text": "HOFFMANN CHARLES, 88 N. Clark"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_264487",
+      "page": 998,
+      "line": 264487,
+      "trade": "Clothing, Retail",
+      "heading": "Clothing, Retail",
+      "text": "Adams D. 249 Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_264489",
+      "page": 998,
+      "line": 264489,
+      "trade": "Clothing, Retail",
+      "heading": "Clothing, Retail",
+      "text": "Adams S. F. & Co. 151 and 153 Clark"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_264523",
+      "page": 998,
+      "line": 264523,
+      "trade": "Clothing, Retail",
+      "heading": "Clothing, Retail",
+      "text": "Clement, Saver & Co. 217 Blue Island av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_264525",
+      "page": 998,
+      "line": 264525,
+      "trade": "Clothing, Retail",
+      "heading": "Clothing, Retail",
+      "text": "Clement & Sayer. 280 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_264473",
+      "page": 998,
+      "line": 264473,
+      "trade": "Clothing, Wholesale",
+      "heading": "Clothing, Wholesale",
+      "text": "SUMERFIELD C. & CO. 52 and 54 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_264724",
+      "page": 998,
+      "line": 264724,
+      "trade": "Coal Dealers",
+      "heading": "Coal Dealers",
+      "text": "Ames Miner T. & Co. 1 W. Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_264775",
+      "page": 999,
+      "line": 264775,
+      "trade": "Coal Dealers",
+      "heading": "Coal Dealers",
+      "text": "Fay J. W. 151 LaSalle. and 15 W. Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_264815",
+      "page": 999,
+      "line": 264815,
+      "trade": "Coal Dealers",
+      "heading": "Coal Dealers",
+      "text": "Pratt Bros. 17 Ctiicaijo av. and (i N. State"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_265958",
+      "page": 1004,
+      "line": 265958,
+      "trade": "Confectionery and Fruit",
+      "heading": "Confectionery and Fruit",
+      "text": "Barboro D. S. 34 N. Clark"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_265970",
+      "page": 1004,
+      "line": 265970,
+      "trade": "Confectionery and Fruit",
+      "heading": "Confectionery and Fruit",
+      "text": "Bluhm Dora Mrs. 121 W. Van Buren"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_265974",
+      "page": 1004,
+      "line": 265974,
+      "trade": "Confectionery and Fruit",
+      "heading": "Confectionery and Fruit",
+      "text": "Bossi Joseph, 217 N. Clark"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_265976",
+      "page": 1004,
+      "line": 265976,
+      "trade": "Confectionery and Fruit",
+      "heading": "Confectionery and Fruit",
+      "text": "Botto Dominic, 111 W. Madison"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_265992",
+      "page": 1004,
+      "line": 265992,
+      "trade": "Confectionery and Fruit",
+      "heading": "Confectionery and Fruit",
+      "text": "Camier William J. 4 N. Clark"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_266528",
+      "page": 1005,
+      "line": 266528,
+      "trade": "Crockery, Lamps and Glassware",
+      "heading": "Crockery, Lamps and Glassware",
+      "text": "Moreau Madame, 57 Adams"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_273801",
+      "page": 1038,
+      "line": 273801,
+      "trade": "Crockery, Lamps and Glassware",
+      "heading": "Lamps, Crockery and Glassware",
+      "text": "BOWEN IRA P. & CO. 107 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_273804",
+      "page": 1038,
+      "line": 273804,
+      "trade": "Crockery, Lamps and Glassware",
+      "heading": "Lamps, Crockery and Glassware",
+      "text": "Case & Savin, 97 Michigan av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_273826",
+      "page": 1039,
+      "line": 273826,
+      "trade": "Crockery, Lamps and Glassware",
+      "heading": "Lamps, Crockery and Glassware",
+      "text": "JAEGER F. & E. 73 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_267278",
+      "page": 1009,
+      "line": 267278,
+      "trade": "Druggists",
+      "heading": "Druggists (wholesale)",
+      "text": "LORD, SMITH & CO. 86 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_267298",
+      "page": 1009,
+      "line": 267298,
+      "trade": "Druggists",
+      "heading": "Druggists (retail)",
+      "text": "Ault Edwin D. & Co. 345 W. Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_267299",
+      "page": 1009,
+      "line": 267299,
+      "trade": "Druggists",
+      "heading": "Druggists (retail)",
+      "text": "Baker William, 669 Archer av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_267582",
+      "page": 1010,
+      "line": 267582,
+      "trade": "Dry Goods",
+      "heading": "Dry Goods (wholesale)",
+      "text": "Farwell J. V. & Co. 106 to 112 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_267597",
+      "page": 1010,
+      "line": 267597,
+      "trade": "Dry Goods",
+      "heading": "Dry Goods, Fancy (wholesale)",
+      "text": "KEITH D. W. & A. & CO. 76 and 78 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_268332",
+      "page": 1015,
+      "line": 268332,
+      "trade": "Fancy and Variety Stores",
+      "heading": "Fancy and Variety Stores",
+      "text": "Alfeld W. H. 176 N. Halsted"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_268334",
+      "page": 1015,
+      "line": 268334,
+      "trade": "Fancy and Variety Stores",
+      "heading": "Fancy and Variety Stores",
+      "text": "Askwith John, 691 S. Canal"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_268352",
+      "page": 1015,
+      "line": 268352,
+      "trade": "Fancy and Variety Stores",
+      "heading": "Fancy and Variety Stores",
+      "text": "Campbell John, 110 W. Adams"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_268362",
+      "page": 1015,
+      "line": 268362,
+      "trade": "Fancy and Variety Stores",
+      "heading": "Fancy and Variety Stores",
+      "text": "Conley Elizabeth A. Mrs. 406 W. Madison"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_268372",
+      "page": 1015,
+      "line": 268372,
+      "trade": "Fancy and Variety Stores",
+      "heading": "Fancy and Variety Stores",
+      "text": "Docks Charles F. 254 W. Madison"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_268714",
+      "page": 1016,
+      "line": 268714,
+      "trade": "Florists",
+      "heading": "Florists",
+      "text": "Desmond & MeCormick, 755 Cottage Grove av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_268803",
+      "page": 1016,
+      "line": 268803,
+      "trade": "Flour and Feed",
+      "heading": "Flour and Feed",
+      "text": "WHITLEY & CHURCH, 281 and 283 W. Madison"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_268812",
+      "page": 1016,
+      "line": 268812,
+      "trade": "Flour and Feed",
+      "heading": "Flour and Feed (retail)",
+      "text": "Bartels Peicr, 569 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_268814",
+      "page": 1016,
+      "line": 268814,
+      "trade": "Flour and Feed",
+      "heading": "Flour and Feed (retail)",
+      "text": "Bartels & Peters, 283 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_268821",
+      "page": 1016,
+      "line": 268821,
+      "trade": "Flour and Feed",
+      "heading": "Flour and Feed (retail)",
+      "text": "Buck Alphonse, 117 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_268826",
+      "page": 1016,
+      "line": 268826,
+      "trade": "Flour and Feed",
+      "heading": "Flour and Feed (retail)",
+      "text": "Ferguson A. 83 W. Van Buren"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_269185",
+      "page": 1018,
+      "line": 269185,
+      "trade": "Furniture, Wholesale and Retail",
+      "heading": "Furniture, Wholesale and Retail",
+      "text": "Ansen John, 200 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_269187",
+      "page": 1018,
+      "line": 269187,
+      "trade": "Furniture, Wholesale and Retail",
+      "heading": "Furniture, Wholesale and Retail",
+      "text": "Arneson N. 20 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_269199",
+      "page": 1018,
+      "line": 269199,
+      "trade": "Furniture, Wholesale and Retail",
+      "heading": "Furniture, Wholesale and Retail",
+      "text": "BOURKE ULICK, 92 W. Madison"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_269440",
+      "page": 1019,
+      "line": 269440,
+      "trade": "Gas Fixtures",
+      "heading": "Gas Fixtures",
+      "text": "BASSETT J. S. & CO. 84 Monroe"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_269614",
+      "page": 1020,
+      "line": 269614,
+      "trade": "Glassware, Wholesale",
+      "heading": "Glassware, Wholesale",
+      "text": "BOWEN IRA P. & CO. 107 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_269618",
+      "page": 1020,
+      "line": 269618,
+      "trade": "Glassware, Wholesale",
+      "heading": "Glassware, Wholesale",
+      "text": "JAEGER F. & E. 73 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_269880",
+      "page": 1021,
+      "line": 269880,
+      "trade": "Grocers",
+      "heading": "Grocers (wholesale)",
+      "text": "Cook G. C. & Co. 90 Michigan av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_269881",
+      "page": 1021,
+      "line": 269881,
+      "trade": "Grocers",
+      "heading": "Grocers (wholesale)",
+      "text": "Cossitt F. D. & Co. 102 and 104 Michigan av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_269887",
+      "page": 1021,
+      "line": 269887,
+      "trade": "Grocers",
+      "heading": "Grocers (wholesale)",
+      "text": "DOANE J. W. & CO. 49 Michigan av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_270019",
+      "page": 1022,
+      "line": 270019,
+      "trade": "Grocers",
+      "heading": "Grocers (retail)",
+      "text": "I'.arch Conrad, 331 W. Lake"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_271283",
+      "page": 1026,
+      "line": 271283,
+      "trade": "Guns and Pistols",
+      "heading": "Guns and Pistols",
+      "text": "Meyer Clara Mrs. & Co. 272 W. Madison"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_271418",
+      "page": 1027,
+      "line": 271418,
+      "trade": "Hardware",
+      "heading": "Hardware (wholesale) (wholesale)",
+      "text": "Hibbard & Spencer, 92 and 94 Michigan av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_271428",
+      "page": 1027,
+      "line": 271428,
+      "trade": "Hardware",
+      "heading": "Hardware (wholesale) (wholesale)",
+      "text": "Mears E. Ashley, 138 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_271580",
+      "page": 1027,
+      "line": 271580,
+      "trade": "Hat and Bonnet Frames",
+      "heading": "Hat and Bonnet Frames (manufacturers)",
+      "text": "Uher A. J. 407 S. Canal"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_271591",
+      "page": 1027,
+      "line": 271591,
+      "trade": "Hat and Bonnet Frames",
+      "heading": "Hat and Bonnet Frames (manufacturers)",
+      "text": "Wells D. H. & Co. 238 Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_271615",
+      "page": 1027,
+      "line": 271615,
+      "trade": "Hats and Caps",
+      "heading": "Hats and Caps (manufacturers)",
+      "text": "Zink August, 98 W. Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_271657",
+      "page": 1027,
+      "line": 271657,
+      "trade": "Hats, Caps and Furs",
+      "heading": "Hats, Caps and Furs (wholesale)",
+      "text": "Carhart, Lewis & Co. 43 and 45 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_271671",
+      "page": 1027,
+      "line": 271671,
+      "trade": "Hats, Caps and Furs",
+      "heading": "Hats, Caps and Furs (wholesale)",
+      "text": "Inness Bros. & Co. 85 Michigan av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_272100",
+      "page": 1030,
+      "line": 272100,
+      "trade": "Hotels",
+      "heading": "Hotels",
+      "text": "CLARENDON HOUSE, J. R. Long & Co. proprs. 152 N. Clark"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_272133",
+      "page": 1030,
+      "line": 272133,
+      "trade": "Hotels",
+      "heading": "Hotels",
+      "text": "EXCHANGE HOTEL, p. Fitzgerald, propr. 124 N. Canal"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_272137",
+      "page": 1030,
+      "line": 272137,
+      "trade": "Hotels",
+      "heading": "Hotels",
+      "text": "FARMERS HOTEL, John Kessel. propr. 102 W. Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_275338",
+      "page": 1045,
+      "line": 275338,
+      "trade": "Looking Glasses and Picture Frames",
+      "heading": "Looking Glasses and Picture Frames",
+      "text": "Foster II. A. 70 Adams"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_275339",
+      "page": 1045,
+      "line": 275339,
+      "trade": "Looking Glasses and Picture Frames",
+      "heading": "Looking Glasses and Picture Frames",
+      "text": "Hansen W. R. 81 W. Kinzie"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_276051",
+      "page": 1048,
+      "line": 276051,
+      "trade": "Meat Markets",
+      "heading": "Meat Markets",
+      "text": "Baumann Gforge, 101 Blue Island av,"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_276067",
+      "page": 1048,
+      "line": 276067,
+      "trade": "Meat Markets",
+      "heading": "Meat Markets",
+      "text": "Berry & Co. 124 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_276083",
+      "page": 1048,
+      "line": 276083,
+      "trade": "Meat Markets",
+      "heading": "Meat Markets",
+      "text": "Brickman Abraham, 355 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_276147",
+      "page": 1049,
+      "line": 276147,
+      "trade": "Meat Markets",
+      "heading": "Meat Markets",
+      "text": "Davis Edward, 341 W. Lake"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_276164",
+      "page": 1049,
+      "line": 276164,
+      "trade": "Meat Markets",
+      "heading": "Meat Markets",
+      "text": "Esche Gnstav. 724 S. Canal"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_276654",
+      "page": 1051,
+      "line": 276654,
+      "trade": "Millinery and Millinery Goods",
+      "heading": "Millinery and Millinery Goods",
+      "text": "Bartels K Mrs. 618 S. Canal"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_276660",
+      "page": 1051,
+      "line": 276660,
+      "trade": "Millinery and Millinery Goods",
+      "heading": "Millinery and Millinery Goods",
+      "text": "Birmingham E. J. Miss, 5 Blue Island av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_276670",
+      "page": 1051,
+      "line": 276670,
+      "trade": "Millinery and Millinery Goods",
+      "heading": "Millinery and Millinery Goods",
+      "text": "Campbell Louisa, 023 Archer av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_276680",
+      "page": 1051,
+      "line": 276680,
+      "trade": "Millinery and Millinery Goods",
+      "heading": "Millinery and Millinery Goods",
+      "text": "Coleman D. C. Mrs. 268 Cottage Grove av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_276694",
+      "page": 1051,
+      "line": 276694,
+      "trade": "Millinery and Millinery Goods",
+      "heading": "Millinery and Millinery Goods",
+      "text": "Devoy Ellen H. Mrs. 110 W. Madison"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_277248",
+      "page": 1053,
+      "line": 277248,
+      "trade": "Neck Ties",
+      "heading": "Neck Ties (manufacturers)",
+      "text": "Thomas J. & H. Y. Lazear, lul and 103 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_277265",
+      "page": 1053,
+      "line": 277265,
+      "trade": "News Depots",
+      "heading": "News Depots",
+      "text": "Dovle Marv Mrs. 371 S. Canal"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_277281",
+      "page": 1053,
+      "line": 277281,
+      "trade": "News Depots",
+      "heading": "News Depots",
+      "text": "Greenman Lucinda Mrs. 212 W. Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_277303",
+      "page": 1053,
+      "line": 277303,
+      "trade": "News Depots",
+      "heading": "News Depots",
+      "text": "Moore W. T. 117 W. Madison"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_278010",
+      "page": 1056,
+      "line": 278010,
+      "trade": "Oysters",
+      "heading": "Oysters (wholesale)",
+      "text": "Ryder A. 45 Adams, 19 State st. Market, 6 Chicago"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_278014",
+      "page": 1056,
+      "line": 278014,
+      "trade": "Oysters",
+      "heading": "Oysters (wholesale)",
+      "text": "Thomas A. & Co. (packers), 77 Monroe"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_278454",
+      "page": 1057,
+      "line": 278454,
+      "trade": "Paper Dealers",
+      "heading": "Paper Dealers",
+      "text": "Badger & Hilton, 26 Michigan av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_278460",
+      "page": 1057,
+      "line": 278460,
+      "trade": "Paper Dealers",
+      "heading": "Paper Dealers",
+      "text": "BUTLER J. W. & CO. 144 and 146 Monroe"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_278471",
+      "page": 1057,
+      "line": 278471,
+      "trade": "Paper Dealers",
+      "heading": "Paper Dealers",
+      "text": "Culver, Page, Hoyne & Co. 118 and 120 Monroe"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_278472",
+      "page": 1057,
+      "line": 278472,
+      "trade": "Paper Dealers",
+      "heading": "Paper Dealers",
+      "text": "Dwight & Co. 144 and 146 Monroe"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_278608",
+      "page": 1061,
+      "line": 278608,
+      "trade": "Paper Hangings",
+      "heading": "Paper Hangings",
+      "text": "BO WEN IRA P. & CO. (whol.) 107 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_278612",
+      "page": 1061,
+      "line": 278612,
+      "trade": "Paper Hangings",
+      "heading": "Paper Hangings",
+      "text": "Drake Alexander, 184 Clark and 178 W. Madison"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_278618",
+      "page": 1061,
+      "line": 278618,
+      "trade": "Paper Hangings",
+      "heading": "Paper Hangings",
+      "text": "Fross & Brookfelt. 72 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_278619",
+      "page": 1061,
+      "line": 278619,
+      "trade": "Paper Hangings",
+      "heading": "Paper Hangings",
+      "text": "Jones Richard, 200 W. Madison"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_278626",
+      "page": 1061,
+      "line": 278626,
+      "trade": "Paper Hangings",
+      "heading": "Paper Hangings",
+      "text": "Neff Peter. 107 N. Clark"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_280224",
+      "page": 1068,
+      "line": 280224,
+      "trade": "Plumbers, Gas and Steam Pipe Fitters",
+      "heading": "Plumbers, Gas and Steam Pipe Fitters",
+      "text": "Adam- & Burke. 88 N. Clark"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_280236",
+      "page": 1068,
+      "line": 280236,
+      "trade": "Plumbers, Gas and Steam Pipe Fitters",
+      "heading": "Plumbers, Gas and Steam Pipe Fitters",
+      "text": "Brever C. A Co. 47 W. Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_280237",
+      "page": 1068,
+      "line": 280237,
+      "trade": "Plumbers, Gas and Steam Pipe Fitters",
+      "heading": "Plumbers, Gas and Steam Pipe Fitters",
+      "text": "Brooks M. (i. 279 W. Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_280251",
+      "page": 1068,
+      "line": 280251,
+      "trade": "Plumbers, Gas and Steam Pipe Fitters",
+      "heading": "Plumbers, Gas and Steam Pipe Fitters",
+      "text": "Herbst William. 49 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_280262",
+      "page": 1068,
+      "line": 280262,
+      "trade": "Plumbers, Gas and Steam Pipe Fitters",
+      "heading": "Plumbers, Gas and Steam Pipe Fitters",
+      "text": "Kendrick S. 73 S. Canal"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_280263",
+      "page": 1068,
+      "line": 280263,
+      "trade": "Plumbers, Gas and Steam Pipe Fitters",
+      "heading": "Plumbers, Gas and Steam Pipe Fitters",
+      "text": "Kendrick & Schell, 116 W. Lake"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_280743",
+      "page": 1070,
+      "line": 280743,
+      "trade": "Provision Dealers",
+      "heading": "Provision Dealers",
+      "text": "Wrate A. & Co. 38 N. Clark"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_281975",
+      "page": 1076,
+      "line": 281975,
+      "trade": "Restaurants",
+      "heading": "Restaurants",
+      "text": "Botto Joseph. 655 Archer av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_282406",
+      "page": 1080,
+      "line": 282406,
+      "trade": "Saddle and Harness Makers",
+      "heading": "Saddle and Harness Makers",
+      "text": "Baab Peter, 25 W. Randolph and 499 S. Canal"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_282408",
+      "page": 1080,
+      "line": 282408,
+      "trade": "Saddle and Harness Makers",
+      "heading": "Saddle and Harness Makers",
+      "text": "Bennett P. R. 117 W. Lake"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_282412",
+      "page": 1080,
+      "line": 282412,
+      "trade": "Saddle and Harness Makers",
+      "heading": "Saddle and Harness Makers",
+      "text": "Blum Fred, 223 W. Lake"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_282426",
+      "page": 1080,
+      "line": 282426,
+      "trade": "Saddle and Harness Makers",
+      "heading": "Saddle and Harness Makers",
+      "text": "Dippe A. 75 W. Lake"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_282430",
+      "page": 1080,
+      "line": 282430,
+      "trade": "Saddle and Harness Makers",
+      "heading": "Saddle and Harness Makers",
+      "text": "Flinn John. 195 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_282436",
+      "page": 1080,
+      "line": 282436,
+      "trade": "Saddle and Harness Makers",
+      "heading": "Saddle and Harness Makers",
+      "text": "Hanisch R. 196 W. Randolph"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_282577",
+      "page": 1080,
+      "line": 282577,
+      "trade": "Saloons",
+      "heading": "Saloons",
+      "text": "Ackhoff H. 91 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_282578",
+      "page": 1080,
+      "line": 282578,
+      "trade": "Saloons",
+      "heading": "Saloons",
+      "text": "Adams H. 321 State"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_282579",
+      "page": 1080,
+      "line": 282579,
+      "trade": "Saloons",
+      "heading": "Saloons",
+      "text": "Adler & Co. 252 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_282582",
+      "page": 1080,
+      "line": 282582,
+      "trade": "Saloons",
+      "heading": "Saloons",
+      "text": "Ahles W. 310 W. Madison"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_282584",
+      "page": 1080,
+      "line": 282584,
+      "trade": "Saloons",
+      "heading": "Saloons",
+      "text": "Albert A. 422 Archer av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_282585",
+      "page": 1080,
+      "line": 282585,
+      "trade": "Saloons",
+      "heading": "Saloons",
+      "text": "Albrecht L. 385 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_282586",
+      "page": 1080,
+      "line": 282586,
+      "trade": "Saloons",
+      "heading": "Saloons",
+      "text": "Allen David, 243 Kinzie"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_285817",
+      "page": 1094,
+      "line": 285817,
+      "trade": "Spring Beds",
+      "heading": "Spring Beds",
+      "text": "McDonough. Price & Co. 31 and 33 S. Canal"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_285830",
+      "page": 1094,
+      "line": 285830,
+      "trade": "Stained Glass",
+      "heading": "Stained Glass",
+      "text": "CARSE W. S. 147 S. Canal"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_287418",
+      "page": 1102,
+      "line": 287418,
+      "trade": "Teas, Coffee and Spices",
+      "heading": "Teas, Coffee and Spices",
+      "text": "Gordon B. M. & Co. 161 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_287422",
+      "page": 1102,
+      "line": 287422,
+      "trade": "Teas, Coffee and Spices",
+      "heading": "Teas, Coffee and Spices",
+      "text": "Jevne C. 1 and 3 N. Clark"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_287428",
+      "page": 1102,
+      "line": 287428,
+      "trade": "Teas, Coffee and Spices",
+      "heading": "Teas, Coffee and Spices",
+      "text": "Pacific Tea Co. 18 N. Clark"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_287796",
+      "page": 1104,
+      "line": 287796,
+      "trade": "Trunks",
+      "heading": "Trunks",
+      "text": "Flavell Georse W. 131 W. Randolph, and 61 Clark"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_287802",
+      "page": 1104,
+      "line": 287802,
+      "trade": "Trunks",
+      "heading": "Trunks",
+      "text": "Mason James, 15 S. Halsted"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_287809",
+      "page": 1104,
+      "line": 287809,
+      "trade": "Trunks",
+      "heading": "Trunks",
+      "text": "Smith B. F. & Co. 57 W. Randolph, also 124 Uau-"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_288728",
+      "page": 1110,
+      "line": 288728,
+      "trade": "Window Shades",
+      "heading": "Window Shades (wholesale)",
+      "text": "BOWEN IRA P. & CO. 107 Wabash av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_288783",
+      "page": 1110,
+      "line": 288783,
+      "trade": "Wines and Liquors",
+      "heading": "Wines and Liquors (wholesale)",
+      "text": "Glade & Sievers. 51 W. Lake"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_288787",
+      "page": 1110,
+      "line": 288787,
+      "trade": "Wines and Liquors",
+      "heading": "Wines and Liquors (wholesale)",
+      "text": "Hartman Bros. 108 W. Harrison, and 614 S. Jedcr-"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_288794",
+      "page": 1110,
+      "line": 288794,
+      "trade": "Wines and Liquors",
+      "heading": "Wines and Liquors (wholesale)",
+      "text": "Junker & Schwahn. 132 and 131 N. Clark"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_289076",
+      "page": 1112,
+      "line": 289076,
+      "trade": "Wood and Coal",
+      "heading": "Wood and Coal",
+      "text": "Baker Thomas J. 98 W. Madison"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_289079",
+      "page": 1112,
+      "line": 289079,
+      "trade": "Wood and Coal",
+      "heading": "Wood and Coal",
+      "text": "Bates Robert C. 203 W. Madison"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_289080",
+      "page": 1112,
+      "line": 289080,
+      "trade": "Wood and Coal",
+      "heading": "Wood and Coal",
+      "text": "Baum n J. 77 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_289083",
+      "page": 1112,
+      "line": 289083,
+      "trade": "Wood and Coal",
+      "heading": "Wood and Coal",
+      "text": "Boser & Boese. 252 N. Clark"
+    },
+    {
+      "candidate_id": "edwards1871_ocr_289091",
+      "page": 1112,
+      "line": 289091,
+      "trade": "Wood and Coal",
+      "heading": "Wood and Coal",
+      "text": "Dunne M. 343 Archer av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_289099",
+      "page": 1112,
+      "line": 289099,
+      "trade": "Wood and Coal",
+      "heading": "Wood and Coal",
+      "text": "Giese J. 285 Milwaukee av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_289100",
+      "page": 1112,
+      "line": 289100,
+      "trade": "Wood and Coal",
+      "heading": "Wood and Coal",
+      "text": "Gorman A.F. 20 Blue Island av."
+    },
+    {
+      "candidate_id": "edwards1871_ocr_289275",
+      "page": 1112,
+      "line": 289275,
+      "trade": "Worsted Goods",
+      "heading": "Worsted Goods",
+      "text": "Timm A. C. 25 N. Clark"
+    }
+  ]
+}

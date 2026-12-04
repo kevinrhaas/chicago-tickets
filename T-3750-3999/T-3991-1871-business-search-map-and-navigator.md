@@ -30,3 +30,7 @@ Owner approved 2026-12-04, improvement #5. Own UI/index integration, not extract
 - Map optional business layer with clustered/filtered pins, accurate confidence, source links, inspect and safe walk/Go-to actions. Distinguish business listing and rendered storefront location; map approximate positions honestly, no claim of exact lot. No generic fictive shop presented as attested firm.
 - Reuse current 732 records and accept new catalog/crosswalk without UI changes. Stable IDs and deep links; keyboard, mouse, touch and controller parity, accessible layout and return to active jaunt. Avoid existing mobile Inspect overlap; coordinate rather than duplicate T-3968's remaining acceptance.
 - Test search and map for named firm, multi-address firm, upstairs office, unlocated firm, generic trade and no results; desktop/phone, all tiers, memory/draw budgets, no new heavy geometry.
+
+## Integration seam — 2026-12-04
+
+`main.js` loads `businesses/index.json` only when the scene enables the businesses layer and passes it to `createDestinations`. The current destination adapter only resolves a premises location when its structure ID exists in the registry. Context frontage firms need a separate, explicit adapter for their resolved role/face/approach point (and card-only when unresolved); don't fabricate a structure ID or use the frontage midpoint as a safe walk target. Reuse existing business detail and confidence filters, rather than duplicating Go-to.

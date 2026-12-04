@@ -30,3 +30,7 @@ Owner approved 2026-12-04, interactive business improvements #3. Work in paralle
 - Deliver a reproducible first expanded cohort on West Lake, West Randolph, West Madison, South Water and North Clark where evidence permits; count all accepted/ambiguous/rejected candidates per street and document remaining citywide coverage. Use original directory scans to verify a stratified sample. Do not impose an arbitrary target by inventing firms.
 - Publish engine-neutral catalog rows for both located and unlocated firms; map placement is a separate crosswalk (T-3990). Search consumers T-3991 and proprietor T-3992 use stable IDs. Keep current 732 entries/locations intact; new signage only where location supports it. Avoid assigning shop signs to documented residential/park frontage (T-3984/3985).
 - Generator reproducibility, schema/source validation, named assignment regression and desktop/mobile budgets; report exact before/after coverage and independent evidence.
+
+## First candidate triage — 2026-12-04
+
+Screened the 452 retained OCR examples from T-3969; 158 contain directional streets or other potentially out-of-core street mentions. [Candidate evidence](../evidence/1871-business-expansion-T-3989/candidates.json) retains the exact raw entry, OCR SHA, page and line, and candidate ID. This is a re-reading, not 158 newly verified businesses; the next pass must verify the printed pages, deduplicate and determine actual address coverage.
