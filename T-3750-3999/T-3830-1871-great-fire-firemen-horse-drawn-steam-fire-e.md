@@ -58,3 +58,19 @@ Desktop, before and after:
 An engine passing on Franklin Street at 11:30 p.m., and at State Street bridge after the Water Works fell (before, then after):
 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/ec364eef43e7b4e9c4118a5f9b2491b4aa83f4cd/evidence/firemen-2026-12-04/phone-5-engine-passes.jpg?raw=true" width=300> <img src="//github.com/kevinrhaas/chicago-evidence/blob/ec364eef43e7b4e9c4118a5f9b2491b4aa83f4cd/evidence/firemen-2026-12-04/phone-before-6-drafting-at-the-river.jpg?raw=true" width=300> <img src="//github.com/kevinrhaas/chicago-evidence/blob/ec364eef43e7b4e9c4118a5f9b2491b4aa83f4cd/evidence/firemen-2026-12-04/phone-6-drafting-at-the-river.jpg?raw=true" width=300> <img src="//github.com/kevinrhaas/chicago-evidence/blob/ec364eef43e7b4e9c4118a5f9b2491b4aa83f4cd/evidence/firemen-2026-12-04/phone-7-suction-in-the-river.jpg?raw=true" width=300>
+
+## Completion, second part (2026-12-04, PR #2686)
+
+Kevin asked where Forquer Street was. It is now drawn on the 1871 plan from the 1870 map, one block north of Taylor from Blue Island Avenue to Lumber Street (liberty L-1871-forquer-street). Chicago No. 5 is staged in free roam at its plug at Forquer and Jefferson from 9:35 PM (Andreas v. 2 p. 712: Schimmels, Kenyon, Coleman, Conway): suction to the plug, a line down Jefferson to Taylor, the breakdown, boards carried to feed the firebox, then at work again. Before (left) and after (right), 21:35 on 8 October:
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/9759e222256c8858ef7308e970ae580e0018bf6a/evidence/forquer-no5-2026-12-04/desktop-before-2-at-the-plug-on-forquer.jpg?raw=true" width=400> <img src="//github.com/kevinrhaas/chicago-evidence/blob/9759e222256c8858ef7308e970ae580e0018bf6a/evidence/forquer-no5-2026-12-04/desktop-2-at-the-plug-on-forquer.jpg?raw=true" width=400>
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/9759e222256c8858ef7308e970ae580e0018bf6a/evidence/forquer-no5-2026-12-04/desktop-before-3-stream-on-taylor.jpg?raw=true" width=400> <img src="//github.com/kevinrhaas/chicago-evidence/blob/9759e222256c8858ef7308e970ae580e0018bf6a/evidence/forquer-no5-2026-12-04/desktop-3-stream-on-taylor.jpg?raw=true" width=400>
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/9759e222256c8858ef7308e970ae580e0018bf6a/evidence/forquer-no5-2026-12-04/desktop-before-4-down-forquer-street.jpg?raw=true" width=400> <img src="//github.com/kevinrhaas/chicago-evidence/blob/9759e222256c8858ef7308e970ae580e0018bf6a/evidence/forquer-no5-2026-12-04/desktop-4-down-forquer-street.jpg?raw=true" width=400>
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/9759e222256c8858ef7308e970ae580e0018bf6a/evidence/forquer-no5-2026-12-04/desktop-before-5-boards-for-the-firebox.jpg?raw=true" width=400> <img src="//github.com/kevinrhaas/chicago-evidence/blob/9759e222256c8858ef7308e970ae580e0018bf6a/evidence/forquer-no5-2026-12-04/desktop-5-boards-for-the-firebox.jpg?raw=true" width=400>
+
+Phone (390×780):
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/9759e222256c8858ef7308e970ae580e0018bf6a/evidence/forquer-no5-2026-12-04/phone-before-2-at-the-plug-on-forquer.jpg?raw=true" width=240> <img src="//github.com/kevinrhaas/chicago-evidence/blob/9759e222256c8858ef7308e970ae580e0018bf6a/evidence/forquer-no5-2026-12-04/phone-2-at-the-plug-on-forquer.jpg?raw=true" width=240> <img src="//github.com/kevinrhaas/chicago-evidence/blob/9759e222256c8858ef7308e970ae580e0018bf6a/evidence/forquer-no5-2026-12-04/phone-3-stream-on-taylor.jpg?raw=true" width=240>
