@@ -85,7 +85,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     "you can add a chunk of tickets below the south through time and start working them in parallel"). One band for its own
 # ---     agents, worked in parallel: streets and names, surfaces and walks, dense downtown, the fire, the landmarks, people and
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
-T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
 T-3968 — 1871 storefront businesses: discoverable Inspect, directory citations and historical confidence
 T-3989 — 1871 expand documented businesses beyond the eight downtown streets
 T-3990 — 1871 refine business locations from period maps, photographs and address anchors
