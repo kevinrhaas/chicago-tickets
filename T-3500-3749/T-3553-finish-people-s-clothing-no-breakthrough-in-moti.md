@@ -324,3 +324,16 @@ The dressed actor reproduced visible knee skin in the weeding pose at each detai
 The tested code and regression are staged in tree `0a259034d87a6bc16c93fb0189cbdc9c0cd06bc0` against `chicago@65aeb951d690abbf4398806db11f64207c3e7452`. Repository preflight is in progress. This checkpoint covers the kneeling report in the existing clothing ticket.
 
 The gardening repair is included in [PR #2625](https://github.com/kevinrhaas/chicago/pull/2625) with the 1871 jacket repair. [Combined repository gate](https://github.com/kevinrhaas/chicago/actions/runs/46952487074)
+
+## Found 2026-12-04 (PR 2663) — people movement audit (Kevin: "look at all the people movement and scenes ... awkward motion ... people disappearing or walking through objects or walls")
+
+- Standers eased apart slid over the ground with their feet still (36 slides in 200 frames at the 1812 garrison). They now plant their feet and shuffle after their body.
+- Walk starts leapt 0.5-1.3 m; sentries' looped beats flipped 177° in a frame; legs froze turning on the spot; crowd figures waiting for a body leapt when settled. All fixed.
+- 1835 soldiers out at the barracks stood against or in its wall: rings now kept clear of buildings. Great Fire, Crosby's: staged fleeing figures walked through one standing; staged figures are now kept apart.
+- Left (no tickets): 0.5 m vertical pops at a raised plank-walk edge at the 1871 Sherman House stop; figures 30-60 m off can turn 55° in a frame; 1812 sentries Adams and Allin 0.25 m inside the inflated palisade line; brief child overlaps at the garrison door; the 1835 muster is a ring round crates where a line would read better.
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/e0b3f69cdd115337fd386544a9983d7ff82b0de4/evidence/t-3553-people-motion-2026-12-04/shuffle-feet-before-after.png?raw=true" width="900">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/e0b3f69cdd115337fd386544a9983d7ff82b0de4/evidence/t-3553-people-motion-2026-12-04/1835-barracks-before.jpg?raw=true" width="640">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/e0b3f69cdd115337fd386544a9983d7ff82b0de4/evidence/t-3553-people-motion-2026-12-04/1835-barracks-after.jpg?raw=true" width="640">
