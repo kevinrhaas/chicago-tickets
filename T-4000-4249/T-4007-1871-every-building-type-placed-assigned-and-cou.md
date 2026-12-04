@@ -1,7 +1,7 @@
 ---
 id: T-4007
 title: 1871: every building type placed, assigned and counted (Kevin's 75-type list)
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-04
 closed: null
-pr: null
+pr: 2688
 claimed_by: run 12/4/2026, 2:55:29 PM CT
 blocked_on: null
 needs_bake: false
@@ -30,3 +30,16 @@ Audit (Claude Doc "1871 building types: coverage audit"): 14 covered, 31 partly,
 Work (grouped, no per-building tickets): (1) occupancy: Edwards 1871 classified + alphabetical listings placed on the city's fillers citywide by old street numbers, the rest estimated by street and district rates; cards and signs; (2) housing forms and the dwelling count against the 1870 census (rear cottages, shanties, tenements/flats, boarding houses, summer kitchens, greenhouses, privies); (3) named works (breweries, malt, distilleries, packers, tanneries, foundries, implement works, wagon/carriage/furniture, cooperages, planing and flour mills, brickyards, coal/wood/stone yards, ice houses, gas works, printing plants); (4) transport leftovers (roundhouses and car shops, bridge tenders' houses, tollhouses); (5) culture and religion (theatres, halls, Academy of Science, library, colleges, Dexter Park, synagogues, churches from Edwards' list, rectories and convents, named mansions).
 
 **Acceptance:** every one of the 75 types is present in the 1871 city or written up as absent with its reason; every directory-listed establishment of the listed trades that the numbering can place stands at its block face with its listing on the card; unplaced fillers carry an estimated use graded reconstructed; dwelling units (with household sizes) reach the 1870 census population or the shortfall is stated; phone Light triangles stay under the T-4001 line; gate green.
+
+## Result (PR #2688)
+
+Edwards' 1871 directory now stands on the city: 2,335 buildings carry a printed listing and 9,822 an estimated trade; 391 works, churches and places stand at their printed addresses; lots gain rear cottages, shanties, summer kitchens, conservatories and privies. Housing: the drawn city houses about 216,940 of 334,270 (fillers at ~13 m against 25 ft lots); workplaces about 85,084 of ~126,294 workers. Phone Light worst downtown view 1,296,180 triangles, under the 1,305,000 line.
+
+| before | after |
+|---|---|
+| ![](https://github.com/kevinrhaas/chicago-evidence/blob/80964cf38bbe09b0a185dcc719d9f39a73a4aff9/evidence/T-4007-1871-building-types/north-state-breweries-desktop-before.jpg?raw=true) | ![](https://github.com/kevinrhaas/chicago-evidence/blob/80964cf38bbe09b0a185dcc719d9f39a73a4aff9/evidence/T-4007-1871-building-types/north-state-breweries-desktop-after.jpg?raw=true) |
+| ![](https://github.com/kevinrhaas/chicago-evidence/blob/80964cf38bbe09b0a185dcc719d9f39a73a4aff9/evidence/T-4007-1871-building-types/fort-wayne-round-house-desktop-before.jpg?raw=true) | ![](https://github.com/kevinrhaas/chicago-evidence/blob/80964cf38bbe09b0a185dcc719d9f39a73a4aff9/evidence/T-4007-1871-building-types/fort-wayne-round-house-desktop-after.jpg?raw=true) |
+| ![](https://github.com/kevinrhaas/chicago-evidence/blob/80964cf38bbe09b0a185dcc719d9f39a73a4aff9/evidence/T-4007-1871-building-types/west-sangamon-low-desktop-before.jpg?raw=true) | ![](https://github.com/kevinrhaas/chicago-evidence/blob/80964cf38bbe09b0a185dcc719d9f39a73a4aff9/evidence/T-4007-1871-building-types/west-sangamon-low-desktop-after.jpg?raw=true) |
+| ![](https://github.com/kevinrhaas/chicago-evidence/blob/80964cf38bbe09b0a185dcc719d9f39a73a4aff9/evidence/T-4007-1871-building-types/west-side-rear-cottage-yard-desktop-before.jpg?raw=true) | ![](https://github.com/kevinrhaas/chicago-evidence/blob/80964cf38bbe09b0a185dcc719d9f39a73a4aff9/evidence/T-4007-1871-building-types/west-side-rear-cottage-yard-desktop-after.jpg?raw=true) |
+
+![](https://github.com/kevinrhaas/chicago-evidence/blob/80964cf38bbe09b0a185dcc719d9f39a73a4aff9/evidence/T-4007-1871-building-types/listed-office-desktop-1280x800.png?raw=true)
