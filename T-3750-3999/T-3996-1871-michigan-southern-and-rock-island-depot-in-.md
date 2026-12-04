@@ -1,7 +1,7 @@
 ---
 id: T-3996
 title: 1871 Michigan Southern and Rock Island depot in its block between Jackson and Van Buren, the line laid up LaSalle Street's line into its train shed
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-04
-closed: null
+closed: 2026-12-04
 pr: 2669
 claimed_by: run 12/4/2026, 5:32:43 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-04T15:39:47Z
 claimed_run: null
 claimed_at: 2026-12-04T11:32:44.689Z
 decision: null
