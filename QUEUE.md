@@ -167,3 +167,4 @@ T-3998 — Furnish cleared Places from a shared starter library
 T-3999 — Compare the Wine Store lounge in four matched views
 T-4000 — Verify refurnishing on a second MatterPak
 T-4001 — 1871 under the phone limits: Light triangles to 1.305M and downtown phone memory under 900 MB
+T-4002 — 1871 north docks ground flashes as you walk
