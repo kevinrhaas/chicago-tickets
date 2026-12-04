@@ -17,7 +17,7 @@ needs_bake: false
 closed_at: null
 claimed_run: https://chatgpt.com/c/6b12eff7-2d54-83ea-936b-d2b0021800ec
 claimed_at: 2026-12-04T16:59:04.968Z
-decision: null
+decision: pending
 decision_answer: null
 ---
 
@@ -28,3 +28,14 @@ Import a checked MatterPak from Places into a private preview and library.
 Kevin’s invitation update (2026-12-04): add an independent Places Import waitlist, explicit approval and server-enforced entitlement. Waiting grants no uploads. Only approved accounts on a ready service see Import Model. Verify sign-in, pending/reload, admin approval, denied direct API requests and library ownership with fixtures. Keep public Places available.
 
 Recovery checkpoint on dev base bf2a37e065ec070e07b621b5e62dabafbe93ba34: [pre-waitlist source patch](https://github.com/kevinrhaas/chicago-evidence/blob/7beefff81312fdce84af69be35f35ba63a9732d8/evidence/t4003-places-import-2026-12-04/recovered.patch), SHA-256 5deed784881f14e2ca74e283cf799a0ae1d4663f052453a69413518f605113cb. This checkpoint predates invitation enforcement.
+
+## Decision needed
+
+**Question:** The dev rules workflow releases to chicago-61643, shared with production. Which rollout is authorized after integrated verification?
+
+- (a) Keep the merge paused for dev-isolated Firestore rules.
+- (b) Allow this reviewed shared rules release with the dev merge; keep hosted imports disabled and keep the production website untouched.
+
+**Recommendation:** (a) Keep the merge paused for dev-isolated Firestore rules. — The current request authorizes dev and prohibits production deployment. Both choices still require the full integrated gates.
+
+**Asked:** 2026-12-04. Answer on Manager's 4D Board, or set `decision: answered` and `decision_answer: <letter>` in this file.
