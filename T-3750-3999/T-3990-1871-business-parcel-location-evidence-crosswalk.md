@@ -37,3 +37,5 @@ Confirmed actual stable frontage IDs in data/context/1871/directory_fronts.json 
 ## Cloud integration verification — 2026-12-04
 
 Seven existing address records were checked against directory pages, maps and photographs. Three have corroborated corners, one a corroborated block, two inferred intervals and one only an attested address. No lot was solved and no geometry moved. The photographed numbers 124 and 118 support the north Lake block; the intermediate reading does not establish Cogswell at an exact entrance. The crosswalk and historical-number residual checks passed.
+
+The seven placement crosswalk checks passed on dev bf2a37e065 with the staged integration. All 24,966 newly regenerated lot rows and all 413 household assignments match that upstream version; only the lot input checksum changes.

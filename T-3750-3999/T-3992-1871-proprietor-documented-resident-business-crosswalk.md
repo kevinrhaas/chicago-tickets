@@ -106,3 +106,5 @@ The earlier 14 individual assessments and the 22 additional named people below a
 For Edmund A. West and Lester Legrand Bond the 1867 West & Bond entry (OCR 191834–191836) resolves the initials. For John K. Stearns the 1867 Moore & Stearns entry (128647–128649) supplies the full name and confirms the insurance agency. The 1871 clerk entry at another firm is unaffiliated with this crosswalk.
 
 **Foote correction held outside the owner crosswalk.** [Edwards 1871, original printed p. 325, right column](https://archive.org/download/edwardsannualdir141871chic/page/n318/mode/1up) reads Dewitt C. Foote, cigars at 57 Randolph. The classified listing, OCR 264043, agrees. Preserve the frozen firm identifier `dewitt_c_poole_57_randolph` and its geometry and assignments. Correct its search/display name in the directory overlay. The two listings establish the tobacconist’s identity but do not give an explicit proprietor role.
+
+The rebased candidate preserves 27 documented person-to-firm links. The source-use rebuild resolves all 897 registered source IDs; the all-scene and source-use checks pass on dev bf2a37e065.

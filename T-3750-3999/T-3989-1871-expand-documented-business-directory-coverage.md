@@ -42,3 +42,5 @@ Re-read the committed candidate evidence (blob 4e8694d8b9834ac408f3e4db4f1397dce
 ## Cloud integration verification — 2026-12-04
 
 The integrated catalog has 755 address listings on 13 streets. Its first 23 additions have printed-page evidence and no assigned frontage. The original 732 stable IDs and 74 calibrated faces are preserved. The two sources for Dewitt C. Foote at 57 Randolph are printed pp. 325 and 996 (Archive images 318 and 993). The OCR form Poole remains an alias on the original ID. The original OCR reproduces the catalog byte for byte.
+
+The recovered integration is staged against dev bf2a37e065. The pinned Edwards OCR reproduces the catalog on this base. All 732 preexisting IDs and 74 calibrated faces are preserved, and the 23 additional listings remain unlocated.
