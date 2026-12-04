@@ -163,3 +163,4 @@ T-4001 — 1871 under the phone limits: Light triangles to 1.305M and downtown p
 T-4003 — Import a checked MatterPak from Places into a private preview and library
 #   ? T-4003 DECISION: The dev rules workflow releases to chicago-61643, shared with production. Which rollout is authorized after integrated verification? — (a) Keep the merge paused for dev-isolated Firestore rules.  (b) Allow this reviewed shared rules release with the dev merge; keep hosted imports disabled and keep the production website untouched. — recommended: (a)
 T-4004 — Attribute signed-in public Places visits in the Visitors console
+T-4005 — 1871 photo-matched to the bird's-eye views (Davis 1871, Ruger 1868, Flint 1872): Lake Park, the ball ground, the Illinois Central yard and breakwater, the Great Central Depot, and the churches and blocks the views draw that the scene lacks or draws wrong
