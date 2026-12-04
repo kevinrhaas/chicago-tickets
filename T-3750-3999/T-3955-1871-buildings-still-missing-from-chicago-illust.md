@@ -1,7 +1,7 @@
 ---
 id: T-3955
 title: 1871 buildings still missing, from Chicago Illustrated (Jevne & Almini), the Clark album and Carbutt's stereographs: churches, schools, halls, hotels and works the city had
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-30
 closed: null
-pr: null
+pr: 2665
 claimed_by: run 12/3/2026, 11:56:50 PM CT
 blocked_on: null
 needs_bake: false
