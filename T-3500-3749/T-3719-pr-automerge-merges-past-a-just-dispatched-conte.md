@@ -1,7 +1,7 @@
 ---
 id: T-3719
 title: pr-automerge merges past a just-dispatched content build: a workflow_dispatch run that has no check runs yet reads as 'nothing missing'
-state: review
+state: done
 epic: META
 requested_by: loop
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-21
-closed: null
+closed: 2026-12-04
 pr: kevinrhaas/polecat-platform#226
 claimed_by: run 11/27/2026, 7:23:07 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-04T14:33:57Z
 claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/46004843359
 claimed_at: 2026-11-27T13:23:08.277Z
 decision: null
@@ -39,3 +39,5 @@ When it reads the gate, `pr-automerge` should treat a workflow run on the head S
 ## Queue audit, December 2, 2026
 
 [PR #226](https://github.com/kevinrhaas/polecat-platform/pull/226) is in review, and its current head `8e53265` passed [GitHub CI](https://github.com/kevinrhaas/polecat-platform/actions/runs/46007413240). The earlier janitor run timed out while waiting for network idle on the launcher. The same head passed the existing launcher and shell smoke in desktop and mobile Chromium on December 2, including the mobile drawer, and all 108 GH REST self-tests passed. WebKit was unavailable for the rerun.
+
+**Done 2026-12-04:** [polecat-platform PR 226](https://github.com/kevinrhaas/polecat-platform/pull/226) merged (2026-12-04T14:33:57Z, squash 8301e32) on Kevin's go-ahead in the queue review thread. Its own self-test (`.github/steward/test-gh-rest.sh`, merged with main) passed 108 checks first. Closed by hand because `settle` reads PR numbers in kevinrhaas/chicago only. No picture: a pipeline change with nothing to see.
