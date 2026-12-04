@@ -1,7 +1,7 @@
 ---
 id: T-3995
 title: Refurnish a cleared Place from its furniture catalog
-state: review
+state: done
 epic: PIPELINE
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-04
-closed: null
+closed: 2026-12-04
 pr: 2666
 claimed_by: Codex Places 12/4/2026, 5:21:45 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-04T12:32:58Z
 claimed_run: null
 claimed_at: 2026-12-04T11:21:55.387Z
 decision: null
