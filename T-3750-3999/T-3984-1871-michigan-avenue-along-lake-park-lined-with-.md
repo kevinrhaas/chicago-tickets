@@ -1,7 +1,7 @@
 ---
 id: T-3984
 title: 1871 Michigan Avenue along Lake Park lined with houses, not shops: row houses, mansard houses and villas behind yards from Washington to Twelfth (Carbutt, Whitefield, Chicago Illustrated, Ruger, Edwards 1871); Dearborn Park left open between Randolph and Washington
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-03
 closed: null
-pr: null
+pr: 2653
 claimed_by: run 12/3/2026, 7:18:55 PM CT
 blocked_on: null
 needs_bake: false
