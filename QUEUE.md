@@ -89,7 +89,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 T-3917 — 1871 Great Fire: people standing in the lake on the North Side sands, and the gunpowder at Harrison Street and Wabash Avenue on Monday (each needs a stop, or a view, that has the place in sight at its hour; no stop does today)
 T-3996 — 1871 Michigan Southern and Rock Island depot in its block between Jackson and Van Buren, the line laid up LaSalle Street's line into its train shed
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
-T-3985 — 1871 parks and squares drawn as the sources show them: Dearborn Park, Washington Square, Union, Jefferson, Vernon and Wicker parks, Lincoln Park and the old City Cemetery, with grass, walks, fences and trees
 T-3968 — 1871 storefront businesses: discoverable Inspect, directory citations and historical confidence
 T-3989 — 1871 expand documented businesses beyond the eight downtown streets
 T-3990 — 1871 refine business locations from period maps, photographs and address anchors
