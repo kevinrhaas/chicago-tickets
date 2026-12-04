@@ -347,3 +347,14 @@ The gardening repair is included in [PR #2625](https://github.com/kevinrhaas/chi
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/2357a2f8a2eda6a3f79170e80ac38983751c46ce/evidence/fleet-pop-1871-3553-2026-12-04/desktop-walk-up-before-after.jpg?raw=true" width="900">
 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/2357a2f8a2eda6a3f79170e80ac38983751c46ce/evidence/fleet-pop-1871-3553-2026-12-04/mobile-walk-up-before-after.jpg?raw=true" width="700">
+
+## Found 2026-12-04 (PR 2680) — crowds at the 1904 front gates (Kevin: "i like that there are people outside in 1904 but sometimes it gets excessively crowded could you prevent crowds there?")
+
+1912 Prairie, 9:15 AM, 1 July: 12 of the Lowdens' household at the gate and walk. Cause: every Prairie household's days came from one template, so a whole household was out of its front door at the same hours (15 of 16 at 1912; 52 of 69 front doors had four or more out at once; the 6 PM talk had everyone). And a talker with no free partner out called another out of the house.
+
+- `tools/prairie_people.py` `household_times`: at most 3 of a household out before its door at any quarter hour (a supervised child counts with their adult); everyone keeps three outings a day in every season, a big household's shortened alike and laid through the hours. Those out together stand 1.6 m apart where the frontage has room (2,311 close pairs -> 38).
+- `human-days.js` `householdOutAt` / `householdOut` (3 for 1904): a talk calls no fourth of a household out of its door.
+- Gates: test_prairie_people.py (cap, no outing lost, spacing), test_human_days.mjs (talk cap). Liberty note under L-prairie-people-3548.
+
+![1912 Prairie 9:15 before/after](https://github.com/kevinrhaas/chicago-evidence/blob/5cf033fd854c6f28bb22df4e373f2ee7f77b2298/evidence/2026-12-04-t3553-front-gate-crowds/desktop-gate-before-after.jpg?raw=true)
+![1912 Prairie 6:15 PM before/after](https://github.com/kevinrhaas/chicago-evidence/blob/5cf033fd854c6f28bb22df4e373f2ee7f77b2298/evidence/2026-12-04-t3553-front-gate-crowds/desktop-evening-before-after.jpg?raw=true)
