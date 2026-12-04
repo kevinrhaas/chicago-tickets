@@ -39,3 +39,9 @@ Recovery checkpoint on dev base bf2a37e065ec070e07b621b5e62dabafbe93ba34: [pre-w
 **Recommendation:** (a) Keep the merge paused for dev-isolated Firestore rules. — The current request authorizes dev and prohibits production deployment. Both choices still require the full integrated gates.
 
 **Asked:** 2026-12-04. Answer on Manager's 4D Board, or set `decision: answered` and `decision_answer: <letter>` in this file.
+
+## Integration checkpoint
+
+Fixture accounts exercised the actual Places launcher and emulator rules for signing in, joining, reload, admin approval, approved/offline status and private service readiness. The local starter and bounded CPU worker imported the synthetic cedar room independently for two owners. Invalid or incomplete archives allocated no job. The five source textures matched the original bytes. The private library persisted a review flag across restart. An independent grant is required even for Cloud, app preview and admin accounts. The original archive attachment remains unavailable. A hosted trial still needs private compute, storage and networking. Semantic object confirmation, applying reviewed edits and derivative export remain follow-ups.
+
+Shared candidate on local branch `steward/t4003-private-places-import`, base `8ac910605f6f71b6e29fb67c352e6543311d7069`. Recovery snapshots and the latest saved patch are in the [evidence directory](https://github.com/kevinrhaas/chicago-evidence/tree/main/evidence/t4003-places-import-2026-12-04). Full gates are in progress. The dev rules workflow targets the shared Firebase project.
