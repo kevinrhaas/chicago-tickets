@@ -36,3 +36,25 @@ Research: `docs/RESEARCH/fire-night-scenes-3814/README.md`, section "Firemen, en
 **Acceptance:** at the barn stop the Little Giant works where Musham put it with its lines into the lot and its stream on the fire; at least one river-bank stop after 3:20 a.m. shows an engine drafting from the river; no engine works a hydrant after the Water Works burned; every placement cited or under a liberty; desktop and phone before/after pictures; light tier within its ceiling.
 
 **On a loop through the streets (Kevin, 2026-11-28: *"Right like the firemen could be on a loop / So you could stand and see them pass"*):** besides the engines at work at the jaunt stops, steam fire engines and hose carts, drawn by their horses with their companies running or riding alongside, run looped routes through the streets near the front. In the free walk's fire night, and at jaunt stops where the streets are in view, a visitor standing on a corner sees them come up and go past. Their routes follow the hour: toward the front from the engine houses, and to the river once the Water Works has fallen. Acceptance adds: standing on a corner near the front, an engine and its company pass within a minute or two, desktop and phone.
+
+## Completion (2026-12-04, PR #2681)
+
+The Little Giant now drives up Jefferson Street to the DeKoven Street plug at the barn stop, in the jaunt and in free roam. It works the plug with its suction. Musham and Campion run two lines through the lot, two neighbours help hold them, and the streams play on the fire. In free roam on fire night, engines and hose carriages pass with their crews toward the fire. After 3:20 a.m. they head for the river, and an engine drafts from the river on the quay beside the nearest street bridge's end. No engine works a hydrant after the Water Works burned, and there are none after the rain. Liberty: L-1871-firemen-3830. Chicago No. 5 is not staged because Forquer Street is not drawn on the 1871 plan. The engine and hose carriage are reconstructed bodies; no photograph of a named Chicago engine was found. Phones pay about 4,800 triangles per dressed engine.
+
+Before (dev) and after, the barn from the stand and the engine at work (phone):
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/ec364eef43e7b4e9c4118a5f9b2491b4aa83f4cd/evidence/firemen-2026-12-04/phone-before-4-from-the-stand.jpg?raw=true" width=300> <img src="//github.com/kevinrhaas/chicago-evidence/blob/ec364eef43e7b4e9c4118a5f9b2491b4aa83f4cd/evidence/firemen-2026-12-04/phone-4-from-the-stand.jpg?raw=true" width=300>
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/ec364eef43e7b4e9c4118a5f9b2491b4aa83f4cd/evidence/firemen-2026-12-04/phone-before-2-giant-at-work.jpg?raw=true" width=300> <img src="//github.com/kevinrhaas/chicago-evidence/blob/ec364eef43e7b4e9c4118a5f9b2491b4aa83f4cd/evidence/firemen-2026-12-04/phone-2-giant-at-work.jpg?raw=true" width=300>
+
+Desktop, before and after:
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/ec364eef43e7b4e9c4118a5f9b2491b4aa83f4cd/evidence/firemen-2026-12-04/desktop-before-1-giant-arrives.jpg?raw=true" width=640>
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/ec364eef43e7b4e9c4118a5f9b2491b4aa83f4cd/evidence/firemen-2026-12-04/desktop-1-giant-arrives.jpg?raw=true" width=640>
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/ec364eef43e7b4e9c4118a5f9b2491b4aa83f4cd/evidence/firemen-2026-12-04/desktop-2-giant-at-work.jpg?raw=true" width=640>
+
+An engine passing on Franklin Street at 11:30 p.m., and at State Street bridge after the Water Works fell (before, then after):
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/ec364eef43e7b4e9c4118a5f9b2491b4aa83f4cd/evidence/firemen-2026-12-04/phone-5-engine-passes.jpg?raw=true" width=300> <img src="//github.com/kevinrhaas/chicago-evidence/blob/ec364eef43e7b4e9c4118a5f9b2491b4aa83f4cd/evidence/firemen-2026-12-04/phone-before-6-drafting-at-the-river.jpg?raw=true" width=300> <img src="//github.com/kevinrhaas/chicago-evidence/blob/ec364eef43e7b4e9c4118a5f9b2491b4aa83f4cd/evidence/firemen-2026-12-04/phone-6-drafting-at-the-river.jpg?raw=true" width=300> <img src="//github.com/kevinrhaas/chicago-evidence/blob/ec364eef43e7b4e9c4118a5f9b2491b4aa83f4cd/evidence/firemen-2026-12-04/phone-7-suction-in-the-river.jpg?raw=true" width=300>
