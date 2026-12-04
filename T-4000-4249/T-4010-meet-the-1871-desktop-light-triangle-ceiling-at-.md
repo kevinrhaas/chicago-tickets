@@ -44,3 +44,12 @@ The fascia was verified by the live center-screen pick, `context:1871:context187
 - Meet the established Light triangle ceiling of 1,305,000 at both poses and both entry paths. Retain the desktop Full ceiling of 5,015,000 and existing Balanced behavior.
 - Preserve documented buildings, business/source UI, people, animals and vehicles. Verify the phone Light stands and downtown walk as well as desktop after any renderer change. Strict natural phone memory is separately tracked in T-4009.
 - Confirm the results on the actual head under review. This dependency was filed from the clean dev build used to verify the four-ticket [business draft](https://github.com/kevinrhaas/chicago/pull/2683).
+
+**Cold Light and Full → Light on matched facilities dev.** The [frame evidence](../evidence/T-4010/desktop-light-79decda39b.json) includes each boot preference, the tier after switching, ground pose, actual camera matrices, live fascia pick, three stable frames and drawn triangles by scene group. The view and projection matrices are identical across both paths at each site. The per-group sums equal every renderer total.
+
+| Pose | Native Light | Full boot → Light | Increase |
+| --- | ---: | ---: | ---: |
+| Water Tower Map | 1,335,097 | 1,857,353 | 522,256 |
+| Northwestern far fascia | 1,580,360 | 2,463,562 | 883,202 |
+
+Both native baselines exceed 1,305,000. On the runtime switch, the city retained the context object from Full boot, and detailed fronts still used a 330 m reach (200 m on cold Light). At Map, visible detailed-front triangles rose from 72,814 to 258,256. At the far fascia, they rose from 27,100 to 205,324. At that fascia the largest *whole-group* deltas were authored structures +256,200, railway +236,884, fleet +212,908 and city +175,518. This distinguishes the common native overage from the additional cost carried through a tier switch. Natural memory is separately measured in T-4009.
