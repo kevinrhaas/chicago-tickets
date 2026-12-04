@@ -165,9 +165,6 @@ T-3745 — Jaunt background music starts straight away: take the clipped main-th
 #     waits: The owner's Apple Developer Program membership and Developer ID certificate (his Apple ID)
 # BLOCKED-TECH T-3958 (opened 2026-11-30, PIPELINE) — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded besi…
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
-T-3975 — Bring Window view to Places
-T-3976 — Bring headset VR view to Places
-T-3977 — Places first-visit walkthrough and Bluetooth controls
 T-3997 — Restore the Wine Store front lounge from its scan
 T-3998 — Furnish cleared Places from a shared starter library
 T-3999 — Compare the Wine Store lounge in four matched views
