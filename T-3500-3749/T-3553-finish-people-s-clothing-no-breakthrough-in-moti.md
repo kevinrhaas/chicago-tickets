@@ -337,3 +337,13 @@ The gardening repair is included in [PR #2625](https://github.com/kevinrhaas/chi
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/e0b3f69cdd115337fd386544a9983d7ff82b0de4/evidence/t-3553-people-motion-2026-12-04/1835-barracks-before.jpg?raw=true" width="640">
 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/e0b3f69cdd115337fd386544a9983d7ff82b0de4/evidence/t-3553-people-motion-2026-12-04/1835-barracks-after.jpg?raw=true" width="640">
+
+## Found 2026-12-04 (PR 2673) — 1871 ships' masts and rigging popping in (Kevin: "the ships masts and ropes when walking up they pop on screen ... at all resolution levels")
+
+- Rigging was drawn only on the nearest 22/14/8 hulls inside 320/240/150 m as solid black lines; near/far hull meshes swapped at once; Balanced/Light cut hulls hard at 4.2/2.8 km.
+- Now every hull carries her rigging and a line down each spar, each drawn as much of a pixel as it covers at its distance; the two hull details crossfade in a dither over a band whose edge moves smoothly; far hulls dither out at Balanced/Light.
+- Left (no tickets): the near mesh casts its full shadow during the crossfade band; the ships take Full/Balanced/Light at boot (a Settings change applies after reload).
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/2357a2f8a2eda6a3f79170e80ac38983751c46ce/evidence/fleet-pop-1871-3553-2026-12-04/desktop-walk-up-before-after.jpg?raw=true" width="900">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/2357a2f8a2eda6a3f79170e80ac38983751c46ce/evidence/fleet-pop-1871-3553-2026-12-04/mobile-walk-up-before-after.jpg?raw=true" width="700">
