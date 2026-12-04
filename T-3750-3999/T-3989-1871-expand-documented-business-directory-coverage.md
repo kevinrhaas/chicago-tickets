@@ -1,7 +1,7 @@
 ---
 id: T-3989
 title: "1871 expand documented businesses beyond the eight downtown streets"
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-3803
 opened: 2026-12-04
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/4/2026, 8:10:05 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-04T14:10:07.575Z
 decision: null
 decision_answer: null
 ---
