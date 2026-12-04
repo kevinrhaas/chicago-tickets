@@ -1,7 +1,7 @@
 ---
 id: T-2163
 title: Draft the district's grounds and walk the whole draft: walls, fences, gates, lawns, drives and street trees on all three blocks, measured on a phone
-state: claimed
+state: review
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-10-08
 closed: null
-pr: null
+pr: 2675
 claimed_by: run 12/4/2026, 8:37:40 AM CT
 blocked_on: null
 needs_bake: true
