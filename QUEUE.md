@@ -161,9 +161,5 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 #     waits: The owner's Apple Developer Program membership and Developer ID certificate (his Apple ID)
 # BLOCKED-TECH T-3958 (opened 2026-11-30, PIPELINE) — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded besi…
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
-T-3997 — Restore the Wine Store front lounge from its scan
-T-3998 — Furnish cleared Places from a shared starter library
-T-3999 — Compare the Wine Store lounge in four matched views
-T-4000 — Verify refurnishing on a second MatterPak
 T-4001 — 1871 under the phone limits: Light triangles to 1.305M and downtown phone memory under 900 MB
 T-4002 — 1871 north docks ground flashes as you walk

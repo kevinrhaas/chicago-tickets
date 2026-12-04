@@ -1,7 +1,7 @@
 ---
 id: T-3999
 title: Compare the Wine Store lounge in four matched views
-state: review
+state: done
 epic: PIPELINE
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-04
-closed: null
+closed: 2026-12-04
 pr: 2671
 claimed_by: Codex Places 12/4/2026, 7:30:53 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-04T16:14:21Z
 claimed_run: null
 claimed_at: 2026-12-04T13:31:01.082Z
 decision: null
