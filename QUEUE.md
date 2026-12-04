@@ -90,6 +90,7 @@ T-3917 — 1871 Great Fire: people standing in the lake on the North Side sands,
 T-3830 — 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
 T-3955 — 1871 buildings still missing, from Chicago Illustrated (Jevne & Almini), the Clark album and Carbutt's stereographs: churches, schools, halls, hotels and works the city had
 T-3984 — 1871 Michigan Avenue along Lake Park lined with houses, not shops: row houses, mansard houses and villas behind yards from Washington to Twelfth (Carbutt, Whitefield, Chicago Illustrated, Ruger, Edwards 1871); Dearborn Park left open between Randolph and Washington
+T-3985 — 1871 parks and squares drawn as the sources show them: Dearborn Park, Washington Square, Union, Jefferson, Vernon and Wicker parks, Lincoln Park and the old City Cemetery, with grass, walks, fences and trees
 T-3968 — 1871 storefront businesses: discoverable Inspect, directory citations and historical confidence
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
