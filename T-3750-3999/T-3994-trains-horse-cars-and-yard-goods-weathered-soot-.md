@@ -1,7 +1,7 @@
 ---
 id: T-3994
 title: Trains, horse cars and yard goods weathered: soot, rust, faded and chipped paint, spoked wheels
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-04
 closed: null
-pr: null
+pr: 2664
 claimed_by: run 12/4/2026, 12:51:42 AM CT
 blocked_on: null
 needs_bake: false
