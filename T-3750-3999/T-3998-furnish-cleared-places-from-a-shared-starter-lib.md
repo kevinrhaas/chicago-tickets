@@ -1,7 +1,7 @@
 ---
 id: T-3998
 title: Furnish cleared Places from a shared starter library
-state: claimed
+state: review
 epic: PIPELINE
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-04
 closed: null
-pr: null
+pr: 2671
 claimed_by: Codex Places 12/4/2026, 7:30:53 AM CT
 blocked_on: null
 needs_bake: true
