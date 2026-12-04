@@ -1,0 +1,365 @@
+{
+  "renderer": "desktop Chromium SwiftShader",
+  "viewport": [
+    1280,
+    800
+  ],
+  "device_scale_factor": 1,
+  "seed": 3654,
+  "reduced_motion": "reduce",
+  "triangle_limit": 1305000,
+  "staged_tree": "0168c4a6db28c6f625b42ca63f39e694718ea841",
+  "base": "79decda39b2a352adbe4a25d1c7f22fa234f9d47",
+  "runs": {
+    "candidate-native": {
+      "boot_tier": "light",
+      "pick": {
+        "id": "context:1871:context1871_core_0165_010_s_r04",
+        "name": "Northwestern Publishing Co.",
+        "kind": "fascia"
+      },
+      "poses": {
+        "map": {
+          "scene_tier": "light",
+          "pose": [
+            900,
+            -534,
+            5.06,
+            0,
+            0
+          ],
+          "camera_matrix_world": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            900,
+            5.06,
+            534,
+            1
+          ],
+          "camera_projection_matrix": [
+            1.2006138293569788,
+            0,
+            0,
+            0,
+            0,
+            1.9209821269711662,
+            0,
+            0,
+            0,
+            0,
+            -1.0000071428826531,
+            -1,
+            0,
+            0,
+            -0.2000007142882653,
+            0
+          ],
+          "city_retained_from_boot": true,
+          "city_detail_show_m": 200,
+          "city_detail_visible_triangles": 72814,
+          "frames": [
+            {
+              "triangles": 1335097,
+              "drawCalls": 1041,
+              "frame": 225
+            },
+            {
+              "triangles": 1335097,
+              "drawCalls": 1041,
+              "frame": 226
+            },
+            {
+              "triangles": 1335097,
+              "drawCalls": 1041,
+              "frame": 227
+            }
+          ],
+          "triangles_by_scene_group": {
+            "context:1871": 660920,
+            "structures": 298388,
+            "street-trees": 174912,
+            "terrain": 83727,
+            "fleet-1871": 40844,
+            "street-furniture": 22000,
+            "trains-1871": 20022,
+            "tunnels-1871": 15838,
+            "railway": 7772,
+            "horse-railways-1871": 4782,
+            "flags": 4400,
+            "lots-1871": 1480,
+            "sky": 12,
+            "name-cards": 0
+          }
+        },
+        "far": {
+          "scene_tier": "light",
+          "pose": [
+            648.9517087366851,
+            -257.0867810884373,
+            4.91,
+            179.2899999983598,
+            20.53616391474976
+          ],
+          "camera_matrix_world": [
+            -0.9999232221614809,
+            0,
+            0.012391520576658013,
+            0,
+            -0.00434692707432321,
+            0.9364509590051222,
+            -0.3507715860833051,
+            0,
+            -0.011604051327543101,
+            -0.3507985196353984,
+            -0.9363790603246105,
+            0,
+            648.9517087366851,
+            4.91,
+            257.0867810884373,
+            1
+          ],
+          "camera_projection_matrix": [
+            1.2006138293569788,
+            0,
+            0,
+            0,
+            0,
+            1.9209821269711662,
+            0,
+            0,
+            0,
+            0,
+            -1.0000071428826531,
+            -1,
+            0,
+            0,
+            -0.2000007142882653,
+            0
+          ],
+          "city_retained_from_boot": true,
+          "city_detail_show_m": 200,
+          "city_detail_visible_triangles": 27100,
+          "frames": [
+            {
+              "triangles": 1580360,
+              "drawCalls": 1414,
+              "frame": 238
+            },
+            {
+              "triangles": 1580360,
+              "drawCalls": 1414,
+              "frame": 239
+            },
+            {
+              "triangles": 1580360,
+              "drawCalls": 1414,
+              "frame": 240
+            }
+          ],
+          "triangles_by_scene_group": {
+            "context:1871": 610807,
+            "structures": 489769,
+            "street-trees": 139888,
+            "terrain": 117574,
+            "railway": 115828,
+            "fleet-1871": 39992,
+            "street-furniture": 26016,
+            "trains-1871": 20022,
+            "tunnels-1871": 15154,
+            "flags": 4400,
+            "horse-railways-1871": 816,
+            "lots-1871": 58,
+            "house-numbers": 24,
+            "sky": 12,
+            "name-cards": 0
+          }
+        }
+      }
+    },
+    "candidate-switch": {
+      "boot_tier": "full",
+      "pick": {
+        "id": "context:1871:context1871_core_0165_010_s_r04",
+        "name": "Northwestern Publishing Co.",
+        "kind": null
+      },
+      "poses": {
+        "map": {
+          "scene_tier": "light",
+          "pose": [
+            900,
+            -534,
+            5.06,
+            0,
+            0
+          ],
+          "camera_matrix_world": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            900,
+            5.06,
+            534,
+            1
+          ],
+          "camera_projection_matrix": [
+            1.2006138293569788,
+            0,
+            0,
+            0,
+            0,
+            1.9209821269711662,
+            0,
+            0,
+            0,
+            0,
+            -1.0000071428826531,
+            -1,
+            0,
+            0,
+            -0.2000007142882653,
+            0
+          ],
+          "city_retained_from_boot": true,
+          "city_detail_show_m": 330,
+          "city_detail_visible_triangles": 258256,
+          "frames": [
+            {
+              "triangles": 1840807,
+              "drawCalls": 1071,
+              "frame": 209
+            },
+            {
+              "triangles": 1840807,
+              "drawCalls": 1071,
+              "frame": 210
+            },
+            {
+              "triangles": 1840807,
+              "drawCalls": 1071,
+              "frame": 211
+            }
+          ],
+          "triangles_by_scene_group": {
+            "context:1871": 852633,
+            "structures": 397261,
+            "fleet-1871": 230148,
+            "street-trees": 174912,
+            "terrain": 83727,
+            "horse-railways-1871": 23650,
+            "street-furniture": 22000,
+            "trains-1871": 20022,
+            "tunnels-1871": 16986,
+            "railway": 13576,
+            "flags": 4400,
+            "lots-1871": 1480,
+            "sky": 12,
+            "name-cards": 0
+          }
+        },
+        "far": {
+          "scene_tier": "light",
+          "pose": [
+            648.9517087366851,
+            -257.0867810884373,
+            4.91,
+            179.2899999983598,
+            20.53616391474976
+          ],
+          "camera_matrix_world": [
+            -0.9999232221614809,
+            0,
+            0.012391520576658013,
+            0,
+            -0.00434692707432321,
+            0.9364509590051222,
+            -0.3507715860833051,
+            0,
+            -0.011604051327543101,
+            -0.3507985196353984,
+            -0.9363790603246105,
+            0,
+            648.9517087366851,
+            4.91,
+            257.0867810884373,
+            1
+          ],
+          "camera_projection_matrix": [
+            1.2006138293569788,
+            0,
+            0,
+            0,
+            0,
+            1.9209821269711662,
+            0,
+            0,
+            0,
+            0,
+            -1.0000071428826531,
+            -1,
+            0,
+            0,
+            -0.2000007142882653,
+            0
+          ],
+          "city_retained_from_boot": true,
+          "city_detail_show_m": 330,
+          "city_detail_visible_triangles": 205324,
+          "frames": [
+            {
+              "triangles": 2463562,
+              "drawCalls": 1410,
+              "frame": 222
+            },
+            {
+              "triangles": 2463562,
+              "drawCalls": 1410,
+              "frame": 223
+            },
+            {
+              "triangles": 2463562,
+              "drawCalls": 1410,
+              "frame": 224
+            }
+          ],
+          "triangles_by_scene_group": {
+            "context:1871": 786325,
+            "structures": 745969,
+            "railway": 352712,
+            "fleet-1871": 252900,
+            "street-trees": 139888,
+            "terrain": 117574,
+            "street-furniture": 26016,
+            "trains-1871": 20022,
+            "tunnels-1871": 16302,
+            "flags": 4400,
+            "horse-railways-1871": 1360,
+            "lots-1871": 58,
+            "house-numbers": 24,
+            "sky": 12,
+            "name-cards": 0
+          }
+        }
+      }
+    }
+  }
+}
