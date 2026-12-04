@@ -1,7 +1,7 @@
 ---
 id: T-3745
 title: Jaunt background music starts straight away: take the clipped main-theme intro off the jaunt beds and openings
-state: open
+state: withdrawn
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-24
-closed: null
+closed: 2026-12-04
 pr: null
 claimed_by: null
-blocked_on: null
+blocked_on: Superseded by Kevin's later ruling T-3923 (2026-11-30): jaunts deliberately open on a 23 s cut of the era overture, crossfaded with the bed. Kevin agreed to close it 2026-12-04 (queue review thread).
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-04T14:34:41.292Z
 claimed_run: null
 claimed_at: null
 decision: null
