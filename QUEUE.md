@@ -165,4 +165,3 @@ T-3745 — Jaunt background music starts straight away: take the clipped main-th
 T-3975 — Bring Window view to Places
 T-3976 — Bring headset VR view to Places
 T-3977 — Places first-visit walkthrough and Bluetooth controls
-T-3978 — Nearby menu on the right for every input: people and buildings first, Around you last, stays open after an interaction

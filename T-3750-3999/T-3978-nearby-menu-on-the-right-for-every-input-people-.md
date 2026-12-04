@@ -1,7 +1,7 @@
 ---
 id: T-3978
 title: Nearby menu on the right for every input: people and buildings first, Around you last, stays open after an interaction
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-03
-closed: null
+closed: 2026-12-03
 pr: 2652
 claimed_by: run 12/3/2026, 4:46:31 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-04T03:13:05Z
 claimed_run: null
 claimed_at: 2026-12-03T22:46:31.944Z
 decision: null
