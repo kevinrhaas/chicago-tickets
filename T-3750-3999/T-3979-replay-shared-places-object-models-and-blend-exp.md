@@ -1,7 +1,7 @@
 ---
 id: T-3979
 title: Replay shared Places object models and blend exposed surfaces
-state: review
+state: done
 epic: PIPELINE
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-03
-closed: null
+closed: 2026-12-03
 pr: 2648
 claimed_by: Codex Places 2026-12-03 05:40 PM CT
 blocked_on: null
 needs_bake: true
-closed_at: null
+closed_at: 2026-12-04T01:23:30Z
 claimed_run: null
 claimed_at: 2026-12-03T23:40:29.930Z
 decision: null
