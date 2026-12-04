@@ -1,7 +1,7 @@
 ---
 id: T-3993
 title: Fill out the Go to list with every notable place in each year
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-04
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/4/2026, 12:33:48 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-04T06:33:49.387Z
 decision: null
 decision_answer: null
 ---
