@@ -27,7 +27,7 @@ decision_answer: null
 
 **Acceptance:** the lake front and the buildings the three views draw prominently are compared with the scene; clear mismatches are fixed and well-evidenced missing buildings are added as named, sourced structures, with pictures beside each view.
 
-**Completion (PR #2684, 2026-12-04):** The Illinois Central now runs on its trestle in open water, with its breakwater alongside. The Lake Park basin ends in a rounded head, and the depot yard shows its track fan full of cars. St. Mary's and First Presbyterian are corrected. Fifteen buildings are added: the Methodist Church Block, the Honoré Block, Holy Name, New England Congregational, St. Joseph's, Lill & Diversey's brewery, First Congregational, Holy Family, St. Ignatius, St. Patrick's, Union Park Congregational, the People's Gas works. Liberty L-1871-birdseye-match-4005.
+**Completion (PR #2684, 2026-12-04):** The Illinois Central now runs on its trestle in open water, with its breakwater alongside. The Lake Park basin ends in a rounded head, and the depot yard shows its track fan full of cars. St. Mary's and First Presbyterian are rebuilt. Twelve buildings are added: the Methodist Church Block, the Honoré Block, Holy Name, New England Congregational, St. Joseph's, Lill & Diversey's brewery, First Congregational, Holy Family, St. Ignatius, St. Patrick's, Union Park Congregational, the People's Gas works. Liberty L-1871-birdseye-match-4005.
 
 Each picture shows the period view, then before, then after.
 
