@@ -29,4 +29,18 @@ A follow-up goes to the foot of band 9 unless dev's gate is red on it or the bui
 
 > The published facilities dev breaches 1,305,000 on a native desktop Light boot at two required locations, blocking acceptance of draft #2683.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+On clean facilities dev `79decda39b2a352adbe4a25d1c7f22fa234f9d47`, a fresh desktop Chromium context loaded the published 1871 entry with the Light preference and `?detail=light&seed=3654&look=drag`. The app reported Light before any runtime switch. Both readings use 1280 × 800, device scale 1, a grounded walker and three consecutive stable renderer frames.
+
+| Pose | Triangles | Driver draws | Visible city triangles | Above 1,305,000 |
+| --- | ---: | ---: | ---: | ---: |
+| Water Tower → Inspect → Back → Map, E900 N−534, north | 1,335,097 | 1,041 | 473,377 | 30,097 |
+| Northwestern Publishing Co. far fascia, E648.9517 N−257.0868, bearing 179.29°, pitch 20.536° | 1,580,360 | 1,414 | 489,516 | 275,360 |
+
+The fascia was verified by the live center-screen pick, `context:1871:context1871_core_0165_010_s_r04`. Per-object WebGL triangle accounting sums to the full renderer total at both poses. The merged authored structures contribute 298,388 triangles at Map and 489,769 at the far fascia. Scratch reports and replay harness are under `/workspace/scratch/business-1871/tier-pairs/` in the saved chicago environment.
+
+**Acceptance**
+
+- Compare native Light boot and a fresh Full boot followed by the normal runtime transition to Light at both poses. Record the actual tier, initial and retained/rebuilt city geometry, exact camera matrices, stable frame samples, renderer triangles and driver draw calls for each. Keep the far fascia pick and the visitor Map path reproducible.
+- Meet the established Light triangle ceiling of 1,305,000 at both poses and both entry paths. Retain the desktop Full ceiling of 5,015,000 and existing Balanced behavior.
+- Preserve documented buildings, business/source UI, people, animals and vehicles. Verify the phone Light stands and downtown walk as well as desktop after any renderer change. Strict natural phone memory is separately tracked in T-4009.
+- Confirm the results on the actual head under review. This dependency was filed from the clean dev build used to verify the four-ticket [business draft](https://github.com/kevinrhaas/chicago/pull/2683).
