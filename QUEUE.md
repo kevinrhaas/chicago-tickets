@@ -167,3 +167,5 @@ T-3978 — Nearby menu on the right for every input: people and buildings first,
 T-3979 — Replay shared Places object models and blend exposed surfaces
 T-3980 — Rebuild the Wine Store furnishings room by room from the scan
 T-3981 — Find individual Places objects and reveal the empty walkable room
+T-3982 — Review individual Places cleanup choices against the scan
+T-3983 — Replay Places cleanup choices room by room
