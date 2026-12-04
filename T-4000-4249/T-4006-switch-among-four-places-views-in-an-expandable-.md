@@ -1,7 +1,7 @@
 ---
 id: T-4006
 title: Switch among four Places views in an expandable Navigator and resume mouse look from the room
-state: claimed
+state: review
 epic: PIPELINE
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-04
 closed: null
-pr: null
+pr: 2687
 claimed_by: Codex Places 12/4/2026, 1:45:44 PM CT
 blocked_on: null
 needs_bake: false
