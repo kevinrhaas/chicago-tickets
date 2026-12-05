@@ -170,4 +170,5 @@ T-4014 — 1871 city on its period lots, households from the 1870 census
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign and Water Tower Map on cold and switched tiers
 T-4015 — 1871 West Side streets from the 1870 map, Halsted to Western and Division to 22nd, each named as the map letters it
+T-4017 — 1871 Northwest streets from the 1870 map, west of the North Branch to Western, Division to Fullerton, each named as the map letters it
 T-4016 — 1871 South Side streets below 22nd, Bridgeport and the Southwest from the 1870 map, each named as the map letters it
