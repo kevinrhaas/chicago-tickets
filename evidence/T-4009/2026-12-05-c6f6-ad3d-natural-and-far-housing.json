@@ -1,0 +1,546 @@
+{
+  "ticket": "T-4009",
+  "sourceMeterSha256": "79352291634081bb5904ba85fb7cd101ed3b3867db6cf6042db10de5af8eec2f",
+  "postWalkDiagnosticProbeSha256": "4f8949caf9b9483e6bab786bcb703dfa35289f05a73149bf0fa5b524fad54f60",
+  "directReturnProbeSha256": "3611b3a5c53fb071ed2432a5882fe5de6164b6b5dbe097e3d25393e1d278a0fa",
+  "directReturnHousingLedgerFunctionSha256": "1a15bae2eaf66187c6012fc362280afb4b9887dcbde29c70f1a9305ad005ccc6",
+  "strictNaturalMobileCeilingMiB": 900,
+  "generalNaturalMobileCeilingMiB": 1060,
+  "comparators": {
+    "clean-c6f6": "c6f6ef8cf73330c4e3c9d1758ce3e65998497f59",
+    "candidate-ad3d": "ad3db9acb64786349711516c63feb6601ee9db33"
+  },
+  "measurement": "Each exact commit was published independently by the unmodified project publisher. Both walks used the same Linux Chromium 154.0.8037.57, emulated mobile, /1871/, --walk downtown-1871 --only mobile. All ten natural samples use unchanged official memory-meter code without forced collection. The inspector runs only after these ten readings. No hosted memory job exists for this exact clean parent.",
+  "hostedRun": {
+    "head": "ad3db9acb64786349711516c63feb6601ee9db33",
+    "job": 145712981651,
+    "fields": [
+      "north",
+      "naturalMiB",
+      "jsMiB",
+      "backingMiB",
+      "gpuBuffersMiB",
+      "gpuTexturesMiB",
+      "pending"
+    ],
+    "stations": [
+      [
+        -77,
+        1000.9,
+        286.2,
+        367.6,
+        207.8,
+        139.3,
+        0
+      ],
+      [
+        -77,
+        1061.1,
+        312.2,
+        373.5,
+        235.9,
+        139.5,
+        0
+      ],
+      [
+        201,
+        1031.7,
+        289,
+        358.9,
+        241.6,
+        142.2,
+        0
+      ],
+      [
+        201,
+        1072.6,
+        298.6,
+        363.4,
+        268.2,
+        142.4,
+        0
+      ],
+      [
+        65,
+        1091.9,
+        341.7,
+        337.9,
+        269.2,
+        143.1,
+        0
+      ],
+      [
+        65,
+        1080.1,
+        326,
+        338.4,
+        272.4,
+        143.2,
+        0
+      ],
+      [
+        -36,
+        1129.9,
+        352,
+        347.1,
+        278.7,
+        152.1,
+        0
+      ],
+      [
+        -36,
+        1122.1,
+        342.8,
+        347.2,
+        279.9,
+        152.2,
+        0
+      ],
+      [
+        -1962,
+        1167,
+        358.1,
+        368.6,
+        286.3,
+        154.1,
+        0
+      ],
+      [
+        -77,
+        1170.2,
+        362.4,
+        367.7,
+        286.4,
+        153.8,
+        0
+      ]
+    ]
+  },
+  "runs": {
+    "clean-c6f6": {
+      "sha256": "6ed11bb57ae4b9bea07693e8b538222878f1eeb23933305ede1312fc234469df",
+      "publication": {
+        "sourceFilesVerified": 10781,
+        "filesHardlinkedToVerifiedBaseline": 10722,
+        "differentRegularFilesCopied": 59,
+        "manifestSHA256": "a10b4aaf3432ac0183e19cc47ac69e7ddb7ca10fb8bf10f0079651209ef4d4dd",
+        "canonicalStamp": {
+          "version": "c6f6ef8cf7",
+          "built_utc": "2026-12-05T16:16:11Z",
+          "built_ct": "Dec 5, 2026, 10:16 AM CT"
+        }
+      },
+      "naturalPeakMiB": 1216.59,
+      "errors": [],
+      "overruns": 0,
+      "seconds": {
+        "walk": 378
+      },
+      "stations": [
+        {
+          "east": 834,
+          "north": -77,
+          "yaw_deg": 0,
+          "jsMiB": 421.08,
+          "backingMiB": 423.47,
+          "gpuBuffersMiB": 208.52,
+          "gpuTexturesMiB": 139.26,
+          "naturalMiB": 1192.34,
+          "pending": 0
+        },
+        {
+          "east": 834,
+          "north": -77,
+          "yaw_deg": 180,
+          "jsMiB": 404.31,
+          "backingMiB": 436.22,
+          "gpuBuffersMiB": 236.59,
+          "gpuTexturesMiB": 139.46,
+          "naturalMiB": 1216.59,
+          "pending": 0
+        },
+        {
+          "east": 824,
+          "north": 201,
+          "yaw_deg": 180,
+          "jsMiB": 307.11,
+          "backingMiB": 330.98,
+          "gpuBuffersMiB": 242.32,
+          "gpuTexturesMiB": 142.22,
+          "naturalMiB": 1022.62,
+          "pending": 0
+        },
+        {
+          "east": 824,
+          "north": 201,
+          "yaw_deg": 270,
+          "jsMiB": 302.45,
+          "backingMiB": 331.3,
+          "gpuBuffersMiB": 268.9,
+          "gpuTexturesMiB": 142.43,
+          "naturalMiB": 1045.09,
+          "pending": 0
+        },
+        {
+          "east": 330,
+          "north": 65,
+          "yaw_deg": 90,
+          "jsMiB": 322.81,
+          "backingMiB": 338.83,
+          "gpuBuffersMiB": 269.88,
+          "gpuTexturesMiB": 141.95,
+          "naturalMiB": 1073.46,
+          "pending": 0
+        },
+        {
+          "east": 330,
+          "north": 65,
+          "yaw_deg": 180,
+          "jsMiB": 309.15,
+          "backingMiB": 337.22,
+          "gpuBuffersMiB": 273.14,
+          "gpuTexturesMiB": 142.08,
+          "naturalMiB": 1061.59,
+          "pending": 0
+        },
+        {
+          "east": 1187,
+          "north": -36,
+          "yaw_deg": 270,
+          "jsMiB": 319.88,
+          "backingMiB": 345.55,
+          "gpuBuffersMiB": 279.32,
+          "gpuTexturesMiB": 152.07,
+          "naturalMiB": 1096.83,
+          "pending": 0
+        },
+        {
+          "east": 1187,
+          "north": -36,
+          "yaw_deg": 180,
+          "jsMiB": 334.83,
+          "backingMiB": 345.56,
+          "gpuBuffersMiB": 280.63,
+          "gpuTexturesMiB": 152.24,
+          "naturalMiB": 1113.26,
+          "pending": 0
+        },
+        {
+          "east": -311,
+          "north": -1962,
+          "yaw_deg": 0,
+          "jsMiB": 330.99,
+          "backingMiB": 365.16,
+          "gpuBuffersMiB": 287.01,
+          "gpuTexturesMiB": 154.08,
+          "naturalMiB": 1137.25,
+          "pending": 0
+        },
+        {
+          "east": 834,
+          "north": -77,
+          "yaw_deg": 0,
+          "jsMiB": 326.39,
+          "backingMiB": 365.8,
+          "gpuBuffersMiB": 287.05,
+          "gpuTexturesMiB": 153.8,
+          "naturalMiB": 1133.04,
+          "pending": 0
+        }
+      ],
+      "ownerDiagnosticError": "Error: TypeError: Cannot read properties of undefined (reading 'array')\n    at <anonymous>:37:31\n    at Mesh.traverse (http://127.0.0.1:35487/walk/vendor/three-0.185.1/three.core.js:12807:3)\n    at Group.traverse (http://127.0.0.1:35487/walk/vendor/three-0.185.1/three.core.js:12813:18)\n    at Group.traverse (http://127.0.0.1:35487/walk/vendor/three-0.185.1/three.core.js:12813:18)\n    at Object.liveOwner (<anonymous>:19:26)",
+      "directReturnHousingFarOwner": {
+        "meshes": 415,
+        "geometryCount": 415,
+        "rows": 58794,
+        "visible": 413,
+        "actualGpuBytes": 14126132,
+        "cpuBackingBytes": 64130482,
+        "attributes": {
+          "position": {
+            "cpuBytes": 22484136,
+            "gpuBytes": 4621488,
+            "uploaded": 38,
+            "missingCpuArrays": 0
+          },
+          "normal": {
+            "cpuBytes": 7494712,
+            "gpuBytes": 1540496,
+            "uploaded": 38,
+            "missingCpuArrays": 0
+          },
+          "uv": {
+            "cpuBytes": 11908432,
+            "gpuBytes": 3080992,
+            "uploaded": 38,
+            "missingCpuArrays": 38
+          },
+          "color": {
+            "cpuBytes": 5621034,
+            "gpuBytes": 1155372,
+            "uploaded": 38,
+            "missingCpuArrays": 0
+          },
+          "_confidence": {
+            "cpuBytes": 5954216,
+            "gpuBytes": 1540496,
+            "uploaded": 38,
+            "missingCpuArrays": 38
+          },
+          "index": {
+            "cpuBytes": 10667952,
+            "gpuBytes": 2187288,
+            "uploaded": 38,
+            "missingCpuArrays": 0
+          }
+        },
+        "missingArrays": 76,
+        "exactRowLocalBlocks": {
+          "uv": {
+            "expanded": 11908432,
+            "dictionary": 5008,
+            "rows": 46570,
+            "unique": 17,
+            "uploadedExpanded": 0
+          },
+          "_confidence": {
+            "expanded": 5954216,
+            "dictionary": 664,
+            "rows": 46570,
+            "unique": 4,
+            "uploadedExpanded": 0
+          },
+          "rowLocalIndices": {
+            "expanded": 10667952,
+            "dictionary": 1152,
+            "rows": 58794,
+            "unique": 5,
+            "uploadedExpanded": 2187288
+          }
+        },
+        "counterfactual": {
+          "expandedBytes": 28530600,
+          "dictionaryBytes": 6824,
+          "rowLookupBytes": 705528,
+          "dictionaryEntryOffsetsBytes": 116,
+          "rowRangesVerified": 58794,
+          "modeledCpuBytesSaved": 27818132
+        }
+      },
+      "directReturnHousingFarSHA256": "429456df8f7359c533917244bda97f25bb2880989528786e65324d1f0a1ed991"
+    },
+    "candidate-ad3d": {
+      "sha256": "45c1b5087a56a559fd913f37365663a6cfcf562d91605a18754319c9d3f7f610",
+      "publication": {
+        "sourceFilesVerified": 10817,
+        "filesHardlinkedToVerifiedBaseline": 10793,
+        "differentRegularFilesCopied": 24,
+        "manifestSHA256": "7f3e415fde09f0151ce96c163033a99c73d2b0d0d474480a1974547035d8e042",
+        "canonicalStamp": {
+          "version": "ad3db9acb6",
+          "built_utc": "2026-12-05T16:19:37Z",
+          "built_ct": "Dec 5, 2026, 10:19 AM CT"
+        }
+      },
+      "naturalPeakMiB": 1122.06,
+      "errors": [],
+      "overruns": 0,
+      "seconds": {
+        "walk": 388
+      },
+      "stations": [
+        {
+          "east": 834,
+          "north": -77,
+          "yaw_deg": 0,
+          "jsMiB": 294.81,
+          "backingMiB": 341.51,
+          "gpuBuffersMiB": 207.25,
+          "gpuTexturesMiB": 139.25,
+          "naturalMiB": 982.82,
+          "pending": 0
+        },
+        {
+          "east": 834,
+          "north": -77,
+          "yaw_deg": 180,
+          "jsMiB": 305.39,
+          "backingMiB": 351.84,
+          "gpuBuffersMiB": 235.32,
+          "gpuTexturesMiB": 139.45,
+          "naturalMiB": 1032.0,
+          "pending": 0
+        },
+        {
+          "east": 824,
+          "north": 201,
+          "yaw_deg": 180,
+          "jsMiB": 305.81,
+          "backingMiB": 340.72,
+          "gpuBuffersMiB": 241.07,
+          "gpuTexturesMiB": 142.21,
+          "naturalMiB": 1029.81,
+          "pending": 0
+        },
+        {
+          "east": 824,
+          "north": 201,
+          "yaw_deg": 270,
+          "jsMiB": 316.44,
+          "backingMiB": 341.43,
+          "gpuBuffersMiB": 267.63,
+          "gpuTexturesMiB": 142.42,
+          "naturalMiB": 1067.92,
+          "pending": 0
+        },
+        {
+          "east": 330,
+          "north": 65,
+          "yaw_deg": 90,
+          "jsMiB": 298.97,
+          "backingMiB": 323.63,
+          "gpuBuffersMiB": 268.6,
+          "gpuTexturesMiB": 141.94,
+          "naturalMiB": 1033.13,
+          "pending": 0
+        },
+        {
+          "east": 330,
+          "north": 65,
+          "yaw_deg": 180,
+          "jsMiB": 306.08,
+          "backingMiB": 323.83,
+          "gpuBuffersMiB": 271.87,
+          "gpuTexturesMiB": 142.07,
+          "naturalMiB": 1043.84,
+          "pending": 0
+        },
+        {
+          "east": 1187,
+          "north": -36,
+          "yaw_deg": 270,
+          "jsMiB": 314.77,
+          "backingMiB": 330.36,
+          "gpuBuffersMiB": 278.03,
+          "gpuTexturesMiB": 148.36,
+          "naturalMiB": 1071.53,
+          "pending": 0
+        },
+        {
+          "east": 1187,
+          "north": -36,
+          "yaw_deg": 180,
+          "jsMiB": 309.64,
+          "backingMiB": 330.47,
+          "gpuBuffersMiB": 279.3,
+          "gpuTexturesMiB": 149.69,
+          "naturalMiB": 1069.1,
+          "pending": 0
+        },
+        {
+          "east": -311,
+          "north": -1962,
+          "yaw_deg": 0,
+          "jsMiB": 334.85,
+          "backingMiB": 346.97,
+          "gpuBuffersMiB": 285.74,
+          "gpuTexturesMiB": 154.07,
+          "naturalMiB": 1121.63,
+          "pending": 0
+        },
+        {
+          "east": 834,
+          "north": -77,
+          "yaw_deg": 0,
+          "jsMiB": 334.94,
+          "backingMiB": 347.56,
+          "gpuBuffersMiB": 285.78,
+          "gpuTexturesMiB": 153.79,
+          "naturalMiB": 1122.06,
+          "pending": 0
+        }
+      ],
+      "ownerDiagnosticError": "Error: TypeError: Cannot read properties of undefined (reading 'array')\n    at <anonymous>:37:31\n    at Mesh.traverse (http://127.0.0.1:37569/walk/vendor/three-0.185.1/three.core.js:12807:3)\n    at Group.traverse (http://127.0.0.1:37569/walk/vendor/three-0.185.1/three.core.js:12813:18)\n    at Group.traverse (http://127.0.0.1:37569/walk/vendor/three-0.185.1/three.core.js:12813:18)\n    at Object.liveOwner (<anonymous>:19:26)",
+      "directReturnHousingFarOwner": {
+        "meshes": 415,
+        "geometryCount": 415,
+        "rows": 58794,
+        "visible": 413,
+        "actualGpuBytes": 14126132,
+        "cpuBackingBytes": 64130482,
+        "attributes": {
+          "position": {
+            "cpuBytes": 22484136,
+            "gpuBytes": 4621488,
+            "uploaded": 38,
+            "missingCpuArrays": 0
+          },
+          "normal": {
+            "cpuBytes": 7494712,
+            "gpuBytes": 1540496,
+            "uploaded": 38,
+            "missingCpuArrays": 0
+          },
+          "uv": {
+            "cpuBytes": 11908432,
+            "gpuBytes": 3080992,
+            "uploaded": 38,
+            "missingCpuArrays": 38
+          },
+          "color": {
+            "cpuBytes": 5621034,
+            "gpuBytes": 1155372,
+            "uploaded": 38,
+            "missingCpuArrays": 0
+          },
+          "_confidence": {
+            "cpuBytes": 5954216,
+            "gpuBytes": 1540496,
+            "uploaded": 38,
+            "missingCpuArrays": 38
+          },
+          "index": {
+            "cpuBytes": 10667952,
+            "gpuBytes": 2187288,
+            "uploaded": 38,
+            "missingCpuArrays": 0
+          }
+        },
+        "missingArrays": 76,
+        "exactRowLocalBlocks": {
+          "uv": {
+            "expanded": 11908432,
+            "dictionary": 5008,
+            "rows": 46570,
+            "unique": 17,
+            "uploadedExpanded": 0
+          },
+          "_confidence": {
+            "expanded": 5954216,
+            "dictionary": 664,
+            "rows": 46570,
+            "unique": 4,
+            "uploadedExpanded": 0
+          },
+          "rowLocalIndices": {
+            "expanded": 10667952,
+            "dictionary": 1152,
+            "rows": 58794,
+            "unique": 5,
+            "uploadedExpanded": 2187288
+          }
+        },
+        "counterfactual": {
+          "expandedBytes": 28530600,
+          "dictionaryBytes": 6824,
+          "rowLookupBytes": 705528,
+          "dictionaryEntryOffsetsBytes": 116,
+          "rowRangesVerified": 58794,
+          "modeledCpuBytesSaved": 27818132
+        }
+      },
+      "directReturnHousingFarSHA256": "429456df8f7359c533917244bda97f25bb2880989528786e65324d1f0a1ed991"
+    }
+  },
+  "geometryAccounting": "A separate diagnostic boots the same exact tree at native mobile settings and teleports directly to the north-facing E834 N\u221277 return. It does not traverse the previous nine stations and its timing/memory are excluded from acceptance. At this direct return a read-only inspector enumerates far-tile geometries, deduplicates CPU backing buffers by identity, and uses renderer WebGLAttributes handles with GL BUFFER_SIZE to count allocated GPU bytes. Each inspected GL binding and byte size is checked against the specific renderer cache record. Visible flags count selected meshes, including those outside the frustum. The row-local storage model interns byte-identical UV and confidence arrays and relative Uint32 indices; it verifies exact reconstruction for each recorded row, and charges three Uint32 row IDs and an offset table for each dictionary. The housing ledger counts only the named city-context tile far meshes. Uploaded UV and confidence CPU arrays were already released. For streams still held in the page, it compares each canonical block and restores the absolute index using each row base vertex before checking each original index. Modeled savings omit temporary materialization for draw, picking and restoration. The model leaves actual GPU buffers unchanged and does not implement render, restoration or picking changes. Its byte totals describe those explicitly measured streams and metadata, not a natural walk result or a recommendation to discard source arrays."
+}
