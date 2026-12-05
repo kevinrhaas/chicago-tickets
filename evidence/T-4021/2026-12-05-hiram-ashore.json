@@ -1,0 +1,479 @@
+{
+  "scenario": "1835 Hiram, south-bank pose E765 N15, bearing 353\u00b0, pitch \u22122\u00b0, desktop 1280x800 Chromium software WebGL; drive forward and update the helm 120 \u00d7 0.1 s, release, then two visual frames",
+  "patch_sha256": "fd21ed59bf7f58e282dc7b40858890078dd94f31ab142e2e1bc1dc3494157bb7",
+  "recovered_plus_patch_tree": "e9892989d655e46e1884ce2eda8b2d064221cc40",
+  "clean_dev": "3ea2a97e858027216152434f3a2811c379ff392c",
+  "recovered_tree": "aaa764541ba0622009c2dc9809532c5fb742d5ec",
+  "captures": {
+    "clean": {
+      "tree": "718b922a6e481b87345ac74659b73ef97a9b431b",
+      "reading": {
+        "sourceFilesVerified": 10778,
+        "filesHardlinkedToVerifiedBaseline": 10360,
+        "differentRegularFilesCopied": 418,
+        "manifestSHA256": "e348448bdb23e19cdf03f1c595686a540d82b38a3f5d2c54e1f918c58c4da8f0",
+        "canonicalStamp": {
+          "version": "3ea2a97e85",
+          "built_utc": "2026-12-05T12:04:36Z",
+          "built_ct": "Dec 5, 2026, 6:04 AM CT"
+        }
+      },
+      "errors": [
+        "Error: capture: no frame rendered within 10 s"
+      ],
+      "helm": {
+        "prior": {
+          "e": 765,
+          "n": 15,
+          "wet": false,
+          "terrain": 0.6200000047683716,
+          "surface": 0.6200000047683716,
+          "decks": [
+            {
+              "id": "stairs:floors",
+              "y": null
+            },
+            {
+              "id": "stairs:walls",
+              "y": null
+            }
+          ],
+          "eye": 2.3000000047683713,
+          "feet": 0.6200000047683716,
+          "flying": false,
+          "altitude": 0,
+          "helm": false
+        },
+        "unloaded": true,
+        "took": true,
+        "from": {
+          "e": 760,
+          "n": 58,
+          "bearing": 85,
+          "roll": 0,
+          "pitch": 0,
+          "y": 0
+        },
+        "to": {
+          "e": 781.4112126460866,
+          "n": 59.873238378875456,
+          "bearing": 85,
+          "roll": 0,
+          "pitch": 0,
+          "y": 0
+        },
+        "moved": 21.493000000000713,
+        "blocked": null,
+        "craftWet": true,
+        "said": "Ashore",
+        "before": {
+          "e": 765,
+          "n": 15,
+          "wet": false,
+          "terrain": 0.6200000047683716,
+          "surface": 0.6200000047683716,
+          "decks": [
+            {
+              "id": "stairs:floors",
+              "y": null
+            },
+            {
+              "id": "stairs:walls",
+              "y": null
+            }
+          ],
+          "eye": 2.3000000047683713,
+          "feet": 0.6200000047683716,
+          "flying": false,
+          "altitude": 0,
+          "helm": false
+        },
+        "next": {
+          "e": 785.2112126460866,
+          "n": 59.873238378875456,
+          "wet": true,
+          "terrain": 4,
+          "surface": 4,
+          "decks": [
+            {
+              "id": "stairs:floors",
+              "y": null
+            },
+            {
+              "id": "stairs:walls",
+              "y": null
+            }
+          ],
+          "eye": 5.68,
+          "feet": 4,
+          "flying": false,
+          "altitude": 0,
+          "helm": false
+        },
+        "settled": {
+          "e": 785.2112126460866,
+          "n": 59.873238378875456,
+          "wet": true,
+          "terrain": 4,
+          "surface": 4,
+          "decks": [
+            {
+              "id": "stairs:floors",
+              "y": null
+            },
+            {
+              "id": "stairs:walls",
+              "y": null
+            }
+          ],
+          "eye": 5.68,
+          "feet": 4,
+          "flying": false,
+          "altitude": 0,
+          "helm": false
+        },
+        "bare": {
+          "e": 781.4112126460866,
+          "n": 59.873238378875456,
+          "wet": true,
+          "terrain": 4,
+          "surface": 4,
+          "decks": [
+            {
+              "id": "stairs:floors",
+              "y": null
+            },
+            {
+              "id": "stairs:walls",
+              "y": null
+            }
+          ]
+        },
+        "deckCount": 902
+      },
+      "raw_sha256": "1c02213e46ee6fb5a39f294488a2742a95089f24927b6332ec0817c2d0e81363"
+    },
+    "recovered": {
+      "tree": "aaa764541ba0622009c2dc9809532c5fb742d5ec",
+      "reading": {
+        "sourceFilesVerified": 10814,
+        "filesHardlinkedToVerifiedBaseline": 10339,
+        "differentRegularFilesCopied": 475,
+        "manifestSHA256": "00bdd31cd637d7e8b29b6160b18fa6ef94a290fd74eb5f40f2109b6d3b5ba231",
+        "canonicalStamp": {
+          "version": "3ea2a97e85",
+          "built_utc": "2026-12-05T12:08:56Z",
+          "built_ct": "Dec 5, 2026, 6:08 AM CT"
+        }
+      },
+      "errors": [
+        "Error: capture: no frame rendered within 10 s"
+      ],
+      "helm": {
+        "prior": {
+          "e": 765,
+          "n": 15,
+          "wet": false,
+          "terrain": 0.6200000047683716,
+          "surface": 0.6200000047683716,
+          "decks": [
+            {
+              "id": "stairs:floors",
+              "y": null
+            },
+            {
+              "id": "stairs:walls",
+              "y": null
+            }
+          ],
+          "eye": 2.3000000047683713,
+          "feet": 0.6200000047683716,
+          "flying": false,
+          "altitude": 0,
+          "helm": false
+        },
+        "unloaded": true,
+        "took": true,
+        "from": {
+          "e": 760,
+          "n": 58,
+          "bearing": 85,
+          "roll": 0,
+          "pitch": 0,
+          "y": 0
+        },
+        "to": {
+          "e": 781.4112126460866,
+          "n": 59.873238378875456,
+          "bearing": 85,
+          "roll": 0,
+          "pitch": 0,
+          "y": 0
+        },
+        "moved": 21.493000000000713,
+        "blocked": null,
+        "craftWet": true,
+        "said": "Ashore",
+        "before": {
+          "e": 765,
+          "n": 15,
+          "wet": false,
+          "terrain": 0.6200000047683716,
+          "surface": 0.6200000047683716,
+          "decks": [
+            {
+              "id": "stairs:floors",
+              "y": null
+            },
+            {
+              "id": "stairs:walls",
+              "y": null
+            }
+          ],
+          "eye": 2.3000000047683713,
+          "feet": 0.6200000047683716,
+          "flying": false,
+          "altitude": 0,
+          "helm": false
+        },
+        "next": {
+          "e": 785.2112126460866,
+          "n": 59.873238378875456,
+          "wet": true,
+          "terrain": 4,
+          "surface": 4,
+          "decks": [
+            {
+              "id": "stairs:floors",
+              "y": null
+            },
+            {
+              "id": "stairs:walls",
+              "y": null
+            }
+          ],
+          "eye": 5.68,
+          "feet": 4,
+          "flying": false,
+          "altitude": 0,
+          "helm": false
+        },
+        "settled": {
+          "e": 785.2112126460866,
+          "n": 59.873238378875456,
+          "wet": true,
+          "terrain": 4,
+          "surface": 4,
+          "decks": [
+            {
+              "id": "stairs:floors",
+              "y": null
+            },
+            {
+              "id": "stairs:walls",
+              "y": null
+            }
+          ],
+          "eye": 5.68,
+          "feet": 4,
+          "flying": false,
+          "altitude": 0,
+          "helm": false
+        },
+        "bare": {
+          "e": 781.4112126460866,
+          "n": 59.873238378875456,
+          "wet": true,
+          "terrain": 4,
+          "surface": 4,
+          "decks": [
+            {
+              "id": "stairs:floors",
+              "y": null
+            },
+            {
+              "id": "stairs:walls",
+              "y": null
+            }
+          ]
+        },
+        "deckCount": 902
+      },
+      "raw_sha256": "22e19d9b7237fd532db8456c5c2f5e41b64260af0255780b0d815fccca74acce"
+    },
+    "patchedProductionModules": {
+      "tree": "aaa764541ba0622009c2dc9809532c5fb742d5ec",
+      "reading": {
+        "sourceFilesVerified": 10814,
+        "filesHardlinkedToVerifiedBaseline": 10339,
+        "differentRegularFilesCopied": 475,
+        "manifestSHA256": "00bdd31cd637d7e8b29b6160b18fa6ef94a290fd74eb5f40f2109b6d3b5ba231",
+        "canonicalStamp": {
+          "version": "3ea2a97e85",
+          "built_utc": "2026-12-05T12:08:56Z",
+          "built_ct": "Dec 5, 2026, 6:08 AM CT"
+        }
+      },
+      "errors": [],
+      "helm": {
+        "prior": {
+          "e": 765,
+          "n": 15,
+          "wet": false,
+          "terrain": 0.6200000047683716,
+          "surface": 0.6200000047683716,
+          "decks": [
+            {
+              "id": "stairs:floors",
+              "y": null
+            },
+            {
+              "id": "stairs:walls",
+              "y": null
+            }
+          ],
+          "eye": 2.3000000047683713,
+          "feet": 0.6200000047683716,
+          "flying": false,
+          "altitude": 0,
+          "helm": false
+        },
+        "unloaded": true,
+        "took": true,
+        "from": {
+          "e": 760,
+          "n": 58,
+          "bearing": 85,
+          "roll": 0,
+          "pitch": 0,
+          "y": 0
+        },
+        "to": {
+          "e": 781.4112126460866,
+          "n": 59.873238378875456,
+          "bearing": 85,
+          "roll": 0,
+          "pitch": 0,
+          "y": 0
+        },
+        "moved": 21.493000000000713,
+        "blocked": null,
+        "craftWet": true,
+        "said": "A boat rows you ashore",
+        "before": {
+          "e": 765,
+          "n": 15,
+          "wet": false,
+          "terrain": 0.6200000047683716,
+          "surface": 0.6200000047683716,
+          "decks": [
+            {
+              "id": "stairs:floors",
+              "y": null
+            },
+            {
+              "id": "stairs:walls",
+              "y": null
+            }
+          ],
+          "eye": 2.3000000047683713,
+          "feet": 0.6200000047683716,
+          "flying": false,
+          "altitude": 0,
+          "helm": false
+        },
+        "next": {
+          "e": 790.7286982697774,
+          "n": 94.64656812528192,
+          "wet": false,
+          "terrain": -0.09080590649456233,
+          "surface": -0.09080590649456233,
+          "decks": [
+            {
+              "id": "stairs:floors",
+              "y": null
+            },
+            {
+              "id": "stairs:walls",
+              "y": null
+            }
+          ],
+          "eye": 1.5891940935054376,
+          "feet": -0.09080590649456233,
+          "flying": false,
+          "altitude": 0,
+          "helm": false
+        },
+        "settled": {
+          "e": 790.7286982697774,
+          "n": 94.64656812528192,
+          "wet": false,
+          "terrain": -0.09080590649456233,
+          "surface": -0.09080590649456233,
+          "decks": [
+            {
+              "id": "stairs:floors",
+              "y": null
+            },
+            {
+              "id": "stairs:walls",
+              "y": null
+            }
+          ],
+          "eye": 1.5891940935054376,
+          "feet": -0.09080590649456233,
+          "flying": false,
+          "altitude": 0,
+          "helm": false
+        },
+        "bare": {
+          "e": 781.4112126460866,
+          "n": 59.873238378875456,
+          "wet": true,
+          "terrain": 4,
+          "surface": 4,
+          "decks": [
+            {
+              "id": "stairs:floors",
+              "y": null
+            },
+            {
+              "id": "stairs:walls",
+              "y": null
+            }
+          ]
+        },
+        "original": {
+          "e": 785.2112126460866,
+          "n": 59.873238378875456,
+          "wet": true,
+          "terrain": 4,
+          "surface": 4,
+          "decks": [
+            {
+              "id": "stairs:floors",
+              "y": null
+            },
+            {
+              "id": "stairs:walls",
+              "y": null
+            }
+          ]
+        },
+        "acceptance": {
+          "openHull": false,
+          "originalVoid": false,
+          "solidWharf": true,
+          "wharfId": "carpenter_south_water_store__wharf"
+        },
+        "deckCount": 902
+      },
+      "raw_sha256": "34b1abaf3566976e9c96345b96f4cfa570cd776541912288e247e223e99b1320"
+    }
+  },
+  "notes": [
+    "The first clean renderer crashed during startup before reaching the helm case; the serialized retry completed.",
+    "The clean and recovered helm measurements were identical. Each baseline logged a pixel-signature timeout in the separate visual framing prelude. The corrected run explicitly serviced both captures and had zero page errors.",
+    "The corrected run used only the two patched production modules over the verified recovered mirror. Its source-tree stamp remains provisional. Physical devices and newly committed GitHub workflows were not measured."
+  ]
+}
