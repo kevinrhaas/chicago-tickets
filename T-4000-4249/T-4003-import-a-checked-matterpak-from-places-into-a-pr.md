@@ -17,8 +17,8 @@ needs_bake: false
 closed_at: null
 claimed_run: https://chatgpt.com/c/6b12eff7-2d54-83ea-936b-d2b0021800ec
 claimed_at: 2026-12-04T16:59:04.968Z
-decision: pending
-decision_answer: null
+decision: answered
+decision_answer: a
 group: T-4003,T-4004
 ---
 
@@ -40,6 +40,8 @@ Recovery checkpoint on dev base bf2a37e065ec070e07b621b5e62dabafbe93ba34: [pre-w
 **Recommendation:** (a) Keep the merge paused for dev-isolated Firestore rules. — The current request authorizes dev and prohibits production deployment. Both choices still require the full integrated gates.
 
 **Asked:** 2026-12-04. Answer on Manager's 4D Board, or set `decision: answered` and `decision_answer: <letter>` in this file.
+
+**Answered 2026-12-05.** Kevin selected (a), dev-isolated Firestore rules, and authorized setup using his Mac. Keep the dev merge paused until isolation and the integrated release checks are verified.
 
 ## Integration checkpoint
 
