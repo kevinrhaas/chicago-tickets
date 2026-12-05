@@ -1,0 +1,597 @@
+{
+  "ticket": "T-4009",
+  "strictNaturalCeilingMiB": 900,
+  "naturalMeter": "tools/measure_memory.mjs --root <immutable mirror> --walk downtown-1871 --only mobile --json <report>",
+  "stagedSourceTree": "575ea462df8d10f6cc3dfe5eb8aaa3cb3c106dd4",
+  "stagedManifestSha256": "867d3b058d221ebde10fe4508027b786bfa5bc82754ecd7bd27c65d825fb637d",
+  "cleanHead": "07fa4d346c",
+  "ownershipMethod": "Same ten-station path with instrumentation at the final return. Postcollection measurements and sampled allocations are diagnostic only. See separate unmodified natural meter results for acceptance. All sizes in MiB unless stated otherwise.",
+  "ownership": {
+    "clean": {
+      "bootContexts": [
+        "context:1871"
+      ],
+      "nativeContextCensus": {
+        "apronMeshes": 34,
+        "apronTriangles": 6770,
+        "buildings": 37962,
+        "detailVisibleMeshes": 22,
+        "detailVisibleTriangles": 62238,
+        "dropped": 989,
+        "farTiles": 39,
+        "floorCells": 20208,
+        "handedOffTrees": 3427,
+        "infrastructureMeshes": 485,
+        "infrastructureSourceMeshes": 1474,
+        "infrastructureTriangles": 325110,
+        "kitBytes": 2298932,
+        "meshes": 3004,
+        "nearTiles": 2,
+        "reaching": 190,
+        "riverLots": 392,
+        "templates": 17,
+        "tiles": 413,
+        "treeTemplates": 0,
+        "trees": 3427,
+        "triangles": 6706668,
+        "visibleBuildings": 6351,
+        "visibleMeshes": 82,
+        "visibleTrees": 0,
+        "visibleTriangles": 427371,
+        "walkSurfaces": 36378,
+        "wallFronts": 132
+      },
+      "contextOwners": {
+        "context": {
+          "backingMiB": 38.65,
+          "geometries": 411,
+          "objects": 411
+        },
+        "detail": {
+          "backingMiB": 29.63,
+          "geometries": 265,
+          "objects": 265
+        },
+        "docks": {
+          "backingMiB": 1.85,
+          "geometries": 54,
+          "objects": 54
+        },
+        "far": {
+          "backingMiB": 38.8,
+          "geometries": 580,
+          "objects": 580
+        },
+        "infrastructure": {
+          "backingMiB": 19.7,
+          "geometries": 519,
+          "objects": 519
+        },
+        "near": {
+          "backingMiB": 3.25,
+          "geometries": 117,
+          "objects": 2591
+        },
+        "signs": {
+          "backingMiB": 0.21,
+          "geometries": 31,
+          "objects": 31
+        }
+      },
+      "diagnosticPostCollection": {
+        "backingStorageSize": 282.71,
+        "embedderHeapUsedSize": 9.06,
+        "totalSize": 249.57,
+        "usedSize": 244.85
+      },
+      "liveBackingMiB": 275.4,
+      "dom": {
+        "documents": 1,
+        "jsEventListeners": 412,
+        "nodes": 9973
+      },
+      "sampleMiB": {
+        "InstancedMesh": 4.57,
+        "createBuildings": 1.67,
+        "createCityContext": 37.99,
+        "createContextFloorIndex": 7.69,
+        "makeSet": 14.21,
+        "quad": 8.75,
+        "shadowTwin": 0.06
+      },
+      "glbsAtBoot": {
+        "files": 179,
+        "requests": 179,
+        "fileDigestsSHA256": "1556773ab14c4a4771e2909a11309a6dd37488f21ff353981196859492555f1c",
+        "fileNamesSHA256": "082299d92002ce9b45ddc6ef1151f9ac77073d4062a0df8818cc64d1901f646a"
+      },
+      "requestsByPhase": {
+        "boot": {
+          "unique": 797,
+          "total": 855
+        },
+        "ready": {
+          "unique": 84,
+          "total": 84
+        },
+        "walk": {
+          "unique": 106,
+          "total": 126
+        }
+      },
+      "directoryRequests": {
+        "data/context/1871/directory_fronts.json": [
+          [
+            "boot",
+            95250
+          ]
+        ],
+        "data/sidecars/1871/residents_sources.json": [
+          [
+            "walk",
+            508009
+          ]
+        ]
+      }
+    },
+    "staged": {
+      "bootContexts": [
+        "context:1871"
+      ],
+      "nativeContextCensus": {
+        "apronMeshes": 34,
+        "apronTriangles": 6770,
+        "buildings": 37962,
+        "detailVisibleMeshes": 22,
+        "detailVisibleTriangles": 62238,
+        "dropped": 989,
+        "farTiles": 39,
+        "floorCells": 20208,
+        "handedOffTrees": 3427,
+        "infrastructureMeshes": 485,
+        "infrastructureSourceMeshes": 1474,
+        "infrastructureTriangles": 325110,
+        "kitBytes": 2298932,
+        "meshes": 23687,
+        "nearTiles": 2,
+        "reaching": 194,
+        "riverLots": 392,
+        "templates": 17,
+        "tiles": 413,
+        "treeTemplates": 0,
+        "trees": 3427,
+        "triangles": 6706668,
+        "visibleBuildings": 5891,
+        "visibleMeshes": 164,
+        "visibleTrees": 0,
+        "visibleTriangles": 251237,
+        "walkSurfaces": 36378,
+        "wallFronts": 132
+      },
+      "contextOwners": {
+        "context": {
+          "backingMiB": 38.65,
+          "geometries": 411,
+          "objects": 411
+        },
+        "detail": {
+          "backingMiB": 29.63,
+          "geometries": 265,
+          "objects": 265
+        },
+        "docks": {
+          "backingMiB": 1.85,
+          "geometries": 54,
+          "objects": 54
+        },
+        "far": {
+          "backingMiB": 38.8,
+          "geometries": 580,
+          "objects": 580
+        },
+        "infrastructure": {
+          "backingMiB": 19.7,
+          "geometries": 519,
+          "objects": 519
+        },
+        "near": {
+          "backingMiB": 3.25,
+          "geometries": 649,
+          "objects": 23274
+        },
+        "signs": {
+          "backingMiB": 0.21,
+          "geometries": 31,
+          "objects": 31
+        }
+      },
+      "diagnosticPostCollection": {
+        "backingStorageSize": 278.35,
+        "embedderHeapUsedSize": 11.07,
+        "totalSize": 295.21,
+        "usedSize": 288.23
+      },
+      "liveBackingMiB": 267.32,
+      "dom": {
+        "documents": 1,
+        "jsEventListeners": 412,
+        "nodes": 17588
+      },
+      "sampleMiB": {
+        "InstancedMesh": 37.23,
+        "createBuildings": 1.35,
+        "createCityContext": 79.99,
+        "createContextFloorIndex": 7.19,
+        "directoryBusinesses": 0.31,
+        "makeSet": 13.71,
+        "matchFronts": 0.13,
+        "quad": 7.96
+      },
+      "glbsAtBoot": {
+        "files": 179,
+        "requests": 179,
+        "fileDigestsSHA256": "1556773ab14c4a4771e2909a11309a6dd37488f21ff353981196859492555f1c",
+        "fileNamesSHA256": "082299d92002ce9b45ddc6ef1151f9ac77073d4062a0df8818cc64d1901f646a"
+      },
+      "requestsByPhase": {
+        "boot": {
+          "unique": 801,
+          "total": 859
+        },
+        "ready": {
+          "unique": 84,
+          "total": 84
+        },
+        "walk": {
+          "unique": 106,
+          "total": 116
+        }
+      },
+      "directoryRequests": {
+        "data/context/1871/directory_fronts.json": [
+          [
+            "boot",
+            106588
+          ]
+        ],
+        "data/context/1871/business_placements.json": [
+          [
+            "boot",
+            106588
+          ]
+        ],
+        "data/context/1871/business_catalog.json": [
+          [
+            "boot",
+            106588
+          ]
+        ],
+        "data/sidecars/1871/business_people.json": [
+          [
+            "boot",
+            170561
+          ]
+        ],
+        "data/sidecars/1871/residents_sources.json": [
+          [
+            "walk",
+            536320
+          ]
+        ]
+      }
+    }
+  },
+  "bootDelta": "Added catalog, placements, business_people, and directory-businesses-1871.js exactly once each. Matched 179 GLB requests and file digests. Both loaded residents_sources once during traversal.",
+  "separateNodeCatalogTest": {
+    "method": "Standalone Node forced-GC experiments using production record adapters and real inputs. No browser measurement.",
+    "destinations": 756,
+    "preservedRoles": 28,
+    "buildProjectionSavingsSourceBytes": 187485,
+    "buildProjectionSavingsRetainedBytes": 342268,
+    "runtimeReuseSavingsRetainedBytes": 165664,
+    "runtimeReuseMedianStartupCostMs": 6.94,
+    "includedInProduction": false
+  },
+  "singleChange": {
+    "base": "stagedSourceTree",
+    "description": "Original tile/template group boundaries on initial native coarse-pointer Light. Desktop and any later switch retain fine group behavior. Assets, populations, geometry, model distances, limits and directory untouched.",
+    "patchSha256": "1deaca8b52d121887775a902e6fe1330aeec915a5bf33f2b30ae964be99a822b",
+    "modules": {
+      "walk/js/context.js": {
+        "staged": "c5ebe53d5463116f8412a8017761a3047d81c61d63ab17264aeb5567fdf55ab4",
+        "nativeNear": "3ed6769fa6f98b81088d45fc6e6102a263428e84319f94617b199a462682bba2"
+      },
+      "walk/js/city-context.js": {
+        "staged": "78be41200136b4d64aa86f7043e7553673948b634db4ffb139aabe725a074fdc",
+        "nativeNear": "0ca325b1e19bafc76c1c8ea0cd93deff2936d77c97a4df18f32b59acb046d591"
+      },
+      "walk/js/main.js": {
+        "staged": "05a9bf4ba23c5e43b4f8d1dfe7b87aba7eda9a1f1cdf7581ec8fb9f1bbeab41d",
+        "nativeNear": "f608ba4814d9684e0d67556a0c4a41b4152f37b1f0ae9f84082c650d5545fdef"
+      }
+    },
+    "regressionFixture": {
+      "instances": 20,
+      "fineGroups": 20,
+      "coarseGroups": 1,
+      "triangles": 480,
+      "matchedInstanceColorMatrixTopologyAndFacadeSha256": "57ad1156d60bf747a19438d52caf716ae56e027e6ed056cd31f9f0e83afebcb1",
+      "raycastMatchedRows": 20
+    },
+    "unmodifiedNaturalMeter": {
+      "ticket": "T-2598",
+      "measured": {
+        "on": "2026-12-05T07:28:47.020Z",
+        "build": "c8f0c32ac0",
+        "machine": "INTEL(R) XEON(R) PLATINUM 8573C \u00d75",
+        "seconds": 578,
+        "method": "the downtown-1871 walk: /1871/, welcome entered, the eye stood at each station, residency let finish its uploads, 3 frames; GPU from a WebGL allocation meter"
+      },
+      "rows": [
+        {
+          "year": "1871",
+          "viewport": "mobile",
+          "label": "phone 390x780 dpr3",
+          "walk": "downtown-1871",
+          "residencyOff": false,
+          "steps": [
+            {
+              "local_e": 834,
+              "local_n": -77,
+              "yaw_deg": 0,
+              "gpuTextures": 143714888,
+              "gpuBuffers": 178743918,
+              "residency": {
+                "resident": 0,
+                "sources": 54,
+                "residentBytes": 0,
+                "budgetBytes": 268435456,
+                "wantedBytes": 0,
+                "pending": 0,
+                "uploads": 0,
+                "evictions": 54,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 257687796,
+              "arrayBuffers": 317254890,
+              "total": 897401492
+            },
+            {
+              "local_e": 834,
+              "local_n": -77,
+              "yaw_deg": 180,
+              "gpuTextures": 143927692,
+              "gpuBuffers": 202298074,
+              "residency": {
+                "resident": 0,
+                "sources": 54,
+                "residentBytes": 0,
+                "budgetBytes": 268435456,
+                "wantedBytes": 0,
+                "pending": 0,
+                "uploads": 0,
+                "evictions": 54,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 257397952,
+              "arrayBuffers": 308294095,
+              "total": 911917813
+            },
+            {
+              "local_e": 824,
+              "local_n": 201,
+              "yaw_deg": 180,
+              "gpuTextures": 146817040,
+              "gpuBuffers": 207365820,
+              "residency": {
+                "resident": 6,
+                "sources": 54,
+                "residentBytes": 786592,
+                "budgetBytes": 268435456,
+                "wantedBytes": 786592,
+                "pending": 0,
+                "uploads": 6,
+                "evictions": 54,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 253229716,
+              "arrayBuffers": 312696013,
+              "total": 920108589
+            },
+            {
+              "local_e": 824,
+              "local_n": 201,
+              "yaw_deg": 270,
+              "gpuTextures": 147041393,
+              "gpuBuffers": 228778262,
+              "residency": {
+                "resident": 6,
+                "sources": 54,
+                "residentBytes": 786592,
+                "budgetBytes": 268435456,
+                "wantedBytes": 786592,
+                "pending": 0,
+                "uploads": 6,
+                "evictions": 54,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 256389760,
+              "arrayBuffers": 312833531,
+              "total": 945042946
+            },
+            {
+              "local_e": 330,
+              "local_n": 65,
+              "yaw_deg": 90,
+              "gpuTextures": 146526257,
+              "gpuBuffers": 229620852,
+              "residency": {
+                "resident": 6,
+                "sources": 54,
+                "residentBytes": 262304,
+                "budgetBytes": 268435456,
+                "wantedBytes": 262304,
+                "pending": 0,
+                "uploads": 10,
+                "evictions": 58,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 285261784,
+              "arrayBuffers": 299853899,
+              "total": 961262792
+            },
+            {
+              "local_e": 330,
+              "local_n": 65,
+              "yaw_deg": 180,
+              "gpuTextures": 146663177,
+              "gpuBuffers": 232792804,
+              "residency": {
+                "resident": 6,
+                "sources": 54,
+                "residentBytes": 262304,
+                "budgetBytes": 268435456,
+                "wantedBytes": 262304,
+                "pending": 0,
+                "uploads": 10,
+                "evictions": 58,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 272379308,
+              "arrayBuffers": 300070088,
+              "total": 951905377
+            },
+            {
+              "local_e": 1187,
+              "local_n": -36,
+              "yaw_deg": 270,
+              "gpuTextures": 153348009,
+              "gpuBuffers": 239469184,
+              "residency": {
+                "resident": 9,
+                "sources": 54,
+                "residentBytes": 1267344,
+                "budgetBytes": 268435456,
+                "wantedBytes": 1267344,
+                "pending": 0,
+                "uploads": 15,
+                "evictions": 60,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 299143896,
+              "arrayBuffers": 326298619,
+              "total": 1018259708
+            },
+            {
+              "local_e": 1187,
+              "local_n": -36,
+              "yaw_deg": 180,
+              "gpuTextures": 153522773,
+              "gpuBuffers": 240800032,
+              "residency": {
+                "resident": 9,
+                "sources": 54,
+                "residentBytes": 1267344,
+                "budgetBytes": 268435456,
+                "wantedBytes": 1267344,
+                "pending": 0,
+                "uploads": 15,
+                "evictions": 60,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 292387852,
+              "arrayBuffers": 323751794,
+              "total": 1010462451
+            },
+            {
+              "local_e": -311,
+              "local_n": -1962,
+              "yaw_deg": 0,
+              "gpuTextures": 153880481,
+              "gpuBuffers": 245688726,
+              "residency": {
+                "resident": 8,
+                "sources": 54,
+                "residentBytes": 306048,
+                "budgetBytes": 268435456,
+                "wantedBytes": 306048,
+                "pending": 0,
+                "uploads": 21,
+                "evictions": 67,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 287996232,
+              "arrayBuffers": 291849910,
+              "total": 979415349
+            },
+            {
+              "local_e": 834,
+              "local_n": -77,
+              "yaw_deg": 0,
+              "gpuTextures": 157879401,
+              "gpuBuffers": 245845376,
+              "residency": {
+                "resident": 0,
+                "sources": 54,
+                "residentBytes": 0,
+                "budgetBytes": 268435456,
+                "wantedBytes": 0,
+                "pending": 0,
+                "uploads": 21,
+                "evictions": 75,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 264842568,
+              "arrayBuffers": 292788520,
+              "total": 961355865
+            }
+          ],
+          "residency": {
+            "tier": "light",
+            "enterM": 70,
+            "leaveM": 90,
+            "budgetBytes": 268435456,
+            "uploadBytesPerFrame": 4194304,
+            "sources": 54,
+            "resident": 0,
+            "residentBytes": 0,
+            "allBytes": 9341152,
+            "peakResidentBytes": 2490688,
+            "pending": 0,
+            "uploads": 21,
+            "evictions": 75,
+            "redecodes": 0,
+            "standIns": 54,
+            "standInBytes": 219360,
+            "encodedBytes": 4108620,
+            "wantedBytes": 0,
+            "overBudget": 0,
+            "problems": [],
+            "released": 75,
+            "releasedBytes": 11657392,
+            "retranscodes": 21
+          },
+          "errors": [],
+          "over": 0,
+          "maxGpuTextures": 157879401,
+          "maxTotal": 1018259708,
+          "maxResidentBytes": 1267344,
+          "seconds": {
+            "walk": 577
+          }
+        }
+      ],
+      "reportSha256": "b6e7b82c40f270e19debf3bd731b9eb2f6de8385333b790389f5fe74e2fec8e0"
+    }
+  }
+}
