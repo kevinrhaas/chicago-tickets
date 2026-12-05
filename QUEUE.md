@@ -163,7 +163,6 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 # BLOCKED-TECH T-3958 (opened 2026-11-30, PIPELINE) — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded besi…
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4003 — Import a checked MatterPak from Places into a private preview and library
-#   ? T-4003 DECISION: The dev rules workflow releases to chicago-61643, shared with production. Which rollout is authorized after integrated verification? — (a) Keep the merge paused for dev-isolated Firestore rules.  (b) Allow this reviewed shared rules release with the dev merge; keep hosted imports disabled and keep the production website untouched. — recommended: (a)
 T-4012 — Review and separate private MatterPak geometry in the built-in CPU worker
 T-4004 — Attribute signed-in public Places visits in the Visitors console
 T-4011 — Set a slower indoor Walk speed in Places and remember the visitor’s choice
