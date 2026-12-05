@@ -23,4 +23,6 @@ decision_answer: null
 
 Review and separate private MatterPak geometry in the built-in CPU worker.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance.** An invited owner can review conservative server-generated geometry proposals, inspect highlighted boundaries, split or combine source faces, name pieces and explicitly approve a reversible revision. Applying it privately saves the textured shell, pieces and original placement for Scanned, Tidied, Emptied and Restored. The original and its rights evidence stay intact. Verify owner isolation, stale plans, protected and fused geometry, cancellation, failure atomicity, repeatability and independent Blender readback. Hosted rollout requires dev isolation.
+
+The built-in CPU worker, starter API, launcher review, synthetic fixture and rights-cleared Wine Store excerpt completed local and emulator acceptance. The latest [recoverable implementation](https://github.com/kevinrhaas/chicago-evidence/blob/b46cf4df91378289aba1065976b8ad0e3219b89c/evidence/t4012-places-followup/working-93508a698609.patch) is based on private-import head `46a71cc934`. The [verification receipt](https://github.com/kevinrhaas/chicago-evidence/blob/8bf07022e3cd10f76bc1acea39a607a01eecd969/evidence/t4012-places-followup/local-geometry-receipt.md) covers the 96-face detached component, 2,309-face shell, exact source JPEGs and restored alignment. The application PR awaits the project gates.
