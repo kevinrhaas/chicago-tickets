@@ -1,7 +1,7 @@
 ---
 id: T-4008
 title: Restore 4.5:1 contrast for the five small arrival telemetry and device labels across themes
-state: open
+state: claimed
 epic: META
 requested_by: steward
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-04
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/4/2026, 6:26:55 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-05T00:26:57.236Z
 decision: null
 decision_answer: null
 ---
