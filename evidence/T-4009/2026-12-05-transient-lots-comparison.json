@@ -1,0 +1,922 @@
+{
+  "head": "ad3db9acb64786349711516c63feb6601ee9db33",
+  "projectHeadWithValidatorOnly": "b169d2272302b85625fa5307669b0322980cde35",
+  "cleanSource": "c6f6ef8cf7",
+  "patchSHA256": "5be2218b0bf22b8db0d4ff35998f97714144001bbf026815a8a0a1291ae9fd27",
+  "fixture": {
+    "original": [
+      {
+        "kind": "flat",
+        "before": {
+          "heapUsed": 38787992,
+          "arrayBuffers": 16619
+        },
+        "held": {
+          "heapUsed": 148003384,
+          "arrayBuffers": 26771411
+        },
+        "worldBytes": [
+          7958888,
+          10980288,
+          7815616
+        ],
+        "world": [
+          "755f9a646aa0ccd23e737bdcae5300a906675f9577c55a76c856ee72e74abae0",
+          "64aa84e20535682e62d6ad121ff171340dd8dbd0a4580b6cf69aa75d5381059e",
+          "108d7bc421fc53c35dc26be8317a555c7c42c2d6684f33699281e5d6b30fef31"
+        ],
+        "cells": "4d71d9f70de3c47cf7157c35c39373ebf1fa0dc089ab4ff38910ad57c9c9a9e7",
+        "lotIndex": "a5df582bef83d03acc54d905d3b2babf8944a3f0293e998f9419d0378a846ba3",
+        "count": 44473
+      },
+      {
+        "kind": "sloping",
+        "before": {
+          "heapUsed": 48982704,
+          "arrayBuffers": 26771411
+        },
+        "held": {
+          "heapUsed": 155746136,
+          "arrayBuffers": 53526203
+        },
+        "worldBytes": [
+          7958888,
+          10980288,
+          7815616
+        ],
+        "world": [
+          "7d69af17dc38f9789c3a644cd03bab13d0453c05494f62843a124494f7fd146f",
+          "c32504b42221a1a737af812eb903692feab71ef1999a89ed997cdce6f16c999a",
+          "d60fba95d1bb5eca8c0ffb253ed4010c53714361034ddea244b655ac2b5fb983"
+        ],
+        "cells": "4d71d9f70de3c47cf7157c35c39373ebf1fa0dc089ab4ff38910ad57c9c9a9e7",
+        "lotIndex": "a5df582bef83d03acc54d905d3b2babf8944a3f0293e998f9419d0378a846ba3",
+        "count": 44473
+      }
+    ],
+    "trial": [
+      {
+        "kind": "flat",
+        "before": {
+          "heapUsed": 38792928,
+          "arrayBuffers": 16619
+        },
+        "held": {
+          "heapUsed": 55843048,
+          "arrayBuffers": 26771411
+        },
+        "worldBytes": [
+          7958888,
+          10980288,
+          7815616
+        ],
+        "world": [
+          "755f9a646aa0ccd23e737bdcae5300a906675f9577c55a76c856ee72e74abae0",
+          "64aa84e20535682e62d6ad121ff171340dd8dbd0a4580b6cf69aa75d5381059e",
+          "108d7bc421fc53c35dc26be8317a555c7c42c2d6684f33699281e5d6b30fef31"
+        ],
+        "cells": "4d71d9f70de3c47cf7157c35c39373ebf1fa0dc089ab4ff38910ad57c9c9a9e7",
+        "lotIndex": "a5df582bef83d03acc54d905d3b2babf8944a3f0293e998f9419d0378a846ba3",
+        "count": 44473
+      },
+      {
+        "kind": "sloping",
+        "before": {
+          "heapUsed": 48990992,
+          "arrayBuffers": 26771411
+        },
+        "held": {
+          "heapUsed": 68626720,
+          "arrayBuffers": 53526203
+        },
+        "worldBytes": [
+          7958888,
+          10980288,
+          7815616
+        ],
+        "world": [
+          "7d69af17dc38f9789c3a644cd03bab13d0453c05494f62843a124494f7fd146f",
+          "c32504b42221a1a737af812eb903692feab71ef1999a89ed997cdce6f16c999a",
+          "d60fba95d1bb5eca8c0ffb253ed4010c53714361034ddea244b655ac2b5fb983"
+        ],
+        "cells": "4d71d9f70de3c47cf7157c35c39373ebf1fa0dc089ab4ff38910ad57c9c9a9e7",
+        "lotIndex": "a5df582bef83d03acc54d905d3b2babf8944a3f0293e998f9419d0378a846ba3",
+        "count": 44473
+      }
+    ]
+  },
+  "walk": {
+    "original": {
+      "maxMiB": 1148.7,
+      "returnMiB": {
+        "total": 1048.58,
+        "jsHeap": 289.42,
+        "arrayBuffers": 319.02,
+        "gpuBuffers": 286.35,
+        "gpuTextures": 153.8
+      },
+      "peakStation": 8,
+      "pageErrors": [],
+      "steps": [
+        {
+          "position": [
+            834,
+            -77,
+            0
+          ],
+          "memoryMiB": {
+            "total": 988.38,
+            "jsHeap": 297.07,
+            "arrayBuffers": 344.24,
+            "gpuBuffers": 207.82,
+            "gpuTextures": 139.26
+          },
+          "residency": {
+            "resident": 0,
+            "sources": 54,
+            "residentBytes": 0,
+            "budgetBytes": 268435456,
+            "wantedBytes": 0,
+            "pending": 0,
+            "uploads": 0,
+            "evictions": 54,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            834,
+            -77,
+            180
+          ],
+          "memoryMiB": {
+            "total": 1027.41,
+            "jsHeap": 299.35,
+            "arrayBuffers": 352.7,
+            "gpuBuffers": 235.89,
+            "gpuTextures": 139.46
+          },
+          "residency": {
+            "resident": 0,
+            "sources": 54,
+            "residentBytes": 0,
+            "budgetBytes": 268435456,
+            "wantedBytes": 0,
+            "pending": 0,
+            "uploads": 0,
+            "evictions": 54,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            824,
+            201,
+            180
+          ],
+          "memoryMiB": {
+            "total": 1048.63,
+            "jsHeap": 311.46,
+            "arrayBuffers": 353.34,
+            "gpuBuffers": 241.61,
+            "gpuTextures": 142.22
+          },
+          "residency": {
+            "resident": 6,
+            "sources": 54,
+            "residentBytes": 786592,
+            "budgetBytes": 268435456,
+            "wantedBytes": 786592,
+            "pending": 0,
+            "uploads": 6,
+            "evictions": 54,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            824,
+            201,
+            270
+          ],
+          "memoryMiB": {
+            "total": 1065.12,
+            "jsHeap": 301.11,
+            "arrayBuffers": 353.38,
+            "gpuBuffers": 268.2,
+            "gpuTextures": 142.43
+          },
+          "residency": {
+            "resident": 6,
+            "sources": 54,
+            "residentBytes": 786592,
+            "budgetBytes": 268435456,
+            "wantedBytes": 786592,
+            "pending": 0,
+            "uploads": 6,
+            "evictions": 54,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            330,
+            65,
+            90
+          ],
+          "memoryMiB": {
+            "total": 1101.21,
+            "jsHeap": 328.69,
+            "arrayBuffers": 361.41,
+            "gpuBuffers": 269.17,
+            "gpuTextures": 141.95
+          },
+          "residency": {
+            "resident": 6,
+            "sources": 54,
+            "residentBytes": 262304,
+            "budgetBytes": 268435456,
+            "wantedBytes": 262304,
+            "pending": 0,
+            "uploads": 10,
+            "evictions": 58,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            330,
+            65,
+            180
+          ],
+          "memoryMiB": {
+            "total": 1101.13,
+            "jsHeap": 325.68,
+            "arrayBuffers": 360.93,
+            "gpuBuffers": 272.43,
+            "gpuTextures": 142.08
+          },
+          "residency": {
+            "resident": 6,
+            "sources": 54,
+            "residentBytes": 262304,
+            "budgetBytes": 268435456,
+            "wantedBytes": 262304,
+            "pending": 0,
+            "uploads": 10,
+            "evictions": 58,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            1187,
+            -36,
+            270
+          ],
+          "memoryMiB": {
+            "total": 1116.67,
+            "jsHeap": 322.43,
+            "arrayBuffers": 367.27,
+            "gpuBuffers": 278.6,
+            "gpuTextures": 148.37
+          },
+          "residency": {
+            "resident": 9,
+            "sources": 54,
+            "residentBytes": 1267344,
+            "budgetBytes": 268435456,
+            "wantedBytes": 1267344,
+            "pending": 0,
+            "uploads": 15,
+            "evictions": 60,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            1187,
+            -36,
+            180
+          ],
+          "memoryMiB": {
+            "total": 1148.7,
+            "jsHeap": 351.54,
+            "arrayBuffers": 367.59,
+            "gpuBuffers": 279.87,
+            "gpuTextures": 149.7
+          },
+          "residency": {
+            "resident": 9,
+            "sources": 54,
+            "residentBytes": 1267344,
+            "budgetBytes": 268435456,
+            "wantedBytes": 1267344,
+            "pending": 0,
+            "uploads": 15,
+            "evictions": 60,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            -311,
+            -1962,
+            0
+          ],
+          "memoryMiB": {
+            "total": 1049.82,
+            "jsHeap": 290.76,
+            "arrayBuffers": 318.67,
+            "gpuBuffers": 286.31,
+            "gpuTextures": 154.08
+          },
+          "residency": {
+            "resident": 8,
+            "sources": 54,
+            "residentBytes": 306048,
+            "budgetBytes": 268435456,
+            "wantedBytes": 306048,
+            "pending": 0,
+            "uploads": 21,
+            "evictions": 67,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            834,
+            -77,
+            0
+          ],
+          "memoryMiB": {
+            "total": 1048.58,
+            "jsHeap": 289.42,
+            "arrayBuffers": 319.02,
+            "gpuBuffers": 286.35,
+            "gpuTextures": 153.8
+          },
+          "residency": {
+            "resident": 0,
+            "sources": 54,
+            "residentBytes": 0,
+            "budgetBytes": 268435456,
+            "wantedBytes": 0,
+            "pending": 0,
+            "uploads": 21,
+            "evictions": 75,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        }
+      ],
+      "bootSamples": 179,
+      "sampledBootPeakMiB": 1129.71,
+      "sampledBootPeak": {
+        "startMs": 151888,
+        "ms": 165718,
+        "js": 405371984,
+        "backing": 421650593,
+        "gpu": 357566530
+      },
+      "bootSampleDurationRangeMs": [
+        2,
+        31349
+      ],
+      "sampledBootMaximumJSPlusBackingMiB": 916.04,
+      "sampledBootMaximumGPUMiB": 341.0,
+      "bootMeasurementsCompletedWithinOneSecond": {
+        "count": 164,
+        "maximumCombinedMiB": 1079.42
+      }
+    },
+    "preallocated": {
+      "maxMiB": 1115.17,
+      "returnMiB": {
+        "total": 1056.35,
+        "jsHeap": 289.98,
+        "arrayBuffers": 325.71,
+        "gpuBuffers": 286.85,
+        "gpuTextures": 153.81
+      },
+      "peakStation": 5,
+      "pageErrors": [],
+      "steps": [
+        {
+          "position": [
+            834,
+            -77,
+            0
+          ],
+          "memoryMiB": {
+            "total": 988.13,
+            "jsHeap": 290.4,
+            "arrayBuffers": 350.14,
+            "gpuBuffers": 208.32,
+            "gpuTextures": 139.27
+          },
+          "residency": {
+            "resident": 0,
+            "sources": 54,
+            "residentBytes": 0,
+            "budgetBytes": 268435456,
+            "wantedBytes": 0,
+            "pending": 0,
+            "uploads": 0,
+            "evictions": 54,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            834,
+            -77,
+            180
+          ],
+          "memoryMiB": {
+            "total": 1004.86,
+            "jsHeap": 288.7,
+            "arrayBuffers": 340.31,
+            "gpuBuffers": 236.39,
+            "gpuTextures": 139.47
+          },
+          "residency": {
+            "resident": 0,
+            "sources": 54,
+            "residentBytes": 0,
+            "budgetBytes": 268435456,
+            "wantedBytes": 0,
+            "pending": 0,
+            "uploads": 0,
+            "evictions": 54,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            824,
+            201,
+            180
+          ],
+          "memoryMiB": {
+            "total": 1057.83,
+            "jsHeap": 318.34,
+            "arrayBuffers": 355.16,
+            "gpuBuffers": 242.12,
+            "gpuTextures": 142.22
+          },
+          "residency": {
+            "resident": 6,
+            "sources": 54,
+            "residentBytes": 786592,
+            "budgetBytes": 268435456,
+            "wantedBytes": 786592,
+            "pending": 0,
+            "uploads": 6,
+            "evictions": 54,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            824,
+            201,
+            270
+          ],
+          "memoryMiB": {
+            "total": 1077.14,
+            "jsHeap": 310.83,
+            "arrayBuffers": 355.17,
+            "gpuBuffers": 268.7,
+            "gpuTextures": 142.44
+          },
+          "residency": {
+            "resident": 6,
+            "sources": 54,
+            "residentBytes": 786592,
+            "budgetBytes": 268435456,
+            "wantedBytes": 786592,
+            "pending": 0,
+            "uploads": 6,
+            "evictions": 54,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            330,
+            65,
+            90
+          ],
+          "memoryMiB": {
+            "total": 1115.17,
+            "jsHeap": 338.34,
+            "arrayBuffers": 365.2,
+            "gpuBuffers": 269.67,
+            "gpuTextures": 141.95
+          },
+          "residency": {
+            "resident": 6,
+            "sources": 54,
+            "residentBytes": 262304,
+            "budgetBytes": 268435456,
+            "wantedBytes": 262304,
+            "pending": 0,
+            "uploads": 10,
+            "evictions": 58,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            330,
+            65,
+            180
+          ],
+          "memoryMiB": {
+            "total": 1104.56,
+            "jsHeap": 328.03,
+            "arrayBuffers": 361.5,
+            "gpuBuffers": 272.94,
+            "gpuTextures": 142.08
+          },
+          "residency": {
+            "resident": 6,
+            "sources": 54,
+            "residentBytes": 262304,
+            "budgetBytes": 268435456,
+            "wantedBytes": 262304,
+            "pending": 0,
+            "uploads": 10,
+            "evictions": 58,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            1187,
+            -36,
+            270
+          ],
+          "memoryMiB": {
+            "total": 1022.99,
+            "jsHeap": 285.61,
+            "arrayBuffers": 308.73,
+            "gpuBuffers": 279.11,
+            "gpuTextures": 149.54
+          },
+          "residency": {
+            "resident": 9,
+            "sources": 54,
+            "residentBytes": 1267344,
+            "budgetBytes": 268435456,
+            "wantedBytes": 1267344,
+            "pending": 0,
+            "uploads": 15,
+            "evictions": 60,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            1187,
+            -36,
+            180
+          ],
+          "memoryMiB": {
+            "total": 1027.27,
+            "jsHeap": 286.11,
+            "arrayBuffers": 309.05,
+            "gpuBuffers": 280.37,
+            "gpuTextures": 151.74
+          },
+          "residency": {
+            "resident": 9,
+            "sources": 54,
+            "residentBytes": 1267344,
+            "budgetBytes": 268435456,
+            "wantedBytes": 1267344,
+            "pending": 0,
+            "uploads": 15,
+            "evictions": 60,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            -311,
+            -1962,
+            0
+          ],
+          "memoryMiB": {
+            "total": 1054.31,
+            "jsHeap": 287.99,
+            "arrayBuffers": 325.41,
+            "gpuBuffers": 286.82,
+            "gpuTextures": 154.09
+          },
+          "residency": {
+            "resident": 8,
+            "sources": 54,
+            "residentBytes": 306048,
+            "budgetBytes": 268435456,
+            "wantedBytes": 306048,
+            "pending": 0,
+            "uploads": 21,
+            "evictions": 67,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        },
+        {
+          "position": [
+            834,
+            -77,
+            0
+          ],
+          "memoryMiB": {
+            "total": 1056.35,
+            "jsHeap": 289.98,
+            "arrayBuffers": 325.71,
+            "gpuBuffers": 286.85,
+            "gpuTextures": 153.81
+          },
+          "residency": {
+            "resident": 0,
+            "sources": 54,
+            "residentBytes": 0,
+            "budgetBytes": 268435456,
+            "wantedBytes": 0,
+            "pending": 0,
+            "uploads": 21,
+            "evictions": 75,
+            "redecodes": 0,
+            "overBudget": 0
+          }
+        }
+      ],
+      "bootSamples": 123,
+      "sampledBootPeakMiB": 1141.1,
+      "sampledBootPeak": {
+        "startMs": 102040,
+        "ms": 115660,
+        "js": 409738964,
+        "backing": 428691130,
+        "gpu": 358101182
+      },
+      "bootSampleDurationRangeMs": [
+        2,
+        27589
+      ],
+      "sampledBootMaximumJSPlusBackingMiB": 882.97,
+      "sampledBootMaximumGPUMiB": 341.52,
+      "bootMeasurementsCompletedWithinOneSecond": {
+        "count": 113,
+        "maximumCombinedMiB": 1046.87
+      }
+    }
+  },
+  "parity": {
+    "original": {
+      "cardHash": "d958660a53537594ea33cb6114e78794aced48d4495a64bb1fa9fc8a44c79018",
+      "poses": [
+        {
+          "detail": "light",
+          "season": "fall",
+          "fire": false,
+          "e": 834,
+          "n": -77,
+          "stats": {
+            "drawn": 0,
+            "burnt": 0,
+            "triangles": 0
+          },
+          "meshRows": 41,
+          "worldStreamsHash": "964a7cf8ad4ca6f685304f049017f77939587926181b955ebb4d6b765a62ecf8",
+          "rays": 0,
+          "rayRowsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "detail": "balanced",
+          "season": "winter",
+          "fire": false,
+          "e": 450,
+          "n": 200,
+          "stats": {
+            "drawn": 1366,
+            "burnt": 0,
+            "triangles": 10866
+          },
+          "meshRows": 41,
+          "worldStreamsHash": "48bd224b8de0780092576a23f503b1045c96e0a6e533dd9ca03f0760dba68dfc",
+          "rays": 0,
+          "rayRowsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "detail": "full",
+          "season": "spring",
+          "fire": true,
+          "e": 834,
+          "n": 65,
+          "stats": {
+            "drawn": 506,
+            "burnt": 354,
+            "triangles": 2802
+          },
+          "meshRows": 41,
+          "worldStreamsHash": "a93845164a616a7c3e86c01a4bdd14297cc85a12652635342cb7750a9bb49775",
+          "rays": 0,
+          "rayRowsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "provenancePicks": [
+        {
+          "id": "context:1871:river_front_1871_quay_main_stem_04_left_03_0",
+          "tile": "context:1871:tile:750,250:far",
+          "face": 5155,
+          "citations": 10,
+          "cardDataHash": "94941246ee597c450c11f0f39f714f7b5df0eaf31680b446e411b21ab9a4eebc"
+        },
+        {
+          "id": "context:1871:river_front_1871_quay_main_stem_04_left_01_1",
+          "tile": "context:1871:tile:750,250:far",
+          "face": 2817,
+          "citations": 10,
+          "cardDataHash": "7fcd192f84bbe1d9b6ec746e313b6bcbae89b4d6fa1573de3ed5e0cdb4533e19"
+        },
+        {
+          "id": "context:1871:river_front_1871_quay_main_stem_04_left_01_0",
+          "tile": "context:1871:tile:750,250:far",
+          "face": 5143,
+          "citations": 10,
+          "cardDataHash": "94941246ee597c450c11f0f39f714f7b5df0eaf31680b446e411b21ab9a4eebc"
+        }
+      ]
+    },
+    "preallocated": {
+      "cardHash": "d958660a53537594ea33cb6114e78794aced48d4495a64bb1fa9fc8a44c79018",
+      "poses": [
+        {
+          "detail": "light",
+          "season": "fall",
+          "fire": false,
+          "e": 834,
+          "n": -77,
+          "stats": {
+            "drawn": 0,
+            "burnt": 0,
+            "triangles": 0
+          },
+          "meshRows": 41,
+          "worldStreamsHash": "964a7cf8ad4ca6f685304f049017f77939587926181b955ebb4d6b765a62ecf8",
+          "rays": 0,
+          "rayRowsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "detail": "balanced",
+          "season": "winter",
+          "fire": false,
+          "e": 450,
+          "n": 200,
+          "stats": {
+            "drawn": 1366,
+            "burnt": 0,
+            "triangles": 10866
+          },
+          "meshRows": 41,
+          "worldStreamsHash": "48bd224b8de0780092576a23f503b1045c96e0a6e533dd9ca03f0760dba68dfc",
+          "rays": 0,
+          "rayRowsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "detail": "full",
+          "season": "spring",
+          "fire": true,
+          "e": 834,
+          "n": 65,
+          "stats": {
+            "drawn": 506,
+            "burnt": 354,
+            "triangles": 2802
+          },
+          "meshRows": 41,
+          "worldStreamsHash": "a93845164a616a7c3e86c01a4bdd14297cc85a12652635342cb7750a9bb49775",
+          "rays": 0,
+          "rayRowsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "provenancePicks": [
+        {
+          "id": "context:1871:river_front_1871_quay_main_stem_04_left_03_0",
+          "tile": "context:1871:tile:750,250:far",
+          "face": 5155,
+          "citations": 10,
+          "cardDataHash": "94941246ee597c450c11f0f39f714f7b5df0eaf31680b446e411b21ab9a4eebc"
+        },
+        {
+          "id": "context:1871:river_front_1871_quay_main_stem_04_left_01_1",
+          "tile": "context:1871:tile:750,250:far",
+          "face": 2817,
+          "citations": 10,
+          "cardDataHash": "7fcd192f84bbe1d9b6ec746e313b6bcbae89b4d6fa1573de3ed5e0cdb4533e19"
+        },
+        {
+          "id": "context:1871:river_front_1871_quay_main_stem_04_left_01_0",
+          "tile": "context:1871:tile:750,250:far",
+          "face": 5143,
+          "citations": 10,
+          "cardDataHash": "94941246ee597c450c11f0f39f714f7b5df0eaf31680b446e411b21ab9a4eebc"
+        }
+      ]
+    }
+  },
+  "allocationLeads": {
+    "clean-c6f6": {
+      "sampledBootLive": 141531836,
+      "sampledReturnLive": 195096588,
+      "largeSheetCopies": 386,
+      "largeSheetBytesAllocated": 161754623,
+      "largeSheetBytesAtFirstStation": 0,
+      "largeSheetBytesAtReturn": 0,
+      "registeredResidencySources": 0
+    },
+    "candidate-ad3d": {
+      "sampledBootLive": 140703628,
+      "sampledReturnLive": 195651035,
+      "largeSheetCopies": 386,
+      "largeSheetBytesAllocated": 161754623,
+      "largeSheetBytesAtFirstStation": 0,
+      "largeSheetBytesAtReturn": 0,
+      "registeredResidencySources": 0
+    }
+  },
+  "sheetTests": {
+    "name": "69d8ccf2dff8a7b6.ktx2",
+    "size": 1136815,
+    "sha": "69d8ccf2dff8a7b64be5a3e7b8aea9c43fd027d552b9f878aa1bc3da4c2c3ca3",
+    "parallel": 8,
+    "fetches": 1,
+    "originalBytesAfterWorkerTransfers": 1136815
+  },
+  "caveats": [
+    "Global typed-array/ArrayBuffer instrumentation in allocation-lead runs suppressed residency registration (0 vs normal 54); transient totals do not measure release or concurrent working memory.",
+    "Source-fixture V8 heap deltas are checkpoints, not browser peaks.",
+    "Normal-browser matched lot pair changes one runtime file. CDP samples during boot only, with no forced collection. GPU and JS may be sampled at different times during a long frame. The maximum paired value can overstate or understate the simultaneous whole-tab peak. The unmodified ten natural stations have no sampling timer and precede the parity exercises.",
+    "Headless Chromium emulates a phone; physical hardware and iOS are unverified."
+  ],
+  "outcome": "Keep lot preallocation experimental. The ten-stop route maximum decreased in one pair, while the return increased and the strict limit remained exceeded. No code integrated.",
+  "hardlinkVerification": {
+    "files": 10817,
+    "soleChanged": "walk/js/lots-1871.js"
+  },
+  "parityLimit": "The Light scenario had no drawn lot props. All downward rays against instanced lot-ground returned no intersection on both arms. Three separate true far-house raycasts did hit, and matched roof faces, card and citation data.",
+  "sharedSheetFixtures": [
+    {
+      "fixture": "complete",
+      "bytes": 8,
+      "hash": "62fc3a5e9377e51d9d40db430cea4a29b3d6ba9561e5abbe441eeea1355a705b",
+      "shared": true
+    },
+    {
+      "fixture": "partial",
+      "bytes": 3,
+      "hash": "9a2bc60e85d430a82f0e100019c0c2bb028900cb0f3d9ee47288f432daf85cf6",
+      "shared": false
+    },
+    {
+      "fixture": "mixed",
+      "bytes": 8,
+      "hash": "62fc3a5e9377e51d9d40db430cea4a29b3d6ba9561e5abbe441eeea1355a705b",
+      "shared": false
+    },
+    {
+      "fixture": "other-image",
+      "bytes": 8,
+      "hash": "62fc3a5e9377e51d9d40db430cea4a29b3d6ba9561e5abbe441eeea1355a705b",
+      "shared": false
+    },
+    {
+      "fixture": "shared-views",
+      "bytes": 8,
+      "hash": "62fc3a5e9377e51d9d40db430cea4a29b3d6ba9561e5abbe441eeea1355a705b",
+      "shared": true
+    }
+  ]
+}
