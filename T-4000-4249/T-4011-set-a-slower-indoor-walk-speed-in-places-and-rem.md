@@ -1,7 +1,7 @@
 ---
 id: T-4011
 title: Set a slower indoor Walk speed in Places and remember the visitor’s choice
-state: claimed
+state: review
 epic: PIPELINE
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-04
 closed: null
-pr: null
+pr: 2697
 claimed_by: Codex Places 12/4/2026, 5:43:09 PM CT
 blocked_on: null
 needs_bake: false
