@@ -1,7 +1,7 @@
 ---
 id: T-4020
 title: Keep 1835 Sauganash Hotel Full X-RAY under its 8,900-driver-draw budget
-state: open
+state: claimed
 epic: RENDERING
 requested_by: loop
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-04
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/4/2026, 10:12:36 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-05T04:12:39.853Z
 decision: null
 decision_answer: null
 ---
