@@ -1,7 +1,7 @@
 ---
 id: T-4014
 title: 1871 city on its period lots, households from the 1870 census
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-04
-closed: null
+closed: 2026-12-05
 pr: 2698
 claimed_by: run 12/4/2026, 6:33:08 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-05T12:24:41Z
 claimed_run: null
 claimed_at: 2026-12-05T00:33:09.188Z
 decision: null
