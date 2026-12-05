@@ -40,12 +40,10 @@ decision_answer: null
 - The South now has 16,444 buildings (Edwards: 16,300) and 10,442 dwellings. Wards 5 and 6 meet their 1871 need: 2,798 dwellings against 2,600, and 3,867 against 3,648.
 - Wards 1 to 3 (the business centre) and Ward 4 are still short. The business centre's shortfall comes from the store-block counting rule, and that rule is put to Kevin rather than changed here.
 
-| Before (dev) | After |
-|---|---|
-| <img src="//github.com/kevinrhaas/chicago-evidence/blob/5c638c1ae661aea3f0c5e2b7d170f10b41021cb3/evidence/T-4016-south-side-streets-wards/pair_bridgeport_air.jpg?raw=true" width="860"> ||
-| <img src="//github.com/kevinrhaas/chicago-evidence/blob/5c638c1ae661aea3f0c5e2b7d170f10b41021cb3/evidence/T-4016-south-side-streets-wards/pair_ward6_tract_air.jpg?raw=true" width="860"> ||
-| <img src="//github.com/kevinrhaas/chicago-evidence/blob/5c638c1ae661aea3f0c5e2b7d170f10b41021cb3/evidence/T-4016-south-side-streets-wards/pair_avenues_air.jpg?raw=true" width="860"> ||
+Before (dev, left) and after (right):
 
-Each picture shows dev on the left and this PR on the right.
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/5c638c1ae661aea3f0c5e2b7d170f10b41021cb3/evidence/T-4016-south-side-streets-wards/pair_bridgeport_air.jpg?raw=true" width="860">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/5c638c1ae661aea3f0c5e2b7d170f10b41021cb3/evidence/T-4016-south-side-streets-wards/pair_ward6_tract_air.jpg?raw=true" width="860">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/5c638c1ae661aea3f0c5e2b7d170f10b41021cb3/evidence/T-4016-south-side-streets-wards/pair_avenues_air.jpg?raw=true" width="860">
 
 Map reading: <img src="//github.com/kevinrhaas/chicago-evidence/blob/5c638c1ae661aea3f0c5e2b7d170f10b41021cb3/evidence/T-4016-south-side-streets-wards/map_reading_1870_south.jpg?raw=true" width="860">
