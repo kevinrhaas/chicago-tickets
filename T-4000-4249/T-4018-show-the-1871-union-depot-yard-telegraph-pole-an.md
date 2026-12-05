@@ -1,7 +1,7 @@
 ---
 id: T-4018
 title: Show the 1871 Union Depot yard telegraph pole and insulators at their reconstructed confidence grade
-state: open
+state: claimed
 epic: META
 requested_by: steward
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-04
 closed: null
 pr: null
-claimed_by: null
+claimed_by: 1871 Union Depot confidence 12/4/2026, 7:04:26 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-05T01:04:29.270Z
 decision: null
 decision_answer: null
 ---
