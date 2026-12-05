@@ -30,3 +30,29 @@ A follow-up goes to the foot of band 9 unless dev's gate is red on it or the bui
 > The actual 1871 city acceptance for draft #2683 fails traversal of 17 out of 540 dry-land quay paths on facilities control and e485fe1656. The dated deck heights, real walker and 0.6 m endpoint tolerance must stay intact.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+On the e485fe1656 published city with only the Union Depot confidence-channel correction (no changed positions, indices, triangles or collision geometry), 390 × 780 phone and 1280 × 800 desktop independently failed the same 17 direct-access paths. Each of 540 started on dry land and supported the walker's feet. The 22 bridges passed in both directions. The older facilities phone control reproduced the same 17 endpoint failures.
+
+Use the actual walk_decks access paths and real walker in tools/smoke_city_1871.mjs to diagnose why the following stops end short. Do not teleport across a collision or widen the endpoint/floor tolerance. Restore existing, historically supported access without weakening terrain, building or deck collision. Acceptance is 540/540 reachable declared quay endpoints from dry land on phone and desktop, preserves the 22 bridge crossings and all geometry budgets, and shows real walker feet/floor evidence. Ownership is independent of business records, T-4013 probe maintenance and housing.
+
+| Declared quay | Remaining distance (m) | Final floor (m) |
+| --- | ---: | ---: |
+| `quay_main_stem_01_right_00` | 4.48 | 3.32 |
+| `quay_main_stem_03_left_00` | 9.12 | 3.32 |
+| `quay_main_stem_03_left_01` | 3.62 | 3.32 |
+| `quay_main_stem_03_left_04` | 5.09 | 3.32 |
+| `quay_main_stem_08_right_00` | 3.59 | 3.32 |
+| `quay_main_stem_08_right_04` | 12.42 | 3.32 |
+| `quay_main_stem_08_right_05` | 5.09 | 3.32 |
+| `quay_main_stem_08_right_06` | 12.34 | 3.32 |
+| `quay_south_branch_00_right_08` | 15.38 | 3.20 |
+| `quay_south_branch_01_right_11` | 1.60 | 3.32 |
+| `quay_south_branch_04_right_07` | 3.59 | 3.32 |
+| `quay_south_branch_04_right_08` | 4.09 | 3.32 |
+| `quay_south_branch_04_left_05` | 3.59 | 3.32 |
+| `quay_south_branch_04_left_06` | 2.53 | 3.32 |
+| `quay_south_branch_05_left_01` | 3.59 | 3.32 |
+| `quay_south_branch_05_left_02` | 3.59 | 3.32 |
+| `quay_south_branch_06_left_00` | 1.80 | 3.32 |
+
+The decks above are at 3.32 m. All endpoint distances should be below 0.6 m. The south-branch 00 right 08 case also finishes below its deck.
