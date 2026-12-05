@@ -30,3 +30,7 @@ A follow-up goes to the foot of band 9 unless dev's gate is red on it or the bui
 > The actual reconstructed-channel assertion blocks the formal 1871 city smoke for draft #2683. On e485fe1656 both Union Depot pole geometries have no grade attribute at all three detail levels.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+On published dev e485fe1656, calling the real landmark dress builder on the 1871 Union Depot yard at Light, Balanced and Full returns seven meshes at each tier. Exactly the telegraph pole and its insulator mesh lack the scalar confidence channel. Both pieces already declare reconstructed geometry in their mesh metadata. The insulator material also omits the confidence shader used by the pole and the other five dress meshes. The formal phone smoke of the facilities control recorded exactly two missing channels and zero incorrect grades on channels present.
+
+Give all vertices of these two meshes the existing reconstructed grade and both materials the same confidence shader used for the surrounding yard. Verify all seven dress geometries at all three tiers with real source data, including a negative control, and preserve the existing geometry, materials, historical description, grade of other elements and scene geometry budgets. Validate confidence hide/restore, picking and sourcing with T-4013's published city smoke. The unrelated T-4007 occupancy and street work is separately owned.
