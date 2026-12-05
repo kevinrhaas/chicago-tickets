@@ -1,7 +1,7 @@
 ---
 id: T-4007
 title: 1871: every building type placed, assigned and counted (Kevin's 75-type list)
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-04
-closed: null
+closed: 2026-12-04
 pr: 2688
 claimed_by: run 12/4/2026, 2:55:29 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-05T02:16:46Z
 claimed_run: null
 claimed_at: 2026-12-04T20:55:30.067Z
 decision: null
