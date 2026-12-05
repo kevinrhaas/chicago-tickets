@@ -1,7 +1,7 @@
 ---
 id: T-4003
 title: Import a checked MatterPak from Places into a private preview and library
-state: claimed
+state: review
 epic: PIPELINE
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-04
 closed: null
-pr: null
+pr: 2691
 claimed_by: Codex Places import 12/4/2026, 10:59:03 AM CT
 blocked_on: null
 needs_bake: false
@@ -19,6 +19,7 @@ claimed_run: https://chatgpt.com/c/6b12eff7-2d54-83ea-936b-d2b0021800ec
 claimed_at: 2026-12-04T16:59:04.968Z
 decision: pending
 decision_answer: null
+group: T-4003,T-4004
 ---
 
 Import a checked MatterPak from Places into a private preview and library.
