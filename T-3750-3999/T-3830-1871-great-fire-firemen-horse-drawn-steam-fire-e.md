@@ -1,7 +1,7 @@
 ---
 id: T-3830
 title: 1871 Great Fire firemen: horse-drawn steam fire engines, hose carts and pipemen at the stops where they worked, the hydrants going dry after the Water Works burned
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -14,7 +14,7 @@ pr: 2686
 claimed_by: run 12/4/2026, 8:36:11 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-04T20:17:36Z
+closed_at: 2026-12-05T00:55:46Z
 claimed_run: null
 claimed_at: 2026-12-04T14:36:12.463Z
 decision: null
