@@ -1,0 +1,1380 @@
+{
+  "ticket": "T-4009",
+  "commit": "ad3db9acb64786349711516c63feb6601ee9db33",
+  "scratchPatchSHA256": "6172fe36e59af0d7772909b69c833c348091efbae48c4dbd2a6b1a3aade5a846",
+  "trialManifestSHA256": "3e195e70df00be05f8c0e9d815c0dc4645dcdb28bb13a6251e332d7bbb7b1255",
+  "correctnessFixture": {
+    "templates": 20,
+    "bytesVerified": 34656,
+    "indexValues": 2730,
+    "sha256": "91db8b0eda56995d8abd087f47c54b01a47af81b4282312922c91b97244cb573"
+  },
+  "walk": {
+    "control": {
+      "peakMiB": 1122.06,
+      "stations": [
+        {
+          "jsHeap": 294.81,
+          "arrayBuffers": 341.51,
+          "gpuBuffers": 207.25,
+          "gpuTextures": 139.25,
+          "total": 982.82,
+          "east": 834,
+          "north": -77,
+          "yaw": 0,
+          "pending": 0
+        },
+        {
+          "jsHeap": 305.39,
+          "arrayBuffers": 351.84,
+          "gpuBuffers": 235.32,
+          "gpuTextures": 139.45,
+          "total": 1032.0,
+          "east": 834,
+          "north": -77,
+          "yaw": 180,
+          "pending": 0
+        },
+        {
+          "jsHeap": 305.81,
+          "arrayBuffers": 340.72,
+          "gpuBuffers": 241.07,
+          "gpuTextures": 142.21,
+          "total": 1029.81,
+          "east": 824,
+          "north": 201,
+          "yaw": 180,
+          "pending": 0
+        },
+        {
+          "jsHeap": 316.44,
+          "arrayBuffers": 341.43,
+          "gpuBuffers": 267.63,
+          "gpuTextures": 142.42,
+          "total": 1067.92,
+          "east": 824,
+          "north": 201,
+          "yaw": 270,
+          "pending": 0
+        },
+        {
+          "jsHeap": 298.97,
+          "arrayBuffers": 323.63,
+          "gpuBuffers": 268.6,
+          "gpuTextures": 141.94,
+          "total": 1033.13,
+          "east": 330,
+          "north": 65,
+          "yaw": 90,
+          "pending": 0
+        },
+        {
+          "jsHeap": 306.08,
+          "arrayBuffers": 323.83,
+          "gpuBuffers": 271.87,
+          "gpuTextures": 142.07,
+          "total": 1043.84,
+          "east": 330,
+          "north": 65,
+          "yaw": 180,
+          "pending": 0
+        },
+        {
+          "jsHeap": 314.77,
+          "arrayBuffers": 330.36,
+          "gpuBuffers": 278.03,
+          "gpuTextures": 148.36,
+          "total": 1071.53,
+          "east": 1187,
+          "north": -36,
+          "yaw": 270,
+          "pending": 0
+        },
+        {
+          "jsHeap": 309.64,
+          "arrayBuffers": 330.47,
+          "gpuBuffers": 279.3,
+          "gpuTextures": 149.69,
+          "total": 1069.1,
+          "east": 1187,
+          "north": -36,
+          "yaw": 180,
+          "pending": 0
+        },
+        {
+          "jsHeap": 334.85,
+          "arrayBuffers": 346.97,
+          "gpuBuffers": 285.74,
+          "gpuTextures": 154.07,
+          "total": 1121.63,
+          "east": -311,
+          "north": -1962,
+          "yaw": 0,
+          "pending": 0
+        },
+        {
+          "jsHeap": 334.94,
+          "arrayBuffers": 347.56,
+          "gpuBuffers": 285.78,
+          "gpuTextures": 153.79,
+          "total": 1122.06,
+          "east": 834,
+          "north": -77,
+          "yaw": 0,
+          "pending": 0
+        }
+      ],
+      "errors": [],
+      "overruns": 0,
+      "sourceHash": "45c1b5087a56a559fd913f37365663a6cfcf562d91605a18754319c9d3f7f610"
+    },
+    "trial": {
+      "peakMiB": 1131.48,
+      "stations": [
+        {
+          "jsHeap": 285.75,
+          "arrayBuffers": 319.97,
+          "gpuBuffers": 208.29,
+          "gpuTextures": 139.26,
+          "total": 953.26,
+          "east": 834,
+          "north": -77,
+          "yaw": 0,
+          "pending": 0
+        },
+        {
+          "jsHeap": 313.64,
+          "arrayBuffers": 317.06,
+          "gpuBuffers": 236.36,
+          "gpuTextures": 139.46,
+          "total": 1006.52,
+          "east": 834,
+          "north": -77,
+          "yaw": 180,
+          "pending": 0
+        },
+        {
+          "jsHeap": 318.48,
+          "arrayBuffers": 351.81,
+          "gpuBuffers": 242.12,
+          "gpuTextures": 142.21,
+          "total": 1054.62,
+          "east": 824,
+          "north": 201,
+          "yaw": 180,
+          "pending": 0
+        },
+        {
+          "jsHeap": 294.32,
+          "arrayBuffers": 321.28,
+          "gpuBuffers": 269.45,
+          "gpuTextures": 142.59,
+          "total": 1027.63,
+          "east": 824,
+          "north": 201,
+          "yaw": 270,
+          "pending": 0
+        },
+        {
+          "jsHeap": 286.15,
+          "arrayBuffers": 325.16,
+          "gpuBuffers": 270.42,
+          "gpuTextures": 142.11,
+          "total": 1023.83,
+          "east": 330,
+          "north": 65,
+          "yaw": 90,
+          "pending": 0
+        },
+        {
+          "jsHeap": 310.55,
+          "arrayBuffers": 326.12,
+          "gpuBuffers": 273.69,
+          "gpuTextures": 143.41,
+          "total": 1053.76,
+          "east": 330,
+          "north": 65,
+          "yaw": 180,
+          "pending": 0
+        },
+        {
+          "jsHeap": 314.05,
+          "arrayBuffers": 336.32,
+          "gpuBuffers": 279.91,
+          "gpuTextures": 152.22,
+          "total": 1082.5,
+          "east": 1187,
+          "north": -36,
+          "yaw": 270,
+          "pending": 0
+        },
+        {
+          "jsHeap": 305.63,
+          "arrayBuffers": 336.34,
+          "gpuBuffers": 281.18,
+          "gpuTextures": 152.39,
+          "total": 1075.53,
+          "east": 1187,
+          "north": -36,
+          "yaw": 180,
+          "pending": 0
+        },
+        {
+          "jsHeap": 324.27,
+          "arrayBuffers": 356.68,
+          "gpuBuffers": 287.56,
+          "gpuTextures": 154.23,
+          "total": 1122.74,
+          "east": -311,
+          "north": -1962,
+          "yaw": 0,
+          "pending": 0
+        },
+        {
+          "jsHeap": 333.88,
+          "arrayBuffers": 356.05,
+          "gpuBuffers": 287.6,
+          "gpuTextures": 153.95,
+          "total": 1131.48,
+          "east": 834,
+          "north": -77,
+          "yaw": 0,
+          "pending": 0
+        }
+      ],
+      "errors": [],
+      "overruns": 0,
+      "sourceHash": "69ad1f9d3947b80d73bf3cfe06533aab6d0d336ae25734ebb9645b9a79f6c8f1"
+    }
+  },
+  "fixedNorthPose": {
+    "control": {
+      "farOwner": {
+        "meshes": 415,
+        "rows": 58794,
+        "cpuBytes": 64130482,
+        "gpuBytes": 14126132,
+        "attributes": {
+          "position": {
+            "cpu": 22484136,
+            "gpu": 4621488,
+            "unmaterialized": 0,
+            "released": 0,
+            "uploaded": 38
+          },
+          "normal": {
+            "cpu": 7494712,
+            "gpu": 1540496,
+            "unmaterialized": 0,
+            "released": 0,
+            "uploaded": 38
+          },
+          "uv": {
+            "cpu": 11908432,
+            "gpu": 3080992,
+            "unmaterialized": 0,
+            "released": 38,
+            "uploaded": 38
+          },
+          "color": {
+            "cpu": 5621034,
+            "gpu": 1155372,
+            "unmaterialized": 0,
+            "released": 0,
+            "uploaded": 38
+          },
+          "_confidence": {
+            "cpu": 5954216,
+            "gpu": 1540496,
+            "unmaterialized": 0,
+            "released": 38,
+            "uploaded": 38
+          },
+          "index": {
+            "cpu": 10667952,
+            "gpu": 2187288,
+            "unmaterialized": 0,
+            "released": 0,
+            "uploaded": 38
+          }
+        },
+        "deferredTiles": 0,
+        "templateRowBytes": 0
+      },
+      "liveCpuBytesIncludingRowTables": 64130482,
+      "footprint": {
+        "rows": 58794,
+        "stored": 58794,
+        "map": 58794,
+        "referenced": 58794,
+        "pairs": 235176,
+        "nonidentical": 0
+      },
+      "nativeMs": {
+        "frames": 30,
+        "medianMs": 2716.55,
+        "p95Ms": 3549.8,
+        "worstMs": 3699.8
+      },
+      "rotatingMs": {
+        "frames": 32,
+        "medianMs": 3108.3,
+        "p95Ms": 4433.1,
+        "worstMs": 5866.4
+      },
+      "pacingRaw": {
+        "fixed": {
+          "ms": [
+            3549.8000000000175,
+            2599.899999999994,
+            2716.600000000006,
+            3033.1999999999825,
+            2583.2000000000116,
+            2549.7999999999884,
+            2583.3000000000175,
+            2583.2999999999884,
+            2599.899999999994,
+            3333.2000000000116,
+            2699.899999999994,
+            2683.2000000000116,
+            2866.5,
+            3416.5,
+            3249.899999999994,
+            3699.7999999999884,
+            2933.2000000000116,
+            2633.2999999999884,
+            2666.600000000006,
+            2633.100000000006,
+            2600,
+            2683.2000000000116,
+            2816.5999999999767,
+            2733.100000000006,
+            2716.7000000000116,
+            2716.5,
+            2633.1999999999825,
+            3266.600000000035,
+            2733.1999999999534,
+            3383.2000000000116
+          ],
+          "draw": [
+            [
+              794967,
+              301
+            ],
+            [
+              794967,
+              301
+            ],
+            [
+              809669,
+              298
+            ],
+            [
+              812015,
+              302
+            ],
+            [
+              812015,
+              302
+            ],
+            [
+              811847,
+              302
+            ],
+            [
+              811847,
+              302
+            ],
+            [
+              811847,
+              302
+            ],
+            [
+              811847,
+              302
+            ],
+            [
+              811847,
+              302
+            ],
+            [
+              811847,
+              302
+            ],
+            [
+              811847,
+              302
+            ],
+            [
+              811847,
+              302
+            ],
+            [
+              812015,
+              302
+            ],
+            [
+              812015,
+              302
+            ],
+            [
+              811847,
+              302
+            ],
+            [
+              794967,
+              301
+            ],
+            [
+              792789,
+              297
+            ],
+            [
+              794967,
+              301
+            ],
+            [
+              792789,
+              297
+            ],
+            [
+              794967,
+              301
+            ],
+            [
+              811847,
+              302
+            ],
+            [
+              811847,
+              302
+            ],
+            [
+              828895,
+              303
+            ],
+            [
+              829063,
+              303
+            ],
+            [
+              829063,
+              303
+            ],
+            [
+              830842,
+              304
+            ],
+            [
+              830674,
+              304
+            ],
+            [
+              830674,
+              304
+            ],
+            [
+              830738,
+              305
+            ]
+          ]
+        },
+        "turns": [
+          {
+            "yaw_deg": 90,
+            "frames": {
+              "ms": [
+                3083.2999999999884,
+                2449.7999999999884,
+                2349.9000000000233,
+                2299.9000000000233,
+                2666.5999999999767,
+                2899.9000000000233,
+                2366.5,
+                2499.899999999965
+              ],
+              "draw": [
+                [
+                  615668,
+                  229
+                ],
+                [
+                  706945,
+                  269
+                ],
+                [
+                  704767,
+                  265
+                ],
+                [
+                  707113,
+                  269
+                ],
+                [
+                  707113,
+                  269
+                ],
+                [
+                  704767,
+                  265
+                ],
+                [
+                  706947,
+                  269
+                ],
+                [
+                  689418,
+                  268
+                ]
+              ]
+            }
+          },
+          {
+            "yaw_deg": 180,
+            "frames": {
+              "ms": [
+                5866.400000000023,
+                4433.099999999977,
+                4299.900000000023,
+                4283.099999999977,
+                4216.600000000035,
+                4099.799999999988,
+                4033.2000000000116,
+                4066.399999999965
+              ],
+              "draw": [
+                [
+                  1195831,
+                  625
+                ],
+                [
+                  1203601,
+                  637
+                ],
+                [
+                  1203601,
+                  637
+                ],
+                [
+                  1220649,
+                  638
+                ],
+                [
+                  1219753,
+                  636
+                ],
+                [
+                  1217721,
+                  632
+                ],
+                [
+                  1217553,
+                  632
+                ],
+                [
+                  1200673,
+                  631
+                ]
+              ]
+            }
+          },
+          {
+            "yaw_deg": 270,
+            "frames": {
+              "ms": [
+                4383.200000000012,
+                3183.2000000000116,
+                3083.2999999999884,
+                3666.4000000000233,
+                3583.1999999999534,
+                3383.2000000000116,
+                3183.2000000000116,
+                3216.5999999999767
+              ],
+              "draw": [
+                [
+                  845376,
+                  520
+                ],
+                [
+                  910392,
+                  548
+                ],
+                [
+                  910392,
+                  548
+                ],
+                [
+                  910224,
+                  548
+                ],
+                [
+                  893344,
+                  547
+                ],
+                [
+                  893344,
+                  547
+                ],
+                [
+                  893344,
+                  547
+                ],
+                [
+                  893344,
+                  547
+                ]
+              ]
+            }
+          },
+          {
+            "yaw_deg": 0,
+            "frames": {
+              "ms": [
+                2983.2000000000116,
+                3133.2999999999884,
+                2866.5,
+                2816.600000000035,
+                2633.2000000000116,
+                2816.5999999999767,
+                2749.7999999999884,
+                2733.2000000000116
+              ],
+              "draw": [
+                [
+                  796331,
+                  303
+                ],
+                [
+                  813211,
+                  304
+                ],
+                [
+                  811201,
+                  300
+                ],
+                [
+                  813381,
+                  304
+                ],
+                [
+                  812564,
+                  304
+                ],
+                [
+                  812564,
+                  304
+                ],
+                [
+                  812564,
+                  304
+                ],
+                [
+                  815035,
+                  305
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "trial": {
+      "farOwner": {
+        "meshes": 415,
+        "rows": 58794,
+        "cpuBytes": 44876962,
+        "gpuBytes": 14126132,
+        "attributes": {
+          "position": {
+            "cpu": 22484136,
+            "gpu": 4621488,
+            "unmaterialized": 0,
+            "released": 0,
+            "uploaded": 38
+          },
+          "normal": {
+            "cpu": 7494712,
+            "gpu": 1540496,
+            "unmaterialized": 0,
+            "released": 0,
+            "uploaded": 38
+          },
+          "uv": {
+            "cpu": 3189120,
+            "gpu": 3080992,
+            "unmaterialized": 308,
+            "released": 38,
+            "uploaded": 38
+          },
+          "color": {
+            "cpu": 5621034,
+            "gpu": 1155372,
+            "unmaterialized": 0,
+            "released": 0,
+            "uploaded": 38
+          },
+          "_confidence": {
+            "cpu": 1594560,
+            "gpu": 1540496,
+            "unmaterialized": 308,
+            "released": 38,
+            "uploaded": 38
+          },
+          "index": {
+            "cpu": 4493400,
+            "gpu": 2187288,
+            "unmaterialized": 308,
+            "released": 0,
+            "uploaded": 38
+          }
+        },
+        "deferredTiles": 415,
+        "templateRowBytes": 235176,
+        "templateDictionary": {
+          "count": 17,
+          "bytes": 11184
+        }
+      },
+      "liveCpuBytesIncludingRowTables": 45123322,
+      "footprint": {
+        "rows": 58794,
+        "stored": 58794,
+        "map": 58794,
+        "referenced": 58794,
+        "pairs": 235176,
+        "nonidentical": 0
+      },
+      "nativeMs": {
+        "frames": 30,
+        "medianMs": 2708.2,
+        "p95Ms": 3299.9,
+        "worstMs": 3633.2
+      },
+      "rotatingMs": {
+        "frames": 32,
+        "medianMs": 2974.95,
+        "p95Ms": 4366.5,
+        "worstMs": 5799.7
+      },
+      "pacingRaw": {
+        "fixed": {
+          "ms": [
+            2599.899999999994,
+            2699.899999999994,
+            2666.5,
+            3633.2000000000116,
+            2616.600000000006,
+            2666.5,
+            2766.600000000006,
+            2699.899999999994,
+            2766.5,
+            2799.899999999994,
+            2749.899999999994,
+            2749.899999999994,
+            2733.2000000000116,
+            3133.2000000000116,
+            2766.5999999999767,
+            3016.5,
+            2716.5,
+            2666.7000000000116,
+            2616.5,
+            2583.2000000000116,
+            2616.5,
+            2583.2999999999884,
+            2666.5999999999767,
+            2599.8000000000466,
+            2749.899999999965,
+            2549.9000000000233,
+            3216.5999999999767,
+            2583.2000000000116,
+            3299.9000000000233,
+            2733.2999999999884
+          ],
+          "draw": [
+            [
+              811847,
+              299
+            ],
+            [
+              811847,
+              299
+            ],
+            [
+              811847,
+              299
+            ],
+            [
+              811847,
+              299
+            ],
+            [
+              811847,
+              299
+            ],
+            [
+              811847,
+              299
+            ],
+            [
+              812015,
+              299
+            ],
+            [
+              812015,
+              299
+            ],
+            [
+              811847,
+              299
+            ],
+            [
+              811847,
+              299
+            ],
+            [
+              794967,
+              298
+            ],
+            [
+              792789,
+              294
+            ],
+            [
+              792789,
+              294
+            ],
+            [
+              794967,
+              298
+            ],
+            [
+              811847,
+              299
+            ],
+            [
+              811847,
+              299
+            ],
+            [
+              828895,
+              300
+            ],
+            [
+              828895,
+              300
+            ],
+            [
+              829063,
+              300
+            ],
+            [
+              829063,
+              300
+            ],
+            [
+              828895,
+              300
+            ],
+            [
+              828727,
+              300
+            ],
+            [
+              828727,
+              300
+            ],
+            [
+              828727,
+              300
+            ],
+            [
+              811847,
+              299
+            ],
+            [
+              813794,
+              300
+            ],
+            [
+              813794,
+              300
+            ],
+            [
+              811616,
+              296
+            ],
+            [
+              813962,
+              300
+            ],
+            [
+              814028,
+              301
+            ]
+          ]
+        },
+        "turns": [
+          {
+            "yaw_deg": 90,
+            "frames": {
+              "ms": [
+                2883.2000000000116,
+                2233.1999999999534,
+                2199.9000000000233,
+                2216.5999999999767,
+                2249.9000000000233,
+                2266.7000000000116,
+                2549.7999999999884,
+                2516.5999999999767
+              ],
+              "draw": [
+                [
+                  615021,
+                  228
+                ],
+                [
+                  689418,
+                  271
+                ],
+                [
+                  706298,
+                  272
+                ],
+                [
+                  706298,
+                  272
+                ],
+                [
+                  704288,
+                  268
+                ],
+                [
+                  706466,
+                  272
+                ],
+                [
+                  706466,
+                  272
+                ],
+                [
+                  706466,
+                  272
+                ]
+              ]
+            }
+          },
+          {
+            "yaw_deg": 180,
+            "frames": {
+              "ms": [
+                5799.700000000012,
+                4349.900000000023,
+                4249.799999999988,
+                4133.200000000012,
+                3999.899999999965,
+                3966.4000000000233,
+                3999.899999999965,
+                4016.5
+              ],
+              "draw": [
+                [
+                  1220649,
+                  643
+                ],
+                [
+                  1217721,
+                  637
+                ],
+                [
+                  1217553,
+                  637
+                ],
+                [
+                  1200673,
+                  636
+                ],
+                [
+                  1200673,
+                  636
+                ],
+                [
+                  1198495,
+                  632
+                ],
+                [
+                  1203673,
+                  638
+                ],
+                [
+                  1203673,
+                  638
+                ]
+              ]
+            }
+          },
+          {
+            "yaw_deg": 270,
+            "frames": {
+              "ms": [
+                4366.5,
+                3066.5,
+                3016.600000000035,
+                3049.7999999999884,
+                2966.5999999999767,
+                2983.3000000000466,
+                3216.399999999965,
+                3233.2000000000116
+              ],
+              "draw": [
+                [
+                  827842,
+                  523
+                ],
+                [
+                  893344,
+                  550
+                ],
+                [
+                  893344,
+                  550
+                ],
+                [
+                  893344,
+                  550
+                ],
+                [
+                  893346,
+                  550
+                ],
+                [
+                  892697,
+                  550
+                ],
+                [
+                  910231,
+                  549
+                ],
+                [
+                  909745,
+                  551
+                ]
+              ]
+            }
+          },
+          {
+            "yaw_deg": 0,
+            "frames": {
+              "ms": [
+                2799.9000000000233,
+                2766.5,
+                2866.5999999999767,
+                2849.9000000000233,
+                2849.7999999999884,
+                3249.9000000000233,
+                2683.2999999999884,
+                2699.9000000000233
+              ],
+              "draw": [
+                [
+                  812564,
+                  301
+                ],
+                [
+                  812564,
+                  301
+                ],
+                [
+                  812564,
+                  301
+                ],
+                [
+                  812564,
+                  301
+                ],
+                [
+                  815035,
+                  302
+                ],
+                [
+                  815035,
+                  302
+                ],
+                [
+                  815035,
+                  302
+                ],
+                [
+                  815203,
+                  302
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "method": "Both exact local ten-station natural walks used the official meter on the hosted workflow route with the same flags and Chromium 154.0.8037.57. No forced GC. Single north-facing direct-return comparisons are separate from the walk. At their identical E834/N-77/yaw=0 pose, both ran 30 stationary and 32 turning RAF intervals, then compared recomputed context footprints; far geometry field reads use a nonmaterializing peek. GPU sizes come from verified GL buffer handles. Results describe software-rendered phone emulation.",
+  "dispositionAndVisitorParity": {
+    "decision": "Excluded from the release after the single-file-set prototype raised natural peak memory by 9.42 MiB. The change remains an isolated scratch experiment. No hosted run or production edit.",
+    "physicalPhoneVerified": false,
+    "seam": "World-space positions, normals, colours and row identities remain unchanged. A shared template array plus one source template ID per tile row defers UVs, confidence values and absolute index backing until a normal mutable BufferAttribute is read. Shader-only attributes keep the existing upload-release semantics.",
+    "geometry": {
+      "baseline": {
+        "summary": {
+          "tiles": 415,
+          "rows": 58794,
+          "bytes": {
+            "position": 22484136,
+            "normal": 7494712,
+            "uv": 14989424,
+            "color": 5621034,
+            "_confidence": 7494712,
+            "index": 10667952
+          }
+        },
+        "sha256": "a8fff71895d84b08961ebe8cfbf3d95e57fa2310e33dd82f5a5d8dbfd74ee1c4"
+      },
+      "trial": {
+        "summary": {
+          "tiles": 415,
+          "rows": 58794,
+          "bytes": {
+            "position": 22484136,
+            "normal": 7494712,
+            "uv": 14989424,
+            "color": 5621034,
+            "_confidence": 7494712,
+            "index": 10667952
+          }
+        },
+        "sha256": "a8fff71895d84b08961ebe8cfbf3d95e57fa2310e33dd82f5a5d8dbfd74ee1c4"
+      }
+    },
+    "picks": {
+      "baseline": [
+        {
+          "id": "context:1871:river_front_1871_quay_main_stem_04_left_03_0",
+          "tile": "context:1871:tile:750,250:far",
+          "face": 5155,
+          "range": [
+            5146,
+            14
+          ],
+          "name": "Industrial frame shed",
+          "citations": 10,
+          "placement": {
+            "symbolic_location": "River warehouses and industrial yards",
+            "position_confidence": "reconstructed",
+            "position_sources": [
+              "mitchell_1870_chicago_map",
+              "ruger_1868_chicago_panorama",
+              "chicago_public_works_1871"
+            ],
+            "position_note": "Generic district context; each building's exact parcel, use, proprietor and appearance remain unestablished."
+          }
+        },
+        {
+          "id": "context:1871:river_front_1871_quay_main_stem_04_left_01_1",
+          "tile": "context:1871:tile:750,250:far",
+          "face": 2817,
+          "range": [
+            2800,
+            20
+          ],
+          "name": "Brick warehouse",
+          "citations": 10,
+          "placement": {
+            "symbolic_location": "River warehouses and industrial yards",
+            "position_confidence": "reconstructed",
+            "position_sources": [
+              "mitchell_1870_chicago_map",
+              "ruger_1868_chicago_panorama",
+              "chicago_public_works_1871"
+            ],
+            "position_note": "Generic district context; each building's exact parcel, use, proprietor and appearance remain unestablished."
+          }
+        },
+        {
+          "id": "context:1871:river_front_1871_quay_main_stem_04_left_01_0",
+          "tile": "context:1871:tile:750,250:far",
+          "face": 5143,
+          "range": [
+            5132,
+            14
+          ],
+          "name": "Industrial frame shed",
+          "citations": 10,
+          "placement": {
+            "symbolic_location": "River warehouses and industrial yards",
+            "position_confidence": "reconstructed",
+            "position_sources": [
+              "mitchell_1870_chicago_map",
+              "ruger_1868_chicago_panorama",
+              "chicago_public_works_1871"
+            ],
+            "position_note": "Generic district context; each building's exact parcel, use, proprietor and appearance remain unestablished."
+          }
+        }
+      ],
+      "trial": [
+        {
+          "id": "context:1871:river_front_1871_quay_main_stem_04_left_03_0",
+          "tile": "context:1871:tile:750,250:far",
+          "face": 5155,
+          "range": [
+            5146,
+            14
+          ],
+          "name": "Industrial frame shed",
+          "citations": 10,
+          "placement": {
+            "symbolic_location": "River warehouses and industrial yards",
+            "position_confidence": "reconstructed",
+            "position_sources": [
+              "mitchell_1870_chicago_map",
+              "ruger_1868_chicago_panorama",
+              "chicago_public_works_1871"
+            ],
+            "position_note": "Generic district context; each building's exact parcel, use, proprietor and appearance remain unestablished."
+          }
+        },
+        {
+          "id": "context:1871:river_front_1871_quay_main_stem_04_left_01_1",
+          "tile": "context:1871:tile:750,250:far",
+          "face": 2817,
+          "range": [
+            2800,
+            20
+          ],
+          "name": "Brick warehouse",
+          "citations": 10,
+          "placement": {
+            "symbolic_location": "River warehouses and industrial yards",
+            "position_confidence": "reconstructed",
+            "position_sources": [
+              "mitchell_1870_chicago_map",
+              "ruger_1868_chicago_panorama",
+              "chicago_public_works_1871"
+            ],
+            "position_note": "Generic district context; each building's exact parcel, use, proprietor and appearance remain unestablished."
+          }
+        },
+        {
+          "id": "context:1871:river_front_1871_quay_main_stem_04_left_01_0",
+          "tile": "context:1871:tile:750,250:far",
+          "face": 5143,
+          "range": [
+            5132,
+            14
+          ],
+          "name": "Industrial frame shed",
+          "citations": 10,
+          "placement": {
+            "symbolic_location": "River warehouses and industrial yards",
+            "position_confidence": "reconstructed",
+            "position_sources": [
+              "mitchell_1870_chicago_map",
+              "ruger_1868_chicago_panorama",
+              "chicago_public_works_1871"
+            ],
+            "position_note": "Generic district context; each building's exact parcel, use, proprietor and appearance remain unestablished."
+          }
+        }
+      ]
+    },
+    "restore": {
+      "baseline": {
+        "tag": "baseline",
+        "phase": "restore",
+        "errors": [],
+        "events": [
+          {
+            "type": "webglcontextlost",
+            "trusted": true,
+            "lost": true,
+            "page": "mxaofx61-4ylq"
+          },
+          {
+            "type": "request-restore",
+            "tries": 1,
+            "page": "mxaofx61-4ylq"
+          },
+          {
+            "type": "webglcontextrestored",
+            "trusted": true,
+            "lost": false,
+            "page": "mxaofx61-4ylq"
+          }
+        ],
+        "pass": true,
+        "before": {
+          "page": "mxaofx61-4ylq",
+          "previous": null,
+          "reloads": 0,
+          "glLost": false
+        },
+        "after": {
+          "page": "mxaoibby-nc4k",
+          "previous": [
+            {
+              "k": "lost"
+            },
+            {
+              "k": "context-reload",
+              "to": "light@1"
+            }
+          ],
+          "reloads": 1,
+          "glLost": false
+        }
+      },
+      "trial": {
+        "tag": "trial",
+        "phase": "restore",
+        "errors": [],
+        "events": [
+          {
+            "type": "webglcontextlost",
+            "trusted": true,
+            "lost": true,
+            "page": "mxaokwus-2ug3"
+          },
+          {
+            "type": "request-restore",
+            "tries": 1,
+            "page": "mxaokwus-2ug3"
+          },
+          {
+            "type": "webglcontextrestored",
+            "trusted": true,
+            "lost": false,
+            "page": "mxaokwus-2ug3"
+          }
+        ],
+        "pass": true,
+        "before": {
+          "page": "mxaokwus-2ug3",
+          "previous": null,
+          "reloads": 0,
+          "glLost": false
+        },
+        "after": {
+          "page": "mxaoneb1-l01k",
+          "previous": [
+            {
+              "k": "lost"
+            },
+            {
+              "k": "context-reload",
+              "to": "light@1"
+            }
+          ],
+          "reloads": 1,
+          "glLost": false
+        }
+      }
+    }
+  }
+}
