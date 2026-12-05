@@ -72,3 +72,5 @@ The c8f0c32ac02b6981b509c72cb4309f59414238c2 content-build desktop 1280×800 sta
 Focused testing subsequently reproduced 11,866 X-RAY driver draws at the same 1835 Sauganash pose on clean dev 07fa4d346c. T-4020 tracks the shared performance defect and its first/settled-frame acceptance. Final-head content smoke remains required.
 
 The heading of the failed check names Sauganash framing. T-4020's camera evidence localizes the matched 11,865/11,866 draws to Hiram’s pending shore landing, E 785.211 / N 59.873, after that framing call. The hotel origin is E 101.4 / N −130.6. T-4020 retains the adverse landing view and adds separate verification of the true hotel stand.
+
+T-4020’s isolated renderer correction passed full-resolution physical comparison on the actual c8 content artifact. Hiram landing X-RAY dropped from 11,865 to 8,596 driver draws; the true hotel from 4,550 to 2,393. Both preserved every RGBA byte and met the 8,900 draw ceiling. The Hiram landing still draws 4,580,705 triangles against its 3,870,000 triangle budget. Formal final-head checks, ticket review and the original business acceptance remain open.

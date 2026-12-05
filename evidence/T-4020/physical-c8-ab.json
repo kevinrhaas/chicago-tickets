@@ -1,0 +1,344 @@
+{
+  "expectedHotel": {
+    "e": 122.5,
+    "n": -100
+  },
+  "poses": {
+    "landing": {
+      "stand": {
+        "e": 785.2112126460866,
+        "n": 59.873238378875456,
+        "yaw": -3.7615626551357,
+        "pitch": 0.08188061816638957,
+        "camera": [
+          785.2112126460866,
+          5.68,
+          -59.873238378875456
+        ]
+      },
+      "readings": {
+        "normal": {
+          "draws": 6122,
+          "renderer": 392,
+          "triangles": 3590049,
+          "budget": {
+            "drawCalls": 7800,
+            "triangles": 3630000
+          },
+          "terrainGhostDraws": 0,
+          "ghost": {
+            "targets": 0,
+            "passes": 0,
+            "lastCalls": 0,
+            "opaqueSkipped": 0,
+            "ghostSkipped": 0
+          },
+          "sha256": "553fe688734758ba0912ced39052f1dc00d81ed2b66bb2dd688e086749d7927b"
+        },
+        "tint": {
+          "draws": 6122,
+          "renderer": 392,
+          "triangles": 3590049,
+          "budget": {
+            "drawCalls": 7800,
+            "triangles": 3630000
+          },
+          "terrainGhostDraws": 0,
+          "ghost": {
+            "targets": 0,
+            "passes": 0,
+            "lastCalls": 0,
+            "opaqueSkipped": 0,
+            "ghostSkipped": 0
+          },
+          "sha256": "e96f9576ef4bd96d417b0fa85aec4b3305530c2e1b2cb5e29373a8bc89505f0c"
+        },
+        "baseline": {
+          "draws": 11865,
+          "renderer": 394,
+          "triangles": 4580705,
+          "budget": {
+            "drawCalls": 8900,
+            "triangles": 3870000
+          },
+          "terrainGhostDraws": 3270,
+          "ghost": {
+            "targets": 366,
+            "passes": 1,
+            "lastCalls": 63,
+            "opaqueSkipped": 5665,
+            "ghostSkipped": 7
+          },
+          "sha256": "450f03354d5b4fecb5a74be502136382c2c77a7df606e8c4d33ef81e256b10ee"
+        },
+        "packed": {
+          "draws": 8596,
+          "renderer": 394,
+          "triangles": 4580705,
+          "budget": {
+            "drawCalls": 8900,
+            "triangles": 3870000
+          },
+          "terrainGhostDraws": 1,
+          "ghost": {
+            "targets": 366,
+            "passes": 2,
+            "lastCalls": 63,
+            "opaqueSkipped": 5665,
+            "ghostSkipped": 7
+          },
+          "sha256": "450f03354d5b4fecb5a74be502136382c2c77a7df606e8c4d33ef81e256b10ee"
+        },
+        "packedSettled": {
+          "draws": 8596,
+          "renderer": 394,
+          "triangles": 4580705,
+          "budget": {
+            "drawCalls": 8900,
+            "triangles": 3870000
+          },
+          "terrainGhostDraws": 1,
+          "ghost": {
+            "targets": 366,
+            "passes": 3,
+            "lastCalls": 63,
+            "opaqueSkipped": 5665,
+            "ghostSkipped": 7
+          },
+          "sha256": "450f03354d5b4fecb5a74be502136382c2c77a7df606e8c4d33ef81e256b10ee"
+        },
+        "baselineAgain": {
+          "draws": 11865,
+          "renderer": 394,
+          "triangles": 4580705,
+          "budget": {
+            "drawCalls": 8900,
+            "triangles": 3870000
+          },
+          "terrainGhostDraws": 3270,
+          "ghost": {
+            "targets": 366,
+            "passes": 4,
+            "lastCalls": 63,
+            "opaqueSkipped": 5665,
+            "ghostSkipped": 7
+          },
+          "sha256": "450f03354d5b4fecb5a74be502136382c2c77a7df606e8c4d33ef81e256b10ee"
+        },
+        "restored": {
+          "draws": 6122,
+          "renderer": 392,
+          "triangles": 3590049,
+          "budget": {
+            "drawCalls": 7800,
+            "triangles": 3630000
+          },
+          "terrainGhostDraws": 0,
+          "ghost": {
+            "targets": 0,
+            "passes": 4,
+            "lastCalls": 63,
+            "opaqueSkipped": 5665,
+            "ghostSkipped": 7
+          },
+          "sha256": "553fe688734758ba0912ced39052f1dc00d81ed2b66bb2dd688e086749d7927b"
+        }
+      },
+      "pixels": {
+        "baselineVsPacked": {
+          "changed": 0,
+          "max": 0
+        },
+        "packedVsSettled": {
+          "changed": 0,
+          "max": 0
+        },
+        "baselineAgain": {
+          "changed": 0,
+          "max": 0
+        },
+        "ghostVsTint": {
+          "changed": 453502,
+          "max": 191
+        },
+        "restored": {
+          "changed": 0,
+          "max": 0
+        }
+      }
+    },
+    "hotel": {
+      "stand": {
+        "e": 122.5,
+        "n": -100,
+        "yaw": -3.7615626551357004,
+        "pitch": 0.08188061816638957,
+        "camera": [
+          122.5,
+          2.5549999999999997,
+          100
+        ]
+      },
+      "readings": {
+        "normal": {
+          "draws": 2185,
+          "renderer": 266,
+          "triangles": 2005745,
+          "budget": {
+            "drawCalls": 7800,
+            "triangles": 3630000
+          },
+          "terrainGhostDraws": 0,
+          "ghost": {
+            "targets": 0,
+            "passes": 4,
+            "lastCalls": 63,
+            "opaqueSkipped": 5665,
+            "ghostSkipped": 7
+          },
+          "sha256": "2878d8112ad67fe6e18069767c1f6208d7941a9716d852c634cd97ac75e6ff3b"
+        },
+        "tint": {
+          "draws": 2185,
+          "renderer": 266,
+          "triangles": 2005745,
+          "budget": {
+            "drawCalls": 7800,
+            "triangles": 3630000
+          },
+          "terrainGhostDraws": 0,
+          "ghost": {
+            "targets": 0,
+            "passes": 4,
+            "lastCalls": 63,
+            "opaqueSkipped": 5665,
+            "ghostSkipped": 7
+          },
+          "sha256": "c246b7fbcf24cafd42c36e898c03a769f1a4103298b7b87746678ad8ca40c414"
+        },
+        "baseline": {
+          "draws": 4550,
+          "renderer": 263,
+          "triangles": 2689206,
+          "budget": {
+            "drawCalls": 8900,
+            "triangles": 3870000
+          },
+          "terrainGhostDraws": 2158,
+          "ghost": {
+            "targets": 367,
+            "passes": 5,
+            "lastCalls": 57,
+            "opaqueSkipped": 5665,
+            "ghostSkipped": 7
+          },
+          "sha256": "90bc165a9ab736e2438033137059ff9df17bafbf44b2817dc212f348e267d9cb"
+        },
+        "packed": {
+          "draws": 2393,
+          "renderer": 263,
+          "triangles": 2689206,
+          "budget": {
+            "drawCalls": 8900,
+            "triangles": 3870000
+          },
+          "terrainGhostDraws": 1,
+          "ghost": {
+            "targets": 367,
+            "passes": 6,
+            "lastCalls": 57,
+            "opaqueSkipped": 5665,
+            "ghostSkipped": 7
+          },
+          "sha256": "90bc165a9ab736e2438033137059ff9df17bafbf44b2817dc212f348e267d9cb"
+        },
+        "packedSettled": {
+          "draws": 2393,
+          "renderer": 263,
+          "triangles": 2689206,
+          "budget": {
+            "drawCalls": 8900,
+            "triangles": 3870000
+          },
+          "terrainGhostDraws": 1,
+          "ghost": {
+            "targets": 367,
+            "passes": 7,
+            "lastCalls": 57,
+            "opaqueSkipped": 5665,
+            "ghostSkipped": 7
+          },
+          "sha256": "90bc165a9ab736e2438033137059ff9df17bafbf44b2817dc212f348e267d9cb"
+        },
+        "baselineAgain": {
+          "draws": 4550,
+          "renderer": 263,
+          "triangles": 2689206,
+          "budget": {
+            "drawCalls": 8900,
+            "triangles": 3870000
+          },
+          "terrainGhostDraws": 2158,
+          "ghost": {
+            "targets": 367,
+            "passes": 8,
+            "lastCalls": 57,
+            "opaqueSkipped": 5665,
+            "ghostSkipped": 7
+          },
+          "sha256": "90bc165a9ab736e2438033137059ff9df17bafbf44b2817dc212f348e267d9cb"
+        },
+        "restored": {
+          "draws": 2185,
+          "renderer": 266,
+          "triangles": 2005745,
+          "budget": {
+            "drawCalls": 7800,
+            "triangles": 3630000
+          },
+          "terrainGhostDraws": 0,
+          "ghost": {
+            "targets": 0,
+            "passes": 8,
+            "lastCalls": 57,
+            "opaqueSkipped": 5665,
+            "ghostSkipped": 7
+          },
+          "sha256": "2878d8112ad67fe6e18069767c1f6208d7941a9716d852c634cd97ac75e6ff3b"
+        }
+      },
+      "pixels": {
+        "baselineVsPacked": {
+          "changed": 0,
+          "max": 0
+        },
+        "packedVsSettled": {
+          "changed": 0,
+          "max": 0
+        },
+        "baselineAgain": {
+          "changed": 0,
+          "max": 0
+        },
+        "ghostVsTint": {
+          "changed": 1638855,
+          "max": 192
+        },
+        "restored": {
+          "changed": 0,
+          "max": 0
+        }
+      }
+    }
+  },
+  "tier": "full",
+  "buffer": [
+    1280,
+    800
+  ],
+  "stamp": {
+    "version": "c8f0c32ac",
+    "built_utc": "2026-12-05T02:33:59Z",
+    "built_ct": "Dec 4, 2026, 8:33 PM CT"
+  }
+}
