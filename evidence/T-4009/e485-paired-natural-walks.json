@@ -1,0 +1,388 @@
+{
+  "base_commit": "e485fe165603d3c4d488151f541f0577075c65af",
+  "nightly_general_limit_MiB": 1060,
+  "release_acceptance": "strictly below 900 MiB natural peak across all ten stations",
+  "chromium": "154.0.8037.57 (Debian 13), headless SwiftShader",
+  "viewport": "390 \u00d7 780, emulated phone, DPR 3",
+  "forced_GC": false,
+  "reads": {
+    "clean": {
+      "source_modules_sha256": {
+        "walk/js/city-context.js": "b51128b03f62d1f00b023b9b078b6fc33127f015857b9df07c78425a2af51abd",
+        "walk/js/city-fronts.js": "f620e254be6dd8015fca2dd8162eeb8294eb0bbe62b27d0efdbb1b250f6e5868",
+        "walk/js/city-signs-1871.js": "8aed8c9bb04c92bdcf4a04c37fbd1cf2f958a638cd3104fdca57ae58493f3240"
+      },
+      "raw_report_sha256": "5f8e1e8b8d7bce54052dfeb4fc127df46496a8eab8cd0be42e25d6fb19da5a90",
+      "measured_utc": "2026-12-05T01:11:06.495Z",
+      "duration_s": 1849,
+      "peak_MiB": 928.926,
+      "pass_strict_peak": false,
+      "page_errors": [],
+      "residency_overruns": 0,
+      "stations": [
+        {
+          "east": 834,
+          "north": -77,
+          "yaw_deg": 0,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 231.623,
+          "arrayBuffers_MiB": 290.798,
+          "gpuBuffers_MiB": 170.051,
+          "gpuTextures_MiB": 137.055,
+          "total_MiB": 829.526
+        },
+        {
+          "east": 834,
+          "north": -77,
+          "yaw_deg": 180,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 234.907,
+          "arrayBuffers_MiB": 292.933,
+          "gpuBuffers_MiB": 195.046,
+          "gpuTextures_MiB": 137.258,
+          "total_MiB": 860.143
+        },
+        {
+          "east": 824,
+          "north": 201,
+          "yaw_deg": 180,
+          "pending_uploads": 6,
+          "jsHeap_MiB": 239.704,
+          "arrayBuffers_MiB": 299.363,
+          "gpuBuffers_MiB": 199.952,
+          "gpuTextures_MiB": 138.607,
+          "total_MiB": 877.625
+        },
+        {
+          "east": 824,
+          "north": 201,
+          "yaw_deg": 270,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 229.912,
+          "arrayBuffers_MiB": 284.369,
+          "gpuBuffers_MiB": 221.405,
+          "gpuTextures_MiB": 139.738,
+          "total_MiB": 875.423
+        },
+        {
+          "east": 330,
+          "north": 65,
+          "yaw_deg": 90,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 230.957,
+          "arrayBuffers_MiB": 267.363,
+          "gpuBuffers_MiB": 222.194,
+          "gpuTextures_MiB": 139.903,
+          "total_MiB": 860.417
+        },
+        {
+          "east": 330,
+          "north": 65,
+          "yaw_deg": 180,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 246.828,
+          "arrayBuffers_MiB": 267.699,
+          "gpuBuffers_MiB": 225.912,
+          "gpuTextures_MiB": 140.033,
+          "total_MiB": 880.472
+        },
+        {
+          "east": 1187,
+          "north": -36,
+          "yaw_deg": 270,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 245.69,
+          "arrayBuffers_MiB": 287.354,
+          "gpuBuffers_MiB": 232.387,
+          "gpuTextures_MiB": 146.408,
+          "total_MiB": 911.84
+        },
+        {
+          "east": 1187,
+          "north": -36,
+          "yaw_deg": 180,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 246.861,
+          "arrayBuffers_MiB": 287.412,
+          "gpuBuffers_MiB": 233.657,
+          "gpuTextures_MiB": 146.575,
+          "total_MiB": 914.505
+        },
+        {
+          "east": -311,
+          "north": -1962,
+          "yaw_deg": 0,
+          "pending_uploads": 2,
+          "jsHeap_MiB": 249.809,
+          "arrayBuffers_MiB": 290.295,
+          "gpuBuffers_MiB": 237.299,
+          "gpuTextures_MiB": 145.585,
+          "total_MiB": 922.988
+        },
+        {
+          "east": 834,
+          "north": -77,
+          "yaw_deg": 0,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 253.245,
+          "arrayBuffers_MiB": 292.894,
+          "gpuBuffers_MiB": 237.327,
+          "gpuTextures_MiB": 145.46,
+          "total_MiB": 928.926
+        }
+      ]
+    },
+    "trial1": {
+      "source_modules_sha256": {
+        "walk/js/city-context.js": "82261a15fd0f4cb580d7cf7e481eafa640a5b3c935093a8da73f24f6a11c47f3",
+        "walk/js/city-fronts.js": "aade220b0eaab6badca558d10a62766a10d3e579d57220b0f435e190b17d037b",
+        "walk/js/city-signs-1871.js": "dbc55ddc6a5b34ee50f4df74532143aab05e8eb037e2f56c31bbbcd3e13c7c68"
+      },
+      "raw_report_sha256": "7abc3e18aeefc330ad3c7617e46218acdf2326f2ab0b62effeb1f8f4dacc8813",
+      "measured_utc": "2026-12-05T01:28:21.030Z",
+      "duration_s": 1029,
+      "peak_MiB": 937.792,
+      "pass_strict_peak": false,
+      "page_errors": [],
+      "residency_overruns": 0,
+      "stations": [
+        {
+          "east": 834,
+          "north": -77,
+          "yaw_deg": 0,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 233.073,
+          "arrayBuffers_MiB": 284.689,
+          "gpuBuffers_MiB": 168.825,
+          "gpuTextures_MiB": 137.051,
+          "total_MiB": 823.638
+        },
+        {
+          "east": 834,
+          "north": -77,
+          "yaw_deg": 180,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 236.06,
+          "arrayBuffers_MiB": 285.883,
+          "gpuBuffers_MiB": 191.926,
+          "gpuTextures_MiB": 137.254,
+          "total_MiB": 851.123
+        },
+        {
+          "east": 824,
+          "north": 201,
+          "yaw_deg": 180,
+          "pending_uploads": 6,
+          "jsHeap_MiB": 229.994,
+          "arrayBuffers_MiB": 280.637,
+          "gpuBuffers_MiB": 196.589,
+          "gpuTextures_MiB": 138.604,
+          "total_MiB": 845.824
+        },
+        {
+          "east": 824,
+          "north": 201,
+          "yaw_deg": 270,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 231.146,
+          "arrayBuffers_MiB": 267.878,
+          "gpuBuffers_MiB": 215.474,
+          "gpuTextures_MiB": 140.391,
+          "total_MiB": 854.889
+        },
+        {
+          "east": 330,
+          "north": 65,
+          "yaw_deg": 90,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 238.214,
+          "arrayBuffers_MiB": 271.468,
+          "gpuBuffers_MiB": 216.259,
+          "gpuTextures_MiB": 139.899,
+          "total_MiB": 865.84
+        },
+        {
+          "east": 330,
+          "north": 65,
+          "yaw_deg": 180,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 236.291,
+          "arrayBuffers_MiB": 271.706,
+          "gpuBuffers_MiB": 219.811,
+          "gpuTextures_MiB": 140.03,
+          "total_MiB": 867.838
+        },
+        {
+          "east": 1187,
+          "north": -36,
+          "yaw_deg": 270,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 261.67,
+          "arrayBuffers_MiB": 295.209,
+          "gpuBuffers_MiB": 226.087,
+          "gpuTextures_MiB": 146.405,
+          "total_MiB": 929.371
+        },
+        {
+          "east": 1187,
+          "north": -36,
+          "yaw_deg": 180,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 267.082,
+          "arrayBuffers_MiB": 294.675,
+          "gpuBuffers_MiB": 227.458,
+          "gpuTextures_MiB": 148.578,
+          "total_MiB": 937.792
+        },
+        {
+          "east": -311,
+          "north": -1962,
+          "yaw_deg": 0,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 254.836,
+          "arrayBuffers_MiB": 261.236,
+          "gpuBuffers_MiB": 230.71,
+          "gpuTextures_MiB": 145.748,
+          "total_MiB": 892.529
+        },
+        {
+          "east": 834,
+          "north": -77,
+          "yaw_deg": 0,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 255.658,
+          "arrayBuffers_MiB": 261.933,
+          "gpuBuffers_MiB": 230.738,
+          "gpuTextures_MiB": 145.456,
+          "total_MiB": 893.785
+        }
+      ]
+    },
+    "trial2": {
+      "source_modules_sha256": {
+        "walk/js/city-context.js": "bad0c0fffc8c8e3ecad34a532004f92d1b78ddd998d63d8bfaba82871e759c7e",
+        "walk/js/city-fronts.js": "aade220b0eaab6badca558d10a62766a10d3e579d57220b0f435e190b17d037b",
+        "walk/js/city-signs-1871.js": "dbc55ddc6a5b34ee50f4df74532143aab05e8eb037e2f56c31bbbcd3e13c7c68"
+      },
+      "raw_report_sha256": "21954f5fee41effdaa1a86accf8540c527eee0642cac6111b17203115139b0ea",
+      "measured_utc": "2026-12-05T02:29:08.734Z",
+      "duration_s": 508,
+      "peak_MiB": 976.77,
+      "pass_strict_peak": false,
+      "page_errors": [],
+      "residency_overruns": 0,
+      "stations": [
+        {
+          "east": 834,
+          "north": -77,
+          "yaw_deg": 0,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 245.522,
+          "arrayBuffers_MiB": 289.594,
+          "gpuBuffers_MiB": 168.663,
+          "gpuTextures_MiB": 137.057,
+          "total_MiB": 840.836
+        },
+        {
+          "east": 834,
+          "north": -77,
+          "yaw_deg": 180,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 284.339,
+          "arrayBuffers_MiB": 291.46,
+          "gpuBuffers_MiB": 191.764,
+          "gpuTextures_MiB": 137.26,
+          "total_MiB": 904.822
+        },
+        {
+          "east": 824,
+          "north": 201,
+          "yaw_deg": 180,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 292.28,
+          "arrayBuffers_MiB": 315.723,
+          "gpuBuffers_MiB": 196.398,
+          "gpuTextures_MiB": 140.015,
+          "total_MiB": 944.417
+        },
+        {
+          "east": 824,
+          "north": 201,
+          "yaw_deg": 270,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 286.567,
+          "arrayBuffers_MiB": 317.759,
+          "gpuBuffers_MiB": 214.507,
+          "gpuTextures_MiB": 140.229,
+          "total_MiB": 959.062
+        },
+        {
+          "east": 330,
+          "north": 65,
+          "yaw_deg": 90,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 287.33,
+          "arrayBuffers_MiB": 319.384,
+          "gpuBuffers_MiB": 215.315,
+          "gpuTextures_MiB": 139.738,
+          "total_MiB": 961.768
+        },
+        {
+          "east": 330,
+          "north": 65,
+          "yaw_deg": 180,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 297.063,
+          "arrayBuffers_MiB": 319.806,
+          "gpuBuffers_MiB": 218.868,
+          "gpuTextures_MiB": 141.033,
+          "total_MiB": 976.77
+        },
+        {
+          "east": 1187,
+          "north": -36,
+          "yaw_deg": 270,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 263.053,
+          "arrayBuffers_MiB": 259.257,
+          "gpuBuffers_MiB": 225.056,
+          "gpuTextures_MiB": 149.931,
+          "total_MiB": 897.297
+        },
+        {
+          "east": 1187,
+          "north": -36,
+          "yaw_deg": 180,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 243.882,
+          "arrayBuffers_MiB": 269.566,
+          "gpuBuffers_MiB": 226.325,
+          "gpuTextures_MiB": 150.098,
+          "total_MiB": 889.872
+        },
+        {
+          "east": -311,
+          "north": -1962,
+          "yaw_deg": 0,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 272.539,
+          "arrayBuffers_MiB": 275.149,
+          "gpuBuffers_MiB": 229.679,
+          "gpuTextures_MiB": 149.274,
+          "total_MiB": 926.642
+        },
+        {
+          "east": 834,
+          "north": -77,
+          "yaw_deg": 0,
+          "pending_uploads": 0,
+          "jsHeap_MiB": 283.719,
+          "arrayBuffers_MiB": 277.899,
+          "gpuBuffers_MiB": 230.696,
+          "gpuTextures_MiB": 157.007,
+          "total_MiB": 949.321
+        }
+      ]
+    }
+  }
+}
