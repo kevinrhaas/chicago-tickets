@@ -48,3 +48,17 @@ Work (one grouped ticket, no per-building tickets):
 Cards: <img src="//github.com/kevinrhaas/chicago-evidence/blob/34f66fd71b60551dd0ceb4e042597d262e2d061c/evidence/T-4014-period-lots-residents/card_people.jpg?raw=true" width="300"> <img src="//github.com/kevinrhaas/chicago-evidence/blob/34f66fd71b60551dd0ceb4e042597d262e2d061c/evidence/T-4014-period-lots-residents/card_household.jpg?raw=true" width="300">
 
 Continuing in T-4014 (Kevin 2026-12-05 "keep rolling"): unnumbered directory lines, callings linked to workplaces, reconstructed names for the rest, and more residents as T-4016/T-4017 streets land.
+
+## Steps 2 to 4 (2026-12-05, PR [#2699](https://github.com/kevinrhaas/chicago/pull/2699), merged)
+
+- Residences printed without a usable number: 8,200 more placed (corner, block, near a crossing, street alone, garbled number read back); 34,683 named at home.
+- Workplaces: about 2,300 people linked to where they worked (printed work address, or the firm's own line); home card *residents work*, workplace card *workers named*.
+- Every drawn household named from the directory's own names, reconstructed; a named resident heads their house's first family.
+- Step 1 waits on T-4016/T-4017's streets.
+
+| Before (dev) | After |
+|---|---|
+| <img src="//github.com/kevinrhaas/chicago-evidence/blob/56a61c1111259dbb373fc65b6a52d9fdab0a9763/evidence/T-4014-directory-step2-4/card_corner-before.jpg?raw=true" width="420"> | <img src="//github.com/kevinrhaas/chicago-evidence/blob/56a61c1111259dbb373fc65b6a52d9fdab0a9763/evidence/T-4014-directory-step2-4/card_corner-after.jpg?raw=true" width="420"> |
+| <img src="//github.com/kevinrhaas/chicago-evidence/blob/56a61c1111259dbb373fc65b6a52d9fdab0a9763/evidence/T-4014-directory-step2-4/card_workplace_names-before.jpg?raw=true" width="420"> | <img src="//github.com/kevinrhaas/chicago-evidence/blob/56a61c1111259dbb373fc65b6a52d9fdab0a9763/evidence/T-4014-directory-step2-4/card_workplace_names-after.jpg?raw=true" width="420"> |
+
+Workplaces: <img src="//github.com/kevinrhaas/chicago-evidence/blob/56a61c1111259dbb373fc65b6a52d9fdab0a9763/evidence/T-4014-directory-step2-4/card_work_home-after.jpg?raw=true" width="300"> <img src="//github.com/kevinrhaas/chicago-evidence/blob/56a61c1111259dbb373fc65b6a52d9fdab0a9763/evidence/T-4014-directory-step2-4/card_workers-after.jpg?raw=true" width="300">
