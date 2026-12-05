@@ -37,3 +37,5 @@ The recovered application branch is `steward/t4003-private-places-import` based 
 ## Integrated release checkpoint
 
 The Visitors change is durable at 480359f76962c68650c13d57ea6e18d5738b90d5 on steward/t4003-private-places-import, whose combined head is 46a71cc9345d46dde665cf037048b5a9f7947660. The local Auth and Firestore emulator checks covered public Place entry, year entry, account reuse, deduplication, console access and CSV parity for all nine surface and environment combinations. They performed no hosted writes. This release remains held with T-4003 for safe dev isolation and the full release gates. No shared production rules were deployed.
+
+The preserved integration patch applied to the merged Navigator at `5dfbebe2af684d6a2b5b4de756c6691dc6a064c1`, producing tree `329f01a8df9ee988adbc98b74eee4862882ea033`. Both room doors, two real local CPU imports, direct permission checks, independent owner libraries, 64 emulator rules checks and nine environment/surface filter combinations passed on the combined tree. [Verification receipt](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/t4003-places-import-2026-12-04/merged-dev-regression.md).
