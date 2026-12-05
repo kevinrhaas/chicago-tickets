@@ -1,0 +1,1481 @@
+{
+  "ticket": "T-4009",
+  "strictNaturalCeilingMiB": 900,
+  "comparison": "strictly below",
+  "meter": "tools/measure_memory.mjs --root <frozen mirror> --walk downtown-1871 --only mobile --json <report>",
+  "chromium": "Chromium 154.0.8037.57 built on Debian GNU/Linux 13 (trixie)",
+  "phone": "software-emulated Chromium, 390\u00d7780 CSS, DPR 3",
+  "walks": {
+    "staged_575ea462": {
+      "reportSha256": "92d9c87749d040fe924759593023e7cdca5ca866161db40953647a54e9f551bb",
+      "identity": {
+        "sourceTree": "575ea462df8d10f6cc3dfe5eb8aaa3cb3c106dd4",
+        "base": "c5587c7bac",
+        "detachedHeadForCanonicalStamp": "c8f0c32ac02b6981b509c72cb4309f59414238c2",
+        "manifestSha256": "867d3b058d221ebde10fe4508027b786bfa5bc82754ecd7bd27c65d825fb637d"
+      },
+      "measured": {
+        "on": "2026-12-05T04:36:12.057Z",
+        "build": "c8f0c32ac0",
+        "machine": "INTEL(R) XEON(R) PLATINUM 8573C \u00d75",
+        "seconds": 608,
+        "method": "the downtown-1871 walk: /1871/, welcome entered, the eye stood at each station, residency let finish its uploads, 3 frames; GPU from a WebGL allocation meter"
+      },
+      "row": {
+        "year": "1871",
+        "viewport": "mobile",
+        "label": "phone 390x780 dpr3",
+        "walk": "downtown-1871",
+        "residencyOff": false,
+        "steps": [
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 0,
+            "gpuTextures": 143716276,
+            "gpuBuffers": 178702026,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 0,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 438752736,
+            "arrayBuffers": 398601405,
+            "total": 1159772443
+          },
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 180,
+            "gpuTextures": 143929064,
+            "gpuBuffers": 202260278,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 0,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 454863292,
+            "arrayBuffers": 410331662,
+            "total": 1211384296
+          },
+          {
+            "local_e": 824,
+            "local_n": 201,
+            "yaw_deg": 180,
+            "gpuTextures": 146818412,
+            "gpuBuffers": 207328024,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 786592,
+              "budgetBytes": 268435456,
+              "wantedBytes": 786592,
+              "pending": 0,
+              "uploads": 6,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 435871172,
+            "arrayBuffers": 436583071,
+            "total": 1226600679
+          },
+          {
+            "local_e": 824,
+            "local_n": 201,
+            "yaw_deg": 270,
+            "gpuTextures": 147042765,
+            "gpuBuffers": 228742718,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 786592,
+              "budgetBytes": 268435456,
+              "wantedBytes": 786592,
+              "pending": 0,
+              "uploads": 6,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 456494144,
+            "arrayBuffers": 437558527,
+            "total": 1269838154
+          },
+          {
+            "local_e": 330,
+            "local_n": 65,
+            "yaw_deg": 90,
+            "gpuTextures": 146527629,
+            "gpuBuffers": 229559848,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 262304,
+              "budgetBytes": 268435456,
+              "wantedBytes": 262304,
+              "pending": 0,
+              "uploads": 10,
+              "evictions": 58,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 454389944,
+            "arrayBuffers": 440713321,
+            "total": 1271190742
+          },
+          {
+            "local_e": 330,
+            "local_n": 65,
+            "yaw_deg": 180,
+            "gpuTextures": 146664549,
+            "gpuBuffers": 232752544,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 262304,
+              "budgetBytes": 268435456,
+              "wantedBytes": 262304,
+              "pending": 0,
+              "uploads": 10,
+              "evictions": 58,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 469561288,
+            "arrayBuffers": 441915765,
+            "total": 1290894146
+          },
+          {
+            "local_e": 1187,
+            "local_n": -36,
+            "yaw_deg": 270,
+            "gpuTextures": 154572733,
+            "gpuBuffers": 239426144,
+            "residency": {
+              "resident": 9,
+              "sources": 54,
+              "residentBytes": 1267344,
+              "budgetBytes": 268435456,
+              "wantedBytes": 1267344,
+              "pending": 0,
+              "uploads": 15,
+              "evictions": 60,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 473581900,
+            "arrayBuffers": 462581538,
+            "total": 1330162315
+          },
+          {
+            "local_e": 1187,
+            "local_n": -36,
+            "yaw_deg": 180,
+            "gpuTextures": 156878769,
+            "gpuBuffers": 240758564,
+            "residency": {
+              "resident": 9,
+              "sources": 54,
+              "residentBytes": 1267344,
+              "budgetBytes": 268435456,
+              "wantedBytes": 1267344,
+              "pending": 0,
+              "uploads": 15,
+              "evictions": 60,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 484251180,
+            "arrayBuffers": 463166382,
+            "total": 1345054895
+          },
+          {
+            "local_e": -311,
+            "local_n": -1962,
+            "yaw_deg": 0,
+            "gpuTextures": 156543565,
+            "gpuBuffers": 245700782,
+            "residency": {
+              "resident": 8,
+              "sources": 54,
+              "residentBytes": 306048,
+              "budgetBytes": 268435456,
+              "wantedBytes": 306048,
+              "pending": 0,
+              "uploads": 21,
+              "evictions": 67,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 474432436,
+            "arrayBuffers": 480260091,
+            "total": 1356936874
+          },
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 0,
+            "gpuTextures": 156237517,
+            "gpuBuffers": 245729870,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 21,
+              "evictions": 75,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 479421344,
+            "arrayBuffers": 480181772,
+            "total": 1361570503
+          }
+        ],
+        "residency": {
+          "tier": "light",
+          "enterM": 70,
+          "leaveM": 90,
+          "budgetBytes": 268435456,
+          "uploadBytesPerFrame": 4194304,
+          "sources": 54,
+          "resident": 0,
+          "residentBytes": 0,
+          "allBytes": 9341152,
+          "peakResidentBytes": 2490688,
+          "pending": 0,
+          "uploads": 21,
+          "evictions": 75,
+          "redecodes": 0,
+          "standIns": 54,
+          "standInBytes": 219360,
+          "encodedBytes": 4108620,
+          "wantedBytes": 0,
+          "overBudget": 0,
+          "problems": [],
+          "released": 75,
+          "releasedBytes": 11657392,
+          "retranscodes": 21
+        },
+        "errors": [],
+        "over": 0,
+        "maxGpuTextures": 156878769,
+        "maxTotal": 1361570503,
+        "maxResidentBytes": 1267344,
+        "seconds": {
+          "walk": 606
+        }
+      }
+    },
+    "dev_259ef": {
+      "reportSha256": "2a563570fac6da63b6f80a86a8296417b37609429668f17a423e8314b33dea63",
+      "identity": {
+        "head": "259ef607c4afcc8fae3cf9fb4a5973d5a42c18b3",
+        "manifestSha256": "c528486cde934ef016e2d9310431359e3275dc57b1f0d418d8ebb350a5af1819"
+      },
+      "measured": {
+        "on": "2026-12-05T04:45:05.486Z",
+        "build": "259ef607c4",
+        "machine": "INTEL(R) XEON(R) PLATINUM 8573C \u00d75",
+        "seconds": 528,
+        "method": "the downtown-1871 walk: /1871/, welcome entered, the eye stood at each station, residency let finish its uploads, 3 frames; GPU from a WebGL allocation meter"
+      },
+      "row": {
+        "year": "1871",
+        "viewport": "mobile",
+        "label": "phone 390x780 dpr3",
+        "walk": "downtown-1871",
+        "residencyOff": false,
+        "steps": [
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 0,
+            "gpuTextures": 143704856,
+            "gpuBuffers": 178591776,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 0,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 254354404,
+            "arrayBuffers": 310177666,
+            "total": 886828702
+          },
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 180,
+            "gpuTextures": 143917644,
+            "gpuBuffers": 204797152,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 0,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 290217444,
+            "arrayBuffers": 321488876,
+            "total": 960421116
+          },
+          {
+            "local_e": 824,
+            "local_n": 201,
+            "yaw_deg": 180,
+            "gpuTextures": 146806992,
+            "gpuBuffers": 209944460,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 786592,
+              "budgetBytes": 268435456,
+              "wantedBytes": 786592,
+              "pending": 0,
+              "uploads": 6,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 254223612,
+            "arrayBuffers": 315148211,
+            "total": 926123275
+          },
+          {
+            "local_e": 824,
+            "local_n": 201,
+            "yaw_deg": 270,
+            "gpuTextures": 147031345,
+            "gpuBuffers": 231595310,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 786592,
+              "budgetBytes": 268435456,
+              "wantedBytes": 786592,
+              "pending": 0,
+              "uploads": 6,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 259195256,
+            "arrayBuffers": 318622054,
+            "total": 956443965
+          },
+          {
+            "local_e": 330,
+            "local_n": 65,
+            "yaw_deg": 90,
+            "gpuTextures": 146516209,
+            "gpuBuffers": 232447656,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 262304,
+              "budgetBytes": 268435456,
+              "wantedBytes": 262304,
+              "pending": 0,
+              "uploads": 10,
+              "evictions": 58,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 286834052,
+            "arrayBuffers": 323014945,
+            "total": 988812862
+          },
+          {
+            "local_e": 330,
+            "local_n": 65,
+            "yaw_deg": 180,
+            "gpuTextures": 147874441,
+            "gpuBuffers": 236339130,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 262304,
+              "budgetBytes": 268435456,
+              "wantedBytes": 262304,
+              "pending": 0,
+              "uploads": 10,
+              "evictions": 58,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 259744380,
+            "arrayBuffers": 323041717,
+            "total": 966999668
+          },
+          {
+            "local_e": 1187,
+            "local_n": -36,
+            "yaw_deg": 270,
+            "gpuTextures": 153250573,
+            "gpuBuffers": 242706136,
+            "residency": {
+              "resident": 9,
+              "sources": 54,
+              "residentBytes": 1267344,
+              "budgetBytes": 268435456,
+              "wantedBytes": 1267344,
+              "pending": 0,
+              "uploads": 15,
+              "evictions": 60,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 265758820,
+            "arrayBuffers": 292591980,
+            "total": 954307509
+          },
+          {
+            "local_e": 1187,
+            "local_n": -36,
+            "yaw_deg": 180,
+            "gpuTextures": 153425337,
+            "gpuBuffers": 244036984,
+            "residency": {
+              "resident": 9,
+              "sources": 54,
+              "residentBytes": 1267344,
+              "budgetBytes": 268435456,
+              "wantedBytes": 1267344,
+              "pending": 0,
+              "uploads": 15,
+              "evictions": 60,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 279052292,
+            "arrayBuffers": 292602103,
+            "total": 969116716
+          },
+          {
+            "local_e": -311,
+            "local_n": -1962,
+            "yaw_deg": 0,
+            "gpuTextures": 156407301,
+            "gpuBuffers": 247945534,
+            "residency": {
+              "resident": 8,
+              "sources": 54,
+              "residentBytes": 306048,
+              "budgetBytes": 268435456,
+              "wantedBytes": 306048,
+              "pending": 0,
+              "uploads": 21,
+              "evictions": 67,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 268363796,
+            "arrayBuffers": 310040110,
+            "total": 982756741
+          },
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 0,
+            "gpuTextures": 156101253,
+            "gpuBuffers": 247974622,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 21,
+              "evictions": 75,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 269669216,
+            "arrayBuffers": 310060704,
+            "total": 983805795
+          }
+        ],
+        "residency": {
+          "tier": "light",
+          "enterM": 70,
+          "leaveM": 90,
+          "budgetBytes": 268435456,
+          "uploadBytesPerFrame": 4194304,
+          "sources": 54,
+          "resident": 0,
+          "residentBytes": 0,
+          "allBytes": 9341152,
+          "peakResidentBytes": 2490688,
+          "pending": 0,
+          "uploads": 21,
+          "evictions": 75,
+          "redecodes": 0,
+          "standIns": 54,
+          "standInBytes": 219360,
+          "encodedBytes": 4108620,
+          "wantedBytes": 0,
+          "overBudget": 0,
+          "problems": [],
+          "released": 75,
+          "releasedBytes": 11657392,
+          "retranscodes": 21
+        },
+        "errors": [],
+        "over": 0,
+        "maxGpuTextures": 156407301,
+        "maxTotal": 988812862,
+        "maxResidentBytes": 1267344,
+        "seconds": {
+          "walk": 527
+        }
+      }
+    },
+    "materialScanTrial": {
+      "reportSha256": "e3d3d3f833a4310ce441b0618cc9a6a315ac1abbaf1e3e75a6dbdf6bdcd82491",
+      "identity": {
+        "base": "259ef607c4afcc8fae3cf9fb4a5973d5a42c18b3",
+        "patchSha256": "a9d227b85864d3a09e7841b7b4f719f5913603efeb70eee60fe2220cbdbf1468",
+        "changedModule": "walk/js/upload-release.js",
+        "changedModuleSha256": "c1c4afcb2bfaf7ab14d41ad11a0ac8a29392357e544397a42163dd731e2647bb",
+        "regression": {
+          "clean": {
+            "outcomes": [
+              [
+                1,
+                32,
+                1,
+                8192
+              ],
+              [
+                1,
+                1,
+                1,
+                16384
+              ],
+              [
+                1,
+                1,
+                1,
+                24576
+              ],
+              [
+                0,
+                1,
+                1,
+                24576
+              ]
+            ],
+            "keyReads": 14000
+          },
+          "trial": {
+            "outcomes": [
+              [
+                1,
+                32,
+                1,
+                8192
+              ],
+              [
+                1,
+                1,
+                1,
+                16384
+              ],
+              [
+                1,
+                1,
+                1,
+                24576
+              ],
+              [
+                0,
+                1,
+                1,
+                24576
+              ]
+            ],
+            "keyReads": 12
+          }
+        }
+      },
+      "measured": {
+        "on": "2026-12-05T04:54:41.450Z",
+        "build": "259ef607c4",
+        "machine": "INTEL(R) XEON(R) PLATINUM 8573C \u00d75",
+        "seconds": 574,
+        "method": "the downtown-1871 walk: /1871/, welcome entered, the eye stood at each station, residency let finish its uploads, 3 frames; GPU from a WebGL allocation meter"
+      },
+      "row": {
+        "year": "1871",
+        "viewport": "mobile",
+        "label": "phone 390x780 dpr3",
+        "walk": "downtown-1871",
+        "residencyOff": false,
+        "steps": [
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 0,
+            "gpuTextures": 143718752,
+            "gpuBuffers": 178100964,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 0,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 255275892,
+            "arrayBuffers": 313648341,
+            "total": 890743949
+          },
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 180,
+            "gpuTextures": 143931540,
+            "gpuBuffers": 204306340,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 0,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 262490028,
+            "arrayBuffers": 326874238,
+            "total": 937602146
+          },
+          {
+            "local_e": 824,
+            "local_n": 201,
+            "yaw_deg": 180,
+            "gpuTextures": 146820888,
+            "gpuBuffers": 209459792,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 786592,
+              "budgetBytes": 268435456,
+              "wantedBytes": 786592,
+              "pending": 0,
+              "uploads": 6,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 258471516,
+            "arrayBuffers": 331790631,
+            "total": 946542827
+          },
+          {
+            "local_e": 824,
+            "local_n": 201,
+            "yaw_deg": 270,
+            "gpuTextures": 147045241,
+            "gpuBuffers": 231104498,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 786592,
+              "budgetBytes": 268435456,
+              "wantedBytes": 786592,
+              "pending": 0,
+              "uploads": 6,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 280053472,
+            "arrayBuffers": 306135778,
+            "total": 964338989
+          },
+          {
+            "local_e": 330,
+            "local_n": 65,
+            "yaw_deg": 90,
+            "gpuTextures": 146530105,
+            "gpuBuffers": 231956844,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 262304,
+              "budgetBytes": 268435456,
+              "wantedBytes": 262304,
+              "pending": 0,
+              "uploads": 10,
+              "evictions": 58,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 268015016,
+            "arrayBuffers": 297853286,
+            "total": 944355251
+          },
+          {
+            "local_e": 330,
+            "local_n": 65,
+            "yaw_deg": 180,
+            "gpuTextures": 146667025,
+            "gpuBuffers": 235848210,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 262304,
+              "budgetBytes": 268435456,
+              "wantedBytes": 262304,
+              "pending": 0,
+              "uploads": 10,
+              "evictions": 58,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 280306252,
+            "arrayBuffers": 298757467,
+            "total": 961578954
+          },
+          {
+            "local_e": 1187,
+            "local_n": -36,
+            "yaw_deg": 270,
+            "gpuTextures": 153351857,
+            "gpuBuffers": 242489248,
+            "residency": {
+              "resident": 9,
+              "sources": 54,
+              "residentBytes": 1267344,
+              "budgetBytes": 268435456,
+              "wantedBytes": 1267344,
+              "pending": 0,
+              "uploads": 15,
+              "evictions": 60,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 276880924,
+            "arrayBuffers": 318469450,
+            "total": 991191479
+          },
+          {
+            "local_e": 1187,
+            "local_n": -36,
+            "yaw_deg": 180,
+            "gpuTextures": 153526621,
+            "gpuBuffers": 243820096,
+            "residency": {
+              "resident": 9,
+              "sources": 54,
+              "residentBytes": 1267344,
+              "budgetBytes": 268435456,
+              "wantedBytes": 1267344,
+              "pending": 0,
+              "uploads": 15,
+              "evictions": 60,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 274290084,
+            "arrayBuffers": 318915001,
+            "total": 990551802
+          },
+          {
+            "local_e": -311,
+            "local_n": -1962,
+            "yaw_deg": 0,
+            "gpuTextures": 152663033,
+            "gpuBuffers": 247675822,
+            "residency": {
+              "resident": 8,
+              "sources": 54,
+              "residentBytes": 306048,
+              "budgetBytes": 268435456,
+              "wantedBytes": 306048,
+              "pending": 0,
+              "uploads": 21,
+              "evictions": 67,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 254643372,
+            "arrayBuffers": 301347126,
+            "total": 956329353
+          },
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 0,
+            "gpuTextures": 152356985,
+            "gpuBuffers": 247704910,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 21,
+              "evictions": 75,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 258096788,
+            "arrayBuffers": 301740178,
+            "total": 959898861
+          }
+        ],
+        "residency": {
+          "tier": "light",
+          "enterM": 70,
+          "leaveM": 90,
+          "budgetBytes": 268435456,
+          "uploadBytesPerFrame": 4194304,
+          "sources": 54,
+          "resident": 0,
+          "residentBytes": 0,
+          "allBytes": 9341152,
+          "peakResidentBytes": 2490688,
+          "pending": 0,
+          "uploads": 21,
+          "evictions": 75,
+          "redecodes": 0,
+          "standIns": 54,
+          "standInBytes": 219360,
+          "encodedBytes": 4108620,
+          "wantedBytes": 0,
+          "overBudget": 0,
+          "problems": [],
+          "released": 75,
+          "releasedBytes": 11657392,
+          "retranscodes": 21
+        },
+        "errors": [],
+        "over": 0,
+        "maxGpuTextures": 153526621,
+        "maxTotal": 991191479,
+        "maxResidentBytes": 1267344,
+        "seconds": {
+          "walk": 573
+        }
+      }
+    },
+    "dev_07fa": {
+      "reportSha256": "b41be1f7dfaa7270cfe6081a2755b674c1d21d3c3ac391deff5fbea8ce4d3e17",
+      "identity": {
+        "head": "07fa4d346cd90230e37efb5058f9056d6795d22f",
+        "manifestSha256": "a1307d1b0f60f6f4db431e81e112e4971a7c4917d9b2990ec6281fb6e187e2bb"
+      },
+      "measured": {
+        "on": "2026-12-05T05:30:44.772Z",
+        "build": "07fa4d346c",
+        "machine": "INTEL(R) XEON(R) PLATINUM 8573C \u00d75",
+        "seconds": 458,
+        "method": "the downtown-1871 walk: /1871/, welcome entered, the eye stood at each station, residency let finish its uploads, 3 frames; GPU from a WebGL allocation meter"
+      },
+      "row": {
+        "year": "1871",
+        "viewport": "mobile",
+        "label": "phone 390x780 dpr3",
+        "walk": "downtown-1871",
+        "residencyOff": false,
+        "steps": [
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 0,
+            "gpuTextures": 143709264,
+            "gpuBuffers": 178104478,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 0,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 261276920,
+            "arrayBuffers": 316422759,
+            "total": 899513421
+          },
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 180,
+            "gpuTextures": 143922068,
+            "gpuBuffers": 201658634,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 0,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 254485392,
+            "arrayBuffers": 306608601,
+            "total": 906674695
+          },
+          {
+            "local_e": 824,
+            "local_n": 201,
+            "yaw_deg": 180,
+            "gpuTextures": 146811416,
+            "gpuBuffers": 206720236,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 786592,
+              "budgetBytes": 268435456,
+              "wantedBytes": 786592,
+              "pending": 0,
+              "uploads": 6,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 262415924,
+            "arrayBuffers": 337892967,
+            "total": 953840543
+          },
+          {
+            "local_e": 824,
+            "local_n": 201,
+            "yaw_deg": 270,
+            "gpuTextures": 147035769,
+            "gpuBuffers": 228138822,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 786592,
+              "budgetBytes": 268435456,
+              "wantedBytes": 786592,
+              "pending": 0,
+              "uploads": 6,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 255625752,
+            "arrayBuffers": 307433660,
+            "total": 938234003
+          },
+          {
+            "local_e": 330,
+            "local_n": 65,
+            "yaw_deg": 90,
+            "gpuTextures": 146520633,
+            "gpuBuffers": 228981412,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 262304,
+              "budgetBytes": 268435456,
+              "wantedBytes": 262304,
+              "pending": 0,
+              "uploads": 10,
+              "evictions": 58,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 272104424,
+            "arrayBuffers": 311884003,
+            "total": 959490472
+          },
+          {
+            "local_e": 330,
+            "local_n": 65,
+            "yaw_deg": 180,
+            "gpuTextures": 146657553,
+            "gpuBuffers": 232153364,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 262304,
+              "budgetBytes": 268435456,
+              "wantedBytes": 262304,
+              "pending": 0,
+              "uploads": 10,
+              "evictions": 58,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 271543672,
+            "arrayBuffers": 312377791,
+            "total": 962732380
+          },
+          {
+            "local_e": 1187,
+            "local_n": -36,
+            "yaw_deg": 270,
+            "gpuTextures": 153254997,
+            "gpuBuffers": 238549568,
+            "residency": {
+              "resident": 9,
+              "sources": 54,
+              "residentBytes": 1267344,
+              "budgetBytes": 268435456,
+              "wantedBytes": 1267344,
+              "pending": 0,
+              "uploads": 15,
+              "evictions": 60,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 260120884,
+            "arrayBuffers": 295445853,
+            "total": 947371302
+          },
+          {
+            "local_e": 1187,
+            "local_n": -36,
+            "yaw_deg": 180,
+            "gpuTextures": 154653113,
+            "gpuBuffers": 239880524,
+            "residency": {
+              "resident": 9,
+              "sources": 54,
+              "residentBytes": 1267344,
+              "budgetBytes": 268435456,
+              "wantedBytes": 1267344,
+              "pending": 0,
+              "uploads": 15,
+              "evictions": 60,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 279537792,
+            "arrayBuffers": 295972191,
+            "total": 970043620
+          },
+          {
+            "local_e": -311,
+            "local_n": -1962,
+            "yaw_deg": 0,
+            "gpuTextures": 156449181,
+            "gpuBuffers": 244838158,
+            "residency": {
+              "resident": 8,
+              "sources": 54,
+              "residentBytes": 306048,
+              "budgetBytes": 268435456,
+              "wantedBytes": 306048,
+              "pending": 0,
+              "uploads": 21,
+              "evictions": 67,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 270018996,
+            "arrayBuffers": 313300936,
+            "total": 984607271
+          },
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 0,
+            "gpuTextures": 156143133,
+            "gpuBuffers": 244867246,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 21,
+              "evictions": 75,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 276440916,
+            "arrayBuffers": 313842407,
+            "total": 991293702
+          }
+        ],
+        "residency": {
+          "tier": "light",
+          "enterM": 70,
+          "leaveM": 90,
+          "budgetBytes": 268435456,
+          "uploadBytesPerFrame": 4194304,
+          "sources": 54,
+          "resident": 0,
+          "residentBytes": 0,
+          "allBytes": 9341152,
+          "peakResidentBytes": 2490688,
+          "pending": 0,
+          "uploads": 21,
+          "evictions": 75,
+          "redecodes": 0,
+          "standIns": 54,
+          "standInBytes": 219360,
+          "encodedBytes": 4108620,
+          "wantedBytes": 0,
+          "overBudget": 0,
+          "problems": [],
+          "released": 75,
+          "releasedBytes": 11657392,
+          "retranscodes": 21
+        },
+        "errors": [],
+        "over": 0,
+        "maxGpuTextures": 156449181,
+        "maxTotal": 991293702,
+        "maxResidentBytes": 1267344,
+        "seconds": {
+          "walk": 457
+        }
+      }
+    },
+    "stagedMinusT4010": {
+      "reportSha256": "9eaf0b86e645e7dfe58df80f3194d3b127b99c1184d19b85f5316d06821f1184",
+      "identity": {
+        "stagedBaseTree": "575ea462df8d10f6cc3dfe5eb8aaa3cb3c106dd4",
+        "baseManifestSha256": "867d3b058d221ebde10fe4508027b786bfa5bc82754ecd7bd27c65d825fb637d",
+        "change": "exact reversal of six T-4010 runtime JS modules; identical assets and business changes",
+        "modules": {
+          "walk/js/fleet.js": {
+            "staged": "1d36007b0f7321f1828c0d6de8211cabbd9ad3323f3a27c7b7097d67f2f053ee",
+            "minusT4010": "74823548b4ec62a72778665d21b047b5c20cb9a68385f8811a7da6e97dfca234"
+          },
+          "walk/js/railway.js": {
+            "staged": "cd2d1ecb186de71d17c2cd55258847c99280b5fdc3176fb9a8d200ad31b395fd",
+            "minusT4010": "7a52a7dd3a761f326e5dfffff5dcffcaa09e6fc417af9b5a7c4631824e125ccd"
+          },
+          "walk/js/city-context.js": {
+            "staged": "78be41200136b4d64aa86f7043e7553673948b634db4ffb139aabe725a074fdc",
+            "minusT4010": "1719cb034bae1781f659fae1773d8f315cd4e814bd6ecfcf379684913afba976"
+          },
+          "walk/js/main.js": {
+            "staged": "05a9bf4ba23c5e43b4f8d1dfe7b87aba7eda9a1f1cdf7581ec8fb9f1bbeab41d",
+            "minusT4010": "701b2b81d9523cff4d7b59923ea9166d16fb101956f89844e3a7731ed93c87bd"
+          },
+          "walk/js/far-shadow.js": {
+            "staged": "235ce78e1f30ddd0af1f257382c383deefd0e7f27db0e7de2203aaa57d391e3e",
+            "minusT4010": "fc70d556272db88eec2c0d74ab1810c2b5966cdd968ec7f65e89fc8f44ecbb06"
+          },
+          "walk/js/buildings.js": {
+            "staged": "adf0acdf0017b11b0ff8aadd049e8a81c42a13b7276d8119db52a772a4cd6f64",
+            "minusT4010": "6f56bc0c7de8cba414f798d6ccad9728568fcd78ba1903b1e263f5c947320660"
+          }
+        }
+      },
+      "measured": {
+        "on": "2026-12-05T05:52:18.119Z",
+        "build": "c8f0c32ac0",
+        "machine": "INTEL(R) XEON(R) PLATINUM 8573C \u00d75",
+        "seconds": 410,
+        "method": "the downtown-1871 walk: /1871/, welcome entered, the eye stood at each station, residency let finish its uploads, 3 frames; GPU from a WebGL allocation meter"
+      },
+      "row": {
+        "year": "1871",
+        "viewport": "mobile",
+        "label": "phone 390x780 dpr3",
+        "walk": "downtown-1871",
+        "residencyOff": false,
+        "steps": [
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 0,
+            "gpuTextures": 143707200,
+            "gpuBuffers": 178509382,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 0,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 378389820,
+            "arrayBuffers": 398787031,
+            "total": 1099393433
+          },
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 180,
+            "gpuTextures": 143919988,
+            "gpuBuffers": 202063538,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 0,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 406299240,
+            "arrayBuffers": 410067938,
+            "total": 1162350704
+          },
+          {
+            "local_e": 824,
+            "local_n": 201,
+            "yaw_deg": 180,
+            "gpuTextures": 146809336,
+            "gpuBuffers": 207125140,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 786592,
+              "budgetBytes": 268435456,
+              "wantedBytes": 786592,
+              "pending": 0,
+              "uploads": 6,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 259415780,
+            "arrayBuffers": 320989194,
+            "total": 934339450
+          },
+          {
+            "local_e": 824,
+            "local_n": 201,
+            "yaw_deg": 270,
+            "gpuTextures": 147033689,
+            "gpuBuffers": 228543726,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 786592,
+              "budgetBytes": 268435456,
+              "wantedBytes": 786592,
+              "pending": 0,
+              "uploads": 6,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 259470848,
+            "arrayBuffers": 322467953,
+            "total": 957516216
+          },
+          {
+            "local_e": 330,
+            "local_n": 65,
+            "yaw_deg": 90,
+            "gpuTextures": 146518553,
+            "gpuBuffers": 229386316,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 262304,
+              "budgetBytes": 268435456,
+              "wantedBytes": 262304,
+              "pending": 0,
+              "uploads": 10,
+              "evictions": 58,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 283676056,
+            "arrayBuffers": 326031220,
+            "total": 985612145
+          },
+          {
+            "local_e": 330,
+            "local_n": 65,
+            "yaw_deg": 180,
+            "gpuTextures": 147876769,
+            "gpuBuffers": 232558376,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 262304,
+              "budgetBytes": 268435456,
+              "wantedBytes": 262304,
+              "pending": 0,
+              "uploads": 10,
+              "evictions": 58,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 287626480,
+            "arrayBuffers": 326306957,
+            "total": 994368582
+          },
+          {
+            "local_e": 1187,
+            "local_n": -36,
+            "yaw_deg": 270,
+            "gpuTextures": 157119541,
+            "gpuBuffers": 239018156,
+            "residency": {
+              "resident": 9,
+              "sources": 54,
+              "residentBytes": 1267344,
+              "budgetBytes": 268435456,
+              "wantedBytes": 1267344,
+              "pending": 0,
+              "uploads": 15,
+              "evictions": 60,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 286329956,
+            "arrayBuffers": 335593177,
+            "total": 1018060830
+          },
+          {
+            "local_e": 1187,
+            "local_n": -36,
+            "yaw_deg": 180,
+            "gpuTextures": 157294305,
+            "gpuBuffers": 240349004,
+            "residency": {
+              "resident": 9,
+              "sources": 54,
+              "residentBytes": 1267344,
+              "budgetBytes": 268435456,
+              "wantedBytes": 1267344,
+              "pending": 0,
+              "uploads": 15,
+              "evictions": 60,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 303762568,
+            "arrayBuffers": 335794931,
+            "total": 1037200808
+          },
+          {
+            "local_e": -311,
+            "local_n": -1962,
+            "yaw_deg": 0,
+            "gpuTextures": 156430717,
+            "gpuBuffers": 245243734,
+            "residency": {
+              "resident": 8,
+              "sources": 54,
+              "residentBytes": 306048,
+              "budgetBytes": 268435456,
+              "wantedBytes": 306048,
+              "pending": 0,
+              "uploads": 21,
+              "evictions": 67,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 292898372,
+            "arrayBuffers": 352697010,
+            "total": 1047269833
+          },
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 0,
+            "gpuTextures": 156136189,
+            "gpuBuffers": 245279302,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 21,
+              "evictions": 75,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 289812720,
+            "arrayBuffers": 352782735,
+            "total": 1044010946
+          }
+        ],
+        "residency": {
+          "tier": "light",
+          "enterM": 70,
+          "leaveM": 90,
+          "budgetBytes": 268435456,
+          "uploadBytesPerFrame": 4194304,
+          "sources": 54,
+          "resident": 0,
+          "residentBytes": 0,
+          "allBytes": 9341152,
+          "peakResidentBytes": 2490688,
+          "pending": 0,
+          "uploads": 21,
+          "evictions": 75,
+          "redecodes": 0,
+          "standIns": 54,
+          "standInBytes": 219360,
+          "encodedBytes": 4108620,
+          "wantedBytes": 0,
+          "overBudget": 0,
+          "problems": [],
+          "released": 75,
+          "releasedBytes": 11657392,
+          "retranscodes": 21
+        },
+        "errors": [],
+        "over": 0,
+        "maxGpuTextures": 157294305,
+        "maxTotal": 1162350704,
+        "maxResidentBytes": 1267344,
+        "seconds": {
+          "walk": 409
+        }
+      }
+    }
+  }
+}
