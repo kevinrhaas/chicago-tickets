@@ -1,7 +1,7 @@
 ---
 id: T-4013
 title: Verify current 1871 scene provenance, river-lot census and confidence attributes in the formal city smoke
-state: open
+state: claimed
 epic: META
 requested_by: steward
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-04
 closed: null
 pr: null
-claimed_by: null
+claimed_by: 1871 formal smoke verification 12/4/2026, 6:28:55 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-05T00:28:57.315Z
 decision: null
 decision_answer: null
 ---
