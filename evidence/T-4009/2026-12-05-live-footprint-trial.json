@@ -1,0 +1,885 @@
+{
+  "base": "ad3db9acb64786349711516c63feb6601ee9db33",
+  "patchSha256": "9a2a72e96b8682df7efe09c4a77963bfd11eeed816186804f59534cbbc4e7f06",
+  "sourceParity": {
+    "rows": 59683,
+    "doubleValues": 716196,
+    "baseline": "aee6fbce85b38133d172e910ff8b7ab847f9611804c971b04f986fbc28e562b2",
+    "trial": "aee6fbce85b38133d172e910ff8b7ab847f9611804c971b04f986fbc28e562b2"
+  },
+  "natural": {
+    "original1": {
+      "peakMiB": 1122.06,
+      "maximumAt": 10,
+      "steps": [
+        {
+          "position": [
+            834,
+            -77,
+            0
+          ],
+          "total": 982.82,
+          "jsHeap": 294.81,
+          "arrayBuffers": 341.51,
+          "gpuBuffers": 207.25,
+          "gpuTextures": 139.25,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            834,
+            -77,
+            180
+          ],
+          "total": 1032.0,
+          "jsHeap": 305.39,
+          "arrayBuffers": 351.84,
+          "gpuBuffers": 235.32,
+          "gpuTextures": 139.45,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            824,
+            201,
+            180
+          ],
+          "total": 1029.81,
+          "jsHeap": 305.81,
+          "arrayBuffers": 340.72,
+          "gpuBuffers": 241.07,
+          "gpuTextures": 142.21,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            824,
+            201,
+            270
+          ],
+          "total": 1067.92,
+          "jsHeap": 316.44,
+          "arrayBuffers": 341.43,
+          "gpuBuffers": 267.63,
+          "gpuTextures": 142.42,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            330,
+            65,
+            90
+          ],
+          "total": 1033.13,
+          "jsHeap": 298.97,
+          "arrayBuffers": 323.63,
+          "gpuBuffers": 268.6,
+          "gpuTextures": 141.94,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            330,
+            65,
+            180
+          ],
+          "total": 1043.84,
+          "jsHeap": 306.08,
+          "arrayBuffers": 323.83,
+          "gpuBuffers": 271.87,
+          "gpuTextures": 142.07,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            1187,
+            -36,
+            270
+          ],
+          "total": 1071.53,
+          "jsHeap": 314.77,
+          "arrayBuffers": 330.36,
+          "gpuBuffers": 278.03,
+          "gpuTextures": 148.36,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            1187,
+            -36,
+            180
+          ],
+          "total": 1069.1,
+          "jsHeap": 309.64,
+          "arrayBuffers": 330.47,
+          "gpuBuffers": 279.3,
+          "gpuTextures": 149.69,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            -311,
+            -1962,
+            0
+          ],
+          "total": 1121.63,
+          "jsHeap": 334.85,
+          "arrayBuffers": 346.97,
+          "gpuBuffers": 285.74,
+          "gpuTextures": 154.07,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            834,
+            -77,
+            0
+          ],
+          "total": 1122.06,
+          "jsHeap": 334.94,
+          "arrayBuffers": 347.56,
+          "gpuBuffers": 285.78,
+          "gpuTextures": 153.79,
+          "pending": 0,
+          "overBudget": 0
+        }
+      ],
+      "seconds": {
+        "walk": 388
+      },
+      "errors": [],
+      "reachedStrict": false
+    },
+    "trial1": {
+      "peakMiB": 1113.3,
+      "maximumAt": 7,
+      "steps": [
+        {
+          "position": [
+            834,
+            -77,
+            0
+          ],
+          "total": 973.83,
+          "jsHeap": 278.48,
+          "arrayBuffers": 347.55,
+          "gpuBuffers": 208.54,
+          "gpuTextures": 139.27,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            834,
+            -77,
+            180
+          ],
+          "total": 1006.75,
+          "jsHeap": 277.54,
+          "arrayBuffers": 353.12,
+          "gpuBuffers": 236.61,
+          "gpuTextures": 139.47,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            824,
+            201,
+            180
+          ],
+          "total": 1026.61,
+          "jsHeap": 284.8,
+          "arrayBuffers": 357.21,
+          "gpuBuffers": 242.37,
+          "gpuTextures": 142.23,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            824,
+            201,
+            270
+          ],
+          "total": 1079.3,
+          "jsHeap": 309.3,
+          "arrayBuffers": 358.64,
+          "gpuBuffers": 268.92,
+          "gpuTextures": 142.44,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            330,
+            65,
+            90
+          ],
+          "total": 1068.81,
+          "jsHeap": 295.48,
+          "arrayBuffers": 361.48,
+          "gpuBuffers": 269.89,
+          "gpuTextures": 141.95,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            330,
+            65,
+            180
+          ],
+          "total": 1106.74,
+          "jsHeap": 324.27,
+          "arrayBuffers": 367.23,
+          "gpuBuffers": 273.16,
+          "gpuTextures": 142.08,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            1187,
+            -36,
+            270
+          ],
+          "total": 1113.3,
+          "jsHeap": 311.64,
+          "arrayBuffers": 373.96,
+          "gpuBuffers": 279.33,
+          "gpuTextures": 148.38,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            1187,
+            -36,
+            180
+          ],
+          "total": 1016.59,
+          "jsHeap": 275.72,
+          "arrayBuffers": 310.56,
+          "gpuBuffers": 280.6,
+          "gpuTextures": 149.71,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            -311,
+            -1962,
+            0
+          ],
+          "total": 1064.76,
+          "jsHeap": 296.68,
+          "arrayBuffers": 326.95,
+          "gpuBuffers": 287.04,
+          "gpuTextures": 154.09,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            834,
+            -77,
+            0
+          ],
+          "total": 1065.04,
+          "jsHeap": 296.81,
+          "arrayBuffers": 327.36,
+          "gpuBuffers": 287.07,
+          "gpuTextures": 153.81,
+          "pending": 0,
+          "overBudget": 0
+        }
+      ],
+      "seconds": {
+        "walk": 400
+      },
+      "errors": [],
+      "reachedStrict": false
+    },
+    "control2": {
+      "peakMiB": 1110.42,
+      "maximumAt": 9,
+      "steps": [
+        {
+          "position": [
+            834,
+            -77,
+            0
+          ],
+          "total": 976.31,
+          "jsHeap": 286.81,
+          "arrayBuffers": 342.95,
+          "gpuBuffers": 207.28,
+          "gpuTextures": 139.26,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            834,
+            -77,
+            180
+          ],
+          "total": 991.98,
+          "jsHeap": 284.45,
+          "arrayBuffers": 332.69,
+          "gpuBuffers": 235.36,
+          "gpuTextures": 139.47,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            824,
+            201,
+            180
+          ],
+          "total": 1033.91,
+          "jsHeap": 290.8,
+          "arrayBuffers": 359.77,
+          "gpuBuffers": 241.12,
+          "gpuTextures": 142.22,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            824,
+            201,
+            270
+          ],
+          "total": 1052.6,
+          "jsHeap": 283.1,
+          "arrayBuffers": 358.12,
+          "gpuBuffers": 268.69,
+          "gpuTextures": 142.69,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            330,
+            65,
+            90
+          ],
+          "total": 1050.1,
+          "jsHeap": 311.25,
+          "arrayBuffers": 326.98,
+          "gpuBuffers": 269.67,
+          "gpuTextures": 142.2,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            330,
+            65,
+            180
+          ],
+          "total": 1049.01,
+          "jsHeap": 312.94,
+          "arrayBuffers": 320.8,
+          "gpuBuffers": 272.93,
+          "gpuTextures": 142.33,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            1187,
+            -36,
+            270
+          ],
+          "total": 1072.39,
+          "jsHeap": 301.84,
+          "arrayBuffers": 342.82,
+          "gpuBuffers": 279.1,
+          "gpuTextures": 148.63,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            1187,
+            -36,
+            180
+          ],
+          "total": 1078.96,
+          "jsHeap": 308.58,
+          "arrayBuffers": 341.21,
+          "gpuBuffers": 280.37,
+          "gpuTextures": 148.79,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            -311,
+            -1962,
+            0
+          ],
+          "total": 1110.42,
+          "jsHeap": 316.04,
+          "arrayBuffers": 356.99,
+          "gpuBuffers": 286.76,
+          "gpuTextures": 150.63,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            834,
+            -77,
+            0
+          ],
+          "total": 1097.63,
+          "jsHeap": 303.68,
+          "arrayBuffers": 356.82,
+          "gpuBuffers": 286.78,
+          "gpuTextures": 150.34,
+          "pending": 0,
+          "overBudget": 0
+        }
+      ],
+      "seconds": {
+        "walk": 658
+      },
+      "errors": [],
+      "reachedStrict": false
+    },
+    "trial2": {
+      "peakMiB": 1089.91,
+      "maximumAt": 10,
+      "steps": [
+        {
+          "position": [
+            834,
+            -77,
+            0
+          ],
+          "total": 959.71,
+          "jsHeap": 269.26,
+          "arrayBuffers": 343.83,
+          "gpuBuffers": 207.36,
+          "gpuTextures": 139.26,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            834,
+            -77,
+            180
+          ],
+          "total": 1005.82,
+          "jsHeap": 275.97,
+          "arrayBuffers": 354.96,
+          "gpuBuffers": 235.43,
+          "gpuTextures": 139.46,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            824,
+            201,
+            180
+          ],
+          "total": 1013.93,
+          "jsHeap": 271.23,
+          "arrayBuffers": 359.3,
+          "gpuBuffers": 241.19,
+          "gpuTextures": 142.22,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            824,
+            201,
+            270
+          ],
+          "total": 1044.08,
+          "jsHeap": 274.49,
+          "arrayBuffers": 359.42,
+          "gpuBuffers": 267.74,
+          "gpuTextures": 142.43,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            330,
+            65,
+            90
+          ],
+          "total": 1016.35,
+          "jsHeap": 280.78,
+          "arrayBuffers": 324.92,
+          "gpuBuffers": 268.71,
+          "gpuTextures": 141.95,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            330,
+            65,
+            180
+          ],
+          "total": 1026.62,
+          "jsHeap": 287.72,
+          "arrayBuffers": 324.84,
+          "gpuBuffers": 271.98,
+          "gpuTextures": 142.08,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            1187,
+            -36,
+            270
+          ],
+          "total": 1069.99,
+          "jsHeap": 303.94,
+          "arrayBuffers": 339.53,
+          "gpuBuffers": 278.14,
+          "gpuTextures": 148.37,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            1187,
+            -36,
+            180
+          ],
+          "total": 1055.54,
+          "jsHeap": 293.85,
+          "arrayBuffers": 333.75,
+          "gpuBuffers": 279.41,
+          "gpuTextures": 148.54,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            -311,
+            -1962,
+            0
+          ],
+          "total": 1078.54,
+          "jsHeap": 291.55,
+          "arrayBuffers": 350.81,
+          "gpuBuffers": 285.8,
+          "gpuTextures": 150.38,
+          "pending": 0,
+          "overBudget": 0
+        },
+        {
+          "position": [
+            834,
+            -77,
+            0
+          ],
+          "total": 1089.91,
+          "jsHeap": 303.01,
+          "arrayBuffers": 350.98,
+          "gpuBuffers": 285.83,
+          "gpuTextures": 150.09,
+          "pending": 0,
+          "overBudget": 0
+        }
+      ],
+      "seconds": {
+        "walk": 517
+      },
+      "errors": [],
+      "reachedStrict": false
+    }
+  },
+  "pacing": {
+    "original": {
+      "stationaryMs": {
+        "count": 18,
+        "median": 2716.6,
+        "p95": 3516.6
+      },
+      "turningMs": {
+        "count": 20,
+        "median": 3274.9,
+        "p95": 4216.5
+      },
+      "submitMs": {
+        "count": 24,
+        "median": 5.35,
+        "p95": 22.8
+      },
+      "paintAndHashMs": {
+        "count": 24,
+        "median": 20.6,
+        "p95": 33.7
+      },
+      "frameMs": {
+        "count": 24,
+        "median": 2733.25,
+        "p95": 3299.8
+      },
+      "viewHashes": [
+        "3fc1983845b28a855ea52cf2daccd8900351f37d3a81d6548235224cc42744ba",
+        "bfc82a73c08f9a40a91e0caa2ca2de04f98da98e59378825a5ca049be8931f41",
+        "113405a815cffe1c3d9c6986ada6fc1cb567316749ddea8a1955f85425eb3aef",
+        "e7d5e5b4d04d6773f1fbd4fee662016d7f4ccc03615fd8c9fb7be9031347775d",
+        "5ecb2bb180f3473bfc8d369819de381c98c5a2f8a8effc2d5869143f56b4ecc1",
+        "cb095941b0a8721b57bc72c750da0f2f5d94ae1a52c547fa0f492a38c85c5c18",
+        "9a55a8f9dd514126e253cf68c895372da1330a8d32a36cf4895fa0321de7a7eb",
+        "849a4f9f17ae2cd38c1eef45d3b9dabeb035ebe2adad086a1f633eb432c6f189",
+        "36ba2b6ab8eac502690f110afdb40df66fdd26627de3659e146ebef7d075a25e",
+        "516127222bedfafc3af0f8a59c9c8d2e8e9ca541948efccd45114d2aef9f29a4",
+        "66e85cb4dfa0a0103aa96f1bd5281ea15de53c694a203cd4d23bb4cc04f49227",
+        "16dfa336b83613656279abb2bd764240e24e7f4d60b3800f7c78d2ab4f799e48",
+        "9228eaf4a55783eedb42a92c85d28e8f7e6943d20c30c020ede468781bb9e07c",
+        "f4436e1f085cd4b263f909adf8a89dd41235c88a40398d18a88f6232f5039892",
+        "196b53a10aa6b1671dc2b1d80db83724ea2000eb894474ffec679bd1821a4d07",
+        "9f407fef542168f71163880b09e206fe2da95137179aabbd617ebfddbc0e27eb",
+        "29bd981445d0cd99356bd815adb7120b973abbe1b1585f402f45be4a616648e0",
+        "c559d2ed2b35d7e413b16dc003c7c8e7197ed7c7ce03b11a54eae0c7228ff23e",
+        "b992f3b179dcb7e8750100ca790885c964edf19febc66a58919e5341700b9479",
+        "70b4e2832ebccbe053982f4489f9592fee4cc08f36548746f0e78eeebaf01349",
+        "fcbf6aace1ae82816b4510590f005495ab4fde8236f010c41d24674424b659fb",
+        "8cac35dbd9738e9c296525152127d82b49c59996fa586b3c5d2cda49c0ebc455",
+        "9e570fb0274e25cb68ea371911cde684c9ba1ad71ea6adf8ac8a996d54092916",
+        "d76e4554a11b9738a53b36c3d821fe814fc5e83985c6f0810ac21b522df4917b"
+      ]
+    },
+    "prototype": {
+      "stationaryMs": {
+        "count": 18,
+        "median": 2599.95,
+        "p95": 4349.8
+      },
+      "turningMs": {
+        "count": 20,
+        "median": 2999.85,
+        "p95": 4516.5
+      },
+      "submitMs": {
+        "count": 24,
+        "median": 6.15,
+        "p95": 21.3
+      },
+      "paintAndHashMs": {
+        "count": 24,
+        "median": 23.15,
+        "p95": 50.6
+      },
+      "frameMs": {
+        "count": 24,
+        "median": 3108.2,
+        "p95": 4716.5
+      },
+      "viewHashes": [
+        "3fc1983845b28a855ea52cf2daccd8900351f37d3a81d6548235224cc42744ba",
+        "41f62868eaeaa95ddbc0fc1407867dc7f62b502867c83c987e9f778c285a1d7c",
+        "89f45962b82c9ba0cf39eeee836a2ff5b35c9619efa67b5ffca4420822fa4d4a",
+        "e7d5e5b4d04d6773f1fbd4fee662016d7f4ccc03615fd8c9fb7be9031347775d",
+        "8a2e6ca4874c8cd6a5f63384cd27404c373c90f5886139c8392fbcb81addc5db",
+        "3be3820dc1b0b2d91625ea09e548fcf52a74aa25b315839de0c3b5da9bb52a24",
+        "9a55a8f9dd514126e253cf68c895372da1330a8d32a36cf4895fa0321de7a7eb",
+        "738850eb3e4801cd9e46e1062b8655c51a7f6307ecba17978829a311ea2a5a97",
+        "52da7fe1c4fcaa8a63fd51293e2967a673bf6a5939afb3ba40ab3542c0634cfb",
+        "516127222bedfafc3af0f8a59c9c8d2e8e9ca541948efccd45114d2aef9f29a4",
+        "8292b34cc3dba07f395357ecb2c2761ef80bd2edc3dc149eb9b8bd161e44b667",
+        "a95feb30d7519e48b332c9b970316e62670a2fb95be77bd7f63f5d4f52d3d495",
+        "9228eaf4a55783eedb42a92c85d28e8f7e6943d20c30c020ede468781bb9e07c",
+        "37cd54799cebbc7a2067849561c22240e7fa91f117781dd67b0f038b513b29e3",
+        "2606cc2b7c723c1ebcea1f9b66d03b79f4da3fff1eed228fee84465e346ccec4",
+        "9f407fef542168f71163880b09e206fe2da95137179aabbd617ebfddbc0e27eb",
+        "29bd981445d0cd99356bd815adb7120b973abbe1b1585f402f45be4a616648e0",
+        "6b98e838364680cd6ff29bb0cb2ed6b77bfa7f77e4d54ee0aa5172f29b1228e9",
+        "b992f3b179dcb7e8750100ca790885c964edf19febc66a58919e5341700b9479",
+        "70b4e2832ebccbe053982f4489f9592fee4cc08f36548746f0e78eeebaf01349",
+        "d352f255eeb79d5f5b58ff14ee9c28999aebcb4d446ccdb29c5f808333b86403",
+        "8cac35dbd9738e9c296525152127d82b49c59996fa586b3c5d2cda49c0ebc455",
+        "9e570fb0274e25cb68ea371911cde684c9ba1ad71ea6adf8ac8a996d54092916",
+        "99d6bf9f32938d43b89c83bd7a1f50f8c3e57e00cc08e0202106233f31864c59"
+      ]
+    }
+  },
+  "runtimeDiagnostics": {
+    "original": {
+      "rows": 58794,
+      "map": 58794,
+      "owners": 58794,
+      "getter": 0,
+      "mismatch": 0,
+      "pairs": 235176,
+      "orderHash": "ce5d4b2b7820da13a4e466218f5c9dd04afa90bff276b18635172acb1cfc4b24",
+      "mapWrappers": {
+        "rows": 58794,
+        "ownBox": 58794,
+        "ownPts": 58794
+      },
+      "postCollection": {
+        "usedSize": 304290264,
+        "totalSize": 312692736,
+        "embedderHeapUsedSize": 11356920,
+        "backingStorageSize": 335055316
+      }
+    },
+    "prototype": {
+      "rows": 58794,
+      "map": 58794,
+      "owners": 0,
+      "getter": 58794,
+      "mismatch": 0,
+      "pairs": 235176,
+      "orderHash": "ce5d4b2b7820da13a4e466218f5c9dd04afa90bff276b18635172acb1cfc4b24",
+      "mapWrappers": {
+        "rows": 58794,
+        "ownBox": 0,
+        "ownPts": 0
+      },
+      "boxBufferBytes": 1881408,
+      "postCollection": {
+        "usedSize": 289462748,
+        "totalSize": 295505920,
+        "embedderHeapUsedSize": 11507272,
+        "backingStorageSize": 336616108
+      }
+    }
+  },
+  "matchedClippedViews": 11,
+  "headManifest": "7f3e415fde09f0151ce96c163033a99c73d2b0d0d474480a1974547035d8e042",
+  "trialManifest": "9d4e20eb6abe10c7fb6ef9614a45e5d460ce27d009ca360977e6bd3dd1c5a50e",
+  "comparisonScope": {
+    "browser": "Headless Chromium 154.0.8037.57, SwiftShader, emulated phone",
+    "natural": "Unmodified downtown-1871 mobile ten-station route, normal collection, same candidate files other than three JS modules. First unchanged comparator sampled previously, followed by trial 1. Control 2 and trial 2 ran serially in the same session. Other local code gates ran during some natural measurements.",
+    "pacing": "No other local code gate workers during either matched timing cohort. Each ran 18 stationary, 20 turning and 24 actual street-centred clipped Map views. 390 by 420 pixels, 140/280/560 metre windows. Readback timing includes hashing. Data include simulator timing.",
+    "postCollection": "Two forced collections after frame testing, solely to quantify retained ownership. Excluded from natural peaks.",
+    "hashedFiles": 10817,
+    "changed": [
+      "walk/js/city-context.js",
+      "walk/js/main.js",
+      "walk/js/navigation.js"
+    ]
+  },
+  "independentParity": {
+    "head": "ad3db9acb64786349711516c63feb6601ee9db33",
+    "controlledMapIdentical": true,
+    "controlledMap": [
+      {
+        "ops": 312004,
+        "path": "fad91eaf1596d1815710d92dddb54fda792cc86eada8e021c2615527e192eaa5",
+        "pixels": "3180752e5c4e3bd38ef78a40d8b6746f27af4789032b1635a45ca761c3dd475b"
+      },
+      {
+        "ops": 754,
+        "path": "635dea514c666fa1bcf68e3cbe324e65637134583aab51be464834ee597a6d93",
+        "pixels": "b4cae440470d4d43bbe26a4cbed339f22783b04e30d65f8c22005dfa54c32914"
+      },
+      {
+        "ops": 1320,
+        "path": "28d9a49855dd297c1e5f489c0072a62f87f8defa90a19e12258fa1a3aa75845e",
+        "pixels": "f94c9836084efad3cbb7696440514c120db3d26c919afa81e6ead01cf6ce3504"
+      }
+    ],
+    "liveFullAppPixelMatch": [
+      false,
+      false,
+      true
+    ],
+    "liveFullAppDrawOrderMatch": [
+      true,
+      false,
+      false
+    ],
+    "footprints": {
+      "count": 58794,
+      "hash": "c5409224dbc1d35bf06e4d2d0e1dc585e9bddc0bf5f5c143617334383971f0ed"
+    },
+    "sky": {
+      "count": 59263,
+      "hash": "2454d12814b4c194c2f42d234a1f901f698052d723d7f38f041a5bd0fdf3f6b2"
+    },
+    "matchedWorldInputs": true,
+    "routeLengths": [
+      2.131177705057069,
+      11.866034036549642
+    ],
+    "routeInputs": [
+      {
+        "hash": "9b83fb2c1e111b68a38938c5b987d54cbfaf91cbbbca3d2cef7f1f8942bc30f9",
+        "counts": [
+          147,
+          71,
+          19
+        ]
+      },
+      {
+        "hash": "4f3c0c46356485d3f9f11302247279142b53ed9cd8a30df961c1a2c680fc8c59",
+        "counts": [
+          184,
+          495,
+          212
+        ]
+      }
+    ],
+    "threeCardsAndCollisionsIdentical": true,
+    "picked": [
+      {
+        "name": "Industrial frame shed",
+        "id": "context:1871:river_front_1871_quay_main_stem_04_left_03_0",
+        "face": 5155,
+        "citations": 10,
+        "clearance": 13.618181770498104,
+        "landed": {
+          "e": 671.0199995583048,
+          "n": 119.98253072736404,
+          "y": 4.8800000476837155
+        }
+      },
+      {
+        "name": "Brick warehouse",
+        "id": "context:1871:river_front_1871_quay_main_stem_04_left_01_1",
+        "face": 2817,
+        "citations": 10,
+        "clearance": 22.251851804168137,
+        "landed": {
+          "e": 625.9699995583048,
+          "n": 121.972530727364,
+          "y": 4.8800000476837155
+        }
+      },
+      {
+        "name": "Industrial frame shed",
+        "id": "context:1871:river_front_1871_quay_main_stem_04_left_01_0",
+        "face": 5143,
+        "citations": 10,
+        "clearance": 14.472727225043556,
+        "landed": {
+          "e": 610.9499995583049,
+          "n": 121.962530727364,
+          "y": 4.8800000476837155
+        }
+      }
+    ],
+    "platform": "Emulated Android-size Chromium 390x780, native Light, SwiftShader. Independent live browser loads include additional Map layers; mechanism for their pixel differences remains unverified."
+  },
+  "releaseDecision": "Excluded. Strict natural memory still exceeded 900 MiB and Map frame tail worsened. Independent live pixel comparisons did not prove full-app parity."
+}
