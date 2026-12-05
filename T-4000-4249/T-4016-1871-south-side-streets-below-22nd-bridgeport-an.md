@@ -1,7 +1,7 @@
 ---
 id: T-4016
 title: 1871 South Side streets below 22nd, Bridgeport and the Southwest from the 1870 map, each named as the map letters it
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-04
-closed: null
+closed: 2026-12-05
 pr: 2700
 claimed_by: run 12/5/2026, 8:51:03 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-05T19:48:43Z
 claimed_run: null
 claimed_at: 2026-12-05T14:51:04.840Z
 decision: null
