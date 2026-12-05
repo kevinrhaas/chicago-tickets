@@ -1,0 +1,352 @@
+{
+  "ticket": "T-4009",
+  "strictCeilingMiB": 900,
+  "method": "Measured /1871/ in an emulated mobile Chromium through the repository downtown-1871 meter. The ten station readings use Runtime.getHeapUsage and the normal WebGL counters without forced collection. Only after the ten natural readings, two diagnostic collections and V8 scope inspection identified reachable allocations at the final E834/N−77 north-facing return. JavaScript plus backing, GL buffers and textures are reported separately in MiB. Physical phone unverified.",
+  "inputs": {
+    "cleanHead": "18a00dd9826915a5d4ebb5e37fd5e934828b498a",
+    "stagedTree": "834b1606525ebe3fc59ede7b0b02140bc17071e2",
+    "stagedTreeStampSource": "375e967fb055ddff8eac47fe9356e1f4a450382f",
+    "trialChangedFile": "walk/js/railway-decks.js",
+    "scopeCheckTicketMain": "699285cf3f54abbc8b1da1e02f4407e2c6f2524c",
+    "independentTrialPatchSHA256": "dfa8b95f77f48f7c37bbc19430cbc37120c4984f8741561bb284b474e6b2b622",
+    "unmodifiedMeterSHA256": "79352291634081bb5904ba85fb7cd101ed3b3867db6cf6042db10de5af8eec2f",
+    "returnProbeSHA256": "20bdd7632a1256fedb56d6e43d7eca1637eafe8a503d2e00d359673f44973c2c"
+  },
+  "runs": {
+    "clean-18a": {
+      "stamp": {
+        "version": "18a00dd982",
+        "built_utc": "2026-12-05T11:11:53Z",
+        "built_ct": "Dec 5, 2026, 5:11 AM CT"
+      },
+      "peakMiB": 1024.74,
+      "naturalReturnMiB": {
+        "jsHeap": 288.35,
+        "arrayBuffers": 277.63,
+        "gpuBuffers": 263.99,
+        "gpuTextures": 157.13,
+        "total": 987.1
+      },
+      "postCollectionMiB": {
+        "usedSize": 251.89,
+        "backingStorageSize": 275.58
+      },
+      "cribs": {
+        "census": {
+          "cribs_m": 7386,
+          "piles": 1772,
+          "headers": 10752,
+          "riprap": 5833,
+          "cells": 31
+        },
+        "current": [
+          [
+            "timber",
+            "Object"
+          ],
+          [
+            "stone",
+            "Object"
+          ],
+          [
+            "made",
+            "Object"
+          ]
+        ],
+        "construction": {
+          "cells": 31,
+          "slots": 1281600
+        }
+      },
+      "resident": {
+        "resident": 0,
+        "sources": 54,
+        "residentBytes": 0,
+        "budgetBytes": 268435456,
+        "wantedBytes": 0,
+        "pending": 0,
+        "uploads": 21,
+        "evictions": 75,
+        "redecodes": 0,
+        "overBudget": 0
+      },
+      "allTen": true,
+      "pendingByStation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "errors": [],
+      "over": 0,
+      "returnLayersMiB": {
+        "context:1871": {
+          "cpuKept": 132.2,
+          "cpuNeverUploaded": 27.26,
+          "gpuGeometry": 128.1
+        },
+        "structures": {
+          "cpuKept": 0.0,
+          "cpuNeverUploaded": 0.0,
+          "gpuGeometry": 80.85
+        },
+        "street-trees": {
+          "cpuKept": 16.43,
+          "cpuNeverUploaded": 0.0,
+          "gpuGeometry": 17.57
+        },
+        "railway": {
+          "cpuKept": 2.45,
+          "cpuNeverUploaded": 2.18,
+          "gpuGeometry": 25.84
+        }
+      },
+      "measuredBuildManifestSHA256": "6e1a783eee74a5b179d0be53b1c2049e0a09cc538c85b8290e4fc33dd64a99f4",
+      "rawResultSHA256": "cd6b767a5e58090d325ec079ef3bdd7ee231d53b2645a5301b6685ab4f97105e",
+      "rawReturnProbeSHA256": "7738aece39c7faf837f2a05f9ac8c79e4a39403921549dd64458a464287ce800",
+      "strictUnder900": false,
+      "dateStarted": "Sat Dec  5 11:46:28 UTC 2026",
+      "dateFinished": "Sat Dec  5 11:57:52 UTC 2026"
+    },
+    "staged-834b": {
+      "stamp": {
+        "version": "375e967fb0",
+        "built_utc": "2026-12-05T11:22:11Z",
+        "built_ct": "Dec 5, 2026, 5:22 AM CT"
+      },
+      "peakMiB": 989.43,
+      "naturalReturnMiB": {
+        "jsHeap": 265.84,
+        "arrayBuffers": 298.71,
+        "gpuBuffers": 263.6,
+        "gpuTextures": 157.41,
+        "total": 985.56
+      },
+      "postCollectionMiB": {
+        "usedSize": 254.76,
+        "backingStorageSize": 277.81
+      },
+      "cribs": {
+        "census": {
+          "cribs_m": 7386,
+          "piles": 1772,
+          "headers": 10752,
+          "riprap": 5833,
+          "cells": 31
+        },
+        "current": [
+          [
+            "timber",
+            "Object"
+          ],
+          [
+            "stone",
+            "Object"
+          ],
+          [
+            "made",
+            "Object"
+          ]
+        ],
+        "construction": {
+          "cells": 31,
+          "slots": 1281600
+        }
+      },
+      "resident": {
+        "resident": 0,
+        "sources": 54,
+        "residentBytes": 0,
+        "budgetBytes": 268435456,
+        "wantedBytes": 0,
+        "pending": 0,
+        "uploads": 21,
+        "evictions": 75,
+        "redecodes": 0,
+        "overBudget": 0
+      },
+      "allTen": true,
+      "pendingByStation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "errors": [],
+      "over": 0,
+      "returnLayersMiB": {
+        "context:1871": {
+          "cpuKept": 132.2,
+          "cpuNeverUploaded": 27.26,
+          "gpuGeometry": 128.1
+        },
+        "structures": {
+          "cpuKept": 0.0,
+          "cpuNeverUploaded": 0.0,
+          "gpuGeometry": 81.19
+        },
+        "street-trees": {
+          "cpuKept": 16.43,
+          "cpuNeverUploaded": 0.0,
+          "gpuGeometry": 17.57
+        },
+        "railway": {
+          "cpuKept": 2.45,
+          "cpuNeverUploaded": 2.18,
+          "gpuGeometry": 25.84
+        }
+      },
+      "measuredBuildManifestSHA256": "03186fc0c2c1949a81f283f237aa9a65ba0115674b637cd45fc2766ac26c1e5f",
+      "rawResultSHA256": "ae6e90e7e00f874614dfc28609267dd1b51ee1a305dc676871e03ce1f81effd8",
+      "rawReturnProbeSHA256": "9e29a54fee239ab429e867f44bcea85921fd4b62d2d9715216e98b36e3a41fd1",
+      "strictUnder900": false,
+      "dateStarted": "Sat Dec  5 11:23:40 UTC 2026",
+      "dateFinished": "Sat Dec  5 11:34:29 UTC 2026"
+    },
+    "trial-834b": {
+      "stamp": {
+        "version": "375e967fb0",
+        "built_utc": "2026-12-05T11:22:11Z",
+        "built_ct": "Dec 5, 2026, 5:22 AM CT"
+      },
+      "peakMiB": 1032.4,
+      "naturalReturnMiB": {
+        "jsHeap": 292.49,
+        "arrayBuffers": 330.91,
+        "gpuBuffers": 263.14,
+        "gpuTextures": 145.86,
+        "total": 1032.4
+      },
+      "postCollectionMiB": {
+        "usedSize": 241.13,
+        "backingStorageSize": 284.58
+      },
+      "cribs": {
+        "census": {
+          "cribs_m": 7386,
+          "piles": 1772,
+          "headers": 10752,
+          "riprap": 5833,
+          "cells": 31
+        },
+        "current": [
+          [
+            "timber",
+            null
+          ],
+          [
+            "stone",
+            null
+          ],
+          [
+            "made",
+            null
+          ]
+        ],
+        "construction": {
+          "cells": 0,
+          "slots": 0
+        }
+      },
+      "resident": {
+        "resident": 0,
+        "sources": 54,
+        "residentBytes": 0,
+        "budgetBytes": 268435456,
+        "wantedBytes": 0,
+        "pending": 0,
+        "uploads": 21,
+        "evictions": 75,
+        "redecodes": 0,
+        "overBudget": 0
+      },
+      "allTen": true,
+      "pendingByStation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "errors": [],
+      "over": 0,
+      "returnLayersMiB": {
+        "context:1871": {
+          "cpuKept": 132.2,
+          "cpuNeverUploaded": 27.26,
+          "gpuGeometry": 128.1
+        },
+        "structures": {
+          "cpuKept": 0.0,
+          "cpuNeverUploaded": 0.0,
+          "gpuGeometry": 81.0
+        },
+        "street-trees": {
+          "cpuKept": 16.43,
+          "cpuNeverUploaded": 0.0,
+          "gpuGeometry": 17.57
+        },
+        "railway": {
+          "cpuKept": 2.45,
+          "cpuNeverUploaded": 2.18,
+          "gpuGeometry": 25.84
+        }
+      },
+      "measuredBuildManifestSHA256": "a5e5e0abb68792788e624daab0a49d94c6bc7967f4a97782ce152296a4ad0037",
+      "rawResultSHA256": "56fa51e24e3cec61e609e2e9fd51df45db9c26cc8f1fb7f9dea0359de2183481",
+      "rawReturnProbeSHA256": "aadfc5f3765f692e22b579e0340a468dc4813013de285998d9bc8d5aa9e772c6",
+      "strictUnder900": false,
+      "dateStarted": "Sat Dec  5 11:34:36 UTC 2026",
+      "dateFinished": "Sat Dec  5 11:46:28 UTC 2026"
+    }
+  },
+  "nodeEquivalence": [
+    {
+      "variant": "original",
+      "census": {
+        "cribs_m": 7386,
+        "piles": 1772,
+        "headers": 10752,
+        "riprap": 5833,
+        "cells": 31
+      },
+      "hash": "074056f30271d89dd86a15e3c16387c5103abe14cc10be27b29be06dc17eed45",
+      "visibility": "ed5e4df514186f7ef2cc6e08e52a35a83eca2e5c88ab1d9432481b5067689766",
+      "scratchSlots": 1281600,
+      "postCollectionHeapBytes": 23510888
+    },
+    {
+      "variant": "trial",
+      "census": {
+        "cribs_m": 7386,
+        "piles": 1772,
+        "headers": 10752,
+        "riprap": 5833,
+        "cells": 31
+      },
+      "hash": "074056f30271d89dd86a15e3c16387c5103abe14cc10be27b29be06dc17eed45",
+      "visibility": "ed5e4df514186f7ef2cc6e08e52a35a83eca2e5c88ab1d9432481b5067689766",
+      "scratchSlots": 0,
+      "postCollectionHeapBytes": 10679840
+    }
+  ],
+  "trialDecision": "The one-file trial clears construction-only cell arrays and final scratch references after geometry copying and census. Retained heap and scope improvements are diagnostic. Both unmodified candidate and trial exceed 900 MiB naturally; the observed trial peak was higher. Trial excluded from the release. No tier/cap/actor changes.",
+  "abortedCleanAttempt": "A prior clean attempt lost the Chromium renderer during overlapping isolated canonical publication, after 3 stations. The host cgroup recorded an OOM kill. That incomplete walk is excluded from the paired comparison."
+}
