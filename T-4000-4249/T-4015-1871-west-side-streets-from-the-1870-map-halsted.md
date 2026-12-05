@@ -31,3 +31,24 @@ decision_answer: null
 
 **Method:** the T-3896 approach. Widen the clip, extend the platted polygon over the area, write a name rule for every modern name (the emitter raises on a missing one), drop later lines (expressways, campus, housing projects), and draw streets that have since vanished from the map raster as plan.json overlays (the Forquer pattern, T-3830). Then run the regen chain.
 
+
+**Completion (2026-12-05, PR #2694):**
+- Between Halsted and Western, Division and 22nd, the 1871 city is now drawn segment by segment from today's centrelines, checked against the 1870 map: 2,101 segments drawn and 344 left out where the map prints unbroken blocks.
+- Names come from 164 hand readings of the map's lettering. 139 drawn segments lie beyond any lettering and stay unnamed.
+- Blue Island Avenue north of Twelfth and Sixteenth Street west of the yards are drawn as overlays.
+- 35 churches and directory works were moved off the new streets.
+- No reconstructed_grid line is left in the area.
+- Gate parts 1 to 8 are green.
+- The map's streets that no line of today follows (Eleventh, Snider, Hope, Kendall, Nixon, Plumb, Spruce among them) are named in L-1871-street-network as not drawn yet.
+
+Before / after, North Ann Street from Lake (1871):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/026b8ce1d3c883a6fffd532115108e5b3c7b5107/evidence/west-side-streets-2026-12-05/desktop-before-1-ann-street-north-from-lake.jpg?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/026b8ce1d3c883a6fffd532115108e5b3c7b5107/evidence/west-side-streets-2026-12-05/desktop-1-ann-street-north-from-lake.jpg?raw=true" width=420>
+
+Before / after, South Pauline Street from Tyler:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/026b8ce1d3c883a6fffd532115108e5b3c7b5107/evidence/west-side-streets-2026-12-05/desktop-before-2-pauline-street-south-from-tyler.jpg?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/026b8ce1d3c883a6fffd532115108e5b3c7b5107/evidence/west-side-streets-2026-12-05/desktop-2-pauline-street-south-from-tyler.jpg?raw=true" width=420>
+
+Before / after, the Map, Halsted to Western:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/026b8ce1d3c883a6fffd532115108e5b3c7b5107/evidence/west-side-streets-2026-12-05/desktop-before-5-map-west-side.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/026b8ce1d3c883a6fffd532115108e5b3c7b5107/evidence/west-side-streets-2026-12-05/desktop-5-map-west-side.png?raw=true" width=420>
