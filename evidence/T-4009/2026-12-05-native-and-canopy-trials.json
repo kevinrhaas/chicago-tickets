@@ -1,0 +1,2455 @@
+{
+  "ticket": "T-4009",
+  "stage": "575ea462df8d10f6cc3dfe5eb8aaa3cb3c106dd4",
+  "canopyPatchSha256": "641d1fa5c0da82e9d42681defcb8445747d1d1258523ce3beb10a3f7c64921fe",
+  "nativeGroupingPatchSha256": "1deaca8b52d121887775a902e6fe1330aeec915a5bf33f2b30ae964be99a822b",
+  "modules": {
+    "walk/js/context.js": {
+      "staged": "c5ebe53d5463116f8412a8017761a3047d81c61d63ab17264aeb5567fdf55ab4",
+      "nativeNear": "3ed6769fa6f98b81088d45fc6e6102a263428e84319f94617b199a462682bba2",
+      "combinedCanopy": "3ed6769fa6f98b81088d45fc6e6102a263428e84319f94617b199a462682bba2"
+    },
+    "walk/js/city-context.js": {
+      "staged": "78be41200136b4d64aa86f7043e7553673948b634db4ffb139aabe725a074fdc",
+      "nativeNear": "0ca325b1e19bafc76c1c8ea0cd93deff2936d77c97a4df18f32b59acb046d591",
+      "combinedCanopy": "0ca325b1e19bafc76c1c8ea0cd93deff2936d77c97a4df18f32b59acb046d591"
+    },
+    "walk/js/main.js": {
+      "staged": "05a9bf4ba23c5e43b4f8d1dfe7b87aba7eda9a1f1cdf7581ec8fb9f1bbeab41d",
+      "nativeNear": "f608ba4814d9684e0d67556a0c4a41b4152f37b1f0ae9f84082c650d5545fdef",
+      "combinedCanopy": "f608ba4814d9684e0d67556a0c4a41b4152f37b1f0ae9f84082c650d5545fdef"
+    },
+    "walk/js/street-canopy.js": {
+      "staged": "217e5b8460f2ed72c5b7b6762c5194ffb1bb7ac996fdb5655ac5ba688f248bd5",
+      "nativeNear": "217e5b8460f2ed72c5b7b6762c5194ffb1bb7ac996fdb5655ac5ba688f248bd5",
+      "combinedCanopy": "807ad92ebe5d59db614abdd171325712ef00441011ef430b2709f8ab3b57ca52"
+    }
+  },
+  "strictNaturalReleaseCeilingMiB": 900,
+  "method": "Combined trial is the native grouping patch and a separately matched allocation-only change in street-canopy.js. Artifacts are scratch trial evidence, and the official meter runs on an immutable precommit staging mirror.",
+  "quality": {
+    "matrices": {
+      "cohorts": [
+        {
+          "tier": "light",
+          "winter": false,
+          "poses": 12,
+          "instances": 85917,
+          "baseSlotBytes": 18558072,
+          "trialSlotBytes": 5334264,
+          "sets": 21,
+          "peakTotalDrawnBySpecies": [
+            7094,
+            4183,
+            3230
+          ],
+          "physicalBytesHashed": 1880540,
+          "digest": "2e16452d3cb5ec0c0318b6ae2ddea3734ad7bcd248ffc3ce7eeb20f8c0419ec4"
+        },
+        {
+          "tier": "light",
+          "winter": true,
+          "poses": 12,
+          "instances": 85917,
+          "baseSlotBytes": 18558072,
+          "trialSlotBytes": 5235624,
+          "sets": 21,
+          "peakTotalDrawnBySpecies": [
+            6940,
+            4097,
+            3136
+          ],
+          "physicalBytesHashed": 1855108,
+          "digest": "f98096e82d92f6241547d3299926d113ba1cb7045fc68a60104692c0811b8a38"
+        },
+        {
+          "tier": "balanced",
+          "winter": false,
+          "poses": 12,
+          "instances": 85917,
+          "baseSlotBytes": 18558072,
+          "trialSlotBytes": 8171352,
+          "sets": 21,
+          "peakTotalDrawnBySpecies": [
+            19365,
+            11667,
+            8763
+          ],
+          "physicalBytesHashed": 10794592,
+          "digest": "913e6a8b11ae816dd8894c94bdc6e287251a828fc834191e94433a4dd993967d"
+        },
+        {
+          "tier": "balanced",
+          "winter": true,
+          "poses": 12,
+          "instances": 85917,
+          "baseSlotBytes": 18558072,
+          "trialSlotBytes": 7900128,
+          "sets": 21,
+          "peakTotalDrawnBySpecies": [
+            18821,
+            11435,
+            8493
+          ],
+          "physicalBytesHashed": 10710544,
+          "digest": "2657dfb35a8aebf390d7717a6f4521114c578ee26931832871baa1e0cda9f630"
+        },
+        {
+          "tier": "full",
+          "winter": false,
+          "poses": 12,
+          "instances": 85917,
+          "baseSlotBytes": 18558072,
+          "trialSlotBytes": 10441008,
+          "sets": 21,
+          "peakTotalDrawnBySpecies": [
+            47751,
+            28871,
+            21524
+          ],
+          "physicalBytesHashed": 55157452,
+          "digest": "d2e38987e16c63bcd493ad629c03ebdb4f6b21795a96f57abe606932df7b62a1"
+        },
+        {
+          "tier": "full",
+          "winter": true,
+          "poses": 12,
+          "instances": 85917,
+          "baseSlotBytes": 18558072,
+          "trialSlotBytes": 10107000,
+          "sets": 21,
+          "peakTotalDrawnBySpecies": [
+            47143,
+            28595,
+            21222
+          ],
+          "physicalBytesHashed": 55059668,
+          "digest": "4d0c63ea9a61b48dbdfa253869d26098ad859eef2d4038abf649cf20e9807847"
+        }
+      ],
+      "positions": [
+        [
+          -100000000,
+          -100000000
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0.001,
+          -0.001
+        ],
+        [
+          -50.01,
+          50.01
+        ],
+        [
+          834,
+          77
+        ],
+        [
+          824,
+          -201
+        ],
+        [
+          330,
+          -65
+        ],
+        [
+          1187,
+          36
+        ],
+        [
+          -311,
+          1962
+        ],
+        [
+          -1923.5,
+          -1430.01
+        ],
+        [
+          5400.01,
+          -5210.501
+        ],
+        [
+          100000000,
+          100000000
+        ]
+      ],
+      "comparison": "Exact visible matrix, state, shared topology, material shading and counts against the original canopy. Synthetic extreme poses include negative/fractional and out-of-grid positions. Natural memory and real rendered pixels are separate browser checks."
+    },
+    "boundTests": {
+      "cases": 72,
+      "poses": 36444,
+      "oversize": 0,
+      "unsupportedFallbacks": 5
+    },
+    "regression": "STREET CANOPY T-3885 PASS \u2014 85917 outer trees decoded; pool, kept crowns, reach and bare hold",
+    "matchingScriptNativeVsBaseline": {
+      "before": "native-near-stands-base",
+      "after": "native-near-stands-resident",
+      "census": {
+        "ids": [
+          37962,
+          37962
+        ],
+        "logicalTriangles": [
+          6706668,
+          6706668
+        ],
+        "logicalBuildings": [
+          37962,
+          37962
+        ],
+        "logicalTrees": [
+          3427,
+          3427
+        ],
+        "rowAndTemplateDigest": [
+          "538126c61375ac567569dfd99a7a5a37d18334aa83af177ccc1a4556a7b84b98",
+          "538126c61375ac567569dfd99a7a5a37d18334aa83af177ccc1a4556a7b84b98"
+        ],
+        "matrixColourFacadeDigest": [
+          "c9a3928a16b366d1d1e235ee6fe067a8f93e6eb298d666de342ad15824d83640",
+          "c9a3928a16b366d1d1e235ee6fe067a8f93e6eb298d666de342ad15824d83640"
+        ],
+        "nearMeshes": [
+          23274,
+          2591
+        ],
+        "actors": [
+          {
+            "people": 3,
+            "parked": 0,
+            "parkedTeams": 0,
+            "standingHorses": 0,
+            "townTransport": 0
+          },
+          {
+            "people": 3,
+            "parked": 0,
+            "parkedTeams": 0,
+            "standingHorses": 0,
+            "townTransport": 0
+          }
+        ]
+      },
+      "renders": [
+        {
+          "kind": "named",
+          "samePose": true,
+          "samePick": true,
+          "before": 395024,
+          "after": 652894,
+          "occupants": {
+            "submittedTrianglesByObject": [
+              {
+                "horse-railways-1871/horse-railway:track:2,-1": 210,
+                "horse-railways-1871/horse-railway:track:2,-3": 132,
+                "horse-railways-1871/horse-railway:track:3,-3": 198
+              },
+              {
+                "horse-railways-1871/horse-railway:track:2,-1": 210,
+                "horse-railways-1871/horse-railway:track:2,-3": 132,
+                "horse-railways-1871/horse-railway:track:3,-3": 198
+              }
+            ],
+            "submittedTrianglesMatch": true,
+            "nearTiles": [
+              1,
+              2
+            ],
+            "farTiles": [
+              5,
+              5
+            ],
+            "logicalVisibleBuildings": [
+              1232,
+              1882
+            ],
+            "people": [
+              [
+                {
+                  "id": "hi_crib_keeper_1871",
+                  "person": null
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_4",
+                  "person": "hh_1871_state_madison_118_4"
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_3",
+                  "person": "hh_1871_state_madison_118_3"
+                }
+              ],
+              [
+                {
+                  "id": "hi_crib_keeper_1871",
+                  "person": null
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_4",
+                  "person": "hh_1871_state_madison_118_4"
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_3",
+                  "person": "hh_1871_state_madison_118_3"
+                }
+              ]
+            ],
+            "driven": [
+              [],
+              []
+            ],
+            "parked": [
+              [],
+              []
+            ],
+            "standing": [
+              [],
+              []
+            ],
+            "railwayChildrenDigest": [
+              {
+                "n": 184,
+                "sha256": "b84f234122b0477b48a95d05973ed1ea3f69b8a91692248cd015b3de2317ac26"
+              },
+              {
+                "n": 184,
+                "sha256": "b84f234122b0477b48a95d05973ed1ea3f69b8a91692248cd015b3de2317ac26"
+              }
+            ]
+          },
+          "image": {
+            "dimensions": [
+              780,
+              390
+            ],
+            "shaBefore": "a2450ee3f0f5f8ab0cdb942bda7acc97689b27bfc70416092298483627bf8ae5",
+            "shaAfter": "52580d90daf1b4f79ab8e26e51d4958a92835ae98723058605a14c83f01ad19f",
+            "meanAbsoluteChannelDelta_0_255": 0.00019175980714442254,
+            "identicalPixelFraction": 0.999973701512163,
+            "within4PixelFraction": 0.9999868507560815,
+            "within16PixelFraction": 1.0
+          }
+        },
+        {
+          "kind": "generic",
+          "samePose": true,
+          "samePick": true,
+          "before": 490279,
+          "after": 762759,
+          "occupants": {
+            "submittedTrianglesByObject": [
+              {
+                "fleet-1871/fleet-propeller:steam|far": 1408,
+                "horse-railways-1871/horse-railway:track:2,-1": 210,
+                "horse-railways-1871/horse-railway:track:2,0": 132
+              },
+              {
+                "fleet-1871/fleet-propeller:steam|far": 1408,
+                "horse-railways-1871/horse-railway:track:2,-1": 210,
+                "horse-railways-1871/horse-railway:track:2,0": 132
+              }
+            ],
+            "submittedTrianglesMatch": true,
+            "nearTiles": [
+              1,
+              3
+            ],
+            "farTiles": [
+              12,
+              12
+            ],
+            "logicalVisibleBuildings": [
+              2512,
+              3198
+            ],
+            "people": [
+              [
+                {
+                  "id": "hi_crib_keeper_1871",
+                  "person": null
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_4",
+                  "person": "hh_1871_state_madison_118_4"
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_3",
+                  "person": "hh_1871_state_madison_118_3"
+                }
+              ],
+              [
+                {
+                  "id": "hi_crib_keeper_1871",
+                  "person": null
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_4",
+                  "person": "hh_1871_state_madison_118_4"
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_3",
+                  "person": "hh_1871_state_madison_118_3"
+                }
+              ]
+            ],
+            "driven": [
+              [],
+              []
+            ],
+            "parked": [
+              [
+                "hack_stand_clark_court_house_1",
+                "hack_stand_clark_court_house_2",
+                "hack_stand_clark_court_house_3",
+                "hack_stand_clark_court_house_4",
+                "hack_stand_clark_court_house_5"
+              ],
+              [
+                "hack_stand_clark_court_house_1",
+                "hack_stand_clark_court_house_2",
+                "hack_stand_clark_court_house_3",
+                "hack_stand_clark_court_house_4",
+                "hack_stand_clark_court_house_5"
+              ]
+            ],
+            "standing": [
+              [],
+              []
+            ],
+            "railwayChildrenDigest": [
+              {
+                "n": 186,
+                "sha256": "0c1dd9de3ba4a1466bd85c99980121ab6d5895eed7fe79730c4e130a03ea4e6d"
+              },
+              {
+                "n": 186,
+                "sha256": "0c1dd9de3ba4a1466bd85c99980121ab6d5895eed7fe79730c4e130a03ea4e6d"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "upper",
+          "samePose": true,
+          "samePick": true,
+          "before": 1014760,
+          "after": 1261580,
+          "occupants": {
+            "submittedTrianglesByObject": [
+              {
+                "fleet-1871/fleet-tug:steam|far": 1596,
+                "fleet-1871/fleet-schooner:furled|far": 13624,
+                "fleet-1871/fleet-propeller:steam|far": 704,
+                "fleet-1871/fleet-bark:furled|far": 3464,
+                "fleet-1871/fleet-canal_boat:moored|far": 8280,
+                "fleet-1871/fleet-schooner3:furled|far": 5136,
+                "horse-railways-1871/horse-railway:track:2,-1": 210,
+                "horse-railways-1871/horse-railway:track:2,-3": 132,
+                "horse-railways-1871/horse-railway:track:1,-3": 144,
+                "horse-railways-1871/horse-railway:track:3,-3": 198
+              },
+              {
+                "fleet-1871/fleet-tug:steam|far": 1596,
+                "fleet-1871/fleet-schooner:furled|far": 13624,
+                "fleet-1871/fleet-propeller:steam|far": 704,
+                "fleet-1871/fleet-bark:furled|far": 3464,
+                "fleet-1871/fleet-canal_boat:moored|far": 8280,
+                "fleet-1871/fleet-schooner3:furled|far": 5136,
+                "horse-railways-1871/horse-railway:track:2,-1": 210,
+                "horse-railways-1871/horse-railway:track:2,-3": 132,
+                "horse-railways-1871/horse-railway:track:1,-3": 144,
+                "horse-railways-1871/horse-railway:track:3,-3": 198
+              }
+            ],
+            "submittedTrianglesMatch": true,
+            "nearTiles": [
+              1,
+              2
+            ],
+            "farTiles": [
+              101,
+              101
+            ],
+            "logicalVisibleBuildings": [
+              8161,
+              8781
+            ],
+            "people": [
+              [
+                {
+                  "id": "hi_crib_keeper_1871",
+                  "person": null
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_4",
+                  "person": "hh_1871_state_madison_118_4"
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_3",
+                  "person": "hh_1871_state_madison_118_3"
+                }
+              ],
+              [
+                {
+                  "id": "hi_crib_keeper_1871",
+                  "person": null
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_4",
+                  "person": "hh_1871_state_madison_118_4"
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_3",
+                  "person": "hh_1871_state_madison_118_3"
+                }
+              ]
+            ],
+            "driven": [
+              [],
+              []
+            ],
+            "parked": [
+              [
+                "hack_stand_clark_court_house_1",
+                "hack_stand_clark_court_house_2",
+                "hack_stand_clark_court_house_3",
+                "hack_stand_clark_court_house_4",
+                "hack_stand_clark_court_house_5"
+              ],
+              [
+                "hack_stand_clark_court_house_1",
+                "hack_stand_clark_court_house_2",
+                "hack_stand_clark_court_house_3",
+                "hack_stand_clark_court_house_4",
+                "hack_stand_clark_court_house_5"
+              ]
+            ],
+            "standing": [
+              [],
+              []
+            ],
+            "railwayChildrenDigest": [
+              {
+                "n": 186,
+                "sha256": "0c1dd9de3ba4a1466bd85c99980121ab6d5895eed7fe79730c4e130a03ea4e6d"
+              },
+              {
+                "n": 186,
+                "sha256": "0c1dd9de3ba4a1466bd85c99980121ab6d5895eed7fe79730c4e130a03ea4e6d"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "wall",
+          "samePose": true,
+          "samePick": true,
+          "before": 571771,
+          "after": 688501,
+          "occupants": {
+            "submittedTrianglesByObject": [
+              {
+                "fleet-1871/fleet-propeller:steam|far": 3520,
+                "horse-railways-1871/horse-railway:track:3,-2": 132,
+                "horse-railways-1871/horse-railway:track:2,-1": 210,
+                "horse-railways-1871/horse-railway:track:1,-1": 156
+              },
+              {
+                "fleet-1871/fleet-propeller:steam|far": 3520,
+                "horse-railways-1871/horse-railway:track:3,-2": 132,
+                "horse-railways-1871/horse-railway:track:2,-1": 210,
+                "horse-railways-1871/horse-railway:track:1,-1": 156
+              }
+            ],
+            "submittedTrianglesMatch": true,
+            "nearTiles": [
+              1,
+              2
+            ],
+            "farTiles": [
+              59,
+              59
+            ],
+            "logicalVisibleBuildings": [
+              9159,
+              9465
+            ],
+            "people": [
+              [
+                {
+                  "id": "hi_crib_keeper_1871",
+                  "person": null
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_4",
+                  "person": "hh_1871_state_madison_118_4"
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_3",
+                  "person": "hh_1871_state_madison_118_3"
+                }
+              ],
+              [
+                {
+                  "id": "hi_crib_keeper_1871",
+                  "person": null
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_4",
+                  "person": "hh_1871_state_madison_118_4"
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_3",
+                  "person": "hh_1871_state_madison_118_3"
+                }
+              ]
+            ],
+            "driven": [
+              [],
+              []
+            ],
+            "parked": [
+              [
+                "hack_stand_clark_court_house_1",
+                "hack_stand_clark_court_house_2",
+                "hack_stand_clark_court_house_3",
+                "hack_stand_clark_court_house_4",
+                "hack_stand_clark_court_house_5"
+              ],
+              [
+                "hack_stand_clark_court_house_1",
+                "hack_stand_clark_court_house_2",
+                "hack_stand_clark_court_house_3",
+                "hack_stand_clark_court_house_4",
+                "hack_stand_clark_court_house_5"
+              ]
+            ],
+            "standing": [
+              [],
+              []
+            ],
+            "railwayChildrenDigest": [
+              {
+                "n": 190,
+                "sha256": "18c062bd209273d340622f8e83d9ac83e16f374ff474850f531c992f49abb356"
+              },
+              {
+                "n": 190,
+                "sha256": "18c062bd209273d340622f8e83d9ac83e16f374ff474850f531c992f49abb356"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "far",
+          "samePose": true,
+          "samePick": true,
+          "before": 1029553,
+          "after": 1273201,
+          "occupants": {
+            "submittedTrianglesByObject": [
+              {
+                "fleet-1871/fleet-tug:steam|far": 1596,
+                "fleet-1871/fleet-schooner:furled|far": 13624,
+                "fleet-1871/fleet-propeller:steam|far": 704,
+                "fleet-1871/fleet-bark:furled|far": 3464,
+                "fleet-1871/fleet-canal_boat:moored|far": 8280,
+                "fleet-1871/fleet-schooner3:furled|far": 5136,
+                "horse-railways-1871/horse-railway:track:2,-1": 210,
+                "horse-railways-1871/horse-railway:track:3,-2": 132,
+                "horse-railways-1871/horse-railway:track:1,-3": 144,
+                "horse-railways-1871/horse-railway:track:2,-3": 132,
+                "horse-railways-1871/horse-railway:track:3,-3": 198
+              },
+              {
+                "fleet-1871/fleet-tug:steam|far": 1596,
+                "fleet-1871/fleet-schooner:furled|far": 13624,
+                "fleet-1871/fleet-propeller:steam|far": 704,
+                "fleet-1871/fleet-bark:furled|far": 3464,
+                "fleet-1871/fleet-canal_boat:moored|far": 8280,
+                "fleet-1871/fleet-schooner3:furled|far": 5136,
+                "horse-railways-1871/horse-railway:track:2,-1": 210,
+                "horse-railways-1871/horse-railway:track:3,-2": 132,
+                "horse-railways-1871/horse-railway:track:1,-3": 144,
+                "horse-railways-1871/horse-railway:track:2,-3": 132,
+                "horse-railways-1871/horse-railway:track:3,-3": 198
+              }
+            ],
+            "submittedTrianglesMatch": true,
+            "nearTiles": [
+              1,
+              2
+            ],
+            "farTiles": [
+              105,
+              105
+            ],
+            "logicalVisibleBuildings": [
+              8338,
+              8950
+            ],
+            "people": [
+              [
+                {
+                  "id": "hi_crib_keeper_1871",
+                  "person": null
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_4",
+                  "person": "hh_1871_state_madison_118_4"
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_3",
+                  "person": "hh_1871_state_madison_118_3"
+                }
+              ],
+              [
+                {
+                  "id": "hi_crib_keeper_1871",
+                  "person": null
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_4",
+                  "person": "hh_1871_state_madison_118_4"
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_3",
+                  "person": "hh_1871_state_madison_118_3"
+                }
+              ]
+            ],
+            "driven": [
+              [],
+              []
+            ],
+            "parked": [
+              [
+                "hack_stand_clark_court_house_1",
+                "hack_stand_clark_court_house_2",
+                "hack_stand_clark_court_house_3",
+                "hack_stand_clark_court_house_4",
+                "hack_stand_clark_court_house_5"
+              ],
+              [
+                "hack_stand_clark_court_house_1",
+                "hack_stand_clark_court_house_2",
+                "hack_stand_clark_court_house_3",
+                "hack_stand_clark_court_house_4",
+                "hack_stand_clark_court_house_5"
+              ]
+            ],
+            "standing": [
+              [],
+              []
+            ],
+            "railwayChildrenDigest": [
+              {
+                "n": 190,
+                "sha256": "18c062bd209273d340622f8e83d9ac83e16f374ff474850f531c992f49abb356"
+              },
+              {
+                "n": 190,
+                "sha256": "18c062bd209273d340622f8e83d9ac83e16f374ff474850f531c992f49abb356"
+              }
+            ]
+          },
+          "image": {
+            "dimensions": [
+              780,
+              390
+            ],
+            "shaBefore": "ad5c97b3c41737d2b3858dd9178f39a997ef30e8504823de55b644af0ad7bd56",
+            "shaAfter": "1e55dfb97d4efbbfdc7c361a190197db85ec556d8bf3e253b5fd5ef1b16d669f",
+            "meanAbsoluteChannelDelta_0_255": 0.0002432610124917817,
+            "identicalPixelFraction": 0.9999539776462854,
+            "within4PixelFraction": 0.9999802761341223,
+            "within16PixelFraction": 0.9999934253780408
+          }
+        },
+        {
+          "kind": "landmark",
+          "samePose": true,
+          "samePick": true,
+          "before": 369369,
+          "after": 577841,
+          "occupants": {
+            "submittedTrianglesByObject": [
+              {
+                "horse-railways-1871/horse-railway:track:3,-2": 132,
+                "horse-railways-1871/horse-railway:track:3,-1": 120,
+                "horse-railways-1871/horse-railway:track:2,-1": 210
+              },
+              {
+                "horse-railways-1871/horse-railway:track:3,-2": 132,
+                "horse-railways-1871/horse-railway:track:3,-1": 120,
+                "horse-railways-1871/horse-railway:track:2,-1": 210
+              }
+            ],
+            "submittedTrianglesMatch": true,
+            "nearTiles": [
+              1,
+              2
+            ],
+            "farTiles": [
+              7,
+              7
+            ],
+            "logicalVisibleBuildings": [
+              1265,
+              1815
+            ],
+            "people": [
+              [
+                {
+                  "id": "hi_crib_keeper_1871",
+                  "person": null
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_4",
+                  "person": "hh_1871_state_madison_118_4"
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_3",
+                  "person": "hh_1871_state_madison_118_3"
+                }
+              ],
+              [
+                {
+                  "id": "hi_crib_keeper_1871",
+                  "person": null
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_4",
+                  "person": "hh_1871_state_madison_118_4"
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_3",
+                  "person": "hh_1871_state_madison_118_3"
+                }
+              ]
+            ],
+            "driven": [
+              [],
+              []
+            ],
+            "parked": [
+              [
+                "hack_stand_clark_court_house_1",
+                "hack_stand_clark_court_house_2",
+                "hack_stand_clark_court_house_3",
+                "hack_stand_clark_court_house_4",
+                "hack_stand_clark_court_house_5"
+              ],
+              [
+                "hack_stand_clark_court_house_1",
+                "hack_stand_clark_court_house_2",
+                "hack_stand_clark_court_house_3",
+                "hack_stand_clark_court_house_4",
+                "hack_stand_clark_court_house_5"
+              ]
+            ],
+            "standing": [
+              [],
+              []
+            ],
+            "railwayChildrenDigest": [
+              {
+                "n": 180,
+                "sha256": "de8483b60780cc241342846602a7f5992b8a8658371ba610d565a5323e24b25e"
+              },
+              {
+                "n": 180,
+                "sha256": "de8483b60780cc241342846602a7f5992b8a8658371ba610d565a5323e24b25e"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "map",
+          "samePose": true,
+          "samePick": true,
+          "before": [
+            407653,
+            241,
+            true
+          ],
+          "after": [
+            616125,
+            235,
+            true
+          ],
+          "occupants": {
+            "submittedTrianglesByObject": [
+              {
+                "horse-railways-1871": 432,
+                "horse-railways-1871/horse-car-horse:state_street:3:0/horse-car-horse:state_street:3:0:tack": 1536,
+                "horse-railways-1871/horse-car-horse:state_street:52:0/horse-car-horse:state_street:52:0:tack": 1536,
+                "horse-railways-1871/horse-car-horse:state_street:3:0/BezierCurve005_Mesh005_2": 1920,
+                "horse-railways-1871/horse-car-horse:state_street:52:0/BezierCurve005_Mesh005_2": 1920,
+                "horse-railways-1871/horse-car-horse:state_street:3:0/BezierCurve005_Mesh005_0": 5676,
+                "horse-railways-1871/horse-car-horse:state_street:3:0/BezierCurve005_Mesh005_1": 9794,
+                "horse-railways-1871/horse-car-horse:state_street:52:0/BezierCurve005_Mesh005_0": 5676,
+                "horse-railways-1871/horse-car-horse:state_street:52:0/BezierCurve005_Mesh005_1": 9794,
+                "horse-railways-1871/horse-railway:track:3,-2": 132,
+                "horse-railways-1871/horse-railway:track:3,-1": 120,
+                "horse-railways-1871/horse-railway:track:2,-1": 210
+              },
+              {
+                "horse-railways-1871": 432,
+                "horse-railways-1871/horse-car-horse:state_street:3:0/horse-car-horse:state_street:3:0:tack": 1536,
+                "horse-railways-1871/horse-car-horse:state_street:52:0/horse-car-horse:state_street:52:0:tack": 1536,
+                "horse-railways-1871/horse-car-horse:state_street:3:0/BezierCurve005_Mesh005_2": 1920,
+                "horse-railways-1871/horse-car-horse:state_street:52:0/BezierCurve005_Mesh005_2": 1920,
+                "horse-railways-1871/horse-car-horse:state_street:3:0/BezierCurve005_Mesh005_0": 5676,
+                "horse-railways-1871/horse-car-horse:state_street:3:0/BezierCurve005_Mesh005_1": 9794,
+                "horse-railways-1871/horse-car-horse:state_street:52:0/BezierCurve005_Mesh005_0": 5676,
+                "horse-railways-1871/horse-car-horse:state_street:52:0/BezierCurve005_Mesh005_1": 9794,
+                "horse-railways-1871/horse-railway:track:3,-2": 132,
+                "horse-railways-1871/horse-railway:track:3,-1": 120,
+                "horse-railways-1871/horse-railway:track:2,-1": 210
+              }
+            ],
+            "submittedTrianglesMatch": true,
+            "nearTiles": [
+              1,
+              2
+            ],
+            "farTiles": [
+              7,
+              7
+            ],
+            "logicalVisibleBuildings": [
+              1265,
+              1815
+            ],
+            "people": [
+              [
+                {
+                  "id": "hi_crib_keeper_1871",
+                  "person": null
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_4",
+                  "person": "hh_1871_state_madison_118_4"
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_3",
+                  "person": "hh_1871_state_madison_118_3"
+                }
+              ],
+              [
+                {
+                  "id": "hi_crib_keeper_1871",
+                  "person": null
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_4",
+                  "person": "hh_1871_state_madison_118_4"
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_3",
+                  "person": "hh_1871_state_madison_118_3"
+                }
+              ]
+            ],
+            "driven": [
+              [],
+              []
+            ],
+            "parked": [
+              [
+                "hack_stand_clark_court_house_1",
+                "hack_stand_clark_court_house_2",
+                "hack_stand_clark_court_house_3",
+                "hack_stand_clark_court_house_4",
+                "hack_stand_clark_court_house_5"
+              ],
+              [
+                "hack_stand_clark_court_house_1",
+                "hack_stand_clark_court_house_2",
+                "hack_stand_clark_court_house_3",
+                "hack_stand_clark_court_house_4",
+                "hack_stand_clark_court_house_5"
+              ]
+            ],
+            "standing": [
+              [],
+              []
+            ],
+            "railwayChildrenDigest": [
+              {
+                "n": 186,
+                "sha256": "7b0497cedcb585449aaf35836d74674c582d772ea7333f9eefdd4d5c39b83781"
+              },
+              {
+                "n": 186,
+                "sha256": "7b0497cedcb585449aaf35836d74674c582d772ea7333f9eefdd4d5c39b83781"
+              }
+            ]
+          },
+          "image": {
+            "dimensions": [
+              780,
+              390
+            ],
+            "shaBefore": "e81dc38f17c5f35090027007e590ecdd53c2cae2df1cadda23924369f3e206bf",
+            "shaAfter": "9ab07b0900c835aa08f7efc3a83464a5af66a7efc18214a08a52b9a75a9a5fbc",
+            "meanAbsoluteChannelDelta_0_255": 0.010874424720578566,
+            "identicalPixelFraction": 0.9992899408284024,
+            "within4PixelFraction": 0.9994345825115056,
+            "within16PixelFraction": 0.9996515450361604
+          }
+        },
+        {
+          "kind": "whole",
+          "samePose": true,
+          "samePick": true,
+          "before": [
+            2450143,
+            2284,
+            false
+          ],
+          "after": [
+            2450143,
+            2284,
+            false
+          ],
+          "occupants": {
+            "submittedTrianglesByObject": [
+              {
+                "fleet-1871/fleet-schooner3:set_p|far": 976,
+                "fleet-1871/fleet-schooner:set_p|far": 816,
+                "fleet-1871/fleet-schooner:set_s|far": 816,
+                "fleet-1871/fleet-schooner:furled|far": 19912,
+                "fleet-1871/fleet-tug:steam|far": 4256,
+                "fleet-1871/fleet-schooner3:furled|far": 14124,
+                "fleet-1871/fleet-bark:furled|far": 15588,
+                "fleet-1871/fleet-propeller:steam|far": 10560,
+                "fleet-1871/fleet-canal_boat:moored|far": 6440
+              },
+              {
+                "fleet-1871/fleet-schooner3:set_p|far": 976,
+                "fleet-1871/fleet-schooner:set_p|far": 816,
+                "fleet-1871/fleet-schooner:set_s|far": 816,
+                "fleet-1871/fleet-schooner:furled|far": 19912,
+                "fleet-1871/fleet-tug:steam|far": 4256,
+                "fleet-1871/fleet-schooner3:furled|far": 14124,
+                "fleet-1871/fleet-bark:furled|far": 15588,
+                "fleet-1871/fleet-propeller:steam|far": 10560,
+                "fleet-1871/fleet-canal_boat:moored|far": 6440
+              }
+            ],
+            "submittedTrianglesMatch": true,
+            "nearTiles": [
+              0,
+              0
+            ],
+            "farTiles": [
+              291,
+              291
+            ],
+            "logicalVisibleBuildings": [
+              28988,
+              28988
+            ],
+            "people": [
+              [
+                {
+                  "id": "hi_crib_keeper_1871",
+                  "person": null
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_4",
+                  "person": "hh_1871_state_madison_118_4"
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_3",
+                  "person": "hh_1871_state_madison_118_3"
+                }
+              ],
+              [
+                {
+                  "id": "hi_crib_keeper_1871",
+                  "person": null
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_4",
+                  "person": "hh_1871_state_madison_118_4"
+                },
+                {
+                  "id": "hi_inside_hh_1871_state_madison_118_3",
+                  "person": "hh_1871_state_madison_118_3"
+                }
+              ]
+            ],
+            "driven": [
+              [],
+              []
+            ],
+            "parked": [
+              [
+                "hack_stand_clark_court_house_1",
+                "hack_stand_clark_court_house_2",
+                "hack_stand_clark_court_house_3",
+                "hack_stand_clark_court_house_4",
+                "hack_stand_clark_court_house_5"
+              ],
+              [
+                "hack_stand_clark_court_house_1",
+                "hack_stand_clark_court_house_2",
+                "hack_stand_clark_court_house_3",
+                "hack_stand_clark_court_house_4",
+                "hack_stand_clark_court_house_5"
+              ]
+            ],
+            "standing": [
+              [],
+              []
+            ],
+            "railwayChildrenDigest": [
+              {
+                "n": 176,
+                "sha256": "5068eaddae5e46495c790ab59b05ef299ab36d14630eace038e7c3d9b5abbd43"
+              },
+              {
+                "n": 176,
+                "sha256": "5068eaddae5e46495c790ab59b05ef299ab36d14630eace038e7c3d9b5abbd43"
+              }
+            ]
+          },
+          "image": {
+            "dimensions": [
+              780,
+              390
+            ],
+            "shaBefore": "2ab4bf0507650ed7848d8eb926ce5b427a726add29002a5d95d358a73ea908a3",
+            "shaAfter": "8d7017ac02a4a24323b1eb07e7882361576d9a425861c31aff537a5e2b46f27d",
+            "meanAbsoluteChannelDelta_0_255": 0.0001742274819197896,
+            "identicalPixelFraction": 0.9999901380670612,
+            "within4PixelFraction": 0.9999901380670612,
+            "within16PixelFraction": 0.9999901380670612
+          }
+        }
+      ]
+    }
+  },
+  "nativeGroupingStandComparison": {
+    "runtime": "Chromium software emulation, native touch Light 390 \u00d7 780 CSS at DPR 1, seed 3654. No keep-geometry/higher tier override. The official memory meter uses DPR 3.",
+    "trial": {
+      "mode": "mobile",
+      "tiers": [
+        {
+          "kind": "named",
+          "id": "context:1871:street_wall_1871_randolph_s_dearborn_clark_75",
+          "name": "C. Blauer & Co.",
+          "pose": [
+            627.3370687789641,
+            -256.86241582840546,
+            4.91,
+            180.45113854678758,
+            61.86394043585668
+          ],
+          "frames": [
+            {
+              "triangles": 652894,
+              "drawCalls": 180
+            },
+            {
+              "triangles": 652894,
+              "drawCalls": 180
+            },
+            {
+              "triangles": 652894,
+              "drawCalls": 180
+            }
+          ],
+          "triangles": 652894,
+          "drawCalls": 180,
+          "budget": {
+            "drawCalls": 7800,
+            "triangles": 1305000
+          },
+          "withinBudget": true
+        },
+        {
+          "kind": "generic",
+          "id": "context:1871:context1871_core_0210_005_n_r04",
+          "name": "SHEET MUSIC",
+          "pose": [
+            643.6984163720508,
+            -393.05059624143473,
+            4.91,
+            359.09777883846954,
+            55.201444622809575
+          ],
+          "frames": [
+            {
+              "triangles": 762759,
+              "drawCalls": 262
+            },
+            {
+              "triangles": 762759,
+              "drawCalls": 262
+            },
+            {
+              "triangles": 762759,
+              "drawCalls": 262
+            }
+          ],
+          "triangles": 762759,
+          "drawCalls": 262,
+          "budget": {
+            "drawCalls": 7800,
+            "triangles": 1305000
+          },
+          "withinBudget": true
+        },
+        {
+          "kind": "upper",
+          "id": "context:1871:street_wall_1871_randolph_s_dearborn_clark_75:upper",
+          "name": "Jenks & Bradley \u2014 upstairs business",
+          "pose": [
+            627.3378317184172,
+            -256.75540594071015,
+            4.91,
+            180.45113854678758,
+            35.0280796791887
+          ],
+          "frames": [
+            {
+              "triangles": 1261580,
+              "drawCalls": 1029
+            },
+            {
+              "triangles": 1261580,
+              "drawCalls": 1029
+            },
+            {
+              "triangles": 1261580,
+              "drawCalls": 1029
+            }
+          ],
+          "triangles": 1261580,
+          "drawCalls": 1029,
+          "budget": {
+            "drawCalls": 7800,
+            "triangles": 1305000
+          },
+          "withinBudget": true
+        },
+        {
+          "kind": "wall",
+          "id": "context:1871:context1871_core_0165_008_s_r09:advertiser",
+          "name": "R. G. Dun & Co. \u2014 wall advertisement",
+          "pose": [
+            869.3070507092082,
+            -296.10678992677737,
+            4.8800000476837155,
+            269.09777883846994,
+            50.39146880544517
+          ],
+          "frames": [
+            {
+              "triangles": 688501,
+              "drawCalls": 474
+            },
+            {
+              "triangles": 688501,
+              "drawCalls": 474
+            },
+            {
+              "triangles": 688501,
+              "drawCalls": 474
+            }
+          ],
+          "triangles": 688501,
+          "drawCalls": 474,
+          "budget": {
+            "drawCalls": 7800,
+            "triangles": 1305000
+          },
+          "withinBudget": true
+        },
+        {
+          "kind": "far",
+          "id": "context:1871:context1871_core_0165_010_s_r04",
+          "name": "Northwestern Publishing Co.",
+          "pose": [
+            648.9517087366851,
+            -257.0867810884373,
+            4.91,
+            179.2899999983598,
+            20.53616391474976
+          ],
+          "frames": [
+            {
+              "triangles": 1273201,
+              "drawCalls": 1080
+            },
+            {
+              "triangles": 1273201,
+              "drawCalls": 1080
+            },
+            {
+              "triangles": 1273201,
+              "drawCalls": 1080
+            }
+          ],
+          "triangles": 1273201,
+          "drawCalls": 1080,
+          "budget": {
+            "drawCalls": 7800,
+            "triangles": 1305000
+          },
+          "withinBudget": true
+        },
+        {
+          "kind": "landmark",
+          "id": "context:1871:st_james_hotel_1871_wing:landmark",
+          "name": "St. James Hotel",
+          "pose": [
+            800.7116067581453,
+            -393.8175768473758,
+            4.91,
+            0.4511385467876039,
+            61.2723225646848
+          ],
+          "frames": [
+            {
+              "triangles": 577841,
+              "drawCalls": 225
+            },
+            {
+              "triangles": 577841,
+              "drawCalls": 225
+            },
+            {
+              "triangles": 577841,
+              "drawCalls": 225
+            }
+          ],
+          "triangles": 577841,
+          "drawCalls": 225,
+          "budget": {
+            "drawCalls": 7800,
+            "triangles": 1305000
+          },
+          "withinBudget": true
+        },
+        {
+          "kind": "map",
+          "frames": [
+            [
+              616125,
+              235,
+              true
+            ],
+            [
+              616125,
+              235,
+              true
+            ],
+            [
+              616125,
+              235,
+              true
+            ],
+            [
+              616125,
+              235,
+              true
+            ]
+          ],
+          "pose": [
+            800.7116067581453,
+            -393.8175768473758,
+            4.91,
+            0.4511385467876039,
+            61.2723225646848
+          ],
+          "budget": {
+            "drawCalls": 7800,
+            "triangles": 1305000
+          }
+        },
+        {
+          "kind": "whole",
+          "frames": [
+            [
+              2450143,
+              2284,
+              false
+            ],
+            [
+              2450143,
+              2284,
+              false
+            ],
+            [
+              2450143,
+              2284,
+              false
+            ],
+            [
+              2450143,
+              2284,
+              false
+            ]
+          ],
+          "pose": [
+            3000,
+            -1400,
+            4204,
+            270,
+            -53
+          ],
+          "budget": {
+            "drawCalls": 7800,
+            "triangles": 1305000
+          }
+        }
+      ],
+      "inputs": [],
+      "errors": [],
+      "failures": [
+        "whole exceeds Light budget: 2450143, 2284, false"
+      ],
+      "nativeLightDiagnostics": {
+        "tier": "light",
+        "meshes": 2591,
+        "geometries": 117,
+        "vertexBacked": 2591,
+        "uploadRelease": {
+          "geometries": 2245,
+          "attributes": 5969,
+          "bytes": 180845518,
+          "keptForHarness": false,
+          "sources": 166,
+          "sourceBytes": 55922590,
+          "images": 79,
+          "imageBytes": 61063168,
+          "compressed": 54,
+          "compressedBytes": 9341152,
+          "boundsRows": 77162,
+          "boundsBytes": 3128402
+        }
+      },
+      "rows": {
+        "nearMeshes": 2591,
+        "alternativeCounts": {
+          "75": 23274,
+          "125": 14762,
+          "150": 13944,
+          "250": 6237,
+          "500": 2591
+        },
+        "ids": 37962,
+        "duplicates": [],
+        "logicalTriangles": 6706668,
+        "logicalBuildings": 37962,
+        "logicalTrees": 3427,
+        "rowAndTemplateDigest": "538126c61375ac567569dfd99a7a5a37d18334aa83af177ccc1a4556a7b84b98",
+        "matrixColourFacadeDigest": "c9a3928a16b366d1d1e235ee6fe067a8f93e6eb298d666de342ad15824d83640",
+        "actors": {
+          "people": 3,
+          "parked": 0,
+          "parkedTeams": 0,
+          "standingHorses": 0,
+          "townTransport": 0
+        }
+      }
+    },
+    "sameNamedPicks": [
+      {
+        "kind": "named",
+        "id": "context:1871:street_wall_1871_randolph_s_dearborn_clark_75",
+        "original": 437269,
+        "native": 652894,
+        "delta": 215625
+      },
+      {
+        "kind": "generic",
+        "id": "context:1871:context1871_core_0210_005_n_r04",
+        "original": 490279,
+        "native": 762759,
+        "delta": 272480
+      },
+      {
+        "kind": "upper",
+        "id": "context:1871:street_wall_1871_randolph_s_dearborn_clark_75:upper",
+        "original": 1014760,
+        "native": 1261580,
+        "delta": 246820
+      },
+      {
+        "kind": "wall",
+        "id": "context:1871:context1871_core_0165_008_s_r09:advertiser",
+        "original": 571771,
+        "native": 688501,
+        "delta": 116730
+      },
+      {
+        "kind": "far",
+        "id": "context:1871:context1871_core_0165_010_s_r04",
+        "original": 1029553,
+        "native": 1273201,
+        "delta": 243648
+      },
+      {
+        "kind": "landmark",
+        "id": "context:1871:st_james_hotel_1871_wing:landmark",
+        "original": 369369,
+        "native": 577841,
+        "delta": 208472
+      }
+    ],
+    "repeatTrialFrames": "Repeated frames within this trial. Independent baseline counts and separate screenshots follow.",
+    "formalComparison": {
+      "actualCommit": "375a5f6eb7",
+      "sameNativeTrialAndUnpatchedFormalDrawCalls": 2284,
+      "sameNativeTrialAndUnpatchedFormalTriangles": 2450143,
+      "dimensions": [
+        390,
+        780
+      ],
+      "sha256Trial": "6e50e4b511cd6cd793eb42260f5bd780bae4261c0f8ad1b6d2b8b350622d9c6c",
+      "sha256Formal": "c329b0a8f974a53cf3f0ffdc069cce0204a848c1c241d28f0bef3f08acc8b6b7",
+      "imageStatistics": {
+        "identicalPixelFraction": 0.8986752136752136,
+        "within4PerChannelFraction": 0.9318902038132807,
+        "meanAbsoluteChannelDelta0to255": 2.223846153846154
+      },
+      "limitations": "Screenshot renders use different action sequences. These numbers do not establish identical pixels. The single-variable baseline and canopy probe will use identical actions."
+    }
+  },
+  "residualDiagnostic": {
+    "identity": "07fa4d346c, instrumented final return. This is ownership attribution only, not a 25e natural sample.",
+    "retainedContextCPUBytes": 138507170,
+    "contextCPUBytesNeverUploaded": 28054188,
+    "owners": {
+      "infrastructure": {
+        "backingBytes": 20660208,
+        "attributeBytes": {
+          "normal": 8005608,
+          "position": 8005608,
+          "index": 2066052,
+          "color": 108096,
+          "uv": 1649896,
+          "_confidence": 824948
+        }
+      },
+      "near": {
+        "backingBytes": 3407576,
+        "attributeBytes": {
+          "instanceMatrix": 2429568,
+          "instanceColor": 455544,
+          "position": 143928,
+          "normal": 143928,
+          "uv": 95952,
+          "_confidence": 47976,
+          "index": 71856,
+          "aFacade": 18824
+        }
+      },
+      "far": {
+        "backingBytes": 40683852,
+        "attributeBytes": {
+          "position": 17755968,
+          "normal": 7934848,
+          "color": 4438992,
+          "index": 7763076,
+          "uv": 1207920,
+          "_confidence": 1093504,
+          "aPhoto": 489544
+        }
+      },
+      "signs": {
+        "backingBytes": 215652,
+        "attributeBytes": {
+          "position": 74448,
+          "normal": 74448,
+          "index": 18612,
+          "uv": 32096,
+          "_confidence": 16048
+        }
+      },
+      "detail": {
+        "backingBytes": 31073634,
+        "attributeBytes": {
+          "position": 10016604,
+          "normal": 3338868,
+          "uv": 2993736,
+          "color": 10016604,
+          "_confidence": 2282160,
+          "index": 2425662
+        }
+      },
+      "docks": {
+        "backingBytes": 1938860,
+        "attributeBytes": {
+          "position": 671856,
+          "normal": 223952,
+          "color": 671856,
+          "_confidence": 203232,
+          "index": 167964
+        }
+      },
+      "context": {
+        "backingBytes": 40527388,
+        "attributeBytes": {
+          "position": 15268260,
+          "normal": 5356060,
+          "color": 5282332,
+          "_confidence": 4315276,
+          "aPhoto": 4315276,
+          "index": 5990184
+        }
+      }
+    },
+    "constraint": "City context pick, fire, sign and deferred uploads read original mesh data. The bucket measurements do not establish a safely removable owner sufficient to recover the remaining 88.08 MiB."
+  },
+  "combinedNatural": {
+    "ticket": "T-2598",
+    "measured": {
+      "on": "2026-12-05T08:10:54.226Z",
+      "build": "c8f0c32ac0",
+      "machine": "INTEL(R) XEON(R) PLATINUM 8573C \u00d75",
+      "seconds": 358,
+      "method": "the downtown-1871 walk: /1871/, welcome entered, the eye stood at each station, residency let finish its uploads, 3 frames; GPU from a WebGL allocation meter"
+    },
+    "rows": [
+      {
+        "year": "1871",
+        "viewport": "mobile",
+        "label": "phone 390x780 dpr3",
+        "walk": "downtown-1871",
+        "residencyOff": false,
+        "steps": [
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 0,
+            "gpuTextures": 143713748,
+            "gpuBuffers": 166637646,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 0,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 261592400,
+            "arrayBuffers": 302300620,
+            "total": 874244414
+          },
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 180,
+            "gpuTextures": 143926636,
+            "gpuBuffers": 190191802,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 0,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 282282684,
+            "arrayBuffers": 313554223,
+            "total": 929955345
+          },
+          {
+            "local_e": 824,
+            "local_n": 201,
+            "yaw_deg": 180,
+            "gpuTextures": 146815984,
+            "gpuBuffers": 194809992,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 786592,
+              "budgetBytes": 268435456,
+              "wantedBytes": 786592,
+              "pending": 0,
+              "uploads": 6,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 306882272,
+            "arrayBuffers": 341719567,
+            "total": 990227815
+          },
+          {
+            "local_e": 824,
+            "local_n": 201,
+            "yaw_deg": 270,
+            "gpuTextures": 147040337,
+            "gpuBuffers": 216259298,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 786592,
+              "budgetBytes": 268435456,
+              "wantedBytes": 786592,
+              "pending": 0,
+              "uploads": 6,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 308539016,
+            "arrayBuffers": 342014586,
+            "total": 1013853237
+          },
+          {
+            "local_e": 330,
+            "local_n": 65,
+            "yaw_deg": 90,
+            "gpuTextures": 146525201,
+            "gpuBuffers": 217101888,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 262304,
+              "budgetBytes": 268435456,
+              "wantedBytes": 262304,
+              "pending": 0,
+              "uploads": 10,
+              "evictions": 58,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 315923028,
+            "arrayBuffers": 346692315,
+            "total": 1026242432
+          },
+          {
+            "local_e": 330,
+            "local_n": 65,
+            "yaw_deg": 180,
+            "gpuTextures": 146662121,
+            "gpuBuffers": 220273840,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 262304,
+              "budgetBytes": 268435456,
+              "wantedBytes": 262304,
+              "pending": 0,
+              "uploads": 10,
+              "evictions": 58,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 308218172,
+            "arrayBuffers": 348976301,
+            "total": 1024130434
+          },
+          {
+            "local_e": 1187,
+            "local_n": -36,
+            "yaw_deg": 270,
+            "gpuTextures": 153259565,
+            "gpuBuffers": 226676188,
+            "residency": {
+              "resident": 9,
+              "sources": 54,
+              "residentBytes": 1267344,
+              "budgetBytes": 268435456,
+              "wantedBytes": 1267344,
+              "pending": 0,
+              "uploads": 15,
+              "evictions": 60,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 256006864,
+            "arrayBuffers": 273305914,
+            "total": 909248531
+          },
+          {
+            "local_e": 1187,
+            "local_n": -36,
+            "yaw_deg": 180,
+            "gpuTextures": 153434329,
+            "gpuBuffers": 228007036,
+            "residency": {
+              "resident": 9,
+              "sources": 54,
+              "residentBytes": 1267344,
+              "budgetBytes": 268435456,
+              "wantedBytes": 1267344,
+              "pending": 0,
+              "uploads": 15,
+              "evictions": 60,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 256462252,
+            "arrayBuffers": 274187018,
+            "total": 912090635
+          },
+          {
+            "local_e": -311,
+            "local_n": -1962,
+            "yaw_deg": 0,
+            "gpuTextures": 155925365,
+            "gpuBuffers": 232901874,
+            "residency": {
+              "resident": 8,
+              "sources": 54,
+              "residentBytes": 306048,
+              "budgetBytes": 268435456,
+              "wantedBytes": 306048,
+              "pending": 0,
+              "uploads": 21,
+              "evictions": 67,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 258980292,
+            "arrayBuffers": 282870192,
+            "total": 930677723
+          },
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 0,
+            "gpuTextures": 156159221,
+            "gpuBuffers": 232955856,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 21,
+              "evictions": 75,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 273298728,
+            "arrayBuffers": 283995792,
+            "total": 946409597
+          }
+        ],
+        "residency": {
+          "tier": "light",
+          "enterM": 70,
+          "leaveM": 90,
+          "budgetBytes": 268435456,
+          "uploadBytesPerFrame": 4194304,
+          "sources": 54,
+          "resident": 0,
+          "residentBytes": 0,
+          "allBytes": 9341152,
+          "peakResidentBytes": 2490688,
+          "pending": 0,
+          "uploads": 21,
+          "evictions": 75,
+          "redecodes": 0,
+          "standIns": 54,
+          "standInBytes": 219360,
+          "encodedBytes": 4108620,
+          "wantedBytes": 0,
+          "overBudget": 0,
+          "problems": [],
+          "released": 75,
+          "releasedBytes": 11657392,
+          "retranscodes": 21
+        },
+        "errors": [],
+        "over": 0,
+        "maxGpuTextures": 156159221,
+        "maxTotal": 1026242432,
+        "maxResidentBytes": 1267344,
+        "seconds": {
+          "walk": 357
+        }
+      }
+    ],
+    "checksum": "d3394d165b9a2f396cec7f9c7fa8a8a65dd1678bd0a9ce23052c3082955da2f1"
+  },
+  "nativeGroupingNatural": {
+    "ticket": "T-2598",
+    "measured": {
+      "on": "2026-12-05T07:28:47.020Z",
+      "build": "c8f0c32ac0",
+      "machine": "INTEL(R) XEON(R) PLATINUM 8573C \u00d75",
+      "seconds": 578,
+      "method": "the downtown-1871 walk: /1871/, welcome entered, the eye stood at each station, residency let finish its uploads, 3 frames; GPU from a WebGL allocation meter"
+    },
+    "rows": [
+      {
+        "year": "1871",
+        "viewport": "mobile",
+        "label": "phone 390x780 dpr3",
+        "walk": "downtown-1871",
+        "residencyOff": false,
+        "steps": [
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 0,
+            "gpuTextures": 143714888,
+            "gpuBuffers": 178743918,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 0,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 257687796,
+            "arrayBuffers": 317254890,
+            "total": 897401492
+          },
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 180,
+            "gpuTextures": 143927692,
+            "gpuBuffers": 202298074,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 0,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 257397952,
+            "arrayBuffers": 308294095,
+            "total": 911917813
+          },
+          {
+            "local_e": 824,
+            "local_n": 201,
+            "yaw_deg": 180,
+            "gpuTextures": 146817040,
+            "gpuBuffers": 207365820,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 786592,
+              "budgetBytes": 268435456,
+              "wantedBytes": 786592,
+              "pending": 0,
+              "uploads": 6,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 253229716,
+            "arrayBuffers": 312696013,
+            "total": 920108589
+          },
+          {
+            "local_e": 824,
+            "local_n": 201,
+            "yaw_deg": 270,
+            "gpuTextures": 147041393,
+            "gpuBuffers": 228778262,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 786592,
+              "budgetBytes": 268435456,
+              "wantedBytes": 786592,
+              "pending": 0,
+              "uploads": 6,
+              "evictions": 54,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 256389760,
+            "arrayBuffers": 312833531,
+            "total": 945042946
+          },
+          {
+            "local_e": 330,
+            "local_n": 65,
+            "yaw_deg": 90,
+            "gpuTextures": 146526257,
+            "gpuBuffers": 229620852,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 262304,
+              "budgetBytes": 268435456,
+              "wantedBytes": 262304,
+              "pending": 0,
+              "uploads": 10,
+              "evictions": 58,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 285261784,
+            "arrayBuffers": 299853899,
+            "total": 961262792
+          },
+          {
+            "local_e": 330,
+            "local_n": 65,
+            "yaw_deg": 180,
+            "gpuTextures": 146663177,
+            "gpuBuffers": 232792804,
+            "residency": {
+              "resident": 6,
+              "sources": 54,
+              "residentBytes": 262304,
+              "budgetBytes": 268435456,
+              "wantedBytes": 262304,
+              "pending": 0,
+              "uploads": 10,
+              "evictions": 58,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 272379308,
+            "arrayBuffers": 300070088,
+            "total": 951905377
+          },
+          {
+            "local_e": 1187,
+            "local_n": -36,
+            "yaw_deg": 270,
+            "gpuTextures": 153348009,
+            "gpuBuffers": 239469184,
+            "residency": {
+              "resident": 9,
+              "sources": 54,
+              "residentBytes": 1267344,
+              "budgetBytes": 268435456,
+              "wantedBytes": 1267344,
+              "pending": 0,
+              "uploads": 15,
+              "evictions": 60,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 299143896,
+            "arrayBuffers": 326298619,
+            "total": 1018259708
+          },
+          {
+            "local_e": 1187,
+            "local_n": -36,
+            "yaw_deg": 180,
+            "gpuTextures": 153522773,
+            "gpuBuffers": 240800032,
+            "residency": {
+              "resident": 9,
+              "sources": 54,
+              "residentBytes": 1267344,
+              "budgetBytes": 268435456,
+              "wantedBytes": 1267344,
+              "pending": 0,
+              "uploads": 15,
+              "evictions": 60,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 292387852,
+            "arrayBuffers": 323751794,
+            "total": 1010462451
+          },
+          {
+            "local_e": -311,
+            "local_n": -1962,
+            "yaw_deg": 0,
+            "gpuTextures": 153880481,
+            "gpuBuffers": 245688726,
+            "residency": {
+              "resident": 8,
+              "sources": 54,
+              "residentBytes": 306048,
+              "budgetBytes": 268435456,
+              "wantedBytes": 306048,
+              "pending": 0,
+              "uploads": 21,
+              "evictions": 67,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 287996232,
+            "arrayBuffers": 291849910,
+            "total": 979415349
+          },
+          {
+            "local_e": 834,
+            "local_n": -77,
+            "yaw_deg": 0,
+            "gpuTextures": 157879401,
+            "gpuBuffers": 245845376,
+            "residency": {
+              "resident": 0,
+              "sources": 54,
+              "residentBytes": 0,
+              "budgetBytes": 268435456,
+              "wantedBytes": 0,
+              "pending": 0,
+              "uploads": 21,
+              "evictions": 75,
+              "redecodes": 0,
+              "overBudget": 0
+            },
+            "jsHeap": 264842568,
+            "arrayBuffers": 292788520,
+            "total": 961355865
+          }
+        ],
+        "residency": {
+          "tier": "light",
+          "enterM": 70,
+          "leaveM": 90,
+          "budgetBytes": 268435456,
+          "uploadBytesPerFrame": 4194304,
+          "sources": 54,
+          "resident": 0,
+          "residentBytes": 0,
+          "allBytes": 9341152,
+          "peakResidentBytes": 2490688,
+          "pending": 0,
+          "uploads": 21,
+          "evictions": 75,
+          "redecodes": 0,
+          "standIns": 54,
+          "standInBytes": 219360,
+          "encodedBytes": 4108620,
+          "wantedBytes": 0,
+          "overBudget": 0,
+          "problems": [],
+          "released": 75,
+          "releasedBytes": 11657392,
+          "retranscodes": 21
+        },
+        "errors": [],
+        "over": 0,
+        "maxGpuTextures": 157879401,
+        "maxTotal": 1018259708,
+        "maxResidentBytes": 1267344,
+        "seconds": {
+          "walk": 577
+        }
+      }
+    ],
+    "checksum": "b6e7b82c40f270e19debf3bd731b9eb2f6de8385333b790389f5fe74e2fec8e0"
+  },
+  "newestStagedHeadNatural": {
+    "sourceTree": "25e702536bac3156ca1f3ef08dbfb68e7cd5272a",
+    "provisionalStampHead": "33af744a537d7fc7db0ba9803f3ab41b168ad6bf",
+    "content": {
+      "sourceFilesVerified": 10631,
+      "filesHardlinkedToVerifiedBaseline": 10361,
+      "differentRegularFilesCopied": 270,
+      "manifestSHA256": "50b6e844e06cd5e505ddbc6b820166de00223d1f4b33d2e67f4c290aaa5e3659",
+      "canonicalStamp": {
+        "version": "33af744a53",
+        "built_utc": "2026-12-05T08:22:30Z",
+        "built_ct": "Dec 5, 2026, 2:22 AM CT"
+      }
+    },
+    "meterReport": {
+      "ticket": "T-2598",
+      "measured": {
+        "on": "2026-12-05T08:36:00.830Z",
+        "build": "33af744a53",
+        "machine": "INTEL(R) XEON(R) PLATINUM 8573C \u00d75",
+        "seconds": 618,
+        "method": "the downtown-1871 walk: /1871/, welcome entered, the eye stood at each station, residency let finish its uploads, 3 frames; GPU from a WebGL allocation meter"
+      },
+      "rows": [
+        {
+          "year": "1871",
+          "viewport": "mobile",
+          "label": "phone 390x780 dpr3",
+          "walk": "downtown-1871",
+          "residencyOff": false,
+          "steps": [
+            {
+              "local_e": 834,
+              "local_n": -77,
+              "yaw_deg": 0,
+              "gpuTextures": 143712384,
+              "gpuBuffers": 179796372,
+              "residency": {
+                "resident": 0,
+                "sources": 54,
+                "residentBytes": 0,
+                "budgetBytes": 268435456,
+                "wantedBytes": 0,
+                "pending": 0,
+                "uploads": 0,
+                "evictions": 54,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 265509336,
+              "arrayBuffers": 319810819,
+              "total": 908828911
+            },
+            {
+              "local_e": 834,
+              "local_n": -77,
+              "yaw_deg": 180,
+              "gpuTextures": 143925288,
+              "gpuBuffers": 203387880,
+              "residency": {
+                "resident": 0,
+                "sources": 54,
+                "residentBytes": 0,
+                "budgetBytes": 268435456,
+                "wantedBytes": 0,
+                "pending": 0,
+                "uploads": 0,
+                "evictions": 54,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 265005932,
+              "arrayBuffers": 311282021,
+              "total": 923601121
+            },
+            {
+              "local_e": 824,
+              "local_n": 201,
+              "yaw_deg": 180,
+              "gpuTextures": 146814672,
+              "gpuBuffers": 209552836,
+              "residency": {
+                "resident": 6,
+                "sources": 54,
+                "residentBytes": 786592,
+                "budgetBytes": 268435456,
+                "wantedBytes": 786592,
+                "pending": 0,
+                "uploads": 6,
+                "evictions": 54,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 270258404,
+              "arrayBuffers": 335786144,
+              "total": 962412056
+            },
+            {
+              "local_e": 824,
+              "local_n": 201,
+              "yaw_deg": 270,
+              "gpuTextures": 147039025,
+              "gpuBuffers": 230969874,
+              "residency": {
+                "resident": 6,
+                "sources": 54,
+                "residentBytes": 786592,
+                "budgetBytes": 268435456,
+                "wantedBytes": 786592,
+                "pending": 0,
+                "uploads": 6,
+                "evictions": 54,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 269757872,
+              "arrayBuffers": 298215193,
+              "total": 945981964
+            },
+            {
+              "local_e": 330,
+              "local_n": 65,
+              "yaw_deg": 90,
+              "gpuTextures": 146530673,
+              "gpuBuffers": 231955142,
+              "residency": {
+                "resident": 6,
+                "sources": 54,
+                "residentBytes": 262304,
+                "budgetBytes": 268435456,
+                "wantedBytes": 262304,
+                "pending": 0,
+                "uploads": 10,
+                "evictions": 58,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 293139504,
+              "arrayBuffers": 302441916,
+              "total": 974067235
+            },
+            {
+              "local_e": 330,
+              "local_n": 65,
+              "yaw_deg": 180,
+              "gpuTextures": 146667593,
+              "gpuBuffers": 235023462,
+              "residency": {
+                "resident": 6,
+                "sources": 54,
+                "residentBytes": 262304,
+                "budgetBytes": 268435456,
+                "wantedBytes": 262304,
+                "pending": 0,
+                "uploads": 10,
+                "evictions": 58,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 284810192,
+              "arrayBuffers": 302292352,
+              "total": 968793599
+            },
+            {
+              "local_e": 1187,
+              "local_n": -36,
+              "yaw_deg": 270,
+              "gpuTextures": 153352425,
+              "gpuBuffers": 241693384,
+              "residency": {
+                "resident": 9,
+                "sources": 54,
+                "residentBytes": 1267344,
+                "budgetBytes": 268435456,
+                "wantedBytes": 1267344,
+                "pending": 0,
+                "uploads": 15,
+                "evictions": 60,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 280323028,
+              "arrayBuffers": 323164037,
+              "total": 998532874
+            },
+            {
+              "local_e": 1187,
+              "local_n": -36,
+              "yaw_deg": 180,
+              "gpuTextures": 153527189,
+              "gpuBuffers": 243024472,
+              "residency": {
+                "resident": 9,
+                "sources": 54,
+                "residentBytes": 1267344,
+                "budgetBytes": 268435456,
+                "wantedBytes": 1267344,
+                "pending": 0,
+                "uploads": 15,
+                "evictions": 60,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 299996368,
+              "arrayBuffers": 323334060,
+              "total": 1019882089
+            },
+            {
+              "local_e": -311,
+              "local_n": -1962,
+              "yaw_deg": 0,
+              "gpuTextures": 152663601,
+              "gpuBuffers": 247964398,
+              "residency": {
+                "resident": 8,
+                "sources": 54,
+                "residentBytes": 306048,
+                "budgetBytes": 268435456,
+                "wantedBytes": 306048,
+                "pending": 0,
+                "uploads": 21,
+                "evictions": 67,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 293854680,
+              "arrayBuffers": 341310739,
+              "total": 1035793418
+            },
+            {
+              "local_e": 834,
+              "local_n": -77,
+              "yaw_deg": 0,
+              "gpuTextures": 153578865,
+              "gpuBuffers": 247999738,
+              "residency": {
+                "resident": 0,
+                "sources": 54,
+                "residentBytes": 0,
+                "budgetBytes": 268435456,
+                "wantedBytes": 0,
+                "pending": 0,
+                "uploads": 21,
+                "evictions": 75,
+                "redecodes": 0,
+                "overBudget": 0
+              },
+              "jsHeap": 292977052,
+              "arrayBuffers": 341519475,
+              "total": 1036075130
+            }
+          ],
+          "residency": {
+            "tier": "light",
+            "enterM": 70,
+            "leaveM": 90,
+            "budgetBytes": 268435456,
+            "uploadBytesPerFrame": 4194304,
+            "sources": 54,
+            "resident": 0,
+            "residentBytes": 0,
+            "allBytes": 9341152,
+            "peakResidentBytes": 2490688,
+            "pending": 0,
+            "uploads": 21,
+            "evictions": 75,
+            "redecodes": 0,
+            "standIns": 54,
+            "standInBytes": 219360,
+            "encodedBytes": 4108620,
+            "wantedBytes": 0,
+            "overBudget": 0,
+            "problems": [],
+            "released": 75,
+            "releasedBytes": 11657392,
+            "retranscodes": 21
+          },
+          "errors": [],
+          "over": 0,
+          "maxGpuTextures": 153578865,
+          "maxTotal": 1036075130,
+          "maxResidentBytes": 1267344,
+          "seconds": {
+            "walk": 617
+          }
+        }
+      ]
+    },
+    "reportSha256": "8d1c01db6f1b3a4d56fb1d0959337f6b3df1cf1da39009210bbb84ce412752dd"
+  }
+}
