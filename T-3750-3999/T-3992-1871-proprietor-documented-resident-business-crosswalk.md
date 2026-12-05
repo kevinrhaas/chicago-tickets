@@ -1,6 +1,6 @@
 ---
 id: T-3992
-title: "1871 link historical business proprietors to documented people"
+title: 1871 link historical business proprietors to documented people
 state: claimed
 epic: RENDERING
 requested_by: owner

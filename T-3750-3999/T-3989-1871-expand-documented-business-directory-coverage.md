@@ -1,6 +1,6 @@
 ---
 id: T-3989
-title: "1871 expand documented businesses beyond the eight downtown streets"
+title: 1871 expand documented businesses beyond the eight downtown streets
 state: claimed
 epic: RENDERING
 requested_by: owner

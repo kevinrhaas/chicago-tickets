@@ -1,6 +1,6 @@
 ---
 id: T-3968
-title: "1871 storefront businesses: discoverable Inspect, directory citations and historical confidence"
+title: 1871 storefront businesses: discoverable Inspect, directory citations and historical confidence
 state: claimed
 epic: RENDERING
 requested_by: owner

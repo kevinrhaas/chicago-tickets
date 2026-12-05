@@ -1,6 +1,6 @@
 ---
 id: T-3990
-title: "1871 refine business locations from period maps, photographs and address anchors"
+title: 1871 refine business locations from period maps, photographs and address anchors
 state: claimed
 epic: RENDERING
 requested_by: owner

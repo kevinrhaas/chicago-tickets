@@ -1,6 +1,6 @@
 ---
 id: T-3991
-title: "1871 searchable historical businesses in Go-to, Map and Navigator"
+title: 1871 searchable historical businesses in Go-to, Map and Navigator
 state: claimed
 epic: RENDERING
 requested_by: owner
