@@ -23,4 +23,6 @@ decision_answer: null
 
 Set a slower indoor Walk speed in Places and remember the visitor’s choice.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance.** Places starts at a slower indoor Walk pace. The Navigator's Move controls expose the value, adjustment and reset. Persist it across both rooms and reloads. Measure collision-aware keyboard, proportional controller and touch movement, keep immersive and historical settings scoped, and exercise controls without mouse capture.
+
+The [recoverable implementation](https://github.com/kevinrhaas/chicago-evidence/blob/84fc06d3d8355f54ee27aeface4591ab3c0299f8/evidence/t4011-places-followup/working-99102bcb5a49.patch) is stacked on the public Navigator candidate at `0d5772e932`. A half-second full-input walk covered 0.60 m at the default 1.2 m/s and 1.45 m at 2.9 m/s. Both rooms passed setting access and persistence. The [browser receipt](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/t4011-places-followup/local-speed-receipt.md) distinguishes keyboard and emulated devices. The application PR awaits the project gates.
