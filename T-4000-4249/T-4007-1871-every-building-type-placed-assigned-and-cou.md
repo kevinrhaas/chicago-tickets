@@ -33,7 +33,7 @@ Work (grouped, no per-building tickets): (1) occupancy: Edwards 1871 classified 
 
 ## Result (PR #2688)
 
-Edwards' 1871 directory now stands on the city: 2,335 buildings carry a printed listing and 9,822 an estimated trade; 391 works, churches and places stand at their printed addresses; lots gain rear cottages, shanties, summer kitchens, conservatories and privies. Housing: the drawn city houses about 216,940 of 334,270 (fillers at ~13 m against 25 ft lots); workplaces about 85,084 of ~126,294 workers. Phone Light worst downtown view 1,296,180 triangles, under the 1,305,000 line.
+Edwards' 1871 directory now stands on the city: 2,335 buildings carry a printed listing and 9,822 an estimated trade; 391 works, churches and places stand at their printed addresses; lots gain rear cottages, shanties, summer kitchens, conservatories and privies. Housing (modeled capacity, kept apart from the June 1870 federal census and Edwards's 1871 local canvass): the drawn city houses about 212,855 of the canvass's 334,270 (fillers at ~13 m against 25 ft lots); workplaces about 84,750 of ~126,294 workers. The 1870 ward rows were corrected from the scan on the owner's check (PR #2688 comment); they now add exactly to 59,497 families and 44,620 dwellings. Phone Light worst downtown view 1,296,180 triangles, under the 1,305,000 line.
 
 | before | after |
 |---|---|
