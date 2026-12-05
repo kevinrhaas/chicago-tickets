@@ -1,7 +1,7 @@
 ---
 id: T-4009
 title: Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
-state: open
+state: claimed
 epic: RENDERING
 requested_by: loop
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-04
 closed: null
 pr: null
-claimed_by: null
+claimed_by: 1871 memory verification 12/4/2026, 6:26:10 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-05T00:26:11.905Z
 decision: null
 decision_answer: null
 ---
