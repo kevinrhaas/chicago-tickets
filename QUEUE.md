@@ -165,7 +165,6 @@ T-4003 — Import a checked MatterPak from Places into a private preview and lib
 #   ? T-4003 DECISION: The dev rules workflow releases to chicago-61643, shared with production. Which rollout is authorized after integrated verification? — (a) Keep the merge paused for dev-isolated Firestore rules.  (b) Allow this reviewed shared rules release with the dev merge; keep hosted imports disabled and keep the production website untouched. — recommended: (a)
 T-4012 — Review and separate private MatterPak geometry in the built-in CPU worker
 T-4004 — Attribute signed-in public Places visits in the Visitors console
-T-4006 — Switch among four Places views in an expandable Navigator and resume mouse look from the room
 T-4011 — Set a slower indoor Walk speed in Places and remember the visitor’s choice
 T-4014 — 1871 city on its period lots, households from the 1870 census
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
