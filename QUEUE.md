@@ -88,6 +88,7 @@ T-3968 — 1871 storefront businesses: discoverable Inspect, directory citations
 T-3989 — 1871 expand documented businesses beyond the eight downtown streets
 T-3990 — 1871 refine business locations from period maps, photographs and address anchors
 T-3991 — 1871 searchable historical businesses in Go-to, Map and Navigator
+T-4013 — Verify current 1871 scene provenance, river-lot census and confidence attributes in the formal city smoke
 T-4008 — Restore 4.5:1 contrast for the five small arrival telemetry and device labels across themes
 T-3992 — 1871 link historical business proprietors to documented people
 
