@@ -1,7 +1,7 @@
 ---
 id: T-4012
 title: Review and separate private MatterPak geometry in the built-in CPU worker
-state: claimed
+state: review
 epic: PIPELINE
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-04
 closed: null
-pr: null
+pr: 2693
 claimed_by: Codex Places separation 12/4/2026, 5:47:32 PM CT
 blocked_on: null
 needs_bake: false
