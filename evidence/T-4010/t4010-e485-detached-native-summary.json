@@ -1,0 +1,421 @@
+{
+  "base": "e485fe165603d3c4d488151f541f0577075c65af",
+  "renderer_patch_sha256": "5150f1a3a45809799946692b2e4126559c9462ef90ca59d71edf2cdea29220e2",
+  "role": "Detached renderer prototype on frozen dev assets; not a draft-head measurement",
+  "build": {
+    "version": "e485fe1656",
+    "built_utc": "2026-12-05T00:39:31Z",
+    "built_ct": "Dec 4, 2026, 6:39 PM CT"
+  },
+  "errors": [],
+  "pick": {
+    "id": "context:1871:context1871_core_0165_010_s_r04",
+    "name": "Northwestern Publishing Co.",
+    "kind": "fascia"
+  },
+  "poses": {
+    "map": {
+      "pose": [
+        900,
+        -534,
+        5.06,
+        0,
+        0
+      ],
+      "view": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        900,
+        5.06,
+        534,
+        1
+      ],
+      "projection": [
+        1.2006138293569788,
+        0,
+        0,
+        0,
+        0,
+        1.9209821269711662,
+        0,
+        0,
+        0,
+        0,
+        -1.0000071428826531,
+        -1,
+        0,
+        0,
+        -0.2000007142882653,
+        0
+      ],
+      "triangles": 1174563,
+      "drawCalls": 1189,
+      "rendererCalls": 520,
+      "sequence": [
+        {
+          "triangles": 1174563,
+          "drawCalls": 1189,
+          "frame": 225
+        },
+        {
+          "triangles": 1174563,
+          "drawCalls": 1189,
+          "frame": 226
+        },
+        {
+          "triangles": 1174563,
+          "drawCalls": 1189,
+          "frame": 227
+        }
+      ],
+      "timings": {
+        "samples": [
+          {
+            "cpuSubmitMs": 1346,
+            "gpuFinishedMs": 1347.1999999955297,
+            "triangles": 1174563,
+            "calls": 520
+          },
+          {
+            "cpuSubmitMs": 201.89999999850988,
+            "gpuFinishedMs": 202,
+            "triangles": 1174563,
+            "calls": 520
+          },
+          {
+            "cpuSubmitMs": 140,
+            "gpuFinishedMs": 140.10000000149012,
+            "triangles": 1174563,
+            "calls": 520
+          },
+          {
+            "cpuSubmitMs": 206.20000000298023,
+            "gpuFinishedMs": 206.20000000298023,
+            "triangles": 1174563,
+            "calls": 520
+          },
+          {
+            "cpuSubmitMs": 98.39999999850988,
+            "gpuFinishedMs": 98.5,
+            "triangles": 1174563,
+            "calls": 520
+          }
+        ],
+        "jsHeapUsed": 819393523,
+        "rendererMemory": {
+          "geometries": 581,
+          "textures": 416
+        },
+        "taskSeconds": 189.33374400000002,
+        "naturalMemory": {
+          "jsHeap": 348776728,
+          "arrayBuffers": 501533208,
+          "gpuBuffers": 187318044,
+          "gpuTextures": 202647368,
+          "gpuRenderbuffers": 3446788,
+          "liveBuffers": 2984,
+          "liveTextures": 420,
+          "liveRenderbuffers": 9,
+          "liveFramebuffers": 17,
+          "livePrograms": 128,
+          "total": 1243722136
+        }
+      },
+      "renderedTrianglesByGroup": {
+        "context:1871": 502288,
+        "structures": 285937,
+        "street-trees": 174912,
+        "terrain": 84675,
+        "fleet-1871": 40844,
+        "street-furniture": 22000,
+        "trains-1871": 20994,
+        "railway": 16401,
+        "tunnels-1871": 15838,
+        "horse-railways-1871": 4782,
+        "flags": 4400,
+        "lots-1871": 1480,
+        "sky": 12,
+        "name-cards": 0
+      }
+    },
+    "far": {
+      "pose": [
+        648.9517087366851,
+        -257.0867810884373,
+        4.91,
+        179.2899999983598,
+        20.53616391474976
+      ],
+      "view": [
+        -0.9999232221614809,
+        0,
+        0.012391520576658013,
+        0,
+        -0.00434692707432321,
+        0.9364509590051222,
+        -0.3507715860833051,
+        0,
+        -0.011604051327543101,
+        -0.3507985196353984,
+        -0.9363790603246105,
+        0,
+        648.9517087366851,
+        4.91,
+        257.0867810884373,
+        1
+      ],
+      "projection": [
+        1.2006138293569788,
+        0,
+        0,
+        0,
+        0,
+        1.9209821269711662,
+        0,
+        0,
+        0,
+        0,
+        -1.0000071428826531,
+        -1,
+        0,
+        0,
+        -0.2000007142882653,
+        0
+      ],
+      "triangles": 1298294,
+      "drawCalls": 1489,
+      "rendererCalls": 622,
+      "sequence": [
+        {
+          "triangles": 1298294,
+          "drawCalls": 1489,
+          "frame": 243
+        },
+        {
+          "triangles": 1298294,
+          "drawCalls": 1489,
+          "frame": 244
+        },
+        {
+          "triangles": 1298294,
+          "drawCalls": 1489,
+          "frame": 245
+        }
+      ],
+      "timings": {
+        "samples": [
+          {
+            "cpuSubmitMs": 696.1000000014901,
+            "gpuFinishedMs": 696.1000000014901,
+            "triangles": 1298294,
+            "calls": 622
+          },
+          {
+            "cpuSubmitMs": 285.3999999985099,
+            "gpuFinishedMs": 285.3999999985099,
+            "triangles": 1298294,
+            "calls": 622
+          },
+          {
+            "cpuSubmitMs": 190.89999999850988,
+            "gpuFinishedMs": 191,
+            "triangles": 1298294,
+            "calls": 622
+          },
+          {
+            "cpuSubmitMs": 136.30000000447035,
+            "gpuFinishedMs": 136.39999999850988,
+            "triangles": 1298294,
+            "calls": 622
+          },
+          {
+            "cpuSubmitMs": 227.70000000298023,
+            "gpuFinishedMs": 227.70000000298023,
+            "triangles": 1298294,
+            "calls": 622
+          }
+        ],
+        "jsHeapUsed": 836084124,
+        "rendererMemory": {
+          "geometries": 1098,
+          "textures": 657
+        },
+        "taskSeconds": 144.10173599999996,
+        "naturalMemory": {
+          "jsHeap": 321582500,
+          "arrayBuffers": 527768860,
+          "gpuBuffers": 220743612,
+          "gpuTextures": 207460508,
+          "gpuRenderbuffers": 3446788,
+          "liveBuffers": 5642,
+          "liveTextures": 661,
+          "liveRenderbuffers": 9,
+          "liveFramebuffers": 17,
+          "livePrograms": 125,
+          "total": 1281002268
+        }
+      },
+      "renderedTrianglesByGroup": {
+        "structures": 449069,
+        "context:1871": 353559,
+        "street-trees": 139850,
+        "railway": 130926,
+        "terrain": 117424,
+        "fleet-1871": 39992,
+        "street-furniture": 26016,
+        "trains-1871": 20994,
+        "tunnels-1871": 15154,
+        "flags": 4400,
+        "horse-railways-1871": 816,
+        "lots-1871": 58,
+        "house-numbers": 24,
+        "sky": 12,
+        "name-cards": 0
+      }
+    },
+    "whole": {
+      "pose": [
+        3000,
+        -1400,
+        4204,
+        270,
+        -53
+      ],
+      "view": [
+        -2.220446049250313e-16,
+        0,
+        -1,
+        0,
+        -0.7986355100472928,
+        0.6018150231520483,
+        1.6653345369377348e-16,
+        0,
+        0.6018150231520484,
+        0.7986355100472928,
+        -2.220446049250313e-16,
+        0,
+        3000,
+        4204,
+        1400,
+        1
+      ],
+      "projection": [
+        1.2006138293569788,
+        0,
+        0,
+        0,
+        0,
+        1.920982126971166,
+        0,
+        0,
+        0,
+        0,
+        -1.0005715918833953,
+        -1,
+        0,
+        0,
+        -16.00457273506716,
+        0
+      ],
+      "triangles": 2944195,
+      "drawCalls": 2928,
+      "rendererCalls": 1462,
+      "sequence": [
+        {
+          "triangles": 2944195,
+          "drawCalls": 2928,
+          "frame": 261
+        },
+        {
+          "triangles": 2944195,
+          "drawCalls": 2928,
+          "frame": 262
+        },
+        {
+          "triangles": 2944195,
+          "drawCalls": 2928,
+          "frame": 263
+        }
+      ],
+      "timings": {
+        "samples": [
+          {
+            "cpuSubmitMs": 1263.2000000029802,
+            "gpuFinishedMs": 1263.5,
+            "triangles": 2944195,
+            "calls": 1462
+          },
+          {
+            "cpuSubmitMs": 214.20000000298023,
+            "gpuFinishedMs": 214.30000000447035,
+            "triangles": 2944195,
+            "calls": 1462
+          },
+          {
+            "cpuSubmitMs": 170.69999999552965,
+            "gpuFinishedMs": 170.69999999552965,
+            "triangles": 2944195,
+            "calls": 1462
+          },
+          {
+            "cpuSubmitMs": 158.39999999850988,
+            "gpuFinishedMs": 158.5,
+            "triangles": 2944195,
+            "calls": 1462
+          },
+          {
+            "cpuSubmitMs": 189.10000000149012,
+            "gpuFinishedMs": 189.20000000298023,
+            "triangles": 2944195,
+            "calls": 1462
+          }
+        ],
+        "jsHeapUsed": 877555100,
+        "rendererMemory": {
+          "geometries": 1957,
+          "textures": 779
+        },
+        "taskSeconds": 33.32638599999996,
+        "naturalMemory": {
+          "jsHeap": 344016344,
+          "arrayBuffers": 533826233,
+          "gpuBuffers": 298950084,
+          "gpuTextures": 208928132,
+          "gpuRenderbuffers": 3446788,
+          "liveBuffers": 10289,
+          "liveTextures": 783,
+          "liveRenderbuffers": 9,
+          "liveFramebuffers": 17,
+          "livePrograms": 125,
+          "total": 1389167581
+        }
+      },
+      "renderedTrianglesByGroup": {
+        "context:1871": 1707061,
+        "structures": 449466,
+        "street-trees": 331422,
+        "railway": 199637,
+        "terrain": 140749,
+        "fleet-1871": 57580,
+        "trains-1871": 20994,
+        "flags": 20900,
+        "tunnels-1871": 16350,
+        "house-numbers": 24,
+        "sky": 12,
+        "lots-1871": 0,
+        "name-cards": 0
+      },
+      "landmarkGroundTriangles": 931378
+    }
+  }
+}
