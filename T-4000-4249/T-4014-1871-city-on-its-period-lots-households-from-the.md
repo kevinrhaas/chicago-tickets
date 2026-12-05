@@ -31,3 +31,20 @@ Work (one grouped ticket, no per-building tickets):
 3. Households: Edwards 1871 residence lines (~90k, ~68k with a number) placed at their addresses; household members from the 1870 census for Chicago. The public IPUMS 1870 full count is anonymous; named records need IPUMS's restricted licence (owner's application). Until then, members are reconstructed from the anonymous full count's real Chicago household shapes, graded reconstructed.
 
 **Acceptance:** each division's drawn buildings within 10% of Edwards' 1871 count or the gap stated; housed people reach the 1871 population or the shortfall is stated; phone Light worst of T-4001's 40 downtown views under 1,305,000; Full pixel-checked at three stands; every directory head placed at its numbered address carries the name on the card; gate green.
+
+## Completion note (2026-12-05, PR [#2698](https://github.com/kevinrhaas/chicago/pull/2698))
+
+- Buildings drawn per division against Edwards' 1871 count: North 13,715 / 13,800, South 16,408 / 16,300, West 29,560 / 29,400 (all within 1%).
+- Housed people 330,219 of 334,270 (short 4,051). 26,467 directory heads named at their addresses in 10,529 houses; every other home draws a household shape from the 1870 full count (IPUMS, counts only).
+- Phone Light worst of T-4001's 40 views: 1,158,560 (line 1,305,000). Full and Balanced unchanged.
+- Lots a period account names (Harrison and State, fire blast pins) are never left empty.
+
+| Before | After |
+|---|---|
+| <img src="//github.com/kevinrhaas/chicago-evidence/blob/34f66fd71b60551dd0ceb4e042597d262e2d061c/evidence/T-4014-period-lots-residents/nearwest_air-before.jpg?raw=true" width="420"> | <img src="//github.com/kevinrhaas/chicago-evidence/blob/34f66fd71b60551dd0ceb4e042597d262e2d061c/evidence/T-4014-period-lots-residents/nearwest_air-after.jpg?raw=true" width="420"> |
+| <img src="//github.com/kevinrhaas/chicago-evidence/blob/34f66fd71b60551dd0ceb4e042597d262e2d061c/evidence/T-4014-period-lots-residents/west_air-before.jpg?raw=true" width="420"> | <img src="//github.com/kevinrhaas/chicago-evidence/blob/34f66fd71b60551dd0ceb4e042597d262e2d061c/evidence/T-4014-period-lots-residents/west_air-after.jpg?raw=true" width="420"> |
+| <img src="//github.com/kevinrhaas/chicago-evidence/blob/34f66fd71b60551dd0ceb4e042597d262e2d061c/evidence/T-4014-period-lots-residents/south_air-before.jpg?raw=true" width="420"> | <img src="//github.com/kevinrhaas/chicago-evidence/blob/34f66fd71b60551dd0ceb4e042597d262e2d061c/evidence/T-4014-period-lots-residents/south_air-after.jpg?raw=true" width="420"> |
+
+Cards: <img src="//github.com/kevinrhaas/chicago-evidence/blob/34f66fd71b60551dd0ceb4e042597d262e2d061c/evidence/T-4014-period-lots-residents/card_people.jpg?raw=true" width="300"> <img src="//github.com/kevinrhaas/chicago-evidence/blob/34f66fd71b60551dd0ceb4e042597d262e2d061c/evidence/T-4014-period-lots-residents/card_household.jpg?raw=true" width="300">
+
+Continuing in T-4014 (Kevin 2026-12-05 "keep rolling"): unnumbered directory lines, callings linked to workplaces, reconstructed names for the rest, and more residents as T-4016/T-4017 streets land.
