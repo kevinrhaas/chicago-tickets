@@ -165,7 +165,6 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 T-4003 — Import a checked MatterPak from Places into a private preview and library
 T-4012 — Review and separate private MatterPak geometry in the built-in CPU worker
 T-4004 — Attribute signed-in public Places visits in the Visitors console
-T-4011 — Set a slower indoor Walk speed in Places and remember the visitor’s choice
 T-4014 — 1871 city on its period lots, households from the 1870 census
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign and Water Tower Map on cold and switched tiers
