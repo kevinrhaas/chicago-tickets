@@ -1,0 +1,823 @@
+{
+  "ticket": "T-4009",
+  "strictNaturalThresholdMiB": 900,
+  "requirement": "strictly below",
+  "phone": "software-emulated Chromium; official meter default of 390 \u00d7 780 CSS, DPR 3; 1871 entry and all ten downtown stations.",
+  "controls": {
+    "clean_33af": {
+      "sourceTree": "d63b59775e6e30a105ec4e32a18ffa1e58e0890e",
+      "detachedCanonicalHead": "33af744a537d7fc7db0ba9803f3ab41b168ad6bf",
+      "manifestSHA256": "7177b07648ae618bb7cdf5972dbaee3e4ea2b022952f6baac43682bae6832ecc",
+      "reportSHA256": "7420c614e6aa799ce64d5d22ca6c2ce35ce599afcae956d498d835d762ee1cb9",
+      "meterSHA256": "79352291634081bb5904ba85fb7cd101ed3b3867db6cf6042db10de5af8eec2f",
+      "sourceFilesVerified": 10595,
+      "build": {
+        "version": "33af744a53",
+        "built_utc": "2026-12-05T08:43:30Z",
+        "built_ct": "Dec 5, 2026, 2:43 AM CT"
+      },
+      "officialResult": {
+        "ticket": "T-2598",
+        "measured": {
+          "on": "2026-12-05T09:03:53.133Z",
+          "build": "33af744a53",
+          "machine": "INTEL(R) XEON(R) PLATINUM 8573C \u00d75",
+          "seconds": 511,
+          "method": "the downtown-1871 walk: /1871/, welcome entered, the eye stood at each station, residency let finish its uploads, 3 frames; GPU from a WebGL allocation meter"
+        },
+        "rows": [
+          {
+            "year": "1871",
+            "viewport": "mobile",
+            "label": "phone 390x780 dpr3",
+            "walk": "downtown-1871",
+            "residencyOff": false,
+            "steps": [
+              {
+                "local_e": 834,
+                "local_n": -77,
+                "yaw_deg": 0,
+                "gpuTextures": 143716408,
+                "gpuBuffers": 179914228,
+                "residency": {
+                  "resident": 0,
+                  "sources": 54,
+                  "residentBytes": 0,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 0,
+                  "pending": 0,
+                  "uploads": 0,
+                  "evictions": 54,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 265636020,
+                "arrayBuffers": 321650014,
+                "total": 910916670
+              },
+              {
+                "local_e": 834,
+                "local_n": -77,
+                "yaw_deg": 180,
+                "gpuTextures": 143929196,
+                "gpuBuffers": 203499592,
+                "residency": {
+                  "resident": 0,
+                  "sources": 54,
+                  "residentBytes": 0,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 0,
+                  "pending": 0,
+                  "uploads": 0,
+                  "evictions": 54,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 269401312,
+                "arrayBuffers": 322694105,
+                "total": 939524205
+              },
+              {
+                "local_e": 824,
+                "local_n": 201,
+                "yaw_deg": 180,
+                "gpuTextures": 146818544,
+                "gpuBuffers": 209664548,
+                "residency": {
+                  "resident": 6,
+                  "sources": 54,
+                  "residentBytes": 786592,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 786592,
+                  "pending": 0,
+                  "uploads": 6,
+                  "evictions": 54,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 264103888,
+                "arrayBuffers": 347316346,
+                "total": 967903326
+              },
+              {
+                "local_e": 824,
+                "local_n": 201,
+                "yaw_deg": 270,
+                "gpuTextures": 147042897,
+                "gpuBuffers": 231093874,
+                "residency": {
+                  "resident": 6,
+                  "sources": 54,
+                  "residentBytes": 786592,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 786592,
+                  "pending": 0,
+                  "uploads": 6,
+                  "evictions": 54,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 258809564,
+                "arrayBuffers": 308825891,
+                "total": 945772226
+              },
+              {
+                "local_e": 330,
+                "local_n": 65,
+                "yaw_deg": 90,
+                "gpuTextures": 146534545,
+                "gpuBuffers": 232079142,
+                "residency": {
+                  "resident": 6,
+                  "sources": 54,
+                  "residentBytes": 262304,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 262304,
+                  "pending": 0,
+                  "uploads": 10,
+                  "evictions": 58,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 281790892,
+                "arrayBuffers": 300949125,
+                "total": 961353704
+              },
+              {
+                "local_e": 330,
+                "local_n": 65,
+                "yaw_deg": 180,
+                "gpuTextures": 146671465,
+                "gpuBuffers": 235147462,
+                "residency": {
+                  "resident": 6,
+                  "sources": 54,
+                  "residentBytes": 262304,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 262304,
+                  "pending": 0,
+                  "uploads": 10,
+                  "evictions": 58,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 282874404,
+                "arrayBuffers": 301488626,
+                "total": 966181957
+              },
+              {
+                "local_e": 1187,
+                "local_n": -36,
+                "yaw_deg": 270,
+                "gpuTextures": 153268909,
+                "gpuBuffers": 241537208,
+                "residency": {
+                  "resident": 9,
+                  "sources": 54,
+                  "residentBytes": 1267344,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 1267344,
+                  "pending": 0,
+                  "uploads": 15,
+                  "evictions": 60,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 286595564,
+                "arrayBuffers": 313009022,
+                "total": 994410703
+              },
+              {
+                "local_e": 1187,
+                "local_n": -36,
+                "yaw_deg": 180,
+                "gpuTextures": 153443673,
+                "gpuBuffers": 242874440,
+                "residency": {
+                  "resident": 9,
+                  "sources": 54,
+                  "residentBytes": 1267344,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 1267344,
+                  "pending": 0,
+                  "uploads": 15,
+                  "evictions": 60,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 287072152,
+                "arrayBuffers": 313481062,
+                "total": 996871327
+              },
+              {
+                "local_e": -311,
+                "local_n": -1962,
+                "yaw_deg": 0,
+                "gpuTextures": 152667473,
+                "gpuBuffers": 248088398,
+                "residency": {
+                  "resident": 8,
+                  "sources": 54,
+                  "residentBytes": 306048,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 306048,
+                  "pending": 0,
+                  "uploads": 21,
+                  "evictions": 67,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 310323204,
+                "arrayBuffers": 329882191,
+                "total": 1040961266
+              },
+              {
+                "local_e": 834,
+                "local_n": -77,
+                "yaw_deg": 0,
+                "gpuTextures": 165400433,
+                "gpuBuffers": 249163152,
+                "residency": {
+                  "resident": 0,
+                  "sources": 54,
+                  "residentBytes": 0,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 0,
+                  "pending": 0,
+                  "uploads": 21,
+                  "evictions": 75,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 302214868,
+                "arrayBuffers": 296437655,
+                "total": 1013216108
+              }
+            ],
+            "residency": {
+              "tier": "light",
+              "enterM": 70,
+              "leaveM": 90,
+              "budgetBytes": 268435456,
+              "uploadBytesPerFrame": 4194304,
+              "sources": 54,
+              "resident": 0,
+              "residentBytes": 0,
+              "allBytes": 9341152,
+              "peakResidentBytes": 2490688,
+              "pending": 0,
+              "uploads": 21,
+              "evictions": 75,
+              "redecodes": 0,
+              "standIns": 54,
+              "standInBytes": 219360,
+              "encodedBytes": 4108620,
+              "wantedBytes": 0,
+              "overBudget": 0,
+              "problems": [],
+              "released": 75,
+              "releasedBytes": 11657392,
+              "retranscodes": 21
+            },
+            "errors": [],
+            "over": 0,
+            "maxGpuTextures": 165400433,
+            "maxTotal": 1040961266,
+            "maxResidentBytes": 1267344,
+            "seconds": {
+              "walk": 510
+            }
+          }
+        ]
+      }
+    },
+    "staged_25e": {
+      "sourceTree": "25e702536bac3156ca1f3ef08dbfb68e7cd5272a",
+      "detachedCanonicalHead": "33af744a537d7fc7db0ba9803f3ab41b168ad6bf",
+      "manifestSHA256": "50b6e844e06cd5e505ddbc6b820166de00223d1f4b33d2e67f4c290aaa5e3659",
+      "reportSHA256": "8d1c01db6f1b3a4d56fb1d0959337f6b3df1cf1da39009210bbb84ce412752dd",
+      "meterSHA256": "79352291634081bb5904ba85fb7cd101ed3b3867db6cf6042db10de5af8eec2f",
+      "sourceFilesVerified": 10631,
+      "build": {
+        "version": "33af744a53",
+        "built_utc": "2026-12-05T08:22:30Z",
+        "built_ct": "Dec 5, 2026, 2:22 AM CT"
+      },
+      "officialResult": {
+        "ticket": "T-2598",
+        "measured": {
+          "on": "2026-12-05T08:36:00.830Z",
+          "build": "33af744a53",
+          "machine": "INTEL(R) XEON(R) PLATINUM 8573C \u00d75",
+          "seconds": 618,
+          "method": "the downtown-1871 walk: /1871/, welcome entered, the eye stood at each station, residency let finish its uploads, 3 frames; GPU from a WebGL allocation meter"
+        },
+        "rows": [
+          {
+            "year": "1871",
+            "viewport": "mobile",
+            "label": "phone 390x780 dpr3",
+            "walk": "downtown-1871",
+            "residencyOff": false,
+            "steps": [
+              {
+                "local_e": 834,
+                "local_n": -77,
+                "yaw_deg": 0,
+                "gpuTextures": 143712384,
+                "gpuBuffers": 179796372,
+                "residency": {
+                  "resident": 0,
+                  "sources": 54,
+                  "residentBytes": 0,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 0,
+                  "pending": 0,
+                  "uploads": 0,
+                  "evictions": 54,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 265509336,
+                "arrayBuffers": 319810819,
+                "total": 908828911
+              },
+              {
+                "local_e": 834,
+                "local_n": -77,
+                "yaw_deg": 180,
+                "gpuTextures": 143925288,
+                "gpuBuffers": 203387880,
+                "residency": {
+                  "resident": 0,
+                  "sources": 54,
+                  "residentBytes": 0,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 0,
+                  "pending": 0,
+                  "uploads": 0,
+                  "evictions": 54,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 265005932,
+                "arrayBuffers": 311282021,
+                "total": 923601121
+              },
+              {
+                "local_e": 824,
+                "local_n": 201,
+                "yaw_deg": 180,
+                "gpuTextures": 146814672,
+                "gpuBuffers": 209552836,
+                "residency": {
+                  "resident": 6,
+                  "sources": 54,
+                  "residentBytes": 786592,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 786592,
+                  "pending": 0,
+                  "uploads": 6,
+                  "evictions": 54,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 270258404,
+                "arrayBuffers": 335786144,
+                "total": 962412056
+              },
+              {
+                "local_e": 824,
+                "local_n": 201,
+                "yaw_deg": 270,
+                "gpuTextures": 147039025,
+                "gpuBuffers": 230969874,
+                "residency": {
+                  "resident": 6,
+                  "sources": 54,
+                  "residentBytes": 786592,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 786592,
+                  "pending": 0,
+                  "uploads": 6,
+                  "evictions": 54,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 269757872,
+                "arrayBuffers": 298215193,
+                "total": 945981964
+              },
+              {
+                "local_e": 330,
+                "local_n": 65,
+                "yaw_deg": 90,
+                "gpuTextures": 146530673,
+                "gpuBuffers": 231955142,
+                "residency": {
+                  "resident": 6,
+                  "sources": 54,
+                  "residentBytes": 262304,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 262304,
+                  "pending": 0,
+                  "uploads": 10,
+                  "evictions": 58,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 293139504,
+                "arrayBuffers": 302441916,
+                "total": 974067235
+              },
+              {
+                "local_e": 330,
+                "local_n": 65,
+                "yaw_deg": 180,
+                "gpuTextures": 146667593,
+                "gpuBuffers": 235023462,
+                "residency": {
+                  "resident": 6,
+                  "sources": 54,
+                  "residentBytes": 262304,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 262304,
+                  "pending": 0,
+                  "uploads": 10,
+                  "evictions": 58,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 284810192,
+                "arrayBuffers": 302292352,
+                "total": 968793599
+              },
+              {
+                "local_e": 1187,
+                "local_n": -36,
+                "yaw_deg": 270,
+                "gpuTextures": 153352425,
+                "gpuBuffers": 241693384,
+                "residency": {
+                  "resident": 9,
+                  "sources": 54,
+                  "residentBytes": 1267344,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 1267344,
+                  "pending": 0,
+                  "uploads": 15,
+                  "evictions": 60,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 280323028,
+                "arrayBuffers": 323164037,
+                "total": 998532874
+              },
+              {
+                "local_e": 1187,
+                "local_n": -36,
+                "yaw_deg": 180,
+                "gpuTextures": 153527189,
+                "gpuBuffers": 243024472,
+                "residency": {
+                  "resident": 9,
+                  "sources": 54,
+                  "residentBytes": 1267344,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 1267344,
+                  "pending": 0,
+                  "uploads": 15,
+                  "evictions": 60,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 299996368,
+                "arrayBuffers": 323334060,
+                "total": 1019882089
+              },
+              {
+                "local_e": -311,
+                "local_n": -1962,
+                "yaw_deg": 0,
+                "gpuTextures": 152663601,
+                "gpuBuffers": 247964398,
+                "residency": {
+                  "resident": 8,
+                  "sources": 54,
+                  "residentBytes": 306048,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 306048,
+                  "pending": 0,
+                  "uploads": 21,
+                  "evictions": 67,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 293854680,
+                "arrayBuffers": 341310739,
+                "total": 1035793418
+              },
+              {
+                "local_e": 834,
+                "local_n": -77,
+                "yaw_deg": 0,
+                "gpuTextures": 153578865,
+                "gpuBuffers": 247999738,
+                "residency": {
+                  "resident": 0,
+                  "sources": 54,
+                  "residentBytes": 0,
+                  "budgetBytes": 268435456,
+                  "wantedBytes": 0,
+                  "pending": 0,
+                  "uploads": 21,
+                  "evictions": 75,
+                  "redecodes": 0,
+                  "overBudget": 0
+                },
+                "jsHeap": 292977052,
+                "arrayBuffers": 341519475,
+                "total": 1036075130
+              }
+            ],
+            "residency": {
+              "tier": "light",
+              "enterM": 70,
+              "leaveM": 90,
+              "budgetBytes": 268435456,
+              "uploadBytesPerFrame": 4194304,
+              "sources": 54,
+              "resident": 0,
+              "residentBytes": 0,
+              "allBytes": 9341152,
+              "peakResidentBytes": 2490688,
+              "pending": 0,
+              "uploads": 21,
+              "evictions": 75,
+              "redecodes": 0,
+              "standIns": 54,
+              "standInBytes": 219360,
+              "encodedBytes": 4108620,
+              "wantedBytes": 0,
+              "overBudget": 0,
+              "problems": [],
+              "released": 75,
+              "releasedBytes": 11657392,
+              "retranscodes": 21
+            },
+            "errors": [],
+            "over": 0,
+            "maxGpuTextures": 153578865,
+            "maxTotal": 1036075130,
+            "maxResidentBytes": 1267344,
+            "seconds": {
+              "walk": 617
+            }
+          }
+        ]
+      }
+    }
+  },
+  "fileComparison": {
+    "same": 10541,
+    "addedFromClean": [
+      "data/context/1871/business_catalog.json",
+      "data/context/1871/business_placements.json",
+      "data/residents_1871/households/record_1871_aaron_b_mead.json",
+      "data/residents_1871/households/record_1871_albert_l_coe.json",
+      "data/residents_1871/households/record_1871_amos_s_alexander.json",
+      "data/residents_1871/households/record_1871_anthony_f_seeberger.json",
+      "data/residents_1871/households/record_1871_benjamin_a_breakey.json",
+      "data/residents_1871/households/record_1871_benjamin_e_gallup.json",
+      "data/residents_1871/households/record_1871_charles_a_schmidt.json",
+      "data/residents_1871/households/record_1871_charles_r_larrabee.json",
+      "data/residents_1871/households/record_1871_ebenezer_towner_root.json",
+      "data/residents_1871/households/record_1871_edmund_a_west.json",
+      "data/residents_1871/households/record_1871_francis_b_peabody.json",
+      "data/residents_1871/households/record_1871_francis_bradley.json",
+      "data/residents_1871/households/record_1871_george_f_root.json",
+      "data/residents_1871/households/record_1871_james_h_moore.json",
+      "data/residents_1871/households/record_1871_james_r_long.json",
+      "data/residents_1871/households/record_1871_john_j_janes.json",
+      "data/residents_1871/households/record_1871_john_k_stearns.json",
+      "data/residents_1871/households/record_1871_john_kessel.json",
+      "data/residents_1871/households/record_1871_joseph_w_merriam.json",
+      "data/residents_1871/households/record_1871_lester_legrand_bond.json",
+      "data/residents_1871/households/record_1871_lyman_baird.json",
+      "data/residents_1871/households/record_1871_monroe_heath.json",
+      "data/residents_1871/households/record_1871_robert_l_north.json",
+      "data/residents_1871/households/record_1871_silas_m_moore.json",
+      "data/residents_1871/households/record_1871_thomas_a_moran.json",
+      "data/residents_1871/households/record_1871_william_f_milligan.json",
+      "data/residents_1871/households/record_1871_william_j_english.json",
+      "data/sidecars/1835/sources/baird_warner_second_generation_2013.json",
+      "data/sidecars/1835/sources/chicago_directory_1870_71_dupage_house.json",
+      "data/sidecars/1835/sources/chicago_sun_times_baird_records_2021.json",
+      "data/sidecars/1835/sources/edwards_chicago_directory_1867.json",
+      "data/sidecars/1871/business_people.json",
+      "walk/js/directory-businesses-1871.js",
+      "walk/js/ghost-ground.js"
+    ],
+    "missingFromClean": [],
+    "changed": [
+      "1812/index.html",
+      "1835/index.html",
+      "1871/index.html",
+      "1880/index.html",
+      "1904/index.html",
+      "build.json",
+      "data/context/1871/detail-rings.json",
+      "data/context/1871/housing_count.json",
+      "data/context/1871/kit.json",
+      "data/context/1871/occupancy.json",
+      "data/lots/1871.json",
+      "data/prebuilt/1835/base.json",
+      "data/prebuilt/1835/frontage.json",
+      "data/prebuilt/1835/ground.json",
+      "data/prebuilt/1835/streets.json",
+      "data/prebuilt/1835/yards.json",
+      "data/reader/residents.json",
+      "data/sidecars/1812/sources/uses.json",
+      "data/sidecars/1835/sources/andreas_1885_v2.json",
+      "data/sidecars/1835/sources/andreas_1886_v3.json",
+      "data/sidecars/1835/sources/edwards_chicago_directory_1871.json",
+      "data/sidecars/1835/sources/index.json",
+      "data/sidecars/1871/people.json",
+      "data/sidecars/1871/residents_sources.json",
+      "data/sidecars/1871/sources/uses.json",
+      "data/sidecars/1904/sources/uses.json",
+      "packs/1812.json",
+      "packs/1835.json",
+      "packs/1871.json",
+      "packs/1904.json",
+      "packs/index.json",
+      "places/aon-lobby/index.html",
+      "places/wine-store/index.html",
+      "tickets.json",
+      "walk/css/navigator.css",
+      "walk/css/walk.css",
+      "walk/index.html",
+      "walk/js/apps/inspect-view.js",
+      "walk/js/apps/map-view.js",
+      "walk/js/apps/people-view.js",
+      "walk/js/buildings.js",
+      "walk/js/city-context.js",
+      "walk/js/confidence.js",
+      "walk/js/context.js",
+      "walk/js/destinations.js",
+      "walk/js/far-shadow.js",
+      "walk/js/fleet.js",
+      "walk/js/landmark-dress.js",
+      "walk/js/main.js",
+      "walk/js/nearby-menu.js",
+      "walk/js/people-directory.js",
+      "walk/js/railway.js",
+      "walk/js/terrain.js",
+      "walk/js/welcome.js"
+    ],
+    "changedGlbs": []
+  },
+  "iterations": [
+    {
+      "station": {
+        "local_e": 834,
+        "local_n": -77,
+        "yaw_deg": 0
+      },
+      "stagedMinusCleanMiB": {
+        "total": -1.991,
+        "jsHeap": -0.1208,
+        "arrayBuffers": -1.754,
+        "gpuBuffers": -0.1124,
+        "gpuTextures": -0.0038
+      }
+    },
+    {
+      "station": {
+        "local_e": 834,
+        "local_n": -77,
+        "yaw_deg": 180
+      },
+      "stagedMinusCleanMiB": {
+        "total": -15.1854,
+        "jsHeap": -4.1918,
+        "arrayBuffers": -10.8834,
+        "gpuBuffers": -0.1065,
+        "gpuTextures": -0.0037
+      }
+    },
+    {
+      "station": {
+        "local_e": 824,
+        "local_n": 201,
+        "yaw_deg": 180
+      },
+      "stagedMinusCleanMiB": {
+        "total": -5.2369,
+        "jsHeap": 5.8694,
+        "arrayBuffers": -10.9961,
+        "gpuBuffers": -0.1065,
+        "gpuTextures": -0.0037
+      }
+    },
+    {
+      "station": {
+        "local_e": 824,
+        "local_n": 201,
+        "yaw_deg": 270
+      },
+      "stagedMinusCleanMiB": {
+        "total": 0.2,
+        "jsHeap": 10.4411,
+        "arrayBuffers": -10.1192,
+        "gpuBuffers": -0.1183,
+        "gpuTextures": -0.0037
+      }
+    },
+    {
+      "station": {
+        "local_e": 330,
+        "local_n": 65,
+        "yaw_deg": 90
+      },
+      "stagedMinusCleanMiB": {
+        "total": 12.1246,
+        "jsHeap": 10.8229,
+        "arrayBuffers": 1.4236,
+        "gpuBuffers": -0.1183,
+        "gpuTextures": -0.0037
+      }
+    },
+    {
+      "station": {
+        "local_e": 330,
+        "local_n": 65,
+        "yaw_deg": 180
+      },
+      "stagedMinusCleanMiB": {
+        "total": 2.4907,
+        "jsHeap": 1.8461,
+        "arrayBuffers": 0.7665,
+        "gpuBuffers": -0.1183,
+        "gpuTextures": -0.0037
+      }
+    },
+    {
+      "station": {
+        "local_e": 1187,
+        "local_n": -36,
+        "yaw_deg": 270
+      },
+      "stagedMinusCleanMiB": {
+        "total": 3.9312,
+        "jsHeap": -5.982,
+        "arrayBuffers": 9.6846,
+        "gpuBuffers": 0.1489,
+        "gpuTextures": 0.0796
+      }
+    },
+    {
+      "station": {
+        "local_e": 1187,
+        "local_n": -36,
+        "yaw_deg": 180
+      },
+      "stagedMinusCleanMiB": {
+        "total": 21.9448,
+        "jsHeap": 12.3255,
+        "arrayBuffers": 9.3966,
+        "gpuBuffers": 0.1431,
+        "gpuTextures": 0.0796
+      }
+    },
+    {
+      "station": {
+        "local_e": -311,
+        "local_n": -1962,
+        "yaw_deg": 0
+      },
+      "stagedMinusCleanMiB": {
+        "total": -4.9284,
+        "jsHeap": -15.7056,
+        "arrayBuffers": 10.8991,
+        "gpuBuffers": -0.1183,
+        "gpuTextures": -0.0037
+      }
+    },
+    {
+      "station": {
+        "local_e": 834,
+        "local_n": -77,
+        "yaw_deg": 0
+      },
+      "stagedMinusCleanMiB": {
+        "total": 21.8001,
+        "jsHeap": -8.8099,
+        "arrayBuffers": 42.9934,
+        "gpuBuffers": -1.1095,
+        "gpuTextures": -11.2739
+      }
+    }
+  ]
+}
