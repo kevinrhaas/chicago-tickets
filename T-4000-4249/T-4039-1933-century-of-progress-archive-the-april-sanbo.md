@@ -24,3 +24,9 @@ decision_answer: null
 1933 Century of Progress: archive the April Sanborn registration and terrain traces.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+## Acceptance
+
+- Archive the identifiers, dimensions and hashes of the five April 1933 Sanborn views.
+- Verify two dated shoreline traces, disclose the fit and holdout distances, and check lagoon openings against the 1933 panorama.
+- Reproduce the registration and topology checks from the committed readings. T-4028 tracks the separate walkable terrain preview.
