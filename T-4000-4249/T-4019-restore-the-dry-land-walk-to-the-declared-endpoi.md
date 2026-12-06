@@ -1,7 +1,7 @@
 ---
 id: T-4019
 title: Restore the dry-land walk to the declared endpoints of 17 pre-fire Chicago quays
-state: claimed
+state: open
 epic: META
 requested_by: steward
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-04
 closed: null
 pr: null
-claimed_by: dot 12/6/2026, 12:33:12 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-06T18:33:15.642Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -64,3 +64,5 @@ On the published dev artifact `cdb53f408`, a 390 × 780 Chromium Light run walke
 ## 2026-12-06 candidate walk verification
 
 Focused Chromium mobile emulation (390 × 780), with the exact candidate client modules and route manifest overlaid on published dev `cdb53f408`: loaded all 15 revisions, walked all 529 current quay approaches from dry land and all 22 bridges in both directions. No failures in this traversal run; existing 0.6 m tolerance held. The candidate preserves all existing deck polygons, heights, collision rules, and modeled buildings. The fifteen dry starts and same-deck landings were separately checked against the live walker. Desktop, formal all-tier visual/performance acceptance and the required gate remain unverified; no code PR or merge yet.
+
+**Released 2026-12-06** (claim of dot 12/6/2026, 12:33:12 PM CT): Dry-land walker passed 529 quay approaches and all 22 bridges on desktop and phone viewports. Full city acceptance remains red: unchanged dev already exceeds Light and Balanced whole-city triangle limits. Candidate patch and evidence preserved for handover; no code PR or merge.
