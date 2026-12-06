@@ -96,6 +96,10 @@ T-4019 — Restore the dry-land walk to the declared endpoints of 17 pre-fire Ch
 T-4018 — Show the 1871 Union Depot yard telegraph pole and insulators at their reconstructed confidence grade
 T-4008 — Restore 4.5:1 contrast for the five small arrival telemetry and device labels across themes
 
+# --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
+T-4027 — 1893 Columbian Exposition: register historic maps and build a terrain-only Jackson Park and Midway preview
+T-4028 — 1933 Century of Progress: register historic maps and build a terrain-only Burnham Park and Northerly Island preview
+
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.
 # Order: the two card bugs from the review and the gold/silver/bronze grade colors, then E1 arrival, E2 the Navigator shell, the string table, E3 HUD, E4 Jaunts, E5 the
