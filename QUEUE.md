@@ -164,6 +164,5 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 #     waits: The owner's Apple Developer Program membership and Developer ID certificate (his Apple ID)
 # BLOCKED-TECH T-3958 (opened 2026-11-30, PIPELINE) — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded besi…
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
-T-4012 — Review and separate private MatterPak geometry in the built-in CPU worker
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign and Water Tower Map on cold and switched tiers
