@@ -1,7 +1,7 @@
 ---
 id: T-3990
 title: 1871 refine business locations from period maps, photographs and address anchors
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: T-3803
 opened: 2026-12-04
 closed: null
-pr: null
+pr: 2683
 claimed_by: run 12/4/2026, 8:10:19 AM CT
 blocked_on: null
 needs_bake: false
