@@ -178,3 +178,4 @@ T-4034 — Use-outline on the door, person or horse you are about to use, with a
 T-4035 — Falling snow and rain only where a record dates the weather
 T-4036 — Phones: free canvas picture memory after GPU upload
 T-4037 — Street sound muffled through walls and doors, open doors let it in
+T-4038 — Sharpen the picture when the frame governor lowers resolution
