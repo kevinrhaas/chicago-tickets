@@ -56,3 +56,7 @@ Use the actual walk_decks access paths and real walker in tools/smoke_city_1871.
 | `quay_south_branch_06_left_00` | 1.80 | 3.32 |
 
 The decks above are at 3.32 m. All endpoint distances should be below 0.6 m. The south-branch 00 right 08 case also finishes below its deck.
+
+## 2026-12-06 current-dev reproduction
+
+On the published dev artifact `cdb53f408`, a 390 × 780 Chromium Light run walked the current inventory of 529 quays. 514 reached their endpoints and 15 did not. The older 540 inventory is not the current artifact's; this check did not remove any decks. Thirteen of the 15 declared straight approaches have all three sampled waypoints in the solid bounds of modeled grain elevators (Wheeler, Galena, Munger & Armour, Illinois River, National, Armour & Dole, Rock Island A and B). The two others, `quay_south_branch_00_right_10_p2` and `quay_south_branch_04_right_11`, meet contextual building collision. Diagnostic rerun reproduced all 15 and observed no people or trains causing the stops. Do not weaken footprints, the 0.6 m tolerance, or the deck heights. First check for actually continuous open boards reached from land alongside the elevator rather than routing through its nominal center. No fix or desktop/full gate result yet.
