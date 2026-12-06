@@ -1,7 +1,7 @@
 ---
 id: T-4029
 title: 1893 Jackson Park: archive the first dated map registration and checked shoreline traces
-state: claimed
+state: open
 epic: GROUND
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: T-4027
 opened: 2026-12-06
 closed: null
 pr: null
-claimed_by: dot 12/6/2026, 3:25:50 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-06T21:26:05.136Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -29,3 +29,4 @@ decision_answer: null
 - Write down the reusable 1871 construction/validation order for follow-on slices. No runtime data, launcher, generated asset, or 1904 changes. This piece does not satisfy T-4027’s terrain preview.
 - Open a separate PR to dev after required foreground checks; do not mark ready or merge without the actual expected-head pass and required reviews.
 
+**Released 2026-12-06** (claim of dot 12/6/2026, 3:25:50 PM CT): Recovered the staged source slice and reproduced all eight geometries against current dev a4ac6c62ae (6.49 m internal control fit; not independent accuracy). The earlier cloud working tree disappeared; the bounded recovery of a full checkout timed out before the required four local gate parts could start. No code commit, branch, PR or merge. Candidate preserved for an executor with a complete, durable checkout. The terrain-preview work in T-4027 remains separate.
