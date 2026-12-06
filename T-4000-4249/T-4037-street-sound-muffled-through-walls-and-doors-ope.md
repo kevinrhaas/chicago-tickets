@@ -1,7 +1,7 @@
 ---
 id: T-4037
 title: Street sound muffled through walls and doors, open doors let it in
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-06
 closed: null
 pr: null
-claimed_by: null
+claimed_by: Claude thread: Find ideas from four 3D city projects 12/6/2026, 3:42:47 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-06T21:42:48.687Z
 decision: null
 decision_answer: null
 ---
