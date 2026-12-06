@@ -1,0 +1,722 @@
+{
+  "desktop/overview": {
+    "triangles": 647495,
+    "registryIDs": 236,
+    "selectedRanges": 1925,
+    "variants": {
+      "noColourPair": 279276,
+      "coarse": 368219
+    },
+    "eligibleFurtherReductionTriangles": 0,
+    "eligibleRanges": 0,
+    "largest": [
+      [
+        "grand_pacific_hotel_1871",
+        34984
+      ],
+      [
+        "cook_county_court_house_1871",
+        21820
+      ],
+      [
+        "field_leiter_1871",
+        9753
+      ],
+      [
+        "michigan_southern_rock_island_depot_1871",
+        9483
+      ],
+      [
+        "lill_diversey_brewery_1871",
+        9453
+      ],
+      [
+        "bigelow_house_1871",
+        9169
+      ],
+      [
+        "sherman_house_1871",
+        9004
+      ],
+      [
+        "park_row_1871",
+        8598
+      ]
+    ],
+    "activePixelLimits": [
+      1.5
+    ],
+    "largestOwnerSphereEnvelopePx": {
+      "grand_pacific_hotel_1871": [
+        706.85,
+        476.18,
+        725.37,
+        495.95
+      ],
+      "cook_county_court_house_1871": [
+        802.44,
+        476.81,
+        818.72,
+        493.25
+      ],
+      "field_leiter_1871": [
+        805.64,
+        530.1,
+        815.79,
+        540.18
+      ],
+      "michigan_southern_rock_island_depot_1871": [
+        688.11,
+        467.57,
+        711.15,
+        489.61
+      ],
+      "lill_diversey_brewery_1871": [
+        1052.54,
+        577.99,
+        1086.67,
+        607.77
+      ],
+      "bigelow_house_1871": [
+        723.11,
+        501.81,
+        735.0,
+        515.76
+      ],
+      "sherman_house_1871": [
+        821.36,
+        481.37,
+        834.82,
+        494.97
+      ],
+      "park_row_1871": [
+        516.96,
+        583.55,
+        537.74,
+        603.79
+      ]
+    },
+    "buffer": [
+      1280,
+      800
+    ],
+    "worldCamera": [
+      -2.220446049250313e-16,
+      0,
+      -1,
+      0,
+      -0.7986355100472928,
+      0.6018150231520483,
+      1.6653345369377348e-16,
+      0,
+      0.6018150231520484,
+      0.7986355100472928,
+      -2.220446049250313e-16,
+      0,
+      3000,
+      4204,
+      1400,
+      1
+    ]
+  },
+  "desktop/east80": {
+    "triangles": 647489,
+    "registryIDs": 237,
+    "selectedRanges": 1924,
+    "variants": {
+      "noColourPair": 279270,
+      "coarse": 368219
+    },
+    "eligibleFurtherReductionTriangles": 0,
+    "eligibleRanges": 0,
+    "largest": [
+      [
+        "grand_pacific_hotel_1871",
+        34984
+      ],
+      [
+        "cook_county_court_house_1871",
+        21820
+      ],
+      [
+        "field_leiter_1871",
+        9753
+      ],
+      [
+        "michigan_southern_rock_island_depot_1871",
+        9483
+      ],
+      [
+        "lill_diversey_brewery_1871",
+        9453
+      ],
+      [
+        "bigelow_house_1871",
+        9169
+      ],
+      [
+        "sherman_house_1871",
+        9004
+      ],
+      [
+        "park_row_1871",
+        8598
+      ]
+    ],
+    "activePixelLimits": [
+      1.5
+    ],
+    "largestOwnerSphereEnvelopePx": {
+      "grand_pacific_hotel_1871": [
+        706.19,
+        465.35,
+        724.53,
+        484.95
+      ],
+      "cook_county_court_house_1871": [
+        800.84,
+        465.97,
+        816.95,
+        482.27
+      ],
+      "field_leiter_1871": [
+        803.94,
+        518.27,
+        813.98,
+        528.23
+      ],
+      "michigan_southern_rock_island_depot_1871": [
+        687.64,
+        456.92,
+        710.45,
+        478.73
+      ],
+      "lill_diversey_brewery_1871": [
+        1048.12,
+        565.1,
+        1081.8,
+        594.44
+      ],
+      "bigelow_house_1871": [
+        722.27,
+        490.51,
+        734.04,
+        504.33
+      ],
+      "sherman_house_1871": [
+        819.57,
+        470.47,
+        832.89,
+        483.95
+      ],
+      "park_row_1871": [
+        518.29,
+        570.6,
+        538.84,
+        590.52
+      ]
+    },
+    "buffer": [
+      1280,
+      800
+    ],
+    "worldCamera": [
+      -2.220446049250313e-16,
+      0,
+      -1,
+      0,
+      -0.7986355100472928,
+      0.6018150231520483,
+      1.6653345369377348e-16,
+      0,
+      0.6018150231520484,
+      0.7986355100472928,
+      -2.220446049250313e-16,
+      0,
+      3080,
+      4204,
+      1400,
+      1
+    ]
+  },
+  "desktop/yaw10": {
+    "triangles": 630042,
+    "registryIDs": 228,
+    "selectedRanges": 1872,
+    "variants": {
+      "noColourPair": 270798,
+      "coarse": 359244
+    },
+    "eligibleFurtherReductionTriangles": 0,
+    "eligibleRanges": 0,
+    "largest": [
+      [
+        "grand_pacific_hotel_1871",
+        34984
+      ],
+      [
+        "cook_county_court_house_1871",
+        21820
+      ],
+      [
+        "field_leiter_1871",
+        9753
+      ],
+      [
+        "michigan_southern_rock_island_depot_1871",
+        9483
+      ],
+      [
+        "lill_diversey_brewery_1871",
+        9453
+      ],
+      [
+        "bigelow_house_1871",
+        9169
+      ],
+      [
+        "sherman_house_1871",
+        9004
+      ],
+      [
+        "park_row_1871",
+        8598
+      ]
+    ],
+    "activePixelLimits": [
+      1.5
+    ],
+    "largestOwnerSphereEnvelopePx": {
+      "grand_pacific_hotel_1871": [
+        775.99,
+        492.92,
+        795.04,
+        512.96
+      ],
+      "cook_county_court_house_1871": [
+        874.72,
+        508.28,
+        891.87,
+        525.16
+      ],
+      "field_leiter_1871": [
+        870.84,
+        562.5,
+        881.5,
+        572.93
+      ],
+      "michigan_southern_rock_island_depot_1871": [
+        758.05,
+        481.6,
+        781.61,
+        503.96
+      ],
+      "lill_diversey_brewery_1871": [
+        1129.19,
+        656.73,
+        1167.19,
+        689.41
+      ],
+      "bigelow_house_1871": [
+        789.47,
+        520.75,
+        801.72,
+        534.89
+      ],
+      "sherman_house_1871": [
+        894.06,
+        515.7,
+        908.36,
+        529.65
+      ],
+      "park_row_1871": [
+        573.02,
+        569.62,
+        593.29,
+        589.76
+      ]
+    },
+    "buffer": [
+      1280,
+      800
+    ],
+    "worldCamera": [
+      -0.17364817766693053,
+      5.551115123125783e-17,
+      -0.9848077530122082,
+      0,
+      -0.7865024421254332,
+      0.6018150231520483,
+      0.1386816009398119,
+      0,
+      0.5926721006793588,
+      0.7986355100472928,
+      -0.10450408206293504,
+      0,
+      3000,
+      4204,
+      1400,
+      1
+    ]
+  },
+  "mobile/overview": {
+    "triangles": 464091,
+    "registryIDs": 162,
+    "selectedRanges": 1135,
+    "variants": {
+      "coarse": 288725,
+      "noColourPair": 175366
+    },
+    "eligibleFurtherReductionTriangles": 0,
+    "eligibleRanges": 0,
+    "largest": [
+      [
+        "grand_pacific_hotel_1871",
+        34984
+      ],
+      [
+        "cook_county_court_house_1871",
+        21820
+      ],
+      [
+        "field_leiter_1871",
+        9721
+      ],
+      [
+        "michigan_southern_rock_island_depot_1871",
+        9483
+      ],
+      [
+        "bigelow_house_1871",
+        9051
+      ],
+      [
+        "sherman_house_1871",
+        9004
+      ],
+      [
+        "park_row_1871",
+        8598
+      ],
+      [
+        "honore_block_1871",
+        7128
+      ]
+    ],
+    "activePixelLimits": [
+      1.5
+    ],
+    "largestOwnerSphereEnvelopePx": {
+      "grand_pacific_hotel_1871": [
+        226.64,
+        426.05,
+        235.41,
+        435.41
+      ],
+      "cook_county_court_house_1871": [
+        271.88,
+        426.35,
+        279.59,
+        434.13
+      ],
+      "field_leiter_1871": [
+        273.4,
+        451.58,
+        278.2,
+        456.35
+      ],
+      "michigan_southern_rock_island_depot_1871": [
+        217.77,
+        421.98,
+        228.67,
+        432.41
+      ],
+      "bigelow_house_1871": [
+        234.33,
+        438.19,
+        239.96,
+        444.79
+      ],
+      "sherman_house_1871": [
+        280.84,
+        428.51,
+        287.21,
+        434.95
+      ],
+      "park_row_1871": [
+        136.77,
+        476.87,
+        146.6,
+        486.46
+      ],
+      "honore_block_1871": [
+        245.74,
+        438.58,
+        250.92,
+        444.01
+      ]
+    },
+    "buffer": [
+      390,
+      780
+    ],
+    "worldCamera": [
+      -2.220446049250313e-16,
+      0,
+      -1,
+      0,
+      -0.7986355100472928,
+      0.6018150231520483,
+      1.6653345369377348e-16,
+      0,
+      0.6018150231520484,
+      0.7986355100472928,
+      -2.220446049250313e-16,
+      0,
+      3000,
+      4204,
+      1400,
+      1
+    ]
+  },
+  "mobile/east80": {
+    "triangles": 476440,
+    "registryIDs": 164,
+    "selectedRanges": 1150,
+    "variants": {
+      "coarse": 298387,
+      "noColourPair": 178053
+    },
+    "eligibleFurtherReductionTriangles": 0,
+    "eligibleRanges": 0,
+    "largest": [
+      [
+        "grand_pacific_hotel_1871",
+        34984
+      ],
+      [
+        "cook_county_court_house_1871",
+        21820
+      ],
+      [
+        "field_leiter_1871",
+        9721
+      ],
+      [
+        "michigan_southern_rock_island_depot_1871",
+        9483
+      ],
+      [
+        "lill_diversey_brewery_1871",
+        9349
+      ],
+      [
+        "bigelow_house_1871",
+        9051
+      ],
+      [
+        "sherman_house_1871",
+        9004
+      ],
+      [
+        "park_row_1871",
+        8598
+      ]
+    ],
+    "activePixelLimits": [
+      1.5
+    ],
+    "largestOwnerSphereEnvelopePx": {
+      "grand_pacific_hotel_1871": [
+        226.33,
+        420.93,
+        235.01,
+        430.21
+      ],
+      "cook_county_court_house_1871": [
+        271.13,
+        421.23,
+        278.75,
+        428.94
+      ],
+      "field_leiter_1871": [
+        272.59,
+        445.98,
+        277.34,
+        450.69
+      ],
+      "michigan_southern_rock_island_depot_1871": [
+        217.55,
+        416.94,
+        228.34,
+        427.26
+      ],
+      "lill_diversey_brewery_1871": [
+        388.16,
+        468.14,
+        403.61,
+        482.03
+      ],
+      "bigelow_house_1871": [
+        233.94,
+        432.84,
+        239.51,
+        439.38
+      ],
+      "sherman_house_1871": [
+        279.99,
+        423.35,
+        286.29,
+        429.74
+      ],
+      "park_row_1871": [
+        137.4,
+        470.74,
+        147.12,
+        480.17
+      ]
+    },
+    "buffer": [
+      390,
+      780
+    ],
+    "worldCamera": [
+      -2.220446049250313e-16,
+      0,
+      -1,
+      0,
+      -0.7986355100472928,
+      0.6018150231520483,
+      1.6653345369377348e-16,
+      0,
+      0.6018150231520484,
+      0.7986355100472928,
+      -2.220446049250313e-16,
+      0,
+      3080,
+      4204,
+      1400,
+      1
+    ]
+  },
+  "mobile/yaw10": {
+    "triangles": 441719,
+    "registryIDs": 150,
+    "selectedRanges": 1074,
+    "variants": {
+      "coarse": 272976,
+      "noColourPair": 168743
+    },
+    "eligibleFurtherReductionTriangles": 0,
+    "eligibleRanges": 0,
+    "largest": [
+      [
+        "grand_pacific_hotel_1871",
+        34984
+      ],
+      [
+        "cook_county_court_house_1871",
+        21820
+      ],
+      [
+        "field_leiter_1871",
+        9721
+      ],
+      [
+        "michigan_southern_rock_island_depot_1871",
+        9483
+      ],
+      [
+        "bigelow_house_1871",
+        9051
+      ],
+      [
+        "sherman_house_1871",
+        9004
+      ],
+      [
+        "park_row_1871",
+        8598
+      ],
+      [
+        "honore_block_1871",
+        7128
+      ]
+    ],
+    "activePixelLimits": [
+      1.5
+    ],
+    "largestOwnerSphereEnvelopePx": {
+      "grand_pacific_hotel_1871": [
+        259.37,
+        433.98,
+        268.38,
+        443.47
+      ],
+      "cook_county_court_house_1871": [
+        306.09,
+        441.25,
+        314.21,
+        449.24
+      ],
+      "field_leiter_1871": [
+        304.26,
+        466.91,
+        309.3,
+        471.85
+      ],
+      "michigan_southern_rock_island_depot_1871": [
+        250.87,
+        428.62,
+        262.02,
+        439.2
+      ],
+      "bigelow_house_1871": [
+        265.74,
+        447.15,
+        271.54,
+        453.84
+      ],
+      "sherman_house_1871": [
+        315.25,
+        444.76,
+        322.02,
+        451.36
+      ],
+      "park_row_1871": [
+        163.3,
+        470.28,
+        172.89,
+        479.81
+      ],
+      "honore_block_1871": [
+        277.43,
+        449.3,
+        282.8,
+        454.85
+      ]
+    },
+    "buffer": [
+      390,
+      780
+    ],
+    "worldCamera": [
+      -0.17364817766693053,
+      5.551115123125783e-17,
+      -0.9848077530122082,
+      0,
+      -0.7865024421254332,
+      0.6018150231520483,
+      0.1386816009398119,
+      0,
+      0.5926721006793588,
+      0.7986355100472928,
+      -0.10450408206293504,
+      0,
+      3000,
+      4204,
+      1400,
+      1
+    ]
+  }
+}
