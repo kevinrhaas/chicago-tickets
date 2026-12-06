@@ -173,3 +173,4 @@ T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign
 T-4030 — People, horses and wagons catch lamp, window and fire light at night
 T-4031 — Guide me: walking directions on the minimap with a bearing, re-planned when you stray
 T-4032 — Real moon and stars for each scene's date and hour; moon phase sets night brightness
+T-4033 — Readable documents in the world: pick up a cited newspaper, handbill or letter
