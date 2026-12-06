@@ -21,6 +21,10 @@ decision: null
 decision_answer: null
 ---
 
-Use-outline on the door, person or horse you are about to use, with a Settings on/off switch.
+Kevin 2026-12-06: idea from The Dark Mod's frob outline (GPLv3 engine, same licence as this repo; may port with credit). Kevin: "lets make that an option we can turn on or off".
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:**
+- A subtle outline (or rim highlight) on the one thing the visitor is about to use: door, gate, person, horse/vehicle, readable, whatever the use key/tap would act on now, from the existing target/interaction probe (target.js, interact.js).
+- Settings switch to turn it on/off (default on), stored like the other Show settings; works for keyboard, touch and gamepad targets.
+- At most one extra draw of the one object; nothing when nothing is targeted; phones and UHD 630 budget kept.
+- Screenshots on/off, desktop and phone, rendered in the PR body.

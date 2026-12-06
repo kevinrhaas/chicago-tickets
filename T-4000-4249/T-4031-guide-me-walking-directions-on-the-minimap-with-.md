@@ -21,6 +21,10 @@ decision: null
 decision_answer: null
 ---
 
-Guide me: walking directions on the minimap with a bearing, re-planned when you stray.
+Kevin 2026-12-06: idea from Purdue After Rain's walking directions (ideas only, write our own).
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:**
+- Go to / Map / Jaunt stops offer "Guide me" beside the existing travel choices: the visitor walks themselves; the route (from route.js, the same planner auto-travel uses) is drawn on the minimap inset and the pop-out map, with a bearing/distance chip that updates as they walk.
+- Re-plans when the visitor strays more than a set distance off the line; clears on arrival with a short arrival notice; Esc/clear button cancels.
+- Works in every year, keyboard, touch and gamepad; terse HUD style matching the Navigator; Spanish strings.
+- Phone 390x780 and desktop screenshots in the PR body; no frame cost beyond a polyline on the 2D map.

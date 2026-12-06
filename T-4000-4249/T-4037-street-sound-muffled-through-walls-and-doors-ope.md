@@ -21,6 +21,9 @@ decision: null
 decision_answer: null
 ---
 
-Street sound muffled through walls and doors, open doors let it in.
+Kevin 2026-12-06: idea from The Dark Mod's sound propagation (SndProp; GPLv3, may port with credit).
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:**
+- When the visitor is inside a building (or behind it from a source), street, crowd, transport and fire sounds are muffled (lower gain and low-pass) by the walls between, and an open door or window toward the source lets more through; walking out restores them smoothly.
+- Uses the existing audio graph (city-audio.js, transport-audio.js, work-audio.js, habitat-audio.js) and existing door/floor data; no per-frame raycasts beyond a cheap budget.
+- Works in each year where there are enterable places; a short before/after audio description and a screenshot of where it was tested in the PR.

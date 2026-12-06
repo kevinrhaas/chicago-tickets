@@ -21,6 +21,13 @@ decision: null
 decision_answer: null
 ---
 
-Real moon and stars for each scene's date and hour; moon phase sets night brightness.
+Kevin 2026-12-06: idea from World Explorer 3D's astronomical sky (ideas only; their code is source-available, no derivatives: write our own from public formulas, e.g. Meeus, or a BSD/MIT/public-domain library).
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Our night is liberty L-night-grade-3331: "No moon, starlight or airglow is measured".
+
+**Acceptance:**
+- The moon drawn at its computed position, phase and brightness for each scene's date, hour and place (Chicago); naked-eye stars from a public-domain catalogue (e.g. Yale Bright Star Catalogue, mag <= ~5) at their positions for that date and hour, fading with twilight and hidden by clouds.
+- Moon phase and altitude set the night key/fill brightness (moonless nights darker, full moon brighter), within limits that keep the town walkable; the L-night-grade-3331 liberty is updated to say what is now calculated and what is still chosen.
+- Check the computed phase for a few dated nights (incl. 1871 Oct 8-9) against a published almanac/ephemeris and record that in the PR.
+- About one or two draws added, nothing by day; UHD 630 and phone costs measured.
+- Night screenshots before/after, desktop and phone, rendered in the PR body.

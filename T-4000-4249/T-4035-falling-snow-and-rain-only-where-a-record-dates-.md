@@ -21,6 +21,11 @@ decision: null
 decision_answer: null
 ---
 
-Falling snow and rain only where a record dates the weather.
+Kevin 2026-12-06: idea from Purdue After Rain's precipitation (ideas only, write our own), widened by Kevin: "for snow and rain that should be like clouds, can turn them on and off and be controlled, the whole weather settings including wind speed and have 'auto' so it's all automatically decided based on the day and time of the year and the likely forecasted weather if no actual record exists".
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:**
+- A Weather settings group like the clouds setting: Auto (default) or manual; manual controls for precipitation (none / rain / snow), intensity, wind speed (and direction), and clouds tied in.
+- Auto decides from the scene's date and hour: the dated record where one exists (e.g. Signal Service observations for Chicago from late 1870; the 1871 fire's dry SW gale; documented storms), otherwise likely weather from Chicago climate normals for that day of year (rain/snow chance, typical wind). Each source cited; climate-based choices recorded as a liberty in docs/LIBERTIES.md.
+- Falling rain and snow drawn in a camera-relative box (one draw each, counts by detail tier), drifting with the wind; wind also drives the existing garden/tree/flag wind where hooks exist; snow on the ground stays the season's.
+- Jaunts that own their hour keep their weather consistent with their words.
+- Frame cost measured on UHD 630 class and phone; screenshots of rain, snow and Auto in the PR body.

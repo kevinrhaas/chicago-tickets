@@ -21,6 +21,10 @@ decision: null
 decision_answer: null
 ---
 
-Readable documents in the world: pick up a cited newspaper, handbill or letter.
+Kevin 2026-12-06: idea from The Dark Mod's readables (GPLv3 engine, same licence as this repo; no Dark Mod art, it is CC BY-NC-SA).
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:**
+- In each year, a first set of readable documents placed in the world where they belong (newspaper on a counter, handbill/broadside on a wall, letter on a desk) drawn from our existing cited source records (data/sources): looking at one and pressing the use key / tapping opens a reader card showing its transcribed text (or the excerpt we hold) with its citation and image where we have one.
+- Only real records: nothing invented; placement that is ours is a liberty in docs/LIBERTIES.md.
+- Reader works with keyboard, touch, gamepad, reading-level and Spanish UI; readables can be found in the notebook/met-found if that fits.
+- Screenshots desktop and phone in the PR body.
