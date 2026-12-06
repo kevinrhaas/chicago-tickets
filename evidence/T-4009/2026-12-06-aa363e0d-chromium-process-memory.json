@@ -1,0 +1,1125 @@
+{
+ "commit": "aa363e0d39ba096130e4bde3612a3e1442c38b66",
+ "tree": "5792574c0cdfe899e3c434a931726299fc174e72",
+ "manifestSha256": "07ad7dec9d0ea37d081bf1f7da05cbedd6ac14e396f26c92a54f4ea71d6749db",
+ "environment": "Cloud Linux, Chromium 154.0.8037.57 headless, emulated phone, software graphics. Single fresh browser with about:blank measured before navigation; app loaded via its frozen 1871 entry. Host-side reads of kernel smaps_rollup for browser-reported PIDs plus their descendant processes after each ordinary formula reading. Gate formula and station sequence unchanged. Detailed non-deterministic Chromium memory-infra dump after final station only. No forced GC requested. Process samples are sequential, proportional (PSS) includes shared mappings by ownership; sum of RSS double-counts them. GPU, JS backing and other meter estimates overlap process PSS; do not sum or subtract them as independent allocations.",
+ "sourceFiles": {
+  "meter.mjs": "310004ae2d0860948f07203af7853aac4eb6a03fbaa6c53770d2b242e0a60107",
+  "process.mjs": "b51a9af912dab15a7e458769f36dc8e52782bd1e03589ff32e81ad4d26a09b47",
+  "process.json": "8280bd041dc0c47afae91b8882b09504691eb7d71c7a7fde610483449606a8b6",
+  "result.json": "636bd66cf7693c824d9529cda5e06b78080f340c888f3b76772973aae82404d5",
+  "native.json": "2667fae9b50289aa1e8ce012d0c7351a2dfc6199fba036cf7a2dbf4fc5dd9a5c",
+  "run.log": "5f8f15429e3a8c3534631469b5300208798891c8075470b5725f270109b9830c"
+ },
+ "processSamples": [
+  {
+   "phase": "blank",
+   "startUTC": "2026-12-06T04:13:05.102Z",
+   "intervalMs": 299,
+   "processCount": 9,
+   "unreadable": [],
+   "MiB": {
+    "Rss": 488.15,
+    "Pss": 237.53,
+    "Pss_Anon": 124.63,
+    "Pss_File": 109.01,
+    "Pss_Shmem": 3.88,
+    "Private_Dirty": 98.53,
+    "Private_Clean": 48.75,
+    "SwapPss": 0.0
+   },
+   "rolePssMiB": {
+    "browser": 86.07,
+    "renderer": 70.34,
+    "GPU": 19.52,
+    "network.mojom.NetworkService": 28.88,
+    "storage.mojom.StorageService": 5.54,
+    "descendant": 27.18
+   }
+  },
+  {
+   "phase": "settled-spawn",
+   "startUTC": "2026-12-06T04:15:36.505Z",
+   "intervalMs": 1426,
+   "processCount": 9,
+   "unreadable": [],
+   "MiB": {
+    "Rss": 2582.67,
+    "Pss": 2289.11,
+    "Pss_Anon": 2092.88,
+    "Pss_File": 147.48,
+    "Pss_Shmem": 48.75,
+    "Private_Dirty": 2089.58,
+    "Private_Clean": 71.38,
+    "SwapPss": 0.0
+   },
+   "rolePssMiB": {
+    "browser": 97.29,
+    "renderer": 1420.05,
+    "GPU": 655.38,
+    "network.mojom.NetworkService": 83.37,
+    "storage.mojom.StorageService": 5.86,
+    "descendant": 27.15
+   }
+  },
+  {
+   "phase": "station-1",
+   "startUTC": "2026-12-06T04:15:53.629Z",
+   "intervalMs": 582,
+   "processCount": 9,
+   "unreadable": [],
+   "MiB": {
+    "Rss": 2622.36,
+    "Pss": 2327.77,
+    "Pss_Anon": 2131.03,
+    "Pss_File": 147.52,
+    "Pss_Shmem": 49.22,
+    "Private_Dirty": 2127.26,
+    "Private_Clean": 71.39,
+    "SwapPss": 0.0
+   },
+   "rolePssMiB": {
+    "browser": 97.73,
+    "renderer": 1444.1,
+    "GPU": 672.63,
+    "network.mojom.NetworkService": 80.29,
+    "storage.mojom.StorageService": 5.87,
+    "descendant": 27.15
+   },
+   "gateFormulainMiB": {
+    "total": 973.53,
+    "jsHeap": 287.29,
+    "arrayBuffers": 340.26,
+    "gpuBuffers": 206.72,
+    "gpuTextures": 139.26
+   },
+   "camera": [
+    834,
+    -77,
+    0
+   ],
+   "sources": 54,
+   "pending": 0
+  },
+  {
+   "phase": "station-2",
+   "startUTC": "2026-12-06T04:16:09.332Z",
+   "intervalMs": 520,
+   "processCount": 9,
+   "unreadable": [],
+   "MiB": {
+    "Rss": 2680.11,
+    "Pss": 2386.25,
+    "Pss_Anon": 2188.21,
+    "Pss_File": 147.56,
+    "Pss_Shmem": 50.47,
+    "Private_Dirty": 2186.42,
+    "Private_Clean": 71.43,
+    "SwapPss": 0.0
+   },
+   "rolePssMiB": {
+    "browser": 99.83,
+    "renderer": 1462.83,
+    "GPU": 706.26,
+    "network.mojom.NetworkService": 84.29,
+    "storage.mojom.StorageService": 5.88,
+    "descendant": 27.15
+   },
+   "gateFormulainMiB": {
+    "total": 1018.88,
+    "jsHeap": 294.62,
+    "arrayBuffers": 349.31,
+    "gpuBuffers": 235.48,
+    "gpuTextures": 139.47
+   },
+   "camera": [
+    834,
+    -77,
+    180
+   ],
+   "sources": 54,
+   "pending": 0
+  },
+  {
+   "phase": "station-3",
+   "startUTC": "2026-12-06T04:16:59.492Z",
+   "intervalMs": 1181,
+   "processCount": 9,
+   "unreadable": [],
+   "MiB": {
+    "Rss": 2619.1,
+    "Pss": 2325.61,
+    "Pss_Anon": 2128.56,
+    "Pss_File": 147.59,
+    "Pss_Shmem": 49.45,
+    "Private_Dirty": 2126.14,
+    "Private_Clean": 71.45,
+    "SwapPss": 0.0
+   },
+   "rolePssMiB": {
+    "browser": 101.9,
+    "renderer": 1353.45,
+    "GPU": 752.91,
+    "network.mojom.NetworkService": 84.34,
+    "storage.mojom.StorageService": 5.86,
+    "descendant": 27.15
+   },
+   "gateFormulainMiB": {
+    "total": 1057.16,
+    "jsHeap": 320.64,
+    "arrayBuffers": 353.09,
+    "gpuBuffers": 241.2,
+    "gpuTextures": 142.22
+   },
+   "camera": [
+    824,
+    201,
+    180
+   ],
+   "sources": 54,
+   "pending": 0
+  },
+  {
+   "phase": "station-4",
+   "startUTC": "2026-12-06T04:17:10.606Z",
+   "intervalMs": 534,
+   "processCount": 9,
+   "unreadable": [],
+   "MiB": {
+    "Rss": 2653.5,
+    "Pss": 2359.77,
+    "Pss_Anon": 2162.45,
+    "Pss_File": 147.62,
+    "Pss_Shmem": 49.7,
+    "Private_Dirty": 2160.03,
+    "Private_Clean": 71.47,
+    "SwapPss": 0.0
+   },
+   "rolePssMiB": {
+    "browser": 101.97,
+    "renderer": 1349.23,
+    "GPU": 791.11,
+    "network.mojom.NetworkService": 84.43,
+    "storage.mojom.StorageService": 5.87,
+    "descendant": 27.15
+   },
+   "gateFormulainMiB": {
+    "total": 1071.96,
+    "jsHeap": 308.22,
+    "arrayBuffers": 353.49,
+    "gpuBuffers": 267.82,
+    "gpuTextures": 142.44
+   },
+   "camera": [
+    824,
+    201,
+    270
+   ],
+   "sources": 54,
+   "pending": 0
+  },
+  {
+   "phase": "station-5",
+   "startUTC": "2026-12-06T04:17:33.059Z",
+   "intervalMs": 373,
+   "processCount": 9,
+   "unreadable": [],
+   "MiB": {
+    "Rss": 2667.64,
+    "Pss": 2374.12,
+    "Pss_Anon": 2177.13,
+    "Pss_File": 147.62,
+    "Pss_Shmem": 49.36,
+    "Private_Dirty": 2174.59,
+    "Private_Clean": 71.47,
+    "SwapPss": 0.0
+   },
+   "rolePssMiB": {
+    "browser": 101.95,
+    "renderer": 1359.74,
+    "GPU": 795.03,
+    "network.mojom.NetworkService": 84.39,
+    "storage.mojom.StorageService": 5.86,
+    "descendant": 27.15
+   },
+   "gateFormulainMiB": {
+    "total": 1105.88,
+    "jsHeap": 334.02,
+    "arrayBuffers": 361.12,
+    "gpuBuffers": 268.79,
+    "gpuTextures": 141.95
+   },
+   "camera": [
+    330,
+    65,
+    90
+   ],
+   "sources": 54,
+   "pending": 0
+  },
+  {
+   "phase": "station-6",
+   "startUTC": "2026-12-06T04:17:44.240Z",
+   "intervalMs": 218,
+   "processCount": 9,
+   "unreadable": [],
+   "MiB": {
+    "Rss": 2670.72,
+    "Pss": 2376.95,
+    "Pss_Anon": 2179.72,
+    "Pss_File": 147.62,
+    "Pss_Shmem": 49.61,
+    "Private_Dirty": 2177.18,
+    "Private_Clean": 71.47,
+    "SwapPss": 0.0
+   },
+   "rolePssMiB": {
+    "browser": 101.95,
+    "renderer": 1361.02,
+    "GPU": 796.6,
+    "network.mojom.NetworkService": 84.37,
+    "storage.mojom.StorageService": 5.86,
+    "descendant": 27.15
+   },
+   "gateFormulainMiB": {
+    "total": 1107.7,
+    "jsHeap": 333.15,
+    "arrayBuffers": 360.65,
+    "gpuBuffers": 271.82,
+    "gpuTextures": 142.08
+   },
+   "camera": [
+    330,
+    65,
+    180
+   ],
+   "sources": 54,
+   "pending": 0
+  },
+  {
+   "phase": "station-7",
+   "startUTC": "2026-12-06T04:18:15.340Z",
+   "intervalMs": 1194,
+   "processCount": 9,
+   "unreadable": [],
+   "MiB": {
+    "Rss": 2693.32,
+    "Pss": 2399.8,
+    "Pss_Anon": 2202.75,
+    "Pss_File": 147.68,
+    "Pss_Shmem": 49.36,
+    "Private_Dirty": 2200.23,
+    "Private_Clean": 71.53,
+    "SwapPss": 0.0
+   },
+   "rolePssMiB": {
+    "browser": 101.93,
+    "renderer": 1371.32,
+    "GPU": 809.15,
+    "network.mojom.NetworkService": 84.37,
+    "storage.mojom.StorageService": 5.87,
+    "descendant": 27.15
+   },
+   "gateFormulainMiB": {
+    "total": 1123.68,
+    "jsHeap": 329.12,
+    "arrayBuffers": 367.03,
+    "gpuBuffers": 277.99,
+    "gpuTextures": 149.54
+   },
+   "camera": [
+    1187,
+    -36,
+    270
+   ],
+   "sources": 54,
+   "pending": 0
+  },
+  {
+   "phase": "station-8",
+   "startUTC": "2026-12-06T04:18:29.333Z",
+   "intervalMs": 514,
+   "processCount": 9,
+   "unreadable": [],
+   "MiB": {
+    "Rss": 2706.1,
+    "Pss": 2412.55,
+    "Pss_Anon": 2215.29,
+    "Pss_File": 147.68,
+    "Pss_Shmem": 49.58,
+    "Private_Dirty": 2212.95,
+    "Private_Clean": 71.53,
+    "SwapPss": 0.0
+   },
+   "rolePssMiB": {
+    "browser": 101.93,
+    "renderer": 1371.73,
+    "GPU": 821.5,
+    "network.mojom.NetworkService": 84.37,
+    "storage.mojom.StorageService": 5.86,
+    "descendant": 27.15
+   },
+   "gateFormulainMiB": {
+    "total": 1143.62,
+    "jsHeap": 345.47,
+    "arrayBuffers": 367.15,
+    "gpuBuffers": 279.26,
+    "gpuTextures": 151.74
+   },
+   "camera": [
+    1187,
+    -36,
+    180
+   ],
+   "sources": 54,
+   "pending": 0
+  },
+  {
+   "phase": "station-9",
+   "startUTC": "2026-12-06T04:19:27.035Z",
+   "intervalMs": 1040,
+   "processCount": 9,
+   "unreadable": [],
+   "MiB": {
+    "Rss": 2677.17,
+    "Pss": 2383.74,
+    "Pss_Anon": 2197.76,
+    "Pss_File": 147.69,
+    "Pss_Shmem": 38.28,
+    "Private_Dirty": 2184.25,
+    "Private_Clean": 71.54,
+    "SwapPss": 0.0
+   },
+   "rolePssMiB": {
+    "browser": 101.51,
+    "renderer": 1332.1,
+    "GPU": 832.73,
+    "network.mojom.NetworkService": 84.38,
+    "storage.mojom.StorageService": 5.86,
+    "descendant": 27.15
+   },
+   "gateFormulainMiB": {
+    "total": 1055.49,
+    "jsHeap": 298.91,
+    "arrayBuffers": 317.29,
+    "gpuBuffers": 285.2,
+    "gpuTextures": 154.09
+   },
+   "camera": [
+    -311,
+    -1962,
+    0
+   ],
+   "sources": 54,
+   "pending": 0
+  },
+  {
+   "phase": "station-10",
+   "startUTC": "2026-12-06T04:19:43.286Z",
+   "intervalMs": 575,
+   "processCount": 9,
+   "unreadable": [],
+   "MiB": {
+    "Rss": 2703.79,
+    "Pss": 2409.19,
+    "Pss_Anon": 2221.85,
+    "Pss_File": 147.69,
+    "Pss_Shmem": 39.65,
+    "Private_Dirty": 2208.55,
+    "Private_Clean": 71.54,
+    "SwapPss": 0.0
+   },
+   "rolePssMiB": {
+    "browser": 101.54,
+    "renderer": 1347.02,
+    "GPU": 843.19,
+    "network.mojom.NetworkService": 84.43,
+    "storage.mojom.StorageService": 5.86,
+    "descendant": 27.15
+   },
+   "gateFormulainMiB": {
+    "total": 1060.71,
+    "jsHeap": 304.45,
+    "arrayBuffers": 317.22,
+    "gpuBuffers": 285.24,
+    "gpuTextures": 153.81
+   },
+   "camera": [
+    834,
+    -77,
+    0
+   ],
+   "sources": 54,
+   "pending": 0
+  }
+ ],
+ "ordinaryPeakPhase": "station-8",
+ "sampledProcessPssPeakPhase": "station-8",
+ "pageErrors": [],
+ "postReturnNativeDump": {
+  "requested": {
+   "dumpGuid": "0x14",
+   "success": true
+  },
+  "processes": [
+   {
+    "pid": 1022589,
+    "role": "browser",
+    "rootMetricsMiB": {
+     "cc": {
+      "effective_size": 0.3,
+      "size": 0.61
+     },
+     "discardable": {
+      "size": 12.26
+     },
+     "extensions": {
+      "effective_size": 0.01,
+      "size": 0.01
+     },
+     "leveldatabase": {
+      "effective_size": 0.02,
+      "size": 0.04
+     },
+     "malloc": {
+      "effective_size": 23.23,
+      "size": 33.26,
+      "virtual_size": 32.92
+     },
+     "omnibox": {
+      "effective_size": 0.16,
+      "size": 0.16
+     },
+     "shared_memory": {
+      "effective_size": 1.06,
+      "size": 14.26
+     },
+     "site_storage": {
+      "effective_size": 9.13,
+      "size": 9.13
+     },
+     "skia": {
+      "effective_size": 0.01,
+      "size": 0.01
+     },
+     "sqlite": {
+      "effective_size": 0.89,
+      "malloc_high_wmark_size": 0.9,
+      "size": 0.89
+     }
+    },
+    "selectedChildrenMiB": {
+     "cc/tile_manager_1190206462": {},
+     "discardable/process_4": {
+      "size": 12.26
+     },
+     "malloc/allocated_objects": {
+      "effective_size": 21.41,
+      "size": 31.45
+     },
+     "malloc/allocated_objects/<unspecified>": {
+      "effective_size": 21.41,
+      "size": 21.41
+     },
+     "malloc/allocated_objects/__77c0e7a08312693f": {
+      "size": 9.13
+     },
+     "malloc/partitions": {
+      "allocated_objects_size": 31.45,
+      "effective_size": 1.81,
+      "size": 33.26
+     },
+     "malloc/partitions/allocator": {
+      "allocated_objects_size": 30.72,
+      "allocated_size": 30.72,
+      "effective_size": 1.77,
+      "size": 32.44,
+      "virtual_size": 56.0
+     },
+     "partition_alloc/address_space": {},
+     "site_storage/blob_storage": {
+      "effective_size": 9.13,
+      "size": 9.13
+     },
+     "site_storage/blob_storage/0x35740014B900": {
+      "effective_size": 9.13,
+      "size": 9.13
+     },
+     "skia/sk_glyph_cache": {
+      "effective_size": 0.01,
+      "size": 0.01
+     }
+    }
+   },
+   {
+    "pid": 1022628,
+    "role": "GPU",
+    "rootMetricsMiB": {
+     "cc": {
+      "effective_size": 0.64,
+      "size": 3.56
+     },
+     "gpu": {
+      "effective_size": 1.35,
+      "size": 26.62
+     },
+     "malloc": {
+      "effective_size": 874.78,
+      "size": 874.78,
+      "virtual_size": 874.36
+     },
+     "shared_memory": {
+      "effective_size": 0.45,
+      "size": 26.35
+     },
+     "sqlite": {
+      "effective_size": 0.02,
+      "size": 0.02
+     }
+    },
+    "selectedChildrenMiB": {
+     "gpu/shared_images": {
+      "effective_size": 1.29,
+      "size": 7.44
+     },
+     "gpu/shared_images/client_0x6": {
+      "effective_size": 1.29,
+      "size": 6.83
+     },
+     "gpu/transfer_memory": {
+      "effective_size": 0.06,
+      "size": 19.19
+     },
+     "gpu/transfer_memory/client_6": {
+      "effective_size": 0.06,
+      "size": 19.19
+     },
+     "malloc/allocated_objects": {
+      "effective_size": 866.08,
+      "size": 866.08
+     },
+     "malloc/partitions": {
+      "allocated_objects_size": 866.08,
+      "effective_size": 8.7,
+      "size": 874.78
+     },
+     "malloc/partitions/allocator": {
+      "allocated_objects_size": 865.75,
+      "allocated_size": 865.77,
+      "effective_size": 8.69,
+      "size": 874.38,
+      "virtual_size": 1066.0
+     },
+     "partition_alloc/address_space": {},
+     "shared_memory/E382E5C43956AA77F410F0116B386D90": {
+      "size": 16.0,
+      "virtual_size": 16.0
+     }
+    }
+   },
+   {
+    "pid": 1022631,
+    "role": "network.mojom.NetworkService",
+    "rootMetricsMiB": {
+     "malloc": {
+      "effective_size": 58.84,
+      "size": 58.84,
+      "virtual_size": 58.68
+     },
+     "shared_memory": {
+      "effective_size": 0.25,
+      "size": 0.51
+     },
+     "sqlite": {
+      "effective_size": 0.09,
+      "size": 0.09
+     }
+    },
+    "selectedChildrenMiB": {
+     "malloc/allocated_objects": {
+      "effective_size": 55.82,
+      "size": 55.82
+     },
+     "malloc/partitions": {
+      "allocated_objects_size": 55.82,
+      "effective_size": 3.02,
+      "size": 58.84
+     },
+     "malloc/partitions/allocator": {
+      "allocated_objects_size": 55.5,
+      "allocated_size": 55.5,
+      "effective_size": 3.0,
+      "size": 58.44,
+      "virtual_size": 120.0
+     },
+     "partition_alloc/address_space": {},
+     "skia/sk_glyph_cache": {}
+    }
+   },
+   {
+    "pid": 1022644,
+    "role": "storage.mojom.StorageService",
+    "rootMetricsMiB": {
+     "leveldatabase": {
+      "size": 0.0
+     },
+     "malloc": {
+      "effective_size": 1.4,
+      "size": 1.4,
+      "virtual_size": 1.32
+     },
+     "shared_memory": {
+      "effective_size": 0.19,
+      "size": 0.39
+     },
+     "site_storage": {
+      "effective_size": 0.0,
+      "size": 0.1
+     },
+     "sqlite": {
+      "effective_size": 0.1,
+      "size": 0.1
+     }
+    },
+    "selectedChildrenMiB": {
+     "partition_alloc/address_space": {},
+     "skia/sk_glyph_cache": {}
+    }
+   },
+   {
+    "pid": 1022670,
+    "role": "renderer",
+    "rootMetricsMiB": {
+     "blink_gc": {
+      "effective_size": 1.38,
+      "size": 3.81
+     },
+     "blink_objects": {
+      "effective_size": 2.43,
+      "size": 2.43
+     },
+     "malloc": {
+      "effective_size": 10.0,
+      "size": 10.39,
+      "virtual_size": 10.28
+     },
+     "parkable_images": {
+      "on_disk_size": 0.0,
+      "total_size": 0.02,
+      "unparked_size": 0.02
+     },
+     "parkable_strings": {
+      "compressed_size": 0.36,
+      "effective_size": 0.36,
+      "metadata_size": 0.01,
+      "on_disk_footprint": 0.0,
+      "on_disk_free_chunks": 0.0,
+      "on_disk_size": 0.0,
+      "original_size": 1.4,
+      "overhead_size": 0.0,
+      "savings_size": 1.04,
+      "size": 0.36,
+      "uncompressed_size": 0.0
+     },
+     "partition_alloc": {
+      "effective_size": 3.09,
+      "size": 3.54
+     },
+     "shared_memory": {
+      "effective_size": 0.51,
+      "size": 0.89
+     },
+     "v8": {
+      "effective_size": 6.75,
+      "size": 6.75
+     },
+     "web_cache": {
+      "effective_size": 0.27,
+      "size": 0.27
+     }
+    },
+    "selectedChildrenMiB": {
+     "blink_gc/main/heap": {
+      "allocated_objects_size": 2.43,
+      "effective_size": 1.38,
+      "size": 3.81
+     },
+     "malloc/allocated_objects": {
+      "effective_size": 8.63,
+      "size": 9.02
+     },
+     "malloc/allocated_objects/<unspecified>": {
+      "effective_size": 8.63,
+      "size": 8.63
+     },
+     "malloc/partitions": {
+      "allocated_objects_size": 9.02,
+      "effective_size": 1.37,
+      "size": 10.39
+     },
+     "malloc/partitions/allocator": {
+      "allocated_objects_size": 8.67,
+      "allocated_size": 8.67,
+      "effective_size": 1.31,
+      "size": 9.96,
+      "virtual_size": 26.0
+     },
+     "partition_alloc/address_space": {},
+     "partition_alloc/partitions/buffer": {
+      "allocated_objects_size": 2.95,
+      "allocated_size": 2.95,
+      "effective_size": 0.59,
+      "size": 3.53,
+      "virtual_size": 12.0
+     }
+    }
+   },
+   {
+    "pid": 1022677,
+    "role": "renderer",
+    "rootMetricsMiB": {
+     "blink_gc": {
+      "effective_size": 0.68,
+      "size": 0.88
+     },
+     "blink_objects": {
+      "effective_size": 0.2,
+      "size": 0.2
+     },
+     "malloc": {
+      "effective_size": 3.86,
+      "size": 3.92,
+      "virtual_size": 3.82
+     },
+     "parkable_images": {
+      "on_disk_size": 0.0,
+      "total_size": 0.0,
+      "unparked_size": 0.0
+     },
+     "parkable_strings": {
+      "compressed_size": 0.0,
+      "metadata_size": 0.0,
+      "on_disk_footprint": 0.0,
+      "on_disk_free_chunks": 0.0,
+      "on_disk_size": 0.0,
+      "original_size": 0.0,
+      "overhead_size": 0.0,
+      "savings_size": 0.0,
+      "uncompressed_size": 0.0
+     },
+     "partition_alloc": {
+      "effective_size": 0.46,
+      "size": 0.46
+     },
+     "shared_memory": {
+      "effective_size": 0.19,
+      "size": 0.39
+     },
+     "v8": {
+      "effective_size": 2.76,
+      "size": 2.76
+     }
+    },
+    "selectedChildrenMiB": {
+     "malloc/partitions/allocator": {
+      "allocated_objects_size": 3.25,
+      "allocated_size": 3.25,
+      "effective_size": 0.28,
+      "size": 3.49,
+      "virtual_size": 6.0
+     },
+     "partition_alloc/address_space": {}
+    }
+   },
+   {
+    "pid": 1022680,
+    "role": "renderer",
+    "rootMetricsMiB": {
+     "blink_gc": {
+      "effective_size": 47.79,
+      "size": 67.76
+     },
+     "blink_objects": {
+      "effective_size": 19.97,
+      "size": 19.97
+     },
+     "canvas": {
+      "effective_size": 59.3,
+      "size": 59.3
+     },
+     "cc": {
+      "effective_size": 7.52,
+      "size": 8.42
+     },
+     "discardable": {
+      "effective_size": 4.11,
+      "size": 12.26
+     },
+     "gpu": {
+      "effective_size": 19.12,
+      "size": 19.12
+     },
+     "malloc": {
+      "effective_size": 107.41,
+      "size": 176.45,
+      "virtual_size": 172.66
+     },
+     "parkable_images": {
+      "on_disk_size": 0.0,
+      "total_size": 0.18,
+      "unparked_size": 0.18
+     },
+     "parkable_strings": {
+      "compressed_size": 0.0,
+      "effective_size": 18.36,
+      "metadata_size": 0.04,
+      "on_disk_footprint": 0.0,
+      "on_disk_free_chunks": 0.0,
+      "on_disk_size": 0.0,
+      "original_size": 22.01,
+      "overhead_size": 0.0,
+      "savings_size": 0.0,
+      "size": 22.05,
+      "uncompressed_size": 22.01
+     },
+     "partition_alloc": {
+      "effective_size": 571.86,
+      "size": 594.59
+     },
+     "shared_memory": {
+      "effective_size": 3.44,
+      "size": 38.11
+     },
+     "site_storage": {
+      "effective_size": 0.0,
+      "size": 0.0
+     },
+     "skia": {
+      "effective_size": 2.28,
+      "size": 2.28
+     },
+     "v8": {
+      "effective_size": 429.66,
+      "size": 429.66
+     },
+     "web_cache": {
+      "effective_size": 5.19,
+      "size": 5.19
+     },
+     "webgl": {
+      "effective_size": 296.66,
+      "size": 296.66
+     }
+    },
+    "selectedChildrenMiB": {
+     "blink_gc/main": {
+      "effective_size": 43.55,
+      "size": 61.19
+     },
+     "blink_gc/main/allocated_objects": {
+      "size": 17.65
+     },
+     "blink_gc/main/heap": {
+      "allocated_objects_size": 17.65,
+      "effective_size": 43.55,
+      "size": 61.19
+     },
+     "blink_gc/workers": {
+      "effective_size": 4.24,
+      "size": 6.57
+     },
+     "blink_objects/blink_gc": {
+      "effective_size": 19.97,
+      "size": 19.97
+     },
+     "blink_objects/blink_gc/main": {
+      "effective_size": 17.65,
+      "size": 17.65
+     },
+     "canvas/ResourceProvider": {
+      "effective_size": 59.3,
+      "size": 59.3
+     },
+     "canvas/ResourceProvider/SkSurface": {
+      "effective_size": 59.3,
+      "size": 59.3
+     },
+     "cc/image_memory": {
+      "effective_size": 6.62,
+      "size": 6.62
+     },
+     "cc/image_memory/cache_0x304020C9890": {
+      "effective_size": 6.62,
+      "size": 6.62
+     },
+     "cc/tile_manager_320361339": {},
+     "discardable/child_0x3040041E800": {},
+     "gpu/transfer_buffer_memory": {
+      "effective_size": 16.06,
+      "size": 16.06
+     },
+     "gpu/transfer_buffer_memory/buffer_0x10": {
+      "effective_size": 16.0,
+      "size": 16.0
+     },
+     "malloc/allocated_objects": {
+      "effective_size": 92.82,
+      "size": 161.86
+     },
+     "malloc/allocated_objects/<unspecified>": {
+      "effective_size": 92.82,
+      "size": 92.82
+     },
+     "malloc/allocated_objects/__4de5f4b3d7cb64a4": {
+      "size": 28.44
+     },
+     "malloc/allocated_objects/__7f607c97e8412b9e": {
+      "size": 28.44
+     },
+     "malloc/partitions": {
+      "allocated_objects_size": 161.86,
+      "effective_size": 14.59,
+      "size": 176.45
+     },
+     "malloc/partitions/allocator": {
+      "allocated_objects_size": 161.51,
+      "allocated_size": 161.58,
+      "effective_size": 14.55,
+      "size": 176.02,
+      "virtual_size": 410.0
+     },
+     "parkable_strings/<unspecified>": {
+      "effective_size": 18.36,
+      "size": 18.36
+     },
+     "partition_alloc/address_space": {},
+     "partition_alloc/allocated_objects": {
+      "effective_size": 554.46,
+      "size": 577.18
+     },
+     "partition_alloc/allocated_objects/<unspecified>": {
+      "effective_size": 554.46,
+      "size": 554.46
+     },
+     "partition_alloc/allocated_objects/__1798e73ba91f356f": {
+      "size": 22.05
+     },
+     "partition_alloc/partitions": {
+      "effective_size": 17.41,
+      "size": 594.59
+     },
+     "partition_alloc/partitions/array_buffer": {
+      "allocated_objects_size": 342.11,
+      "allocated_size": 342.15,
+      "effective_size": 10.43,
+      "size": 356.38,
+      "virtual_size": 874.0
+     },
+     "partition_alloc/partitions/buffer": {
+      "allocated_objects_size": 235.07,
+      "allocated_size": 235.2,
+      "effective_size": 6.97,
+      "size": 238.21,
+      "virtual_size": 312.0
+     },
+     "shared_memory/E382E5C43956AA77F410F0116B386D90": {
+      "effective_size": 0.0,
+      "size": 16.0,
+      "virtual_size": 16.0
+     },
+     "v8/main": {
+      "effective_size": 397.34,
+      "size": 397.34
+     },
+     "v8/main/heap": {
+      "effective_size": 391.06,
+      "size": 391.06
+     },
+     "v8/main/malloc": {
+      "effective_size": 2.02,
+      "size": 2.02
+     },
+     "v8/workers": {
+      "effective_size": 30.36,
+      "size": 30.36
+     },
+     "v8/workers/heap": {
+      "effective_size": 28.31,
+      "size": 28.31
+     },
+     "webgl/context_0x21FC0274DFF8": {
+      "effective_size": 296.66,
+      "size": 296.66
+     },
+     "webgl/context_0x21FC0274DFF8/buffers": {
+      "effective_size": 286.22,
+      "size": 286.22
+     },
+     "webgl/context_0x21FC0274DFF8/drawing_buffer": {
+      "effective_size": 10.44,
+      "size": 10.44
+     }
+    }
+   },
+   {
+    "pid": 1022817,
+    "role": "not in prior OS sample",
+    "rootMetricsMiB": {
+     "malloc": {
+      "effective_size": 1.51,
+      "size": 1.51,
+      "virtual_size": 1.41
+     },
+     "shared_memory": {
+      "effective_size": 0.55,
+      "size": 1.07
+     }
+    },
+    "selectedChildrenMiB": {
+     "partition_alloc/address_space": {},
+     "skia/sk_glyph_cache": {}
+    }
+   },
+   {
+    "pid": 1022589,
+    "role": "browser",
+    "rootMetricsMiB": {
+     "global": {
+      "effective_size": 0.1,
+      "size": 48.77
+     }
+    },
+    "selectedChildrenMiB": {
+     "global/fbbace3feca9ad52": {
+      "size": 16.0
+     }
+    }
+   }
+  ],
+  "interpretation": "Named allocator sizes, ownership attribution and resident/virtual estimates can overlap at roots and children. The dump is asynchronous and follows the ten OS samples and all formula readings."
+ },
+ "allocatorSelectedBytes": {
+  "1022628/malloc/partitions/allocator": {
+   "allocated_objects_size": 907809100,
+   "decommittable_size": 81920,
+   "discardable_size": 1093632,
+   "max_allocated_size": 952666544,
+   "size": 916850128
+  },
+  "1022680/partition_alloc/partitions/array_buffer": {
+   "allocated_objects_size": 358728469,
+   "decommittable_size": 2678784,
+   "discardable_size": 8273920,
+   "max_allocated_size": 523073968,
+   "size": 373686272
+  },
+  "1022680/partition_alloc/partitions/buffer": {
+   "allocated_objects_size": 246492470,
+   "decommittable_size": 552960,
+   "discardable_size": 442368,
+   "max_allocated_size": 273653088,
+   "size": 249786368
+  }
+ },
+ "physicalDeviceEvidence": "Parent found cloud/desktops only, no accessible handset, USB or adb. Hosted frame-time workflow uses Ubuntu Chromium. Organization runner inventory returned 403."
+}
