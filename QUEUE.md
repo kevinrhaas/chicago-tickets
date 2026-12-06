@@ -169,4 +169,3 @@ T-4012 — Review and separate private MatterPak geometry in the built-in CPU wo
 T-4004 — Attribute signed-in public Places visits in the Visitors console
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign and Water Tower Map on cold and switched tiers
-T-4017 — 1871 Northwest streets from the 1870 map, west of the North Branch to Western, Division to Fullerton, each named as the map letters it

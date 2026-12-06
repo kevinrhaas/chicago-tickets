@@ -1,7 +1,7 @@
 ---
 id: T-4017
 title: 1871 Northwest streets from the 1870 map, west of the North Branch to Western, Division to Fullerton, each named as the map letters it
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-04
-closed: null
+closed: 2026-12-06
 pr: 2705
 claimed_by: run 12/6/2026, 4:28:58 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-06T13:20:14Z
 claimed_run: null
 claimed_at: 2026-12-06T10:29:00.025Z
 decision: null
