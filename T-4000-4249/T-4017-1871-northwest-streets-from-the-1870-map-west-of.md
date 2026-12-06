@@ -31,3 +31,16 @@ decision_answer: null
 
 **Method:** the T-3896 approach. Widen the clip, extend the platted polygon over the area, write a name rule for every modern name (the emitter raises on a missing one), drop later lines (expressways, campus, housing projects), and draw streets that have since vanished from the map raster as plan.json overlays (the Forquer pattern, T-3830). Then run the regen chain.
 
+
+## Completion note (2026-12-06, PR #2705)
+
+West of the North Branch, Division Street to Fullerton Avenue, Western Avenue to the river, is now drawn from the 1870 map street by street: 481 of 670 of today's segments drawn, 189 left out (the Fifteenth Ward's open blocks, the Kennedy Expressway). No reconstructed grid line is left in the area. 24 readings name the streets whose names still sit on the same lines (Elston Road, Armitage Road, Clybourn Place on today's Cortland east of Robey, Reuben Street on Ashland, Wabansia, Julian, Blackhawk, Cleaver and the rest); the German streets and Robey, Holstein, Keenon and the others are drawn unread. Gate parts 1-4 green but the known shallow-clone reds. Before (dev) on the left, after on the right.
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/db298337300f6d44ba88ee67839e6e837b2a1e07/evidence/T-4017-northwest-streets/pair_ward15_air.jpg?raw=true" width="900">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/db298337300f6d44ba88ee67839e6e837b2a1e07/evidence/T-4017-northwest-streets/pair_bucktown_air.jpg?raw=true" width="900">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/db298337300f6d44ba88ee67839e6e837b2a1e07/evidence/T-4017-northwest-streets/pair_elston_air.jpg?raw=true" width="900">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/db298337300f6d44ba88ee67839e6e837b2a1e07/evidence/T-4017-northwest-streets/pair_clybourn_place_walk.jpg?raw=true" width="900">
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/db298337300f6d44ba88ee67839e6e837b2a1e07/evidence/T-4017-northwest-streets/pair_reuben_walk.jpg?raw=true" width="900">
+
+Map reading (magenta named, green unread, blue left out):
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/db298337300f6d44ba88ee67839e6e837b2a1e07/evidence/T-4017-northwest-streets/map_reading.jpg?raw=true" width="900">
