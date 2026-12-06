@@ -1,7 +1,7 @@
 ---
 id: T-4019
 title: Restore the dry-land walk to the declared endpoints of 17 pre-fire Chicago quays
-state: open
+state: claimed
 epic: META
 requested_by: steward
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-04
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/6/2026, 2:11:21 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-06T20:11:22.564Z
 decision: null
 decision_answer: null
 ---
