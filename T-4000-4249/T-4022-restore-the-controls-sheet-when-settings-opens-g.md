@@ -45,7 +45,7 @@ Hosted acceptance on the corrected draft head 9cf5ed8be6c8d969ad72b4dafcbbf889bf
 
 ## Completion note (2026-12-06, PR #2683)
 
-Merged to dev at 865dbcc9b on Kevin's call (2026-12-06). 756 searchable 1871 firms: 732 named firms placed on 74 block faces, 24 address-only listings that open a cited card instead of a map jump, and 28 sourced roles linking 27 people to 14 firms. The Navigator's Map has a Business listings filter (firm, trade or old address) with pins, Directory record and Go to storefront. Lapped onto dev by re-deriving the 1871 lots, occupancy, housing, residents, scene sidecar and source use; CI gate 8/8, content build and moving frames green on 47aa65f26. 1871 phone memory and Light triangles stay over, as they are on dev and main without this PR; that work stays with T-4009/T-4010. Before (dev) on the left, after on the right.
+Merged to dev at 865dbcc9b with the 1871 business work (Kevin's call, 2026-12-06). Settings → Show the controls now mounts the controls, glossary and FAQ at once instead of opening an empty Guide while the teaching and reference modules load. CI gate 8/8, content build and moving frames green on 47aa65f26. The pictures below are the PR's (the 1871 business listings); this fix shows as the Guide opening filled. Before (dev) on the left, after on the right.
 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/c88fbb8320b58ca9c4e41905e1aea49970aa9e62/evidence/t3989-1871-business-2026-12-06/biz-desktop-before-after.jpg?raw=true" width="900">
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/c88fbb8320b58ca9c4e41905e1aea49970aa9e62/evidence/t3989-1871-business-2026-12-06/biz-phone-before-after.jpg?raw=true" width="640">
