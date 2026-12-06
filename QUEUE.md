@@ -170,3 +170,4 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign and Water Tower Map on cold and switched tiers
+T-4030 — People, horses and wagons catch lamp, window and fire light at night
