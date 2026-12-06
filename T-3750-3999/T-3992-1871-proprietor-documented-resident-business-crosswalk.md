@@ -1,7 +1,7 @@
 ---
 id: T-3992
 title: 1871 link historical business proprietors to documented people
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: T-3803
 opened: 2026-12-04
 closed: null
-pr: null
+pr: 2683
 claimed_by: chicago-1871-proprietors 12/4/2026, 8:09:40 AM CT
 blocked_on: null
 needs_bake: false
