@@ -92,7 +92,6 @@ T-4024 — 1871 picture hunt: find photographs or engravings of the 182 unpictur
 T-4025 — 1871 look pass: fix every wall, roof, walk, ground and cargo surface that does not read as a photograph in the fixed street views
 T-3968 — 1871 storefront businesses: discoverable Inspect, directory citations and historical confidence
 T-4013 — Verify current 1871 scene provenance, river-lot census and confidence attributes in the formal city smoke
-T-4019 — Restore the dry-land walk to the declared endpoints of 17 pre-fire Chicago quays
 T-4018 — Show the 1871 Union Depot yard telegraph pole and insulators at their reconstructed confidence grade
 T-4008 — Restore 4.5:1 contrast for the five small arrival telemetry and device labels across themes
 
