@@ -1,0 +1,3654 @@
+{
+ "methods": "Fixed Chromium 154.0.8037.57 and official ten camera poses. Four fresh emulated mobile Chromium processes, candidate/clean/clean/candidate. Weak identity of scene BufferGeometry attributes/index plus instanceMatrix and instanceColor. Exact full-buffer SHA256 and byte equality at >=16384 bytes on stations 1,6,10. No constructor interception. Hash work can perturb garbage collection. Two forced collections occur only after the final route reading. CDP queryObjects did not enumerate known live typed arrays/ArrayBuffers and is excluded. Direct post-GC WeakRef inventory restricted to the reverse pair and to large backing seen previously on scene geometry. Classification excludes GL/WebGL driver storage, uninstrumented JS ArrayBuffers, shared backing and decoded image memory. Instrumented total memory and post-GC sizes are diagnostics only.",
+ "runs": {
+  "candidate1": {
+   "stations": [
+    {
+     "station": 1,
+     "memoryMiB": {
+      "total": 1166.251,
+      "jsHeap": 400.672,
+      "arrayBuffers": 420.719,
+      "gpuBuffers": 205.6,
+      "gpuTextures": 139.259
+     },
+     "reachableSceneBackingMiB": 224.721,
+     "backingCount": 18173,
+     "reachableEarlierSceneLargeAbsentMiB": 0.0,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "uv",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 15.593
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.473
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "_confidence",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 11.274
+      }
+     ],
+     "exactEqualExtrasMiB": 3.362,
+     "instanceExtrasMiB": 2.065,
+     "zeroExtrasMiB": 0.341,
+     "groups": 43,
+     "largest": [
+      {
+       "sha256": "46a2df3ada2db06b3f41166f51790e37a5c3a19f85bb29bb10a53542b66f6525",
+       "eachMiB": 0.031,
+       "copies": 24,
+       "extraMiB": 0.719,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-1"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-2"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-3"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "2e76f787545d3b350788d2b16cbf8c496d8d3c76e75a1e1d3ceefaeab7a47977",
+       "eachMiB": 0.125,
+       "copies": 4,
+       "extraMiB": 0.375,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-ground-run"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-plant-crops"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-plant-flowers"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "9b4e054e248ba42a62cb575e02f7c2c9c4922632051f72f9f3f02bb71b5f1bac",
+       "eachMiB": 0.184,
+       "copies": 3,
+       "extraMiB": 0.368,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-iron-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-tin-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-glass-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "station": 2,
+     "memoryMiB": {
+      "total": 1218.912,
+      "jsHeap": 413.178,
+      "arrayBuffers": 431.907,
+      "gpuBuffers": 234.364,
+      "gpuTextures": 139.462
+     },
+     "reachableSceneBackingMiB": 213.5,
+     "backingCount": 17312,
+     "reachableEarlierSceneLargeAbsentMiB": 8.034,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.473
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "uv",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 11.259
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      }
+     ]
+    },
+    {
+     "station": 3,
+     "memoryMiB": {
+      "total": 1029.45,
+      "jsHeap": 311.321,
+      "arrayBuffers": 335.826,
+      "gpuBuffers": 240.086,
+      "gpuTextures": 142.217
+     },
+     "reachableSceneBackingMiB": 212.629,
+     "backingCount": 17248,
+     "reachableEarlierSceneLargeAbsentMiB": 0.776,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.364
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "uv",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.74
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      }
+     ]
+    },
+    {
+     "station": 4,
+     "memoryMiB": {
+      "total": 1069.58,
+      "jsHeap": 323.111,
+      "arrayBuffers": 337.334,
+      "gpuBuffers": 266.704,
+      "gpuTextures": 142.431
+     },
+     "reachableSceneBackingMiB": 203.472,
+     "backingCount": 16591,
+     "reachableEarlierSceneLargeAbsentMiB": 7.462,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.333
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 5,
+     "memoryMiB": {
+      "total": 1088.61,
+      "jsHeap": 336.999,
+      "arrayBuffers": 341.988,
+      "gpuBuffers": 267.676,
+      "gpuTextures": 141.946
+     },
+     "reachableSceneBackingMiB": 204.376,
+     "backingCount": 16617,
+     "reachableEarlierSceneLargeAbsentMiB": 7.657,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.333
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 6,
+     "memoryMiB": {
+      "total": 1106.476,
+      "jsHeap": 347.898,
+      "arrayBuffers": 345.8,
+      "gpuBuffers": 270.701,
+      "gpuTextures": 142.077
+     },
+     "reachableSceneBackingMiB": 202.823,
+     "backingCount": 16460,
+     "reachableEarlierSceneLargeAbsentMiB": 8.748,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.294
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ],
+     "exactEqualExtrasMiB": 2.743,
+     "instanceExtrasMiB": 2.034,
+     "zeroExtrasMiB": 0.341,
+     "groups": 29,
+     "largest": [
+      {
+       "sha256": "46a2df3ada2db06b3f41166f51790e37a5c3a19f85bb29bb10a53542b66f6525",
+       "eachMiB": 0.031,
+       "copies": 23,
+       "extraMiB": 0.688,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-2"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-3"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-4"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "2e76f787545d3b350788d2b16cbf8c496d8d3c76e75a1e1d3ceefaeab7a47977",
+       "eachMiB": 0.125,
+       "copies": 4,
+       "extraMiB": 0.375,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-ground-run"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-plant-crops"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-plant-flowers"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "dcb20d3bd73e3bf99060fb58373c85c5763fc6fac0e766401f255a5ac917df91",
+       "eachMiB": 0.184,
+       "copies": 3,
+       "extraMiB": 0.368,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-iron-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-tin-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-glass-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "station": 7,
+     "memoryMiB": {
+      "total": 1041.252,
+      "jsHeap": 298.522,
+      "arrayBuffers": 317.493,
+      "gpuBuffers": 276.869,
+      "gpuTextures": 148.369
+     },
+     "reachableSceneBackingMiB": 202.828,
+     "backingCount": 16424,
+     "reachableEarlierSceneLargeAbsentMiB": 1.845,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.294
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 8,
+     "memoryMiB": {
+      "total": 1052.019,
+      "jsHeap": 307.382,
+      "arrayBuffers": 316.799,
+      "gpuBuffers": 278.138,
+      "gpuTextures": 149.7
+     },
+     "reachableSceneBackingMiB": 201.784,
+     "backingCount": 16408,
+     "reachableEarlierSceneLargeAbsentMiB": 2.839,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.266
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 9,
+     "memoryMiB": {
+      "total": 1096.933,
+      "jsHeap": 324.928,
+      "arrayBuffers": 333.841,
+      "gpuBuffers": 284.083,
+      "gpuTextures": 154.082
+     },
+     "reachableSceneBackingMiB": 197.875,
+     "backingCount": 16148,
+     "reachableEarlierSceneLargeAbsentMiB": 5.882,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.266
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 10,
+     "memoryMiB": {
+      "total": 1132.157,
+      "jsHeap": 351.212,
+      "arrayBuffers": 334.032,
+      "gpuBuffers": 285.1,
+      "gpuTextures": 161.814
+     },
+     "reachableSceneBackingMiB": 199.248,
+     "backingCount": 16194,
+     "reachableEarlierSceneLargeAbsentMiB": 5.582,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.266
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ],
+     "exactEqualExtrasMiB": 2.454,
+     "instanceExtrasMiB": 1.761,
+     "zeroExtrasMiB": 0.341,
+     "groups": 29,
+     "largest": [
+      {
+       "sha256": "46a2df3ada2db06b3f41166f51790e37a5c3a19f85bb29bb10a53542b66f6525",
+       "eachMiB": 0.031,
+       "copies": 23,
+       "extraMiB": 0.688,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-2"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-3"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-4"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "c4d043d9dc5ffea74e86d6d9a87dab5f6d370bdc0c3fa1cdc9f9e93ebe91beb3",
+       "eachMiB": 0.184,
+       "copies": 3,
+       "extraMiB": 0.368,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-iron-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-tin-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-glass-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        }
+       ]
+      },
+      {
+       "sha256": "460dbcccf91f22c08fe546b067951b8209af471b68f9bf85b10f1225e21bea12",
+       "eachMiB": 0.184,
+       "copies": 3,
+       "extraMiB": 0.368,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-iron-far"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-tin-far"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-glass-far"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "peakStation": 2,
+   "gcMiB": {
+    "pre": {
+     "jsHeap": 330.186,
+     "arrayBacking": 335.033
+    },
+    "post": {
+     "jsHeap": 288.7,
+     "arrayBacking": 309.647
+    }
+   },
+   "errors": [],
+   "rawSHA256": {
+    "result.json": "acddd7c64976c518a7ccc93c67c9ad8567c899215123e9ad7a8ba2e1848fcd14",
+    "result.json.route.jsonl": "bc7c2b486995f9693bf915824351d2b556559c87d30de29e0d9b0c7ef1c3f454",
+    "result.json.post.json": "3f2345bfef7a8a04345247ed6d5ec346b21fcb7189bedf90403fcc30b8ac4bb0"
+   }
+  },
+  "clean1": {
+   "stations": [
+    {
+     "station": 1,
+     "memoryMiB": {
+      "total": 985.986,
+      "jsHeap": 299.742,
+      "arrayBuffers": 340.506,
+      "gpuBuffers": 206.48,
+      "gpuTextures": 139.258
+     },
+     "reachableSceneBackingMiB": 224.715,
+     "backingCount": 18167,
+     "reachableEarlierSceneLargeAbsentMiB": 0.0,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "uv",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 15.593
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.473
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "_confidence",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 11.274
+      }
+     ],
+     "exactEqualExtrasMiB": 3.362,
+     "instanceExtrasMiB": 2.065,
+     "zeroExtrasMiB": 0.341,
+     "groups": 43,
+     "largest": [
+      {
+       "sha256": "46a2df3ada2db06b3f41166f51790e37a5c3a19f85bb29bb10a53542b66f6525",
+       "eachMiB": 0.031,
+       "copies": 24,
+       "extraMiB": 0.719,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-1"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-2"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-3"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "2e76f787545d3b350788d2b16cbf8c496d8d3c76e75a1e1d3ceefaeab7a47977",
+       "eachMiB": 0.125,
+       "copies": 4,
+       "extraMiB": 0.375,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-ground-run"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-plant-crops"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-plant-flowers"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "9b4e054e248ba42a62cb575e02f7c2c9c4922632051f72f9f3f02bb71b5f1bac",
+       "eachMiB": 0.184,
+       "copies": 3,
+       "extraMiB": 0.368,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-iron-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-tin-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-glass-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "station": 2,
+     "memoryMiB": {
+      "total": 1032.856,
+      "jsHeap": 305.919,
+      "arrayBuffers": 352.232,
+      "gpuBuffers": 235.244,
+      "gpuTextures": 139.461
+     },
+     "reachableSceneBackingMiB": 213.494,
+     "backingCount": 17306,
+     "reachableEarlierSceneLargeAbsentMiB": 8.034,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.473
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "uv",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 11.259
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      }
+     ]
+    },
+    {
+     "station": 3,
+     "memoryMiB": {
+      "total": 1035.64,
+      "jsHeap": 313.968,
+      "arrayBuffers": 338.489,
+      "gpuBuffers": 240.966,
+      "gpuTextures": 142.217
+     },
+     "reachableSceneBackingMiB": 212.623,
+     "backingCount": 17242,
+     "reachableEarlierSceneLargeAbsentMiB": 0.776,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.364
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "uv",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.74
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      }
+     ]
+    },
+    {
+     "station": 4,
+     "memoryMiB": {
+      "total": 1053.416,
+      "jsHeap": 316.827,
+      "arrayBuffers": 326.574,
+      "gpuBuffers": 267.584,
+      "gpuTextures": 142.431
+     },
+     "reachableSceneBackingMiB": 203.467,
+     "backingCount": 16585,
+     "reachableEarlierSceneLargeAbsentMiB": 7.462,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.333
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 5,
+     "memoryMiB": {
+      "total": 1080.613,
+      "jsHeap": 337.088,
+      "arrayBuffers": 333.023,
+      "gpuBuffers": 268.556,
+      "gpuTextures": 141.946
+     },
+     "reachableSceneBackingMiB": 204.371,
+     "backingCount": 16611,
+     "reachableEarlierSceneLargeAbsentMiB": 7.657,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.333
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 6,
+     "memoryMiB": {
+      "total": 1071.242,
+      "jsHeap": 323.345,
+      "arrayBuffers": 334.239,
+      "gpuBuffers": 271.581,
+      "gpuTextures": 142.077
+     },
+     "reachableSceneBackingMiB": 202.817,
+     "backingCount": 16454,
+     "reachableEarlierSceneLargeAbsentMiB": 8.748,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.294
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ],
+     "exactEqualExtrasMiB": 2.743,
+     "instanceExtrasMiB": 2.034,
+     "zeroExtrasMiB": 0.341,
+     "groups": 29,
+     "largest": [
+      {
+       "sha256": "46a2df3ada2db06b3f41166f51790e37a5c3a19f85bb29bb10a53542b66f6525",
+       "eachMiB": 0.031,
+       "copies": 23,
+       "extraMiB": 0.688,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-2"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-3"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-4"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "2e76f787545d3b350788d2b16cbf8c496d8d3c76e75a1e1d3ceefaeab7a47977",
+       "eachMiB": 0.125,
+       "copies": 4,
+       "extraMiB": 0.375,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-ground-run"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-plant-crops"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-plant-flowers"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "dcb20d3bd73e3bf99060fb58373c85c5763fc6fac0e766401f255a5ac917df91",
+       "eachMiB": 0.184,
+       "copies": 3,
+       "extraMiB": 0.368,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-iron-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-tin-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-glass-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "station": 7,
+     "memoryMiB": {
+      "total": 1120.493,
+      "jsHeap": 351.185,
+      "arrayBuffers": 343.197,
+      "gpuBuffers": 277.742,
+      "gpuTextures": 148.369
+     },
+     "reachableSceneBackingMiB": 202.828,
+     "backingCount": 16420,
+     "reachableEarlierSceneLargeAbsentMiB": 9.818,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.294
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 8,
+     "memoryMiB": {
+      "total": 1120.815,
+      "jsHeap": 350.991,
+      "arrayBuffers": 342.277,
+      "gpuBuffers": 279.012,
+      "gpuTextures": 148.535
+     },
+     "reachableSceneBackingMiB": 201.764,
+     "backingCount": 16394,
+     "reachableEarlierSceneLargeAbsentMiB": 10.812,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.266
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 9,
+     "memoryMiB": {
+      "total": 1066.957,
+      "jsHeap": 306.598,
+      "arrayBuffers": 321.321,
+      "gpuBuffers": 284.957,
+      "gpuTextures": 154.081
+     },
+     "reachableSceneBackingMiB": 197.875,
+     "backingCount": 16144,
+     "reachableEarlierSceneLargeAbsentMiB": 3.818,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.266
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 10,
+     "memoryMiB": {
+      "total": 1087.748,
+      "jsHeap": 324.921,
+      "arrayBuffers": 321.922,
+      "gpuBuffers": 285.092,
+      "gpuTextures": 155.814
+     },
+     "reachableSceneBackingMiB": 199.248,
+     "backingCount": 16190,
+     "reachableEarlierSceneLargeAbsentMiB": 3.518,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.266
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ],
+     "exactEqualExtrasMiB": 2.454,
+     "instanceExtrasMiB": 1.761,
+     "zeroExtrasMiB": 0.341,
+     "groups": 29,
+     "largest": [
+      {
+       "sha256": "46a2df3ada2db06b3f41166f51790e37a5c3a19f85bb29bb10a53542b66f6525",
+       "eachMiB": 0.031,
+       "copies": 23,
+       "extraMiB": 0.688,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-2"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-3"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-4"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "c4d043d9dc5ffea74e86d6d9a87dab5f6d370bdc0c3fa1cdc9f9e93ebe91beb3",
+       "eachMiB": 0.184,
+       "copies": 3,
+       "extraMiB": 0.368,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-iron-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-tin-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-glass-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        }
+       ]
+      },
+      {
+       "sha256": "460dbcccf91f22c08fe546b067951b8209af471b68f9bf85b10f1225e21bea12",
+       "eachMiB": 0.184,
+       "copies": 3,
+       "extraMiB": 0.368,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-iron-far"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-tin-far"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-glass-far"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "peakStation": 8,
+   "gcMiB": {
+    "pre": {
+     "jsHeap": 314.728,
+     "arrayBacking": 322.821
+    },
+    "post": {
+     "jsHeap": 281.728,
+     "arrayBacking": 307.992
+    }
+   },
+   "errors": [],
+   "rawSHA256": {
+    "result.json": "39e7541c171e37458b13d93c5fcfb5418e57771b8e2c0c628f6a4475037abc7e",
+    "result.json.route.jsonl": "9348979a854b6023c0f8e81bdf74b262ea248de532d9174065a594d034b1a018",
+    "result.json.post.json": "4cf4d4e33372e6ca310a2f8e31a1bba9e59bc724aef54789aa23fede2292188c"
+   }
+  },
+  "clean2": {
+   "stations": [
+    {
+     "station": 1,
+     "memoryMiB": {
+      "total": 975.024,
+      "jsHeap": 286.69,
+      "arrayBuffers": 341.371,
+      "gpuBuffers": 207.698,
+      "gpuTextures": 139.266
+     },
+     "reachableSceneBackingMiB": 224.715,
+     "backingCount": 18161,
+     "reachableEarlierSceneLargeAbsentMiB": 0.0,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "uv",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 15.593
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.473
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "_confidence",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 11.274
+      }
+     ],
+     "exactEqualExtrasMiB": 3.362,
+     "instanceExtrasMiB": 2.065,
+     "zeroExtrasMiB": 0.341,
+     "groups": 43,
+     "largest": [
+      {
+       "sha256": "46a2df3ada2db06b3f41166f51790e37a5c3a19f85bb29bb10a53542b66f6525",
+       "eachMiB": 0.031,
+       "copies": 24,
+       "extraMiB": 0.719,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-1"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-2"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-3"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "2e76f787545d3b350788d2b16cbf8c496d8d3c76e75a1e1d3ceefaeab7a47977",
+       "eachMiB": 0.125,
+       "copies": 4,
+       "extraMiB": 0.375,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-ground-run"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-plant-crops"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-plant-flowers"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "9b4e054e248ba42a62cb575e02f7c2c9c4922632051f72f9f3f02bb71b5f1bac",
+       "eachMiB": 0.184,
+       "copies": 3,
+       "extraMiB": 0.368,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-iron-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-tin-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-glass-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "station": 2,
+     "memoryMiB": {
+      "total": 1016.248,
+      "jsHeap": 296.166,
+      "arrayBuffers": 344.151,
+      "gpuBuffers": 236.462,
+      "gpuTextures": 139.469
+     },
+     "reachableSceneBackingMiB": 213.494,
+     "backingCount": 17300,
+     "reachableEarlierSceneLargeAbsentMiB": 8.034,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.473
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "uv",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 11.259
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      }
+     ]
+    },
+    {
+     "station": 3,
+     "memoryMiB": {
+      "total": 1090.473,
+      "jsHeap": 335.866,
+      "arrayBuffers": 370.199,
+      "gpuBuffers": 242.183,
+      "gpuTextures": 142.224
+     },
+     "reachableSceneBackingMiB": 212.623,
+     "backingCount": 17236,
+     "reachableEarlierSceneLargeAbsentMiB": 10.105,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.364
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "uv",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.74
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      }
+     ]
+    },
+    {
+     "station": 4,
+     "memoryMiB": {
+      "total": 1102.016,
+      "jsHeap": 321.433,
+      "arrayBuffers": 369.343,
+      "gpuBuffers": 268.802,
+      "gpuTextures": 142.438
+     },
+     "reachableSceneBackingMiB": 203.467,
+     "backingCount": 16579,
+     "reachableEarlierSceneLargeAbsentMiB": 16.791,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.333
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 5,
+     "memoryMiB": {
+      "total": 1035.175,
+      "jsHeap": 301.539,
+      "arrayBuffers": 320.744,
+      "gpuBuffers": 269.774,
+      "gpuTextures": 143.118
+     },
+     "reachableSceneBackingMiB": 204.39,
+     "backingCount": 16615,
+     "reachableEarlierSceneLargeAbsentMiB": 0.97,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.333
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 6,
+     "memoryMiB": {
+      "total": 1047.368,
+      "jsHeap": 308.165,
+      "arrayBuffers": 320.616,
+      "gpuBuffers": 272.815,
+      "gpuTextures": 145.771
+     },
+     "reachableSceneBackingMiB": 202.836,
+     "backingCount": 16458,
+     "reachableEarlierSceneLargeAbsentMiB": 2.061,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.294
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ],
+     "exactEqualExtrasMiB": 2.743,
+     "instanceExtrasMiB": 2.034,
+     "zeroExtrasMiB": 0.341,
+     "groups": 29,
+     "largest": [
+      {
+       "sha256": "46a2df3ada2db06b3f41166f51790e37a5c3a19f85bb29bb10a53542b66f6525",
+       "eachMiB": 0.031,
+       "copies": 23,
+       "extraMiB": 0.688,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-2"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-3"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-4"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "2e76f787545d3b350788d2b16cbf8c496d8d3c76e75a1e1d3ceefaeab7a47977",
+       "eachMiB": 0.125,
+       "copies": 4,
+       "extraMiB": 0.375,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-ground-run"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-plant-crops"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-plant-flowers"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "dcb20d3bd73e3bf99060fb58373c85c5763fc6fac0e766401f255a5ac917df91",
+       "eachMiB": 0.184,
+       "copies": 3,
+       "extraMiB": 0.368,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-iron-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-tin-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-glass-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "station": 7,
+     "memoryMiB": {
+      "total": 1095.755,
+      "jsHeap": 335.272,
+      "arrayBuffers": 329.405,
+      "gpuBuffers": 279.015,
+      "gpuTextures": 152.063
+     },
+     "reachableSceneBackingMiB": 202.847,
+     "backingCount": 16424,
+     "reachableEarlierSceneLargeAbsentMiB": 3.131,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.294
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 8,
+     "memoryMiB": {
+      "total": 1111.931,
+      "jsHeap": 346.665,
+      "arrayBuffers": 332.752,
+      "gpuBuffers": 280.284,
+      "gpuTextures": 152.23
+     },
+     "reachableSceneBackingMiB": 201.783,
+     "backingCount": 16398,
+     "reachableEarlierSceneLargeAbsentMiB": 4.125,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.266
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 9,
+     "memoryMiB": {
+      "total": 1127.724,
+      "jsHeap": 338.195,
+      "arrayBuffers": 349.283,
+      "gpuBuffers": 286.173,
+      "gpuTextures": 154.073
+     },
+     "reachableSceneBackingMiB": 197.874,
+     "backingCount": 16138,
+     "reachableEarlierSceneLargeAbsentMiB": 7.167,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.266
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 10,
+     "memoryMiB": {
+      "total": 1055.008,
+      "jsHeap": 299.531,
+      "arrayBuffers": 315.478,
+      "gpuBuffers": 286.207,
+      "gpuTextures": 153.792
+     },
+     "reachableSceneBackingMiB": 198.147,
+     "backingCount": 16145,
+     "reachableEarlierSceneLargeAbsentMiB": 0.388,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.266
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ],
+     "exactEqualExtrasMiB": 2.454,
+     "instanceExtrasMiB": 1.761,
+     "zeroExtrasMiB": 0.341,
+     "groups": 29,
+     "largest": [
+      {
+       "sha256": "46a2df3ada2db06b3f41166f51790e37a5c3a19f85bb29bb10a53542b66f6525",
+       "eachMiB": 0.031,
+       "copies": 23,
+       "extraMiB": 0.688,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-2"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-3"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-4"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "c4d043d9dc5ffea74e86d6d9a87dab5f6d370bdc0c3fa1cdc9f9e93ebe91beb3",
+       "eachMiB": 0.184,
+       "copies": 3,
+       "extraMiB": 0.368,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-iron-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-tin-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-glass-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        }
+       ]
+      },
+      {
+       "sha256": "460dbcccf91f22c08fe546b067951b8209af471b68f9bf85b10f1225e21bea12",
+       "eachMiB": 0.184,
+       "copies": 3,
+       "extraMiB": 0.368,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-iron-far"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-tin-far"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-glass-far"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "peakStation": 9,
+   "gcMiB": {
+    "pre": {
+     "jsHeap": 315.728,
+     "arrayBacking": 315.583
+    },
+    "post": {
+     "jsHeap": 284.399,
+     "arrayBacking": 308.601
+    }
+   },
+   "errors": [],
+   "rawSHA256": {
+    "result.json": "0790b1f9dd0a9c39648de0e4c0d6e92dc5af74bcc40594b2647bca1d45d4b3d3",
+    "result.json.route.jsonl": "f92fe06224c7f2358e5a65ee5facc1ca3c1ffd4ca28e9dd8083d350c33f71717",
+    "result.json.post.json": "e9899a101c8412fa303b36b2987fb981e15d54fd274fe997581de2d9d62608b5"
+   },
+   "postGCSceneMiB": {
+    "trackedLargeLive": 164.337,
+    "priorSceneAbsentAtReturnStillLive": 0.388,
+    "priorSceneAbsentAtReturnCollected": 22.495,
+    "equalExtras": 2.744
+   }
+  },
+  "candidate2": {
+   "stations": [
+    {
+     "station": 1,
+     "memoryMiB": {
+      "total": 973.705,
+      "jsHeap": 287.565,
+      "arrayBuffers": 339.938,
+      "gpuBuffers": 206.946,
+      "gpuTextures": 139.256
+     },
+     "reachableSceneBackingMiB": 224.721,
+     "backingCount": 18166,
+     "reachableEarlierSceneLargeAbsentMiB": 0.0,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "uv",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 15.593
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.473
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "_confidence",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 11.274
+      }
+     ],
+     "exactEqualExtrasMiB": 3.362,
+     "instanceExtrasMiB": 2.065,
+     "zeroExtrasMiB": 0.341,
+     "groups": 43,
+     "largest": [
+      {
+       "sha256": "46a2df3ada2db06b3f41166f51790e37a5c3a19f85bb29bb10a53542b66f6525",
+       "eachMiB": 0.031,
+       "copies": 24,
+       "extraMiB": 0.719,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-1"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-2"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-3"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "2e76f787545d3b350788d2b16cbf8c496d8d3c76e75a1e1d3ceefaeab7a47977",
+       "eachMiB": 0.125,
+       "copies": 4,
+       "extraMiB": 0.375,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-ground-run"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-plant-crops"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-plant-flowers"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "9b4e054e248ba42a62cb575e02f7c2c9c4922632051f72f9f3f02bb71b5f1bac",
+       "eachMiB": 0.184,
+       "copies": 3,
+       "extraMiB": 0.368,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-iron-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-tin-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-glass-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "station": 2,
+     "memoryMiB": {
+      "total": 1040.533,
+      "jsHeap": 321.142,
+      "arrayBuffers": 344.222,
+      "gpuBuffers": 235.71,
+      "gpuTextures": 139.459
+     },
+     "reachableSceneBackingMiB": 213.499,
+     "backingCount": 17305,
+     "reachableEarlierSceneLargeAbsentMiB": 8.034,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.473
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "uv",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 11.259
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      }
+     ]
+    },
+    {
+     "station": 3,
+     "memoryMiB": {
+      "total": 1001.404,
+      "jsHeap": 287.824,
+      "arrayBuffers": 329.904,
+      "gpuBuffers": 241.461,
+      "gpuTextures": 142.214
+     },
+     "reachableSceneBackingMiB": 212.629,
+     "backingCount": 17241,
+     "reachableEarlierSceneLargeAbsentMiB": 0.776,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.364
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "uv",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.74
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      }
+     ]
+    },
+    {
+     "station": 4,
+     "memoryMiB": {
+      "total": 1060.391,
+      "jsHeap": 315.971,
+      "arrayBuffers": 333.941,
+      "gpuBuffers": 268.05,
+      "gpuTextures": 142.428
+     },
+     "reachableSceneBackingMiB": 203.472,
+     "backingCount": 16584,
+     "reachableEarlierSceneLargeAbsentMiB": 7.462,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.333
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 5,
+     "memoryMiB": {
+      "total": 1090.246,
+      "jsHeap": 344.485,
+      "arrayBuffers": 334.795,
+      "gpuBuffers": 269.022,
+      "gpuTextures": 141.944
+     },
+     "reachableSceneBackingMiB": 204.376,
+     "backingCount": 16610,
+     "reachableEarlierSceneLargeAbsentMiB": 7.657,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.333
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 6,
+     "memoryMiB": {
+      "total": 1090.024,
+      "jsHeap": 339.864,
+      "arrayBuffers": 334.874,
+      "gpuBuffers": 272.047,
+      "gpuTextures": 143.239
+     },
+     "reachableSceneBackingMiB": 202.842,
+     "backingCount": 16463,
+     "reachableEarlierSceneLargeAbsentMiB": 8.748,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.294
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ],
+     "exactEqualExtrasMiB": 2.743,
+     "instanceExtrasMiB": 2.034,
+     "zeroExtrasMiB": 0.341,
+     "groups": 29,
+     "largest": [
+      {
+       "sha256": "46a2df3ada2db06b3f41166f51790e37a5c3a19f85bb29bb10a53542b66f6525",
+       "eachMiB": 0.031,
+       "copies": 23,
+       "extraMiB": 0.688,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-2"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-3"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-4"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "2e76f787545d3b350788d2b16cbf8c496d8d3c76e75a1e1d3ceefaeab7a47977",
+       "eachMiB": 0.125,
+       "copies": 4,
+       "extraMiB": 0.375,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-ground-run"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-plant-crops"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-plant-flowers"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "dcb20d3bd73e3bf99060fb58373c85c5763fc6fac0e766401f255a5ac917df91",
+       "eachMiB": 0.184,
+       "copies": 3,
+       "extraMiB": 0.368,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-iron-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-tin-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-glass-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "station": 7,
+     "memoryMiB": {
+      "total": 1047.177,
+      "jsHeap": 302.48,
+      "arrayBuffers": 314.374,
+      "gpuBuffers": 278.269,
+      "gpuTextures": 152.053
+     },
+     "reachableSceneBackingMiB": 202.847,
+     "backingCount": 16427,
+     "reachableEarlierSceneLargeAbsentMiB": 1.845,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.294
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 8,
+     "memoryMiB": {
+      "total": 1044.796,
+      "jsHeap": 298.654,
+      "arrayBuffers": 314.383,
+      "gpuBuffers": 279.538,
+      "gpuTextures": 152.22
+     },
+     "reachableSceneBackingMiB": 201.783,
+     "backingCount": 16401,
+     "reachableEarlierSceneLargeAbsentMiB": 2.839,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.266
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 9,
+     "memoryMiB": {
+      "total": 1086.588,
+      "jsHeap": 316.144,
+      "arrayBuffers": 330.953,
+      "gpuBuffers": 285.427,
+      "gpuTextures": 154.063
+     },
+     "reachableSceneBackingMiB": 197.874,
+     "backingCount": 16141,
+     "reachableEarlierSceneLargeAbsentMiB": 5.882,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.266
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ]
+    },
+    {
+     "station": 10,
+     "memoryMiB": {
+      "total": 1098.432,
+      "jsHeap": 328.074,
+      "arrayBuffers": 331.114,
+      "gpuBuffers": 285.461,
+      "gpuTextures": 153.782
+     },
+     "reachableSceneBackingMiB": 199.248,
+     "backingCount": 16187,
+     "reachableEarlierSceneLargeAbsentMiB": 5.582,
+     "registeredSources": 54,
+     "largestFirstOwnerCategories": [
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "position",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 52.324
+      },
+      {
+       "sceneLayer": "street-trees",
+       "attributeRoles": "instanceMatrix",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 16.353
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Int8Array",
+       "distinctLargeBackingMiB": 11.266
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "color",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 10.04
+      },
+      {
+       "sceneLayer": "context:1871",
+       "attributeRoles": "normal",
+       "viewTypes": "Float32Array",
+       "distinctLargeBackingMiB": 9.098
+      }
+     ],
+     "exactEqualExtrasMiB": 2.454,
+     "instanceExtrasMiB": 1.761,
+     "zeroExtrasMiB": 0.341,
+     "groups": 29,
+     "largest": [
+      {
+       "sha256": "46a2df3ada2db06b3f41166f51790e37a5c3a19f85bb29bb10a53542b66f6525",
+       "eachMiB": 0.031,
+       "copies": 23,
+       "extraMiB": 0.688,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-2"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-3"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "lots-1871/lots-item-4"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": true
+        }
+       ]
+      },
+      {
+       "sha256": "c4d043d9dc5ffea74e86d6d9a87dab5f6d370bdc0c3fa1cdc9f9e93ebe91beb3",
+       "eachMiB": 0.184,
+       "copies": 3,
+       "extraMiB": 0.368,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-iron-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-tin-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-glass-near"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        }
+       ]
+      },
+      {
+       "sha256": "460dbcccf91f22c08fe546b067951b8209af471b68f9bf85b10f1225e21bea12",
+       "eachMiB": 0.184,
+       "copies": 3,
+       "extraMiB": 0.368,
+       "allZero": false,
+       "owners": [
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-iron-far"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-tin-far"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        },
+        {
+         "roles": [
+          "instanceMatrix"
+         ],
+         "examples": [
+          "street-furniture/street-furniture-lamp-glass-far"
+         ],
+         "types": [
+          "Float32Array"
+         ],
+         "dynamic": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "peakStation": 10,
+   "gcMiB": {
+    "pre": {
+     "jsHeap": 329.657,
+     "arrayBacking": 333.384
+    },
+    "post": {
+     "jsHeap": 284.356,
+     "arrayBacking": 308.873
+    }
+   },
+   "errors": [],
+   "rawSHA256": {
+    "result.json": "3e30dd4afe66bbaebac020b5c87cd3845d11b0ca47dcf111860e3a8a14bc3c4d",
+    "result.json.route.jsonl": "d8bacd33f56829c8fa6c72be1b7250270de6869c224f71795e8926378135a854",
+    "result.json.post.json": "6fdb25c46f87193717b3b1bbc9cf9e26fdef3b7a9422fe2281a5835c501e9a97"
+   },
+   "postGCSceneMiB": {
+    "trackedLargeLive": 165.283,
+    "priorSceneAbsentAtReturnStillLive": 0.388,
+    "priorSceneAbsentAtReturnCollected": 22.495,
+    "equalExtras": 2.744
+   }
+  }
+ },
+ "identicalAcrossAllFour": {
+  "1": {
+   "groupsMatchingAcrossAllFour": 43,
+   "minimumCommonEqualExtrasMiB": 3.362
+  },
+  "6": {
+   "groupsMatchingAcrossAllFour": 29,
+   "minimumCommonEqualExtrasMiB": 2.743
+  },
+  "10": {
+   "groupsMatchingAcrossAllFour": 29,
+   "minimumCommonEqualExtrasMiB": 2.454
+  }
+ },
+ "builds": {
+  "candidate": "aa363e0d39ba096130e4bde3612a3e1442c38b66",
+  "candidateTree": "5792574c0cdfe899e3c434a931726299fc174e72",
+  "clean": "e13df50a8b9fb806a6481e7fd839036d2ee3935f",
+  "cleanTree": "047ac8afb80619edf117cb938750c38e961399f9"
+ },
+ "scratchRawDirectory": "/workspace/scratch/business-1871/t4009-259ef-allocations/backing-aa363-e13"
+}
