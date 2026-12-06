@@ -1,7 +1,7 @@
 ---
 id: T-3991
 title: 1871 searchable historical businesses in Go-to, Map and Navigator
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: T-3803
 opened: 2026-12-04
-closed: null
+closed: 2026-12-06
 pr: 2683
 claimed_by: run 12/4/2026, 8:11:49 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-06T17:36:47Z
 claimed_run: null
 claimed_at: 2026-12-04T14:11:54.892Z
 decision: null

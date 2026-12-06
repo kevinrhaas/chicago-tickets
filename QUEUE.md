@@ -87,15 +87,10 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     agents, worked in parallel: streets and names, surfaces and walks, dense downtown, the fire, the landmarks, people and
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
 T-3968 — 1871 storefront businesses: discoverable Inspect, directory citations and historical confidence
-T-3989 — 1871 expand documented businesses beyond the eight downtown streets
-T-3990 — 1871 refine business locations from period maps, photographs and address anchors
-T-3991 — 1871 searchable historical businesses in Go-to, Map and Navigator
-T-4022 — Restore the controls sheet when Settings opens Guide on a cold visit
 T-4013 — Verify current 1871 scene provenance, river-lot census and confidence attributes in the formal city smoke
 T-4019 — Restore the dry-land walk to the declared endpoints of 17 pre-fire Chicago quays
 T-4018 — Show the 1871 Union Depot yard telegraph pole and insulators at their reconstructed confidence grade
 T-4008 — Restore 4.5:1 contrast for the five small arrival telemetry and device labels across themes
-T-3992 — 1871 link historical business proprietors to documented people
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.
