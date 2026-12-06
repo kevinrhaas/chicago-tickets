@@ -29,3 +29,14 @@ decision_answer: null
 - Produce a dated Jackson Park / Midway land-water mask covering the lakefront, Court of Honor / Grand Basin, lagoons, Wooded Island and the dry Midway. Keep bridges and piers separate from ground and do not use 1904's Prairie Avenue coastline.
 - Generate a terrain-only dev preview with evidence grades, explicit vertical datum/height assumptions, checked dry spawn and correct land/water topology. No fabricated pavilion geometry or launcher promotion. Verify 1904 and the other existing scenes still resolve to their original terrain.
 
+## Verified first trace
+
+The Union News map starter contains three open lake-edge segments, four water bodies, and Wooded Island as a lagoon exclusion; all eight geometries checked valid. Nine reused registration points fit at 6.49 m RMS; maximum leave-one-out residual 13.21 m. Those are internal consistency values, not independent accuracy. The Midway and elevations are not traced.
+
+## Incremental delivery and city context · owner direction 2026-12-06
+
+1. Ship reusable source, alignment and trace inputs as the first focused dev PR, with validation and no launcher change. Keep draft until normal gates permit.
+2. Land the Jackson Park and Midway terrain-only preview separately, preserving this ticket's existing acceptance. Then deliver a 1904-scale walkable context ring: first 1–3 blocks along the fair edges and the Midway, especially Stony Island, the Hyde Park edge, and station approaches. Use period street/block and rail geometry. Give background buildings simple, clearly reconstructed masses; no invented named occupants.
+3. Deliver a second walkable district downtown in its own PR. Starter bounds (modern labels for orientation only): Chicago River south bank to Congress, Dearborn to the historical lake edge, including Michigan Avenue, State Street and fair-season transport access. Validate limits against period evidence instead of using present Grant Park or the later elevated Loop. On the overview, connect both districts with a sourced rail corridor or a labeled jump; no obligation to model every intervening block. Add a continuous ride or more blocks only after route evidence and budget checks.
+
+Sources: [UChicago's dated city and fair maps](https://www.lib.uchicago.edu/e/collections/maps/chi1890/home.html): Raymond & Whitcomb 1893 fair and vicinity for the neighborhood, Chicago Tribune's c.1893 souvenir map for downtown, and 1892 Rand McNally street sheets cross-checked for fair-year changes. [C.D. Arnold, vol. XI plates 1–2](https://www.chipublib.org/fa-c-d-arnold-photographic-collection/) for fair rail and streetcar approaches. Use the 1894 insurance atlas only as adjacent-year corroboration, with no automatic backdating.
