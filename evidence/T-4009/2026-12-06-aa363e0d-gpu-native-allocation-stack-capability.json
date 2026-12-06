@@ -1,0 +1,121 @@
+{
+ "url": "http://127.0.0.1:42333/1871/",
+ "diagnostics": {
+  "internalError": "Error: page.goto: net::ERR_INVALID_URL at chrome://memory-internals/\nCall log:\n\u001b[2m  - navigating to \"chrome://memory-internals/\", waiting until \"load\"\u001b[22m\n",
+  "categories": []
+ },
+ "gpuEvents": [
+  {
+   "id": "0x0",
+   "dumpKeys": [
+    "level_of_detail",
+    "process_totals"
+   ],
+   "allocators": 0
+  },
+  {
+   "id": "0x0",
+   "dumpKeys": [
+    "allocators",
+    "allocators_graph",
+    "level_of_detail"
+   ],
+   "allocators": 301,
+   "mallocBytes": "2a76d060"
+  }
+ ],
+ "processHeapEvents": [],
+ "otherStackMetadata": [],
+ "eventKinds": {
+  "thread_name": 32,
+  "process_name": 8,
+  "process_uptime_seconds": 8,
+  "ActiveProcesses": 20,
+  "GlobalMemoryDump.Computation": 10,
+  "MemoryDumpManager::InvokeOnMemoryDump": 153,
+  "MemoryDumpManager::FinishAsyncProcessDump": 8,
+  "periodic_interval": 17,
+  "GlobalMemoryDump": 2,
+  "ProcessMemoryDump": 16
+ },
+ "targetTypes": [
+  "worker",
+  "worker",
+  "worker",
+  "worker",
+  "worker",
+  "worker",
+  "worker",
+  "worker",
+  "browser_ui",
+  "browser_ui",
+  "page"
+ ],
+ "app": {
+  "tier": "light",
+  "ready": true,
+  "state": "world",
+  "sources": 54
+ },
+ "gpuPid": 1023700,
+ "dump": {
+  "dumpGuid": "0x9",
+  "success": true
+ },
+ "commit": "aa363e0d39ba096130e4bde3612a3e1442c38b66",
+ "tree": "5792574c0cdfe899e3c434a931726299fc174e72",
+ "browser": "Debian Chromium 154.0.8037.57",
+ "switches": [
+  "--memlog=gpu",
+  "--memlog-stack-mode=native",
+  "--memlog-sampling-rate=65536"
+ ],
+ "traceCategoriesRequested": [
+  "disabled-by-default-memory-infra",
+  "disabled-by-default-heap-profiler"
+ ],
+ "scope": "Capability diagnostic only. Fresh software-rendered headless mobile context 390x780 at default deviceScaleFactor 1, normal 1871 Light entry, world state, then one E834/N\u221277 pose. No ten-station route, natural-gate measurement, or physical-device claim.",
+ "capabilities": {
+  "selfPerfEventOpen": {
+   "return": 3,
+   "errno": 0,
+   "error": null
+  },
+  "binaries": {
+   "chromium": {
+    "buildId": "6de12522ff966def6fe80cf91ac47db160b79afa",
+    "matchingLocalDebug": false,
+    "file": "/usr/lib/chromium/chromium: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, BuildID[sha1]=6de12522ff966def6fe80cf91ac47db160b79afa, stripped"
+   },
+   "libvk_swiftshader.so": {
+    "buildId": "22a31b7d9698c42547f94b80f90791f9b4ab6b93",
+    "matchingLocalDebug": false,
+    "file": "/usr/lib/chromium/libvk_swiftshader.so: ELF 64-bit LSB shared object, x86-64, version 1 (SYSV), dynamically linked, BuildID[sha1]=22a31b7d9698c42547f94b80f90791f9b4ab6b93, stripped"
+   },
+   "libGLESv2.so": {
+    "buildId": "4375c1d2ccd8794228ea1c3d52017797c80bd315",
+    "matchingLocalDebug": false,
+    "file": "/usr/lib/chromium/libGLESv2.so: ELF 64-bit LSB shared object, x86-64, version 1 (SYSV), dynamically linked, BuildID[sha1]=4375c1d2ccd8794228ea1c3d52017797c80bd315, stripped"
+   }
+  },
+  "tools": {
+   "perf": null,
+   "heaptrack": null,
+   "debuginfod-find": null,
+   "llvm-symbolizer": null,
+   "addr2line": "/usr/bin/addr2line",
+   "gdb": null,
+   "trace_processor_shell": null,
+   "heapprofd": null
+  }
+ },
+ "symbolRangeRequests": [
+  "6de12522ff966def6fe80cf91ac47db160b79afa 404 9",
+  "22a31b7d9698c42547f94b80f90791f9b4ab6b93 404 9",
+  "4375c1d2ccd8794228ea1c3d52017797c80bd315 200 0"
+ ],
+ "symbolRequestMeaning": "Chromium and SwiftShader public Debian debuginfod exact ELF build IDs returned HTTP 404. libGLESv2 returned HTTP 200 with a zero-byte response to the 100-byte range request. No matching local ELF debug files.",
+ "traceRecipeSha256": "107fa23e43377eb6d77f9e04f00e8a429202716b5da2c23e4eb405965c955f65",
+ "limitations": "No GPU DevTools target, sampled allocator stacks, PC addresses or stack frame table in the resulting dump. The GPU malloc size is an allocator aggregate. A software CPU clock perf_event_open succeeded, but sysfs exposes only breakpoint, msr and software PMUs, with no uprobes PMU or tracefs uprobe_events. CPU-time samples alone cannot assign live allocation bytes to a city resource.",
+ "chromiumDocumentation": "https://github.com/chromium/chromium/blob/main/docs/memory-infra/heap_profiler.md"
+}
