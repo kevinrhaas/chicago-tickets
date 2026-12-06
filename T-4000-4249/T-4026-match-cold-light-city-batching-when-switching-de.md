@@ -1,7 +1,7 @@
 ---
 id: T-4026
 title: Match cold Light city batching when switching detail on touch in 1871
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-06
 closed: null
 pr: null
-claimed_by: dot 12/6/2026, 2:15:44 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-06T20:15:53.796Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -33,3 +33,5 @@ For touch devices in 1871, cold Light builds the city without subdividing the ne
 ## 2026-12-06 matched local browser regression
 
 At 390 × 780 with a coarse pointer, the candidate and unchanged-main control use the same published data on `cdb53f408`. After the browser’s touch boot guard selected Light, the harness entered Full using the runtime Settings transition and verified that tier before switching back to Light. The old group was detached on both runs. Unchanged main switches from 2,494 to 30,221 total near instance batches (58,131 instances in both), and the expected parity assertion fails. Candidate holds 2,494 batches and 58,131 instances across both entry paths, picking the same Northwestern Publishing fascia. At that fixed pose, candidate cold and switched frames both submit 1,258,164 triangles and 1,240 driver draws. The unchanged switched frame culls more tightly (1,016,800 triangles, 1,260 draws), but has many more batches; the candidate matches the existing cold Light tradeoff and is below 1,305,000 triangles at this pose. No claim about physical phone memory or whole-city budget. The local permit-to-commit gate remains underway.
+
+**Released 2026-12-06** (claim of dot 12/6/2026, 2:15:44 PM CT): The focused cold-versus-switched browser regression and local gate part 1/4 passed on the exact patch at dev cdb53f4084. The cloud checkout did not survive long enough to finish parts 2–4, including after a restore attempt. No code PR or merge was made; the tested patch, candidate/control reports and part 1 receipt are retained for the next run. Do not count absent passes as green.
