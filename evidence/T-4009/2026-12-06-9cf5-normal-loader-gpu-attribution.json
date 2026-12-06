@@ -1,0 +1,1932 @@
+{
+ "heads": {
+  "clean": "c6f6ef8cf7",
+  "candidate": "9cf5ed8be6c8d969ad72b4dafcbbf889bfa079fb"
+ },
+ "criterion": "<900 MiB, normal mobile downtown route. Extra per-station inspections make these allocation diagnostics; no forced GC, no release claim.",
+ "method": "Official measure_memory.mjs downtown-1871 mobile path in Chromium 154 software graphics. Both use original loaders, typed-array constructors and normal residency. Official memory reading precedes the read-only census at each stop. Census allocations can influence later GC; candidate adds VAO/buffer/texture-upload observation. GPU handle retention, source identity, input backing and vertex-array submissions are distinct from native process RSS.",
+ "units": "Bytes unless the key says MiB. Layer and source owner totals can overlap.",
+ "arms": {
+  "clean": {
+   "canonicalMirror": {
+    "sourceFilesVerified": 10781,
+    "filesHardlinkedToVerifiedBaseline": 10722,
+    "differentRegularFilesCopied": 59,
+    "manifestSHA256": "a10b4aaf3432ac0183e19cc47ac69e7ddb7ca10fb8bf10f0079651209ef4d4dd",
+    "canonicalStamp": {
+     "version": "c6f6ef8cf7",
+     "built_utc": "2026-12-05T16:16:11Z",
+     "built_ct": "Dec 5, 2026, 10:16 AM CT"
+    }
+   },
+   "peakStation": 10,
+   "peakMiB": 1207.63,
+   "steps": [
+    {
+     "local_e": 834,
+     "local_n": -77,
+     "yaw_deg": 0,
+     "jsHeap": 308737956,
+     "arrayBuffers": 355437638,
+     "gpuBuffers": 218173994,
+     "gpuTextures": 146019260,
+     "total": 1028368848,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 0,
+      "residentBytes": 0,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 0,
+      "evictions": 54,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 0,
+      "overBudget": 0,
+      "problems": [],
+      "released": 54,
+      "releasedBytes": 9341152,
+      "retranscodes": 0
+     },
+     "textureObjects": 162,
+     "sources": 162,
+     "uniqueImages": 83,
+     "imageRgbaEstimate": 8273932,
+     "decodedTypedBackingBytes": 219360,
+     "encodedBackupBlobs": 0,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 627,
+     "gpuTextureBytes": 142867388,
+     "renderbufferBytes": 3151872,
+     "lastPassMaterialTextureBytes": 94149456,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 42,
+      "bytes": 9114352
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 0,
+      "textureBytes": 0,
+      "usedByLaterSampledDrawHandles": 0,
+      "usedByLaterSampledDrawBytes": 0,
+      "bufferHandles": 0,
+      "gpuBufferBytes": 0
+     },
+     "gpuBufferHandles": 3252
+    },
+    {
+     "local_e": 834,
+     "local_n": -77,
+     "yaw_deg": 180,
+     "jsHeap": 321651872,
+     "arrayBuffers": 379758765,
+     "gpuBuffers": 247605722,
+     "gpuTextures": 146232084,
+     "total": 1095248443,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 0,
+      "residentBytes": 0,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 0,
+      "evictions": 54,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 0,
+      "overBudget": 0,
+      "problems": [],
+      "released": 54,
+      "releasedBytes": 9341152,
+      "retranscodes": 0
+     },
+     "textureObjects": 162,
+     "sources": 162,
+     "uniqueImages": 83,
+     "imageRgbaEstimate": 8273932,
+     "decodedTypedBackingBytes": 219360,
+     "encodedBackupBlobs": 0,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 785,
+     "gpuTextureBytes": 143080212,
+     "renderbufferBytes": 3151872,
+     "lastPassMaterialTextureBytes": 96858532,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 31,
+      "bytes": 6405276
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 158,
+      "textureBytes": 212824,
+      "usedByLaterSampledDrawHandles": 0,
+      "usedByLaterSampledDrawBytes": 0,
+      "bufferHandles": 1944,
+      "gpuBufferBytes": 29437872
+     },
+     "gpuBufferHandles": 5196
+    },
+    {
+     "local_e": 824,
+     "local_n": 201,
+     "yaw_deg": 180,
+     "jsHeap": 331208672,
+     "arrayBuffers": 389940832,
+     "gpuBuffers": 253608688,
+     "gpuTextures": 149121432,
+     "total": 1123879624,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 6,
+      "residentBytes": 786592,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 6,
+      "evictions": 54,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 786592,
+      "overBudget": 0,
+      "problems": [],
+      "released": 60,
+      "releasedBytes": 10127744,
+      "retranscodes": 6
+     },
+     "textureObjects": 160,
+     "sources": 160,
+     "uniqueImages": 81,
+     "imageRgbaEstimate": 8142860,
+     "decodedTypedBackingBytes": 186432,
+     "encodedBackupBlobs": 549055,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 812,
+     "gpuTextureBytes": 145674648,
+     "renderbufferBytes": 3446784,
+     "lastPassMaterialTextureBytes": 78602580,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 29,
+      "bytes": 21646736
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 185,
+      "textureBytes": 2807260,
+      "usedByLaterSampledDrawHandles": 8,
+      "usedByLaterSampledDrawBytes": 2577908,
+      "bufferHandles": 2120,
+      "gpuBufferBytes": 35465414
+     },
+     "gpuBufferHandles": 5367
+    },
+    {
+     "local_e": 824,
+     "local_n": 201,
+     "yaw_deg": 270,
+     "jsHeap": 355095340,
+     "arrayBuffers": 390364175,
+     "gpuBuffers": 281485452,
+     "gpuTextures": 150567081,
+     "total": 1177512048,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 6,
+      "residentBytes": 786592,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 6,
+      "evictions": 54,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 786592,
+      "overBudget": 0,
+      "problems": [],
+      "released": 60,
+      "releasedBytes": 10127744,
+      "retranscodes": 6
+     },
+     "textureObjects": 160,
+     "sources": 160,
+     "uniqueImages": 80,
+     "imageRgbaEstimate": 8011788,
+     "decodedTypedBackingBytes": 186432,
+     "encodedBackupBlobs": 549055,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 845,
+     "gpuTextureBytes": 147815929,
+     "renderbufferBytes": 4884480,
+     "lastPassMaterialTextureBytes": 75541941,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 46,
+      "bytes": 26789904
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 218,
+      "textureBytes": 4948541,
+      "usedByLaterSampledDrawHandles": 7,
+      "usedByLaterSampledDrawBytes": 3926757,
+      "bufferHandles": 3902,
+      "gpuBufferBytes": 63342178
+     },
+     "gpuBufferHandles": 7149
+    },
+    {
+     "local_e": 330,
+     "local_n": 65,
+     "yaw_deg": 90,
+     "jsHeap": 366323112,
+     "arrayBuffers": 397014478,
+     "gpuBuffers": 282561956,
+     "gpuTextures": 152704057,
+     "total": 1198603603,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 6,
+      "residentBytes": 262304,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 10,
+      "evictions": 58,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 262304,
+      "overBudget": 0,
+      "problems": [],
+      "released": 64,
+      "releasedBytes": 10346304,
+      "retranscodes": 10
+     },
+     "textureObjects": 160,
+     "sources": 160,
+     "uniqueImages": 80,
+     "imageRgbaEstimate": 8011788,
+     "decodedTypedBackingBytes": 186432,
+     "encodedBackupBlobs": 273672,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 859,
+     "gpuTextureBytes": 147819577,
+     "renderbufferBytes": 4884480,
+     "lastPassMaterialTextureBytes": 75874681,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 28,
+      "bytes": 25932876
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 232,
+      "textureBytes": 4952189,
+      "usedByLaterSampledDrawHandles": 11,
+      "usedByLaterSampledDrawBytes": 4145317,
+      "bufferHandles": 4021,
+      "gpuBufferBytes": 64436322
+     },
+     "gpuBufferHandles": 7263
+    },
+    {
+     "local_e": 330,
+     "local_n": 65,
+     "yaw_deg": 180,
+     "jsHeap": 372171700,
+     "arrayBuffers": 395490109,
+     "gpuBuffers": 285986516,
+     "gpuTextures": 152840977,
+     "total": 1206489302,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 6,
+      "residentBytes": 262304,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 10,
+      "evictions": 58,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 262304,
+      "overBudget": 0,
+      "problems": [],
+      "released": 64,
+      "releasedBytes": 10346304,
+      "retranscodes": 10
+     },
+     "textureObjects": 160,
+     "sources": 160,
+     "uniqueImages": 79,
+     "imageRgbaEstimate": 7946252,
+     "decodedTypedBackingBytes": 186432,
+     "encodedBackupBlobs": 273672,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 890,
+     "gpuTextureBytes": 147956497,
+     "renderbufferBytes": 4884480,
+     "lastPassMaterialTextureBytes": 76191505,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 31,
+      "bytes": 24654076
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 263,
+      "textureBytes": 5089109,
+      "usedByLaterSampledDrawHandles": 10,
+      "usedByLaterSampledDrawBytes": 4188953,
+      "bufferHandles": 4355,
+      "gpuBufferBytes": 67860882
+     },
+     "gpuBufferHandles": 7597
+    },
+    {
+     "local_e": 1187,
+     "local_n": -36,
+     "yaw_deg": 270,
+     "jsHeap": 357116684,
+     "arrayBuffers": 416171684,
+     "gpuBuffers": 292706048,
+     "gpuTextures": 160749145,
+     "total": 1226743561,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 9,
+      "residentBytes": 1267344,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 15,
+      "evictions": 60,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 1267344,
+      "overBudget": 0,
+      "problems": [],
+      "released": 69,
+      "releasedBytes": 11395088,
+      "retranscodes": 15
+     },
+     "textureObjects": 161,
+     "sources": 161,
+     "uniqueImages": 76,
+     "imageRgbaEstimate": 3817484,
+     "decodedTypedBackingBytes": 174672,
+     "encodedBackupBlobs": 841738,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 900,
+     "gpuTextureBytes": 154690481,
+     "renderbufferBytes": 4884480,
+     "lastPassMaterialTextureBytes": 78992817,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 35,
+      "bytes": 28536808
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 273,
+      "textureBytes": 11823093,
+      "usedByLaterSampledDrawHandles": 19,
+      "usedByLaterSampledDrawBytes": 10742661,
+      "bufferHandles": 4566,
+      "gpuBufferBytes": 74684500
+     },
+     "gpuBufferHandles": 7803
+    },
+    {
+     "local_e": 1187,
+     "local_n": -36,
+     "yaw_deg": 180,
+     "jsHeap": 374486196,
+     "arrayBuffers": 416375048,
+     "gpuBuffers": 294060542,
+     "gpuTextures": 159749725,
+     "total": 1244671511,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 9,
+      "residentBytes": 1267344,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 15,
+      "evictions": 60,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 1267344,
+      "overBudget": 0,
+      "problems": [],
+      "released": 69,
+      "releasedBytes": 11395088,
+      "retranscodes": 15
+     },
+     "textureObjects": 176,
+     "sources": 176,
+     "uniqueImages": 90,
+     "imageRgbaEstimate": 9977868,
+     "decodedTypedBackingBytes": 181584,
+     "encodedBackupBlobs": 841738,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 910,
+     "gpuTextureBytes": 156969301,
+     "renderbufferBytes": 4884480,
+     "lastPassMaterialTextureBytes": 76351908,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 38,
+      "bytes": 33271209
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 283,
+      "textureBytes": 14101913,
+      "usedByLaterSampledDrawHandles": 12,
+      "usedByLaterSampledDrawBytes": 9606537,
+      "bufferHandles": 4641,
+      "gpuBufferBytes": 76122128
+     },
+     "gpuBufferHandles": 7878
+    },
+    {
+     "local_e": -311,
+     "local_n": -1962,
+     "yaw_deg": 0,
+     "jsHeap": 360080832,
+     "arrayBuffers": 433693629,
+     "gpuBuffers": 300751956,
+     "gpuTextures": 161682337,
+     "total": 1256208754,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 8,
+      "residentBytes": 306048,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 21,
+      "evictions": 67,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 306048,
+      "overBudget": 0,
+      "problems": [],
+      "released": 75,
+      "releasedBytes": 11657392,
+      "retranscodes": 21
+     },
+     "textureObjects": 160,
+     "sources": 160,
+     "uniqueImages": 72,
+     "imageRgbaEstimate": 1523724,
+     "decodedTypedBackingBytes": 175456,
+     "encodedBackupBlobs": 278419,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 964,
+     "gpuTextureBytes": 156797857,
+     "renderbufferBytes": 4884480,
+     "lastPassMaterialTextureBytes": 91183693,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 10,
+      "bytes": 15947296
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 337,
+      "textureBytes": 13930469,
+      "usedByLaterSampledDrawHandles": 2,
+      "usedByLaterSampledDrawBytes": 2310144,
+      "bufferHandles": 5238,
+      "gpuBufferBytes": 82707002
+     },
+     "gpuBufferHandles": 8475
+    },
+    {
+     "local_e": 834,
+     "local_n": -77,
+     "yaw_deg": 0,
+     "jsHeap": 366085112,
+     "arrayBuffers": 435799044,
+     "gpuBuffers": 300900544,
+     "gpuTextures": 163510297,
+     "total": 1266294997,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 0,
+      "residentBytes": 0,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 21,
+      "evictions": 75,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 0,
+      "overBudget": 0,
+      "problems": [],
+      "released": 75,
+      "releasedBytes": 11657392,
+      "retranscodes": 21
+     },
+     "textureObjects": 179,
+     "sources": 179,
+     "uniqueImages": 91,
+     "imageRgbaEstimate": 7880716,
+     "decodedTypedBackingBytes": 233184,
+     "encodedBackupBlobs": 0,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 970,
+     "gpuTextureBytes": 158625817,
+     "renderbufferBytes": 4884480,
+     "lastPassMaterialTextureBytes": 98570568,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 0,
+      "bytes": 0
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 343,
+      "textureBytes": 15758429,
+      "usedByLaterSampledDrawHandles": 0,
+      "usedByLaterSampledDrawBytes": 0,
+      "bufferHandles": 5274,
+      "gpuBufferBytes": 82862282
+     },
+     "gpuBufferHandles": 8511
+    }
+   ],
+   "pageErrors": [],
+   "meterSourceSHA256": "cd32d94ca0c71fb4130165d704e23de3be6827f46d4a2086c214f88229165c40"
+  },
+  "candidate": {
+   "canonicalMirror": {
+    "sourceFilesVerified": 10818,
+    "filesHardlinkedToVerifiedBaseline": 10791,
+    "differentRegularFilesCopied": 27,
+    "manifestSHA256": "f08acbc60c00f43a9f17b54c0e1eb7b2b13e4f1376656ea4c58dfe4bb7fab5a6",
+    "canonicalStamp": {
+     "version": "9cf5ed8be6",
+     "built_utc": "2026-12-06T01:03:08Z",
+     "built_ct": "Dec 5, 2026, 7:03 PM CT"
+    }
+   },
+   "peakStation": 10,
+   "peakMiB": 1140.85,
+   "steps": [
+    {
+     "local_e": 834,
+     "local_n": -77,
+     "yaw_deg": 0,
+     "jsHeap": 313511596,
+     "arrayBuffers": 358122738,
+     "gpuBuffers": 218292510,
+     "gpuTextures": 146022228,
+     "total": 1035949072,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 0,
+      "residentBytes": 0,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 0,
+      "evictions": 54,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 0,
+      "overBudget": 0,
+      "problems": [],
+      "released": 54,
+      "releasedBytes": 9341152,
+      "retranscodes": 0
+     },
+     "textureObjects": 162,
+     "sources": 162,
+     "uniqueImages": 83,
+     "imageRgbaEstimate": 8273932,
+     "decodedTypedBackingBytes": 219360,
+     "encodedBackupBlobs": 0,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 622,
+     "gpuTextureBytes": 142870356,
+     "renderbufferBytes": 3151872,
+     "lastPassMaterialTextureBytes": 94149456,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 42,
+      "bytes": 9114352
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 0,
+      "textureBytes": 0,
+      "usedByLaterSampledDrawHandles": 0,
+      "usedByLaterSampledDrawBytes": 0,
+      "bufferHandles": 0,
+      "gpuBufferBytes": 0
+     },
+     "gpuBufferHandles": 3247
+    },
+    {
+     "local_e": 834,
+     "local_n": -77,
+     "yaw_deg": 180,
+     "jsHeap": 325836024,
+     "arrayBuffers": 371319857,
+     "gpuBuffers": 247724238,
+     "gpuTextures": 146235016,
+     "total": 1091115135,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 0,
+      "residentBytes": 0,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 0,
+      "evictions": 54,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 0,
+      "overBudget": 0,
+      "problems": [],
+      "released": 54,
+      "releasedBytes": 9341152,
+      "retranscodes": 0
+     },
+     "textureObjects": 162,
+     "sources": 162,
+     "uniqueImages": 83,
+     "imageRgbaEstimate": 8273932,
+     "decodedTypedBackingBytes": 219360,
+     "encodedBackupBlobs": 0,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 779,
+     "gpuTextureBytes": 143083144,
+     "renderbufferBytes": 3151872,
+     "lastPassMaterialTextureBytes": 96858532,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 31,
+      "bytes": 6405276
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 157,
+      "textureBytes": 212788,
+      "usedByLaterSampledDrawHandles": 0,
+      "usedByLaterSampledDrawBytes": 0,
+      "bufferHandles": 1943,
+      "gpuBufferBytes": 29431728
+     },
+     "gpuBufferHandles": 5190
+    },
+    {
+     "local_e": 824,
+     "local_n": 201,
+     "yaw_deg": 180,
+     "jsHeap": 327379964,
+     "arrayBuffers": 369084651,
+     "gpuBuffers": 253727204,
+     "gpuTextures": 149124464,
+     "total": 1099316283,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 6,
+      "residentBytes": 786592,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 6,
+      "evictions": 54,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 786592,
+      "overBudget": 0,
+      "problems": [],
+      "released": 60,
+      "releasedBytes": 10127744,
+      "retranscodes": 6
+     },
+     "textureObjects": 160,
+     "sources": 160,
+     "uniqueImages": 81,
+     "imageRgbaEstimate": 8142860,
+     "decodedTypedBackingBytes": 186432,
+     "encodedBackupBlobs": 549055,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 808,
+     "gpuTextureBytes": 145677680,
+     "renderbufferBytes": 3446784,
+     "lastPassMaterialTextureBytes": 78602580,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 29,
+      "bytes": 21646736
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 186,
+      "textureBytes": 2807324,
+      "usedByLaterSampledDrawHandles": 8,
+      "usedByLaterSampledDrawBytes": 2577908,
+      "bufferHandles": 2120,
+      "gpuBufferBytes": 35465414
+     },
+     "gpuBufferHandles": 5362
+    },
+    {
+     "local_e": 824,
+     "local_n": 201,
+     "yaw_deg": 270,
+     "jsHeap": 351272368,
+     "arrayBuffers": 370506507,
+     "gpuBuffers": 281603860,
+     "gpuTextures": 149348817,
+     "total": 1152731552,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 6,
+      "residentBytes": 786592,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 6,
+      "evictions": 54,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 786592,
+      "overBudget": 0,
+      "problems": [],
+      "released": 60,
+      "releasedBytes": 10127744,
+      "retranscodes": 6
+     },
+     "textureObjects": 160,
+     "sources": 160,
+     "uniqueImages": 81,
+     "imageRgbaEstimate": 8142860,
+     "decodedTypedBackingBytes": 186432,
+     "encodedBackupBlobs": 549055,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 840,
+     "gpuTextureBytes": 145902033,
+     "renderbufferBytes": 3446784,
+     "lastPassMaterialTextureBytes": 75541941,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 45,
+      "bytes": 24872976
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 218,
+      "textureBytes": 3031677,
+      "usedByLaterSampledDrawHandles": 6,
+      "usedByLaterSampledDrawBytes": 2009829,
+      "bufferHandles": 3898,
+      "gpuBufferBytes": 63342070
+     },
+     "gpuBufferHandles": 7140
+    },
+    {
+     "local_e": 330,
+     "local_n": 65,
+     "yaw_deg": 90,
+     "jsHeap": 375967296,
+     "arrayBuffers": 378843642,
+     "gpuBuffers": 282622932,
+     "gpuTextures": 148840465,
+     "total": 1186274335,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 6,
+      "residentBytes": 262304,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 10,
+      "evictions": 58,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 262304,
+      "overBudget": 0,
+      "problems": [],
+      "released": 64,
+      "releasedBytes": 10346304,
+      "retranscodes": 10
+     },
+     "textureObjects": 160,
+     "sources": 160,
+     "uniqueImages": 80,
+     "imageRgbaEstimate": 8011788,
+     "decodedTypedBackingBytes": 186432,
+     "encodedBackupBlobs": 273672,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 852,
+     "gpuTextureBytes": 145393681,
+     "renderbufferBytes": 3446784,
+     "lastPassMaterialTextureBytes": 73957753,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 28,
+      "bytes": 25932876
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 230,
+      "textureBytes": 2523325,
+      "usedByLaterSampledDrawHandles": 10,
+      "usedByLaterSampledDrawBytes": 2228389,
+      "bufferHandles": 4000,
+      "gpuBufferBytes": 64378782
+     },
+     "gpuBufferHandles": 7237
+    },
+    {
+     "local_e": 330,
+     "local_n": 65,
+     "yaw_deg": 180,
+     "jsHeap": 307243036,
+     "arrayBuffers": 325252545,
+     "gpuBuffers": 286047492,
+     "gpuTextures": 148977385,
+     "total": 1067520458,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 6,
+      "residentBytes": 262304,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 10,
+      "evictions": 58,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 262304,
+      "overBudget": 0,
+      "problems": [],
+      "released": 64,
+      "releasedBytes": 10346304,
+      "retranscodes": 10
+     },
+     "textureObjects": 160,
+     "sources": 160,
+     "uniqueImages": 79,
+     "imageRgbaEstimate": 7946252,
+     "decodedTypedBackingBytes": 186432,
+     "encodedBackupBlobs": 273672,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 883,
+     "gpuTextureBytes": 145530601,
+     "renderbufferBytes": 3446784,
+     "lastPassMaterialTextureBytes": 74274577,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 31,
+      "bytes": 24654076
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 261,
+      "textureBytes": 2660245,
+      "usedByLaterSampledDrawHandles": 9,
+      "usedByLaterSampledDrawBytes": 2272025,
+      "bufferHandles": 4334,
+      "gpuBufferBytes": 67803342
+     },
+     "gpuBufferHandles": 7571
+    },
+    {
+     "local_e": 1187,
+     "local_n": -36,
+     "yaw_deg": 270,
+     "jsHeap": 314643360,
+     "arrayBuffers": 335304692,
+     "gpuBuffers": 292513564,
+     "gpuTextures": 156796125,
+     "total": 1099257741,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 9,
+      "residentBytes": 1267344,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 15,
+      "evictions": 60,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 1267344,
+      "overBudget": 0,
+      "problems": [],
+      "released": 69,
+      "releasedBytes": 11395088,
+      "retranscodes": 15
+     },
+     "textureObjects": 160,
+     "sources": 160,
+     "uniqueImages": 75,
+     "imageRgbaEstimate": 3751948,
+     "decodedTypedBackingBytes": 174672,
+     "encodedBackupBlobs": 841738,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 892,
+     "gpuTextureBytes": 154044973,
+     "renderbufferBytes": 4884480,
+     "lastPassMaterialTextureBytes": 76988501,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 36,
+      "bytes": 30453736
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 270,
+      "textureBytes": 11174617,
+      "usedByLaterSampledDrawHandles": 18,
+      "usedByLaterSampledDrawBytes": 10655273,
+      "bufferHandles": 4523,
+      "gpuBufferBytes": 74335774
+     },
+     "gpuBufferHandles": 7755
+    },
+    {
+     "local_e": 1187,
+     "local_n": -36,
+     "yaw_deg": 180,
+     "jsHeap": 345292748,
+     "arrayBuffers": 335488320,
+     "gpuBuffers": 293863066,
+     "gpuTextures": 159632601,
+     "total": 1134276735,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 9,
+      "residentBytes": 1267344,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 15,
+      "evictions": 60,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 1267344,
+      "overBudget": 0,
+      "problems": [],
+      "released": 69,
+      "releasedBytes": 11395088,
+      "retranscodes": 15
+     },
+     "textureObjects": 160,
+     "sources": 160,
+     "uniqueImages": 74,
+     "imageRgbaEstimate": 3620876,
+     "decodedTypedBackingBytes": 174672,
+     "encodedBackupBlobs": 841738,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 895,
+     "gpuTextureBytes": 154748121,
+     "renderbufferBytes": 4884480,
+     "lastPassMaterialTextureBytes": 74160464,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 38,
+      "bytes": 33271209
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 273,
+      "textureBytes": 11877765,
+      "usedByLaterSampledDrawHandles": 12,
+      "usedByLaterSampledDrawBytes": 9606537,
+      "bufferHandles": 4597,
+      "gpuBufferBytes": 75725416
+     },
+     "gpuBufferHandles": 7829
+    },
+    {
+     "local_e": -311,
+     "local_n": -1962,
+     "yaw_deg": 0,
+     "jsHeap": 353407708,
+     "arrayBuffers": 352863626,
+     "gpuBuffers": 300600764,
+     "gpuTextures": 161565213,
+     "total": 1168437311,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 8,
+      "residentBytes": 306048,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 21,
+      "evictions": 67,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 306048,
+      "overBudget": 0,
+      "problems": [],
+      "released": 75,
+      "releasedBytes": 11657392,
+      "retranscodes": 21
+     },
+     "textureObjects": 160,
+     "sources": 160,
+     "uniqueImages": 72,
+     "imageRgbaEstimate": 1523724,
+     "decodedTypedBackingBytes": 175456,
+     "encodedBackupBlobs": 278419,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 958,
+     "gpuTextureBytes": 156680733,
+     "renderbufferBytes": 4884480,
+     "lastPassMaterialTextureBytes": 91183693,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 10,
+      "bytes": 15947296
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 336,
+      "textureBytes": 13810377,
+      "usedByLaterSampledDrawHandles": 2,
+      "usedByLaterSampledDrawBytes": 2310144,
+      "bufferHandles": 5213,
+      "gpuBufferBytes": 82422974
+     },
+     "gpuBufferHandles": 8445
+    },
+    {
+     "local_e": 834,
+     "local_n": -77,
+     "yaw_deg": 0,
+     "jsHeap": 369149816,
+     "arrayBuffers": 355773305,
+     "gpuBuffers": 301667012,
+     "gpuTextures": 169673101,
+     "total": 1196263234,
+     "residency": {
+      "tier": "light",
+      "enterM": 70,
+      "leaveM": 90,
+      "budgetBytes": 268435456,
+      "uploadBytesPerFrame": 4194304,
+      "sources": 54,
+      "resident": 0,
+      "residentBytes": 0,
+      "allBytes": 9341152,
+      "peakResidentBytes": 2665504,
+      "pending": 0,
+      "uploads": 21,
+      "evictions": 75,
+      "redecodes": 0,
+      "standIns": 54,
+      "standInBytes": 219360,
+      "encodedBytes": 4108620,
+      "wantedBytes": 0,
+      "overBudget": 0,
+      "problems": [],
+      "released": 75,
+      "releasedBytes": 11657392,
+      "retranscodes": 21
+     },
+     "textureObjects": 188,
+     "sources": 188,
+     "uniqueImages": 100,
+     "imageRgbaEstimate": 9453580,
+     "decodedTypedBackingBytes": 240096,
+     "encodedBackupBlobs": 0,
+     "encodedBackupViews": 0,
+     "gpuTexHandles": 972,
+     "gpuTextureBytes": 164795533,
+     "renderbufferBytes": 4884480,
+     "lastPassMaterialTextureBytes": 98570568,
+     "additionalSameSourceSamplerHandleBytes": 0,
+     "undrawnAtSampleNeededAtLaterSample": {
+      "handles": 0,
+      "bytes": 0
+     },
+     "addedAfterStartPresentAtStation": {
+      "textureHandles": 350,
+      "textureBytes": 21925177,
+      "usedByLaterSampledDrawHandles": 0,
+      "usedByLaterSampledDrawBytes": 0,
+      "bufferHandles": 5267,
+      "gpuBufferBytes": 83489222
+     },
+     "gpuBufferHandles": 8499
+    }
+   ],
+   "pageErrors": [],
+   "meterSourceSHA256": "742bffde7817c563f9de5b5c7c15aee2383620f8ea1593b0d0fa7590ca462b83"
+  }
+ },
+ "limits": [
+  "The registry encoded backup total counts logical Blob/view bytes and must not be added on top of browser backing totals. CPU canvas/bitmap decoded sizes estimate width \u00d7 height \u00d7 4. Private textures and render targets may lack matched scene materials.",
+  "Pre-upload input object identity, view bounds, storage and sampler equality is a narrow duplicate test. It cannot find byte-identical independent buffers or establish that a mutable canvas never changed.",
+  "A GPU buffer unsubmitted during an interval is not disposable. The candidate records WebGL2 core draw VAO bindings; extensions, default-VAO operations or unrelated context passes may be missing. A later submission establishes positive reuse. Geometry backing associations are lower bounds because uploaded CPU attributes may already be gone.",
+  "The source/texture counts apply to reachable scene materials and skeletons, plus scene background/environment. The registered GLB texture manager is a separate 54-source subset.",
+  "The final camera matches the initial camera, but asynchronously loaded residents, horses and vehicles can add resources. No dedicated geometry-chunk disposal or missing-hardware claims follow from handle counts. No physical phone measurement."
+ ],
+ "candidateStationGeometry": [
+  {
+   "station": 1,
+   "vaos": 354,
+   "allLocationsCPUBackingUnique": 237601764,
+   "handlesWithinSubmittedVAOs": {
+    "handles": 1726,
+    "bytes": 65598174
+   },
+   "unsubmittedHandles": {
+    "handles": 1521,
+    "bytes": 152694336
+   },
+   "unsubmittedHandlesNeededLater": {
+    "handles": 628,
+    "bytes": 9264732
+   },
+   "newSinceStart": {
+    "handles": 0,
+    "bytes": 0
+   },
+   "newSinceStartUsedDuringStep": {
+    "handles": 0,
+    "bytes": 0
+   },
+   "newSinceStartNotSubmitted": {
+    "handles": 0,
+    "bytes": 0
+   },
+   "newSinceStartNotSubmittedButNeededLater": {
+    "handles": 0,
+    "bytes": 0
+   },
+   "mappedToLiveCPUAttributes": {
+    "handles": 1667,
+    "bytes": 60095086
+   },
+   "texturesWithAuthenticatedUploadSource": 610,
+   "originalUploadSourceAndSameSamplerDuplicateUpperBytes": 0,
+   "postUploadPlaceholderPotentialFalseAliasBytes": 59200804
+  },
+  {
+   "station": 2,
+   "vaos": 629,
+   "allLocationsCPUBackingUnique": 226059416,
+   "handlesWithinSubmittedVAOs": {
+    "handles": 3069,
+    "bytes": 76091408
+   },
+   "unsubmittedHandles": {
+    "handles": 2121,
+    "bytes": 171632830
+   },
+   "unsubmittedHandlesNeededLater": {
+    "handles": 694,
+    "bytes": 17869082
+   },
+   "newSinceStart": {
+    "handles": 1943,
+    "bytes": 29431728
+   },
+   "newSinceStartUsedDuringStep": {
+    "handles": 1627,
+    "bytes": 25796840
+   },
+   "newSinceStartNotSubmitted": {
+    "handles": 316,
+    "bytes": 3634888
+   },
+   "newSinceStartNotSubmittedButNeededLater": {
+    "handles": 0,
+    "bytes": 0
+   },
+   "mappedToLiveCPUAttributes": {
+    "handles": 2724,
+    "bytes": 77984466
+   },
+   "texturesWithAuthenticatedUploadSource": 767,
+   "originalUploadSourceAndSameSamplerDuplicateUpperBytes": 0,
+   "postUploadPlaceholderPotentialFalseAliasBytes": 59200804
+  },
+  {
+   "station": 3,
+   "vaos": 622,
+   "allLocationsCPUBackingUnique": 225139800,
+   "handlesWithinSubmittedVAOs": {
+    "handles": 2908,
+    "bytes": 72522952
+   },
+   "unsubmittedHandles": {
+    "handles": 2454,
+    "bytes": 181204252
+   },
+   "unsubmittedHandlesNeededLater": {
+    "handles": 1008,
+    "bytes": 27226436
+   },
+   "newSinceStart": {
+    "handles": 2120,
+    "bytes": 35465414
+   },
+   "newSinceStartUsedDuringStep": {
+    "handles": 1777,
+    "bytes": 31421418
+   },
+   "newSinceStartNotSubmitted": {
+    "handles": 343,
+    "bytes": 4043996
+   },
+   "newSinceStartNotSubmittedButNeededLater": {
+    "handles": 3,
+    "bytes": 164320
+   },
+   "mappedToLiveCPUAttributes": {
+    "handles": 2815,
+    "bytes": 82038392
+   },
+   "texturesWithAuthenticatedUploadSource": 795,
+   "originalUploadSourceAndSameSamplerDuplicateUpperBytes": 0,
+   "postUploadPlaceholderPotentialFalseAliasBytes": 59200804
+  },
+  {
+   "station": 4,
+   "vaos": 893,
+   "allLocationsCPUBackingUnique": 215551056,
+   "handlesWithinSubmittedVAOs": {
+    "handles": 4482,
+    "bytes": 96832124
+   },
+   "unsubmittedHandles": {
+    "handles": 2658,
+    "bytes": 184771736
+   },
+   "unsubmittedHandlesNeededLater": {
+    "handles": 1001,
+    "bytes": 25134816
+   },
+   "newSinceStart": {
+    "handles": 3898,
+    "bytes": 63342070
+   },
+   "newSinceStartUsedDuringStep": {
+    "handles": 3348,
+    "bytes": 53798250
+   },
+   "newSinceStartNotSubmitted": {
+    "handles": 550,
+    "bytes": 9543820
+   },
+   "newSinceStartNotSubmittedButNeededLater": {
+    "handles": 5,
+    "bytes": 16800
+   },
+   "mappedToLiveCPUAttributes": {
+    "handles": 3935,
+    "bytes": 100326304
+   },
+   "texturesWithAuthenticatedUploadSource": 827,
+   "originalUploadSourceAndSameSamplerDuplicateUpperBytes": 0,
+   "postUploadPlaceholderPotentialFalseAliasBytes": 59200804
+  },
+  {
+   "station": 5,
+   "vaos": 588,
+   "allLocationsCPUBackingUnique": 216498936,
+   "handlesWithinSubmittedVAOs": {
+    "handles": 3049,
+    "bytes": 77545210
+   },
+   "unsubmittedHandles": {
+    "handles": 4188,
+    "bytes": 205077722
+   },
+   "unsubmittedHandlesNeededLater": {
+    "handles": 2502,
+    "bytes": 44906198
+   },
+   "newSinceStart": {
+    "handles": 4000,
+    "bytes": 64378782
+   },
+   "newSinceStartUsedDuringStep": {
+    "handles": 1880,
+    "bytes": 31467028
+   },
+   "newSinceStartNotSubmitted": {
+    "handles": 2120,
+    "bytes": 32911754
+   },
+   "newSinceStartNotSubmittedButNeededLater": {
+    "handles": 1549,
+    "bytes": 22885986
+   },
+   "mappedToLiveCPUAttributes": {
+    "handles": 4000,
+    "bytes": 100950900
+   },
+   "texturesWithAuthenticatedUploadSource": 839,
+   "originalUploadSourceAndSameSamplerDuplicateUpperBytes": 0,
+   "postUploadPlaceholderPotentialFalseAliasBytes": 59375568
+  },
+  {
+   "station": 6,
+   "vaos": 637,
+   "allLocationsCPUBackingUnique": 214777936,
+   "handlesWithinSubmittedVAOs": {
+    "handles": 3072,
+    "bytes": 67340062
+   },
+   "unsubmittedHandles": {
+    "handles": 4499,
+    "bytes": 218707430
+   },
+   "unsubmittedHandlesNeededLater": {
+    "handles": 2682,
+    "bytes": 55987352
+   },
+   "newSinceStart": {
+    "handles": 4334,
+    "bytes": 67803342
+   },
+   "newSinceStartUsedDuringStep": {
+    "handles": 2000,
+    "bytes": 28586798
+   },
+   "newSinceStartNotSubmitted": {
+    "handles": 2334,
+    "bytes": 39216544
+   },
+   "newSinceStartNotSubmittedButNeededLater": {
+    "handles": 1672,
+    "bytes": 27860542
+   },
+   "mappedToLiveCPUAttributes": {
+    "handles": 4169,
+    "bytes": 102654460
+   },
+   "texturesWithAuthenticatedUploadSource": 870,
+   "originalUploadSourceAndSameSamplerDuplicateUpperBytes": 0,
+   "postUploadPlaceholderPotentialFalseAliasBytes": 59462948
+  },
+  {
+   "station": 7,
+   "vaos": 922,
+   "allLocationsCPUBackingUnique": 214805178,
+   "handlesWithinSubmittedVAOs": {
+    "handles": 4650,
+    "bytes": 98574866
+   },
+   "unsubmittedHandles": {
+    "handles": 3105,
+    "bytes": 193938698
+   },
+   "unsubmittedHandlesNeededLater": {
+    "handles": 1003,
+    "bytes": 27878324
+   },
+   "newSinceStart": {
+    "handles": 4523,
+    "bytes": 74335774
+   },
+   "newSinceStartUsedDuringStep": {
+    "handles": 3753,
+    "bytes": 59748716
+   },
+   "newSinceStartNotSubmitted": {
+    "handles": 770,
+    "bytes": 14587058
+   },
+   "newSinceStartNotSubmittedButNeededLater": {
+    "handles": 49,
+    "bytes": 2743092
+   },
+   "mappedToLiveCPUAttributes": {
+    "handles": 4297,
+    "bytes": 106025864
+   },
+   "texturesWithAuthenticatedUploadSource": 878,
+   "originalUploadSourceAndSameSamplerDuplicateUpperBytes": 0,
+   "postUploadPlaceholderPotentialFalseAliasBytes": 62958196
+  },
+  {
+   "station": 8,
+   "vaos": 866,
+   "allLocationsCPUBackingUnique": 213689354,
+   "handlesWithinSubmittedVAOs": {
+    "handles": 4312,
+    "bytes": 95659286
+   },
+   "unsubmittedHandles": {
+    "handles": 3517,
+    "bytes": 198243920
+   },
+   "unsubmittedHandlesNeededLater": {
+    "handles": 942,
+    "bytes": 26077260
+   },
+   "newSinceStart": {
+    "handles": 4597,
+    "bytes": 75725416
+   },
+   "newSinceStartUsedDuringStep": {
+    "handles": 3332,
+    "bytes": 57611478
+   },
+   "newSinceStartNotSubmitted": {
+    "handles": 1265,
+    "bytes": 18113938
+   },
+   "newSinceStartNotSubmittedButNeededLater": {
+    "handles": 85,
+    "bytes": 627174
+   },
+   "mappedToLiveCPUAttributes": {
+    "handles": 4344,
+    "bytes": 106295810
+   },
+   "texturesWithAuthenticatedUploadSource": 880,
+   "originalUploadSourceAndSameSamplerDuplicateUpperBytes": 0,
+   "postUploadPlaceholderPotentialFalseAliasBytes": 62980040
+  },
+  {
+   "station": 9,
+   "vaos": 849,
+   "allLocationsCPUBackingUnique": 209575068,
+   "handlesWithinSubmittedVAOs": {
+    "handles": 4060,
+    "bytes": 100028492
+   },
+   "unsubmittedHandles": {
+    "handles": 4385,
+    "bytes": 200572272
+   },
+   "unsubmittedHandlesNeededLater": {
+    "handles": 276,
+    "bytes": 5933246
+   },
+   "newSinceStart": {
+    "handles": 5213,
+    "bytes": 82422974
+   },
+   "newSinceStartUsedDuringStep": {
+    "handles": 2505,
+    "bytes": 42482422
+   },
+   "newSinceStartNotSubmitted": {
+    "handles": 2708,
+    "bytes": 39940552
+   },
+   "newSinceStartNotSubmittedButNeededLater": {
+    "handles": 5,
+    "bytes": 11638
+   },
+   "mappedToLiveCPUAttributes": {
+    "handles": 4718,
+    "bytes": 111755346
+   },
+   "texturesWithAuthenticatedUploadSource": 943,
+   "originalUploadSourceAndSameSamplerDuplicateUpperBytes": 0,
+   "postUploadPlaceholderPotentialFalseAliasBytes": 65776240
+  },
+  {
+   "station": 10,
+   "vaos": 519,
+   "allLocationsCPUBackingUnique": 212654832,
+   "handlesWithinSubmittedVAOs": {
+    "handles": 2636,
+    "bytes": 80370078
+   },
+   "unsubmittedHandles": {
+    "handles": 5863,
+    "bytes": 221296934
+   },
+   "unsubmittedHandlesNeededLater": {
+    "handles": 0,
+    "bytes": 0
+   },
+   "newSinceStart": {
+    "handles": 5267,
+    "bytes": 83489222
+   },
+   "newSinceStartUsedDuringStep": {
+    "handles": 1204,
+    "bytes": 23695940
+   },
+   "newSinceStartNotSubmitted": {
+    "handles": 4063,
+    "bytes": 59793282
+   },
+   "newSinceStartNotSubmittedButNeededLater": {
+    "handles": 0,
+    "bytes": 0
+   },
+   "mappedToLiveCPUAttributes": {
+    "handles": 4772,
+    "bytes": 112805730
+   },
+   "texturesWithAuthenticatedUploadSource": 957,
+   "originalUploadSourceAndSameSamplerDuplicateUpperBytes": 0,
+   "postUploadPlaceholderPotentialFalseAliasBytes": 65776240
+  }
+ ],
+ "candidateReturnLayerSizes": {
+  "context:1871": {
+   "geo": 1983,
+   "drawn": 154,
+   "cpuBacking": 159937644,
+   "mappedGPUBufferBytes": 71586948,
+   "notSubmittedDuringStep": 38571488,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "street-trees": {
+   "geo": 34,
+   "drawn": 16,
+   "cpuBacking": 19224792,
+   "mappedGPUBufferBytes": 19224792,
+   "notSubmittedDuringStep": 1509600,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "fleet-1871": {
+   "geo": 16,
+   "drawn": 9,
+   "cpuBacking": 6671448,
+   "mappedGPUBufferBytes": 6671448,
+   "notSubmittedDuringStep": 1964600,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "lots-1871": {
+   "geo": 41,
+   "drawn": 41,
+   "cpuBacking": 5816796,
+   "mappedGPUBufferBytes": 5816796,
+   "notSubmittedDuringStep": 2837240,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "trains-1871": {
+   "geo": 14,
+   "drawn": 14,
+   "cpuBacking": 4191720,
+   "mappedGPUBufferBytes": 4191720,
+   "notSubmittedDuringStep": 2389296,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "street-furniture": {
+   "geo": 30,
+   "drawn": 12,
+   "cpuBacking": 5217028,
+   "mappedGPUBufferBytes": 2752192,
+   "notSubmittedDuringStep": 243896,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "horse-railways-1871": {
+   "geo": 180,
+   "drawn": 5,
+   "cpuBacking": 3603892,
+   "mappedGPUBufferBytes": 1192224,
+   "notSubmittedDuringStep": 142560,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "tunnels-1871": {
+   "geo": 54,
+   "drawn": 9,
+   "cpuBacking": 1372716,
+   "mappedGPUBufferBytes": 1189800,
+   "notSubmittedDuringStep": 150336,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "town-transport": {
+   "geo": 24,
+   "drawn": 0,
+   "cpuBacking": 2739204,
+   "mappedGPUBufferBytes": 975384,
+   "notSubmittedDuringStep": 0,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "railway": {
+   "geo": 122,
+   "drawn": 10,
+   "cpuBacking": 2565884,
+   "mappedGPUBufferBytes": 114084,
+   "notSubmittedDuringStep": 93504,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "crowd": {
+   "geo": 2,
+   "drawn": 2,
+   "cpuBacking": 61162,
+   "mappedGPUBufferBytes": 61162,
+   "notSubmittedDuringStep": 2904,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "house-numbers": {
+   "geo": 1,
+   "drawn": 0,
+   "cpuBacking": 2304,
+   "mappedGPUBufferBytes": 2304,
+   "notSubmittedDuringStep": 0,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "sky": {
+   "geo": 1,
+   "drawn": 1,
+   "cpuBacking": 840,
+   "mappedGPUBufferBytes": 840,
+   "notSubmittedDuringStep": 480,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "name-cards": {
+   "geo": 1,
+   "drawn": 1,
+   "cpuBacking": 780,
+   "mappedGPUBufferBytes": 780,
+   "notSubmittedDuringStep": 780,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "traffic-cards": {
+   "geo": 1,
+   "drawn": 1,
+   "cpuBacking": 524,
+   "mappedGPUBufferBytes": 524,
+   "notSubmittedDuringStep": 0,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "structures": {
+   "geo": 100,
+   "drawn": 71,
+   "cpuBacking": 116,
+   "mappedGPUBufferBytes": 116,
+   "notSubmittedDuringStep": 116,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "terrain": {
+   "geo": 217,
+   "drawn": 25,
+   "cpuBacking": 2405434,
+   "mappedGPUBufferBytes": 0,
+   "notSubmittedDuringStep": 0,
+   "notSubmittedButLaterNeeded": 0
+  },
+  "humans": {
+   "geo": 1,
+   "drawn": 0,
+   "cpuBacking": 840,
+   "mappedGPUBufferBytes": 0,
+   "notSubmittedDuringStep": 0,
+   "notSubmittedButLaterNeeded": 0
+  }
+ },
+ "candidateNewSinceStartAtReturnByMappedLayer": {
+  "context:1871": {
+   "presentSinceStart": 48795174,
+   "submittedAtReturn": 15639966,
+   "noReturnSubmissionObserved": 33155208
+  },
+  "tunnels-1871": {
+   "presentSinceStart": 82944,
+   "submittedAtReturn": 62208,
+   "noReturnSubmissionObserved": 20736
+  },
+  "street-trees": {
+   "presentSinceStart": 464268,
+   "submittedAtReturn": 463580,
+   "noReturnSubmissionObserved": 688
+  },
+  "street-furniture": {
+   "presentSinceStart": 96744,
+   "submittedAtReturn": 0,
+   "noReturnSubmissionObserved": 96744
+  },
+  "railway": {
+   "presentSinceStart": 100716,
+   "submittedAtReturn": 7872,
+   "noReturnSubmissionObserved": 92844
+  },
+  "fleet-1871": {
+   "presentSinceStart": 2078576,
+   "submittedAtReturn": 113976,
+   "noReturnSubmissionObserved": 1964600
+  },
+  "house-numbers": {
+   "presentSinceStart": 2304,
+   "submittedAtReturn": 2304,
+   "noReturnSubmissionObserved": 0
+  },
+  "crowd": {
+   "presentSinceStart": 61162,
+   "submittedAtReturn": 58258,
+   "noReturnSubmissionObserved": 2904
+  },
+  "town-transport": {
+   "presentSinceStart": 975384,
+   "submittedAtReturn": 975384,
+   "noReturnSubmissionObserved": 0
+  },
+  "horse-railways-1871": {
+   "presentSinceStart": 1094808,
+   "submittedAtReturn": 1036824,
+   "noReturnSubmissionObserved": 57984
+  },
+  "traffic-cards": {
+   "presentSinceStart": 524,
+   "submittedAtReturn": 524,
+   "noReturnSubmissionObserved": 0
+  }
+ },
+ "candidateReturnBuffersByFirstSeen": [
+  {
+   "firstSeenStation": 1,
+   "handlesStillAtReturn": 3232,
+   "bytesStillAtReturn": 218177790,
+   "bytesSubmittedInReturnInterval": 56674138
+  },
+  {
+   "firstSeenStation": 2,
+   "handlesStillAtReturn": 1943,
+   "bytesStillAtReturn": 29431728,
+   "bytesSubmittedInReturnInterval": 2236344
+  },
+  {
+   "firstSeenStation": 3,
+   "handlesStillAtReturn": 167,
+   "bytesStillAtReturn": 5669686,
+   "bytesSubmittedInReturnInterval": 2137740
+  },
+  {
+   "firstSeenStation": 4,
+   "handlesStillAtReturn": 1778,
+   "bytesStillAtReturn": 27876656,
+   "bytesSubmittedInReturnInterval": 7473728
+  },
+  {
+   "firstSeenStation": 5,
+   "handlesStillAtReturn": 102,
+   "bytesStillAtReturn": 999472,
+   "bytesSubmittedInReturnInterval": 128948
+  },
+  {
+   "firstSeenStation": 6,
+   "handlesStillAtReturn": 334,
+   "bytesStillAtReturn": 3424560,
+   "bytesSubmittedInReturnInterval": 238478
+  },
+  {
+   "firstSeenStation": 7,
+   "handlesStillAtReturn": 184,
+   "bytesStillAtReturn": 4677432,
+   "bytesSubmittedInReturnInterval": 2902560
+  },
+  {
+   "firstSeenStation": 8,
+   "handlesStillAtReturn": 64,
+   "bytesStillAtReturn": 647082,
+   "bytesSubmittedInReturnInterval": 51778
+  },
+  {
+   "firstSeenStation": 9,
+   "handlesStillAtReturn": 636,
+   "bytesStillAtReturn": 9629158,
+   "bytesSubmittedInReturnInterval": 7399060
+  },
+  {
+   "firstSeenStation": 10,
+   "handlesStillAtReturn": 59,
+   "bytesStillAtReturn": 1133448,
+   "bytesSubmittedInReturnInterval": 1127304
+  }
+ ],
+ "candidateReturnTextureDuplicateCoverage": {
+  "glTextureHandles": 972,
+  "withUploadInput": 957,
+  "withUploadInputAndSceneSampler": 169,
+  "bytesWithBoth": 107872045,
+  "duplicateObservedBytes": 0,
+  "apparentDuplicateBytesFromReleasedCpuPlaceholder": 65776240
+ },
+ "decision": "No perturbation other than measurement. The observed reusable buffer pool materially increases along the route, but even unsafely reclaiming all GPU buffers first observed after the initial stop would leave the measured peak more than 160 MiB above the target. Texture aliasing and chunk eviction lack validated lossless lifetime/rebuild evidence."
+}
