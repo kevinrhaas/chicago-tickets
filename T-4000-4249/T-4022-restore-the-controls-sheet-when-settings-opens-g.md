@@ -1,7 +1,7 @@
 ---
 id: T-4022
 title: Restore the controls sheet when Settings opens Guide on a cold visit
-state: claimed
+state: review
 epic: RENDERING
 requested_by: loop
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-05
 closed: null
-pr: null
+pr: 2683
 claimed_by: 1871 business Guide acceptance 12/5/2026, 3:14:40 PM CT
 blocked_on: null
 needs_bake: false
