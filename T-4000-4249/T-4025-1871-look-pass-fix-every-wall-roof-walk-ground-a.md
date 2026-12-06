@@ -23,4 +23,6 @@ decision_answer: null
 
 1871 look pass: fix every wall, roof, walk, ground and cargo surface that does not read as a photograph in the fixed street views.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Owner's ask (Kevin, 2026-12-06):** "improve the quality texture appearance of anything that looks off or bad not photographic perfect".
+
+**Acceptance:** in the 23 fixed views of tools/surface_shots_1871.mjs (survey 2026-12-06: /mnt/project-files/1871-perfect/next-round-survey-2026-12-06/), at desktop and phone width: the generic city's walls carry weathering and variation, not flat pastel paint; roofs read as their material; storefronts carry the signboards and awnings period photographs show; no repeated identical building is visible from one stand (Clark and Kinzie warehouse); no grass patch on the South Water wharf planks; the lake-edge ground reads as made land; dock cargo is crates, barrels, bales and sacks, not plain cubes. Before and after pictures from the same stands; the 1871 phone memory and triangle ceilings still hold.

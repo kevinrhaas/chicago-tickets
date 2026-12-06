@@ -23,4 +23,6 @@ decision_answer: null
 
 1871 picture hunt: find photographs or engravings of the 182 unpictured named buildings and rebuild those found.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Owner's ask (Kevin, 2026-12-06):** "all the structures we need to add any missing and improve the quality ... anything that looks off or bad not photographic perfect".
+
+**Acceptance:** each of the 182 named 1871 structures graded `inferred` (no picture) is searched for a photograph, stereograph or engraving (LOC, Chicago History Museum, Andreas, Chicago Illustrated, Carbutt, Lovejoy & Foster, Copelin, Ruger/Davis/Flint bird's-eye views, Internet Archive). Each picture found is recorded as a source with its rights, the structure is rebuilt to it and passes the image gate (`matches`, rule 11) and its grade becomes `attested`. Every structure not found is listed with where it was searched. No source is invented.
