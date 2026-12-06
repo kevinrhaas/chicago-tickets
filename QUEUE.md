@@ -175,3 +175,4 @@ T-4031 — Guide me: walking directions on the minimap with a bearing, re-planne
 T-4032 — Real moon and stars for each scene's date and hour; moon phase sets night brightness
 T-4033 — Readable documents in the world: pick up a cited newspaper, handbill or letter
 T-4034 — Use-outline on the door, person or horse you are about to use, with a Settings on/off switch
+T-4035 — Falling snow and rain only where a record dates the weather
