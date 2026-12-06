@@ -66,3 +66,17 @@ On the published dev artifact `cdb53f408`, a 390 × 780 Chromium Light run walke
 Focused Chromium mobile emulation (390 × 780), with the exact candidate client modules and route manifest overlaid on published dev `cdb53f408`: loaded all 15 revisions, walked all 529 current quay approaches from dry land and all 22 bridges in both directions. No failures in this traversal run; existing 0.6 m tolerance held. The candidate preserves all existing deck polygons, heights, collision rules, and modeled buildings. The fifteen dry starts and same-deck landings were separately checked against the live walker. Desktop, formal all-tier visual/performance acceptance and the required gate remain unverified; no code PR or merge yet.
 
 **Released 2026-12-06** (claim of dot 12/6/2026, 12:33:12 PM CT): Dry-land walker passed 529 quay approaches and all 22 bridges on desktop and phone viewports. Full city acceptance remains red: unchanged dev already exceeds Light and Balanced whole-city triangle limits. Candidate patch and evidence preserved for handover; no code PR or merge.
+
+## Completion (2026-12-06, PR #2707, merged to dev 4e86bf598)
+
+Fifteen of the 529 current quay approaches (the inventory is 529, not 540; see docs/RESEARCH/quay-access-1871) ran into a modeled grain elevator (13) or works building (2). They now follow measured routes round those buildings onto the same decks (`data/context/1871/quay_access.json`, tier reconstructed, guarded by the original waypoints). No building, deck, floor height, collision rule or the 0.6 m tolerance changed.
+
+Acceptance on the published build: real walker reaches **529/529** quays from dry land and crosses **22/22** bridges both ways at 390 × 780 and 1280 × 800. The geometry-budget reds (1871 whole-city triangles on every tier) are red on unchanged dev too and are not this ticket's.
+
+Before (red: walker stops short at the elevator) and after (green: new route reaches the deck):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fefc3af3d8fa360e7cb2aadab3fb38d20f0b00db/T-4019/sbs-quay_main_stem_03_left_04.jpg?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fefc3af3d8fa360e7cb2aadab3fb38d20f0b00db/T-4019/sbs-phone-quay_main_stem_03_left_04.jpg?raw=true" width="640">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fefc3af3d8fa360e7cb2aadab3fb38d20f0b00db/T-4019/sbs-quay_south_branch_04_right_08.jpg?raw=true" width="900">
