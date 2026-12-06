@@ -162,3 +162,4 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign and Water Tower Map on cold and switched tiers
 T-4023 — 1871 people at work: the named residents walk from home to their listed trade on a working day and do it with its tools
+T-4024 — 1871 picture hunt: find photographs or engravings of the 182 unpictured named buildings and rebuild those found
