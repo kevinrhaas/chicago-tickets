@@ -1,7 +1,7 @@
 ---
 id: T-4024
 title: 1871 picture hunt: find photographs or engravings of the 182 unpictured named buildings and rebuild those found
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-06
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/6/2026, 12:21:57 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-06T18:21:58.426Z
 decision: null
 decision_answer: null
 ---
