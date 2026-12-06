@@ -1,6 +1,6 @@
 ---
 id: T-4035
-title: Falling snow and rain only where a record dates the weather
+title: Weather settings like clouds: rain, snow, wind, with Auto from the record or the climate
 state: open
 epic: META
 requested_by: owner
