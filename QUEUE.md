@@ -180,3 +180,4 @@ T-4035 — Falling snow and rain only where a record dates the weather
 T-4036 — Phones: free canvas picture memory after GPU upload
 T-4037 — Street sound muffled through walls and doors, open doors let it in
 T-4040 — 1871 landmarks never bare blocks: Metropolitan Hall built to its picture, every wall's windows and doors
+T-4045 — Tidy the loading screen's download panel and the phone 1871 Home; name 1871 The Great Fire
