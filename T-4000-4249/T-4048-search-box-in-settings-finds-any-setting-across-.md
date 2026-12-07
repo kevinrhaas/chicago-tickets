@@ -1,7 +1,7 @@
 ---
 id: T-4048
 title: Search box in Settings finds any setting across tabs
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 2734
 claimed_by: run 12/7/2026, 9:32:25 AM CT
 blocked_on: null
 needs_bake: false
