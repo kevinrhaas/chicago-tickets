@@ -87,9 +87,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     "you can add a chunk of tickets below the south through time and start working them in parallel"). One band for its own
 # ---     agents, worked in parallel: streets and names, surfaces and walks, dense downtown, the fire, the landmarks, people and
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
-T-4023 — 1871 people at work: the named residents walk from home to their listed trade on a working day and do it with its tools
-T-4024 — 1871 picture hunt: find photographs or engravings of the 182 unpictured named buildings and rebuild those found
-T-4025 — 1871 look pass: fix every wall, roof, walk, ground and cargo surface that does not read as a photograph in the fixed street views
 T-3968 — 1871 storefront businesses: discoverable Inspect, directory citations and historical confidence
 T-4013 — Verify current 1871 scene provenance, river-lot census and confidence attributes in the formal city smoke
 T-4018 — Show the 1871 Union Depot yard telegraph pole and insulators at their reconstructed confidence grade
