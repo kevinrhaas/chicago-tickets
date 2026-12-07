@@ -1,7 +1,7 @@
 ---
 id: T-4040
 title: 1871 landmarks never bare blocks: Metropolitan Hall built to its picture, every wall's windows and doors
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-06
 closed: null
-pr: null
+pr: 2713
 claimed_by: run 12/6/2026, 6:10:05 PM CT
 blocked_on: null
 needs_bake: false
