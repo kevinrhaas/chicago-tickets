@@ -23,4 +23,6 @@ decision_answer: null
 
 1933 Century of Progress fairgrounds Jaunt.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+The 1933 Jaunts menu offers a roughly ten-stop tour of the Century of Progress grounds. The tour opens with written introductory text and a fly-up-and-over approach. Each stop has written historical copy, source citations, and a reachable dry viewpoint. Verify starting the tour and advancing through it on the published desktop and touch builds.
