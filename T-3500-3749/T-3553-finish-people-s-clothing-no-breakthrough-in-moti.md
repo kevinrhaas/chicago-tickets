@@ -372,3 +372,22 @@ Before (left) / after (right):
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/38d19d440c5bb1857d08d546f32ba439fef9f4f5/evidence/carry-follow-T-3553-2026-12-07/carry-three-quarter.gif?raw=true" width="640">
 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/38d19d440c5bb1857d08d546f32ba439fef9f4f5/evidence/carry-follow-T-3553-2026-12-07/carry-side-stride-before-after.jpg?raw=true" width="640">
+
+## Found 2026-12-07 (PR 2738) — gardeners sprawled on open lawn (Kevin: "this does not look natural she is apparently gardening but is just all over the grass ... she can walk around and inspect the house")
+
+Frances Glessner's garden spans put her on all fours in the middle of the court's lawn: the `weed` task had a crawl pose and no bed to work at.
+
+- `human-tasks.js`: `gardenBeds` + `bedFinder` find a real bed within 14 m; a garden-worded `weed`/`hoe` span kneels 0.4 m (hoe 0.8 m) off its nearest edge, facing in, and moves along it. No bed: the span's other chore (`besideGarden`), else a walk of the grounds facing the house walls (`wallFacer`, human-days.js `GROUNDS`).
+- New `weed` pose: right knee down, left foot flat, hand trowel (new prop) in the right hand, the left hand pulling.
+- Frances's gardening and bees are recorded at The Rocks (New Hampshire), not the Prairie Avenue court: her two garden spans and John's morning one now "walk the court and look over the house" (days.py). Liberty L-gardening-at-beds-3553.
+- Gate: test_human_tasks.mjs; QA: tools/qa_gardening_t3553.mjs. Leftover: a worker inside tall 1812 currant bushes is mostly hidden.
+
+Before / after (desktop, then phone) / new weeding pose:
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/be703b06a4ed9bbd90244c12ef8410be801be8f1/evidence/gardening-T-3553/before-kevin-frances-on-grass.jpg?raw=true" width="640">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/be703b06a4ed9bbd90244c12ef8410be801be8f1/evidence/gardening-T-3553/after-desktop-frances-court-2.jpg?raw=true" width="640">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/be703b06a4ed9bbd90244c12ef8410be801be8f1/evidence/gardening-T-3553/after-phone-frances-court.jpg?raw=true" width="320">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/be703b06a4ed9bbd90244c12ef8410be801be8f1/evidence/gardening-T-3553/weed-pose-side.jpg?raw=true" width="640">
