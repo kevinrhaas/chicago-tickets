@@ -1,7 +1,7 @@
 ---
 id: T-4031
 title: Guide me: walking directions on the minimap with a bearing, re-planned when you stray
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-06
 closed: null
-pr: null
+pr: 2724
 claimed_by: Claude thread: Find ideas from four 3D city projects 12/6/2026, 3:42:27 PM CT
 blocked_on: null
 needs_bake: false
