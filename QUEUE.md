@@ -193,3 +193,4 @@ T-4075 — Interiors: sign off the Lake Street commercial-block slice
 T-4076 — Interiors: bake each room kind into a cubemap atlas for fake rooms
 T-4077 — Interiors: fake rooms behind every window of every building
 T-4078 — Interiors: room library v2, the rooms of a house
+T-4079 — Interiors: room library v3, the rooms of work
