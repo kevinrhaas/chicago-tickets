@@ -206,3 +206,4 @@ T-4089 — Interiors: walkable hotel guest floors
 T-4090 — Interiors: Court House courtroom and Chamber of Commerce exchange hall
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
 T-4092 — Interiors: St Michael's and Second Presbyterian naves
+T-4093 — Interiors: the Pumping Station engine room, a grain elevator's workings and the O'Leary cottage and barn
