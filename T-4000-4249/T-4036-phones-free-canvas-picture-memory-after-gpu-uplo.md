@@ -1,7 +1,7 @@
 ---
 id: T-4036
 title: Phones: free canvas picture memory after GPU upload
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-06
 closed: null
-pr: null
+pr: 2723
 claimed_by: Claude thread: Find ideas from four 3D city projects 12/6/2026, 3:42:44 PM CT
 blocked_on: null
 needs_bake: false
