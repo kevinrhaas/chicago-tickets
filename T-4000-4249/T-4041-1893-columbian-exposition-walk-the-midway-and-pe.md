@@ -1,7 +1,7 @@
 ---
 id: T-4041
 title: 1893 Columbian Exposition: walk the Midway and period streets around Jackson Park
-state: review
+state: done
 epic: GROUND
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-06
-closed: null
+closed: 2026-12-07
 pr: 2731
 claimed_by: Codex 12/6/2026, 6:49:38 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-07T15:59:20Z
 claimed_run: null
 claimed_at: 2026-12-07T14:00:48.013Z
 decision: null

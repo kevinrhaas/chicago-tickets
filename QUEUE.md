@@ -92,7 +92,6 @@ T-4018 — Show the 1871 Union Depot yard telegraph pole and insulators at their
 T-4008 — Restore 4.5:1 contrast for the five small arrival telemetry and device labels across themes
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
-T-4041 — 1893 Columbian Exposition: walk the Midway and period streets around Jackson Park
 T-4043 — 1893 Chicago: walk downtown and travel between Congress Street and Jackson Park
 T-4042 — 1933 Century of Progress: walk the dated fair drives and Burnham Park approaches
 T-4044 — 1933 Prairie Avenue context: reuse three dated exteriors near the fair
