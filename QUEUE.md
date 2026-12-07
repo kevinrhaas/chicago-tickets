@@ -201,3 +201,4 @@ T-4083 — Interiors: business placer for commercial_2 to commercial_6
 T-4084 — Interiors: work placer for shops, warehouses, factories, sheds and stables
 T-4085 — Interiors: lift generated interiors with the 1868-9 Sanborn sheets
 T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
+T-4087 — Interiors: Crosby's Opera House art gallery, studios and offices
