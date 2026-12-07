@@ -94,6 +94,7 @@ T-4008 — Restore 4.5:1 contrast for the five small arrival telemetry and devic
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 T-4027 — 1893 Columbian Exposition: register historic maps and build a terrain-only Jackson Park and Midway preview
+T-4041 — 1893 Columbian Exposition: walk the Midway and period streets around Jackson Park
 T-4029 — 1893 Jackson Park: archive the first dated map registration and checked shoreline traces
 T-4028 — 1933 Century of Progress: register historic maps and build a terrain-only Burnham Park and Northerly Island preview
 T-4039 — 1933 Century of Progress: archive the April Sanborn registration and terrain traces
