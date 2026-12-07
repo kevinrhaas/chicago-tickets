@@ -1,7 +1,7 @@
 ---
 id: T-4053
 title: 1893 Columbian Exposition fairgrounds Jaunt
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-07
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/7/2026, 2:57:00 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-07T20:57:01.378Z
 decision: null
 decision_answer: null
 ---
