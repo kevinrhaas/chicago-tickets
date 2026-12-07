@@ -1,7 +1,7 @@
 ---
 id: T-4039
 title: 1933 Century of Progress: archive the April Sanborn registration and terrain traces
-state: review
+state: done
 epic: GROUND
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-06
-closed: null
+closed: 2026-12-07
 pr: 2729
 claimed_by: Codex 12/6/2026, 5:47:03 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-07T10:16:18Z
 claimed_run: null
 claimed_at: 2026-12-07T06:53:13.657Z
 decision: null
