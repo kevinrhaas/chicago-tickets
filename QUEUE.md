@@ -176,3 +176,4 @@ T-4058 — Interiors: source records for 1871 interior evidence, with rights sta
 T-4059 — Interiors: confirm coverage and rights of the 1868-9 Sanborn insurance atlas of Chicago
 T-4060 — Interiors: register and georeference the cleared 1868-9 Sanborn sheets for the business district
 T-4061 — Interiors: indoor critic anchors and a period interior reference set
+T-4062 — Interiors: room library v1, the rooms of a commercial block
