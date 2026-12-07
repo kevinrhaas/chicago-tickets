@@ -1,7 +1,7 @@
 ---
 id: T-4051
 title: Default jaunt telling: the full M (mature) telling at 11-13 reading
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-07
-closed: null
+closed: 2026-12-07
 pr: 2739
 claimed_by: run 12/7/2026, 10:32:09 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-07T20:01:10Z
 claimed_run: null
 claimed_at: 2026-12-07T16:32:10.914Z
 decision: null
