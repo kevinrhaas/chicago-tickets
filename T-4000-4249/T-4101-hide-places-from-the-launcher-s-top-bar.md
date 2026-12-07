@@ -1,7 +1,7 @@
 ---
 id: T-4101
 title: Hide Places from the launcher's top bar
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 2754
 claimed_by: run 12/7/2026, 3:06:25 PM CT
 blocked_on: null
 needs_bake: false
