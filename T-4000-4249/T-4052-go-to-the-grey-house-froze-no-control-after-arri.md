@@ -1,7 +1,7 @@
 ---
 id: T-4052
 title: Go to the Grey house froze: no control after arrival (walking keys let a held card go)
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-07
-closed: null
+closed: 2026-12-07
 pr: 2744
 claimed_by: run 12/7/2026, 11:01:54 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-07T19:25:13Z
 claimed_run: null
 claimed_at: 2026-12-07T17:01:55.785Z
 decision: null
