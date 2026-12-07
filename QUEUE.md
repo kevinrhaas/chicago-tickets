@@ -181,3 +181,4 @@ T-4063 — Interiors: interior material library and albedo gate
 T-4064 — Interiors: plan generator, the program and the structural-bay placer for commercial_3
 T-4065 — Interiors: plan generator, the connector, stair stack and validator
 T-4066 — Interiors: assemble a plan into batched interior meshes in a worker
+T-4067 — Interiors: walk interiors, floors and stairs as walker decks
