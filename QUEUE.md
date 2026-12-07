@@ -176,8 +176,6 @@ T-4031 — Guide me: walking directions on the minimap with a bearing, re-planne
 T-4032 — Real moon and stars for each scene's date and hour; moon phase sets night brightness
 T-4033 — Readable documents in the world: pick up a cited newspaper, handbill or letter
 T-4034 — Use-outline on the door, person or horse you are about to use, with a Settings on/off switch
-T-4035 — Falling snow and rain only where a record dates the weather
 T-4036 — Phones: free canvas picture memory after GPU upload
 T-4040 — 1871 landmarks never bare blocks: Metropolitan Hall built to its picture, every wall's windows and doors
-T-4045 — Tidy the loading screen's download panel and the phone 1871 Home; name 1871 The Great Fire
 T-4046 — 1871 Free roam starts at a showpiece view, with a Starting at choice
