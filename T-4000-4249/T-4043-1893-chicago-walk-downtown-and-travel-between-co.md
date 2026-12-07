@@ -19,7 +19,6 @@ claimed_run: null
 claimed_at: 2026-12-07T00:49:40.657Z
 decision: null
 decision_answer: null
-group: T-4041,T-4042,T-4043
 ---
 
 1893 Chicago: walk downtown and travel between Congress Street and Jackson Park.
