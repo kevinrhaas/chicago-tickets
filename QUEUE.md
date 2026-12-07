@@ -172,3 +172,4 @@ T-4052 — Go to the Grey house froze: no control after arrival (walking keys le
 T-4055 — Interiors: the interior plan contract, its sidecar entry and the generated-interiors liberty
 T-4056 — Interiors: price the memory, draw-call and triangle ceilings for one walkable interior
 T-4057 — Interiors: a dated anachronism list per scene year, checked by a gate
+T-4058 — Interiors: source records for 1871 interior evidence, with rights status
