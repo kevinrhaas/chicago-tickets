@@ -178,3 +178,4 @@ T-4060 — Interiors: register and georeference the cleared 1868-9 Sanborn sheet
 T-4061 — Interiors: indoor critic anchors and a period interior reference set
 T-4062 — Interiors: room library v1, the rooms of a commercial block
 T-4063 — Interiors: interior material library and albedo gate
+T-4064 — Interiors: plan generator, the program and the structural-bay placer for commercial_3
