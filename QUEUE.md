@@ -177,3 +177,4 @@ T-4059 — Interiors: confirm coverage and rights of the 1868-9 Sanborn insuranc
 T-4060 — Interiors: register and georeference the cleared 1868-9 Sanborn sheets for the business district
 T-4061 — Interiors: indoor critic anchors and a period interior reference set
 T-4062 — Interiors: room library v1, the rooms of a commercial block
+T-4063 — Interiors: interior material library and albedo gate
