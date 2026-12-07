@@ -1,7 +1,7 @@
 ---
 id: T-4046
 title: 1871 Free roam starts at a showpiece view, with a Starting at choice
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-06
-closed: null
+closed: 2026-12-07
 pr: 2722
 claimed_by: run 12/6/2026, 7:39:06 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-07T06:18:49Z
 claimed_run: null
 claimed_at: 2026-12-07T01:39:07.525Z
 decision: null
