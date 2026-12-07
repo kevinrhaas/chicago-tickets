@@ -1,7 +1,7 @@
 ---
 id: T-4038
 title: Sharpen the picture when the frame governor lowers resolution
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-06
-closed: null
+closed: 2026-12-06
 pr: 2709
 claimed_by: Claude thread: Find ideas from four 3D city projects 12/6/2026, 3:42:51 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-07T01:24:54Z
 claimed_run: null
 claimed_at: 2026-12-06T21:42:51.775Z
 decision: null
