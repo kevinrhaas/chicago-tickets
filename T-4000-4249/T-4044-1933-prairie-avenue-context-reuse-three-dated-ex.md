@@ -1,7 +1,7 @@
 ---
 id: T-4044
 title: 1933 Prairie Avenue context: reuse three dated exteriors near the fair
-state: claimed
+state: open
 epic: GROUND
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-06
 closed: null
 pr: null
-claimed_by: Codex 12/6/2026, 7:23:41 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-07T19:20:33.018Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -30,3 +30,5 @@ decision_answer: null
 - Reuse the dated Shortall–Gregory, Osborn Keith and Glessner exteriors in the July 1933 district. Verify their placements and footprints against the current terrain and street bands.
 - Select the existing lightweight Glessner exterior at 1933 startup. Keep the original 1904 representation available through its existing entry.
 - Verify the compiled selections, exterior-only scene membership and desktop and touch rendering budgets.
+
+**Released 2026-12-07** (claim of Codex 12/6/2026, 7:23:41 PM CT): Paused for the weekly handover. The verified source patches and remaining release checks are in the World’s Fairs handover and recovery folders. https://github.com/kevinrhaas/chicago/pull/2748

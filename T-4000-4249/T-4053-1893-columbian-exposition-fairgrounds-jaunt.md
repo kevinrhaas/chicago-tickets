@@ -1,7 +1,7 @@
 ---
 id: T-4053
 title: 1893 Columbian Exposition fairgrounds Jaunt
-state: claimed
+state: open
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-07
 closed: null
 pr: null
-claimed_by: Codex 12/7/2026, 11:05:52 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-07T19:20:33.018Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -26,3 +26,5 @@ decision_answer: null
 ## Acceptance
 
 The 1893 Jaunts menu offers a roughly ten-stop tour of the Columbian Exposition grounds. The tour opens with written introductory text and a fly-up-and-over approach. Each stop has written historical copy, source citations, and a reachable dry viewpoint. Verify starting the tour and advancing through it on the published desktop and touch builds.
+
+**Released 2026-12-07** (claim of Codex 12/7/2026, 11:05:52 AM CT): Paused for the weekly handover. The verified source patches and remaining release checks are in the World’s Fairs handover and recovery folders. https://github.com/kevinrhaas/chicago/pull/2748
