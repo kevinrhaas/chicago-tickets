@@ -92,7 +92,6 @@ T-4018 — Show the 1871 Union Depot yard telegraph pole and insulators at their
 T-4008 — Restore 4.5:1 contrast for the five small arrival telemetry and device labels across themes
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
-T-4027 — 1893 Columbian Exposition: register historic maps and build a terrain-only Jackson Park and Midway preview
 T-4041 — 1893 Columbian Exposition: walk the Midway and period streets around Jackson Park
 T-4043 — 1893 Chicago: walk downtown and travel between Congress Street and Jackson Park
 T-4028 — 1933 Century of Progress: register historic maps and build a terrain-only Burnham Park and Northerly Island preview
