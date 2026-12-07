@@ -1,0 +1,26 @@
+---
+id: T-4040
+title: 1871 landmarks never bare blocks: Metropolitan Hall built to its picture, every wall's windows and doors
+state: open
+epic: META
+requested_by: owner
+seen: false
+effort: M
+legacy_id: null
+parent: null
+opened: 2026-12-06
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+1871 landmarks never bare blocks: Metropolitan Hall built to its picture, every wall's windows and doors.
+
+**Acceptance:** (state it before working — the definition of done, never weakened to pass)
