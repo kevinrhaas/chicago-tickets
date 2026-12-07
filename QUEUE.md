@@ -188,3 +188,4 @@ T-4070 — Interiors: the street through openings, and releasing exterior textur
 T-4071 — Interiors: windows from inside
 T-4072 — Interiors: interior light from a probe grid, lamps and reflection probes
 T-4073 — Interiors: furnish every room kind by rule
+T-4074 — Interiors: dress every room with textiles, wall pieces, small objects and wear
