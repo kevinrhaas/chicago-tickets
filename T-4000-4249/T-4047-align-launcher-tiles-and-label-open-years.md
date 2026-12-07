@@ -1,7 +1,7 @@
 ---
 id: T-4047
 title: Align launcher tiles and label open years
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,16 +11,20 @@ parent: null
 opened: 2026-12-07
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/7/2026, 9:08:02 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-07T15:08:04.022Z
 decision: null
 decision_answer: null
 ---
 
 Align launcher tiles and label open years.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+- All six launcher cards have the same width at desktop and phone sizes.
+- The tiles and selected-year heading say Open for 1812, 1835, 1871, and 1904, and In development for 1893 and 1933.
+- Play here opens the matching year from every card.
