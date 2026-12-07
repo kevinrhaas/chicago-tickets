@@ -211,3 +211,4 @@ T-4094 — Interiors: people indoors, households, shopkeepers, clerks and worker
 T-4095 — Interiors: calling at a door brings someone to it
 T-4096 — Interiors: inspect and handle furniture, lamps, drawers and documents
 T-4097 — Interiors: room tone, the muffled street and the fire arriving indoors
+T-4098 — Interiors: open 1871 interiors district by district
