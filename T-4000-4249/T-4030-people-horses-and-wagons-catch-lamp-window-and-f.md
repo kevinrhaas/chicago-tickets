@@ -1,7 +1,7 @@
 ---
 id: T-4030
 title: People, horses and wagons catch lamp, window and fire light at night
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-06
 closed: null
-pr: null
+pr: 2726
 claimed_by: Claude thread: Find ideas from four 3D city projects 12/6/2026, 3:42:24 PM CT
 blocked_on: null
 needs_bake: false
