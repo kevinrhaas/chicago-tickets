@@ -187,3 +187,4 @@ T-4069 — Interiors: portal culling between rooms
 T-4070 — Interiors: the street through openings, and releasing exterior textures while inside
 T-4071 — Interiors: windows from inside
 T-4072 — Interiors: interior light from a probe grid, lamps and reflection probes
+T-4073 — Interiors: furnish every room kind by rule
