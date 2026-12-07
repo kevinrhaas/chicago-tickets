@@ -1,7 +1,7 @@
 ---
 id: T-4103
 title: Weather set by hand shows in a jaunt: hand-set rain in a 1904 jaunt showed nothing
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 2759
 claimed_by: run 12/7/2026, 5:11:33 PM CT
 blocked_on: null
 needs_bake: false
