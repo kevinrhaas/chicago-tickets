@@ -167,3 +167,4 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign and Water Tower Map on cold and switched tiers
 T-4047 — Align launcher tiles and label open years
+T-4048 — Search box in Settings finds any setting across tabs
