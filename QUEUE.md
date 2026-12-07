@@ -204,3 +204,4 @@ T-4087 — Interiors: Crosby's Opera House art gallery, studios and offices
 T-4088 — Interiors: Palmer, Sherman and Tremont House public rooms
 T-4089 — Interiors: walkable hotel guest floors
 T-4090 — Interiors: Court House courtroom and Chamber of Commerce exchange hall
+T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
