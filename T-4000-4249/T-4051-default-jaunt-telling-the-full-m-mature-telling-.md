@@ -30,7 +30,7 @@ Default jaunt telling: the full M (mature) telling at 11-13 reading.
 
 - Adult is the default reading age; each jaunt opens on its full telling (the 1812 fighting and blood staged), tagged Adult, in words for ages 11-13. Four full tellings were retold plainer (the-last-sunday, notable-women-1835, prairie-architects, prairie-notable-women); all 59 measure grade 6-8.
 - A card with no Adult words opens in its own words, not its oldest telling.
-- The catalog's Listen flag now reads voices.json  too. The four retold tellings need new clips (~23k characters, ~10.1k credits), queued with the narration work.
+- The catalog's Listen flag now reads the voices.json later list too. The four retold tellings need new clips (~23k characters, ~10.1k credits), queued with the narration work.
 - Site allowance 746 -> 748 MiB (dev had reached 746.03 MiB on its own).
 
 Desktop, Jaunts (before / after):
