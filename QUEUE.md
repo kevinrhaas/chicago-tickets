@@ -169,3 +169,4 @@ T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign
 T-4047 — Align launcher tiles and label open years
 T-4048 — Search box in Settings finds any setting across tabs
 T-4049 — Fill the 1904 time-stream with hundreds of sourced Chicago events, a fresh draw each load
+T-4050 — Jaunt start flies up and around during the opening; hosts waiting in view at every stop; numbers voiced as said; Charles's stable lines
