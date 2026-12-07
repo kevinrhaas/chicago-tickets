@@ -1,7 +1,7 @@
 ---
 id: T-4049
 title: Fill the 1904 time-stream with hundreds of sourced Chicago events, a fresh draw each load
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 2735
 claimed_by: run 12/7/2026, 9:49:01 AM CT
 blocked_on: null
 needs_bake: false
