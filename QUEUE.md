@@ -197,3 +197,4 @@ T-4079 — Interiors: room library v3, the rooms of work
 T-4080 — Interiors: rooms that are not boxes
 T-4081 — Interiors: house placer, side-hall and centre-hall plans
 T-4082 — Interiors: house placer, rooms under gable, hip and mansard roofs
+T-4083 — Interiors: business placer for commercial_2 to commercial_6
