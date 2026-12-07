@@ -358,3 +358,17 @@ The gardening repair is included in [PR #2625](https://github.com/kevinrhaas/chi
 
 ![1912 Prairie 9:15 before/after](https://github.com/kevinrhaas/chicago-evidence/blob/5cf033fd854c6f28bb22df4e373f2ee7f77b2298/evidence/2026-12-04-t3553-front-gate-crowds/desktop-gate-before-after.jpg?raw=true)
 ![1912 Prairie 6:15 PM before/after](https://github.com/kevinrhaas/chicago-evidence/blob/5cf033fd854c6f28bb22df4e373f2ee7f77b2298/evidence/2026-12-04-t3553-front-gate-crowds/desktop-evening-before-after.jpg?raw=true)
+
+## Found 2026-12-07 (PR 2732, merged to dev) — carried boxes stayed level while the carrier bobbed (Kevin: "they jump up and down and the box stays perfectly level ... it moves in a perfect line and the person moves around it")
+
+Two-handed hauls (box, wood, bricks, sack, keg, boards) were held at a fixed height over the ground ahead of the feet; the hands were put on the box wherever the body went.
+
+- `humans.js` `haulFollow`: the box rides the chest (spine_03 about its 0.6 s average): rise 2 cm -> 5.4 cm with the hips' 5.4 cm, correlation 0.24 -> 0.92; turns and leans with the shoulders (70%, max 0.12 rad), grips follow; faded during the stoop to a pile.
+- The hold stands on the carrier's own ground (`standY` on a hull's deck), not the ground under the box: for taller figures on a moving hull that was the river, so the box held one height while the hand heaved (30 cm -> 2 cm against the feet).
+- The deck "jump" itself is PR 2718 (steady schooner deck). Gate: test_human_tasks.mjs; QA: tools/qa_carry_follow_t3553.mjs.
+
+Before (left) / after (right):
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/38d19d440c5bb1857d08d546f32ba439fef9f4f5/evidence/carry-follow-T-3553-2026-12-07/carry-three-quarter.gif?raw=true" width="640">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/38d19d440c5bb1857d08d546f32ba439fef9f4f5/evidence/carry-follow-T-3553-2026-12-07/carry-side-stride-before-after.jpg?raw=true" width="640">
