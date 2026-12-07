@@ -1,7 +1,7 @@
 ---
 id: T-4057
 title: Interiors: a dated anachronism list per scene year, checked by a gate
-state: open
+state: blocked-owner
 epic: TOWN
 requested_by: owner
 seen: true
@@ -12,7 +12,7 @@ opened: 2026-12-07
 closed: null
 pr: null
 claimed_by: null
-blocked_on: null
+blocked_on: the owner lifting the interiors hold on dev (owner, 2026-12-07, "I don't want you to merge anything to dev yet"); worked from the interiors thread as draft PRs into dev, never by the loop
 needs_bake: false
 closed_at: null
 claimed_run: null
@@ -23,4 +23,12 @@ decision_answer: null
 
 Interiors: a dated anachronism list per scene year, checked by a gate.
 
+Requested by the owner on 2026-12-07 (thread "Plan interiors for every 1871 Chicago building"; plan: the "1871 interiors plan" doc). Owner answers the same day: hotel guest floors are walkable; the fire may reach a visitor who stays inside, with no lockout; the room library must serve every year (1812, 1835, 1871, 1904), with 1871 built first.
+
+**After:** nothing — it can start now. Held off dev: worked in the interiors thread as draft PRs into dev, not merged until the owner says (owner, 2026-12-07: "I don't want you to merge anything to dev yet").
+
+A committed list of what may not appear indoors in each scene year, each item with its source. 1871 first: no Eastlake furniture (US edition 1872), no telephone, no electric light, no post-fire fittings. Same file shape for 1812, 1835 and 1904.
+
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+- A node gate refuses a test plan that carries a listed item for its year and passes one that does not.
+- Every item cites a source record.

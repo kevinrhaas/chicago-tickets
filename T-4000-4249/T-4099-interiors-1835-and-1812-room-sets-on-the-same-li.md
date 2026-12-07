@@ -1,7 +1,7 @@
 ---
 id: T-4099
 title: Interiors: 1835 and 1812 room sets on the same library and generator
-state: open
+state: blocked-owner
 epic: TOWN
 requested_by: owner
 seen: true
@@ -12,7 +12,7 @@ opened: 2026-12-07
 closed: null
 pr: null
 claimed_by: null
-blocked_on: null
+blocked_on: the owner lifting the interiors hold on dev (owner, 2026-12-07, "I don't want you to merge anything to dev yet"); worked from the interiors thread as draft PRs into dev, never by the loop
 needs_bake: false
 closed_at: null
 claimed_run: null
@@ -23,4 +23,11 @@ decision_answer: null
 
 Interiors: 1835 and 1812 room sets on the same library and generator.
 
+Requested by the owner on 2026-12-07 (thread "Plan interiors for every 1871 Chicago building"; plan: the "1871 interiors plan" doc). Owner answers the same day: hotel guest floors are walkable; the fire may reach a visitor who stays inside, with no lockout; the room library must serve every year (1812, 1835, 1871, 1904), with 1871 built first.
+
+**After:** T-4082, T-4084, T-4057. Held off dev: worked in the interiors thread as draft PRs into dev, not merged until the owner says (owner, 2026-12-07: "I don't want you to merge anything to dev yet").
+
+Room kinds and anachronism lists for 1835 (frame stores, log and frame houses, taverns) and 1812 (the fort's barracks, officers' quarters and the trading houses), run through the same generator.
+
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+- Every 1835 building walks inside with its census; the 1812 fort's buildings walk inside.

@@ -98,6 +98,57 @@ T-4042 — 1933 Century of Progress: walk the dated fair drives and Burnham Park
 T-4044 — 1933 Prairie Avenue context: reuse three dated exteriors near the fair
 T-4054 — 1933 Century of Progress fairgrounds Jaunt
 
+# --- 7D. INTERIORS — every building enterable, 1871 first, then every year (owner, 2026-12-07, thread "Plan interiors for every
+#     1871 Chicago building": "you can file the tickets and I would like you to start work on them … I don't want you to merge
+#     anything to dev yet"). HELD: worked from that thread as draft PRs into dev, never claimed or merged by the loop until the owner
+#     lifts the hold. Order is the build order; "After:" in each ticket names what it waits on.
+# HOLD T-4055 — Interiors: the interior plan contract, its sidecar entry and the generated-interiors liberty
+# HOLD T-4056 — Interiors: price the memory, draw-call and triangle ceilings for one walkable interior
+# HOLD T-4057 — Interiors: a dated anachronism list per scene year, checked by a gate
+# HOLD T-4058 — Interiors: source records for 1871 interior evidence, with rights status
+# HOLD T-4059 — Interiors: confirm coverage and rights of the 1868-9 Sanborn insurance atlas of Chicago
+# HOLD T-4060 — Interiors: register and georeference the cleared 1868-9 Sanborn sheets for the business district
+# HOLD T-4061 — Interiors: indoor critic anchors and a period interior reference set
+# HOLD T-4062 — Interiors: room library v1, the rooms of a commercial block
+# HOLD T-4063 — Interiors: interior material library and albedo gate
+# HOLD T-4064 — Interiors: plan generator, the program and the structural-bay placer for commercial_3
+# HOLD T-4065 — Interiors: plan generator, the connector, stair stack and validator
+# HOLD T-4066 — Interiors: assemble a plan into batched interior meshes in a worker
+# HOLD T-4067 — Interiors: walk interiors, floors and stairs as walker decks
+# HOLD T-4068 — Interiors: the door transition from street to room
+# HOLD T-4069 — Interiors: portal culling between rooms
+# HOLD T-4070 — Interiors: the street through openings, and releasing exterior textures while inside
+# HOLD T-4071 — Interiors: windows from inside
+# HOLD T-4072 — Interiors: interior light from a probe grid, lamps and reflection probes
+# HOLD T-4073 — Interiors: furnish every room kind by rule
+# HOLD T-4074 — Interiors: dress every room with textiles, wall pieces, small objects and wear
+# HOLD T-4075 — Interiors: sign off the Lake Street commercial-block slice
+# HOLD T-4076 — Interiors: bake each room kind into a cubemap atlas for fake rooms
+# HOLD T-4077 — Interiors: fake rooms behind every window of every building
+# HOLD T-4078 — Interiors: room library v2, the rooms of a house
+# HOLD T-4079 — Interiors: room library v3, the rooms of work
+# HOLD T-4080 — Interiors: rooms that are not boxes
+# HOLD T-4081 — Interiors: house placer, side-hall and centre-hall plans
+# HOLD T-4082 — Interiors: house placer, rooms under gable, hip and mansard roofs
+# HOLD T-4083 — Interiors: business placer for commercial_2 to commercial_6
+# HOLD T-4084 — Interiors: work placer for shops, warehouses, factories, sheds and stables
+# HOLD T-4085 — Interiors: lift generated interiors with the 1868-9 Sanborn sheets
+# HOLD T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
+# HOLD T-4087 — Interiors: Crosby's Opera House art gallery, studios and offices
+# HOLD T-4088 — Interiors: Palmer, Sherman and Tremont House public rooms
+# HOLD T-4089 — Interiors: walkable hotel guest floors
+# HOLD T-4090 — Interiors: Court House courtroom and Chamber of Commerce exchange hall
+# HOLD T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
+# HOLD T-4092 — Interiors: St Michael's and Second Presbyterian naves
+# HOLD T-4093 — Interiors: the Pumping Station engine room, a grain elevator's workings and the O'Leary cottage and barn
+# HOLD T-4094 — Interiors: people indoors, households, shopkeepers, clerks and workers
+# HOLD T-4095 — Interiors: calling at a door brings someone to it
+# HOLD T-4096 — Interiors: inspect and handle furniture, lamps, drawers and documents
+# HOLD T-4097 — Interiors: room tone, the muffled street and the fire arriving indoors
+# HOLD T-4098 — Interiors: open 1871 interiors district by district
+# HOLD T-4099 — Interiors: 1835 and 1812 room sets on the same library and generator
+# HOLD T-4100 — Interiors: 1904 room sets for Prairie Avenue houses, carriage houses and service rooms
+
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.
 # Order: the two card bugs from the review and the gold/silver/bronze grade colors, then E1 arrival, E2 the Navigator shell, the string table, E3 HUD, E4 Jaunts, E5 the
@@ -168,49 +219,3 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign and Water Tower Map on cold and switched tiers
 T-4051 — Default jaunt telling: the full M (mature) telling at 11-13 reading
-T-4055 — Interiors: the interior plan contract, its sidecar entry and the generated-interiors liberty
-T-4056 — Interiors: price the memory, draw-call and triangle ceilings for one walkable interior
-T-4057 — Interiors: a dated anachronism list per scene year, checked by a gate
-T-4058 — Interiors: source records for 1871 interior evidence, with rights status
-T-4059 — Interiors: confirm coverage and rights of the 1868-9 Sanborn insurance atlas of Chicago
-T-4060 — Interiors: register and georeference the cleared 1868-9 Sanborn sheets for the business district
-T-4061 — Interiors: indoor critic anchors and a period interior reference set
-T-4062 — Interiors: room library v1, the rooms of a commercial block
-T-4063 — Interiors: interior material library and albedo gate
-T-4064 — Interiors: plan generator, the program and the structural-bay placer for commercial_3
-T-4065 — Interiors: plan generator, the connector, stair stack and validator
-T-4066 — Interiors: assemble a plan into batched interior meshes in a worker
-T-4067 — Interiors: walk interiors, floors and stairs as walker decks
-T-4068 — Interiors: the door transition from street to room
-T-4069 — Interiors: portal culling between rooms
-T-4070 — Interiors: the street through openings, and releasing exterior textures while inside
-T-4071 — Interiors: windows from inside
-T-4072 — Interiors: interior light from a probe grid, lamps and reflection probes
-T-4073 — Interiors: furnish every room kind by rule
-T-4074 — Interiors: dress every room with textiles, wall pieces, small objects and wear
-T-4075 — Interiors: sign off the Lake Street commercial-block slice
-T-4076 — Interiors: bake each room kind into a cubemap atlas for fake rooms
-T-4077 — Interiors: fake rooms behind every window of every building
-T-4078 — Interiors: room library v2, the rooms of a house
-T-4079 — Interiors: room library v3, the rooms of work
-T-4080 — Interiors: rooms that are not boxes
-T-4081 — Interiors: house placer, side-hall and centre-hall plans
-T-4082 — Interiors: house placer, rooms under gable, hip and mansard roofs
-T-4083 — Interiors: business placer for commercial_2 to commercial_6
-T-4084 — Interiors: work placer for shops, warehouses, factories, sheds and stables
-T-4085 — Interiors: lift generated interiors with the 1868-9 Sanborn sheets
-T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
-T-4087 — Interiors: Crosby's Opera House art gallery, studios and offices
-T-4088 — Interiors: Palmer, Sherman and Tremont House public rooms
-T-4089 — Interiors: walkable hotel guest floors
-T-4090 — Interiors: Court House courtroom and Chamber of Commerce exchange hall
-T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
-T-4092 — Interiors: St Michael's and Second Presbyterian naves
-T-4093 — Interiors: the Pumping Station engine room, a grain elevator's workings and the O'Leary cottage and barn
-T-4094 — Interiors: people indoors, households, shopkeepers, clerks and workers
-T-4095 — Interiors: calling at a door brings someone to it
-T-4096 — Interiors: inspect and handle furniture, lamps, drawers and documents
-T-4097 — Interiors: room tone, the muffled street and the fire arriving indoors
-T-4098 — Interiors: open 1871 interiors district by district
-T-4099 — Interiors: 1835 and 1812 room sets on the same library and generator
-T-4100 — Interiors: 1904 room sets for Prairie Avenue houses, carriage houses and service rooms
