@@ -190,3 +190,4 @@ T-4072 — Interiors: interior light from a probe grid, lamps and reflection pro
 T-4073 — Interiors: furnish every room kind by rule
 T-4074 — Interiors: dress every room with textiles, wall pieces, small objects and wear
 T-4075 — Interiors: sign off the Lake Street commercial-block slice
+T-4076 — Interiors: bake each room kind into a cubemap atlas for fake rooms
