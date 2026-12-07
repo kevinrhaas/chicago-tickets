@@ -5,7 +5,7 @@ state: claimed
 epic: META
 requested_by: owner
 seen: false
-effort: M
+effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-07
