@@ -176,5 +176,4 @@ T-4032 — Real moon and stars for each scene's date and hour; moon phase sets n
 T-4033 — Readable documents in the world: pick up a cited newspaper, handbill or letter
 T-4034 — Use-outline on the door, person or horse you are about to use, with a Settings on/off switch
 T-4036 — Phones: free canvas picture memory after GPU upload
-T-4040 — 1871 landmarks never bare blocks: Metropolitan Hall built to its picture, every wall's windows and doors
 T-4046 — 1871 Free roam starts at a showpiece view, with a Starting at choice
