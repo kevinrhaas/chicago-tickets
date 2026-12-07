@@ -1,7 +1,7 @@
 ---
 id: T-4047
 title: Align launcher tiles and label open years
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: XS
 legacy_id: null
 parent: null
 opened: 2026-12-07
-closed: null
+closed: 2026-12-07
 pr: 2737
 claimed_by: run 12/7/2026, 9:08:02 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-07T18:16:51Z
 claimed_run: null
 claimed_at: 2026-12-07T15:08:04.022Z
 decision: null
