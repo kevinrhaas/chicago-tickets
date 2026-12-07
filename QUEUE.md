@@ -167,6 +167,5 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign and Water Tower Map on cold and switched tiers
-T-4049 — Fill the 1904 time-stream with hundreds of sourced Chicago events, a fresh draw each load
 T-4051 — Default jaunt telling: the full M (mature) telling at 11-13 reading
 T-4052 — Go to the Grey house froze: no control after arrival (walking keys let a held card go)
