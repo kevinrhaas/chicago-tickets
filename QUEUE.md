@@ -169,3 +169,4 @@ T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on th
 T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign and Water Tower Map on cold and switched tiers
 T-4051 — Default jaunt telling: the full M (mature) telling at 11-13 reading
 T-4052 — Go to the Grey house froze: no control after arrival (walking keys let a held card go)
+T-4055 — Interiors: the interior plan contract, its sidecar entry and the generated-interiors liberty
