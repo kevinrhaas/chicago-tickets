@@ -24,3 +24,9 @@ decision_answer: null
 1893 Chicago: walk downtown and travel between Congress Street and Jackson Park.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+## Acceptance
+
+- Use period plans and grade readings for a separate July 1893 downtown district from Congress Street to the Chicago River and lakefront.
+- Verify dry walking, the river and slips, named period streets, and the civil year shown on desktop and touch.
+- Use the existing Jump control to travel between the Congress and Jackson Park approaches of the documented South Side Rapid Transit service.

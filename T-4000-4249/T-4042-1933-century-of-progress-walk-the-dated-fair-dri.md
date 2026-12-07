@@ -24,3 +24,9 @@ decision_answer: null
 1933 Century of Progress: walk the dated fair drives and Burnham Park approaches.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+## Acceptance
+
+- Use T-4028’s terrain and the dated maps of the Century of Progress grounds.
+- Draw Leif Eriksen Drive, the mapped west approaches and the railroad alignment. Record reconstructed widths, and check the ribbons against the lagoon and shoreline.
+- Verify the compass, lagoon landing and street views on touch.

@@ -24,3 +24,9 @@ decision_answer: null
 1893 Columbian Exposition: walk the Midway and period streets around Jackson Park.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+## Acceptance
+
+- Use T-4027’s registered terrain and the April 1893 Raymond & Whitcomb plan.
+- Draw and name the Midway, dated neighborhood routes and both rail approaches. Check the full draped widths on dry ground.
+- Verify the streets and compass on touch. Record reconstructed widths and the street-grade arrival by the elevated station.
