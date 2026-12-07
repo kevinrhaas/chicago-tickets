@@ -27,7 +27,7 @@ decision_answer: null
 
 - Identify and register the relevant [April 1933 Sanborn plates](https://www.loc.gov/item/sanborn01790_190/) in the project datum. Record controls, holdouts and residuals. Check the 1933-season layout against the [official Kaufmann & Fabry panorama](https://www.loc.gov/pictures/item/2007663370/); keep 1934 changes out and use the pre-fair guide only for context.
 - Produce a dated Burnham Park land-water mask for the Roosevelt-to-39th Street reach, period Northerly Island, lagoons, the lake edge and openings. Keep bridges separate from terrain; neither the modern peninsula nor 1904's Prairie Avenue coastline is the base.
-- Generate a terrain-only dev preview with evidence grades, explicit vertical datum/height assumptions, checked dry spawn and correct land/water topology. No fabricated pavilion geometry or launcher promotion; confirm existing years are untouched.
+- Generate a terrain-only dev preview with evidence grades, explicit vertical datum/height assumptions, checked dry spawn and correct land/water topology. Keep the first terrain free of unverified pavilion geometry; confirm existing years are untouched.
 
 ## Verified first trace
 
@@ -40,3 +40,7 @@ April Sanborn plate 2 yielded a simple lake-facing island shore and a valid, non
 3. Then land one compact context PR: 1–3 period blocks west of the fair and the immediate north approach, concentrated near Roosevelt/12th, the 23rd and 31st Street approaches, and the fair's 39th Street end. Show street and railroad geometry and skyline context as sourced; use clearly reconstructed, modest-cost massing for the rest. No second walkable downtown district required in the first 1933 pass.
 
 Start with [April Sanborn exposition plates](https://www.loc.gov/item/sanborn01790_190/) and [Rand McNally's 1933 road map and downtown/fair inset](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~371517~90138718:Cities-service-pictorial-road-map--) for alignment and approaches. Cross-check block lines against applicable contemporary insurance sheets and the 1933 aerial before placing masses. Do not project modern roads or post-fair fill backward.
+
+## Launcher direction · owner, 2026-12-06
+
+Add the 1933 walkthrough to the dev launcher as In development when the terrain lands. Mark 1812, 1835, 1871 and 1904 Ready. Verify the destination on desktop and touch.

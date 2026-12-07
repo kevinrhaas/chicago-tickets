@@ -29,4 +29,5 @@ decision_answer: null
 
 - Use T-4028’s terrain and the dated maps of the Century of Progress grounds.
 - Draw Leif Eriksen Drive, the mapped west approaches and the railroad alignment. Record reconstructed widths, and check the ribbons against the lagoon and shoreline.
+- Carry forward the Prairie Avenue grid where the period survey corroborates the earlier scene’s alignments. Record the withheld sections and check the retained widths on dry ground.
 - Verify the compass, lagoon landing and street views on touch.

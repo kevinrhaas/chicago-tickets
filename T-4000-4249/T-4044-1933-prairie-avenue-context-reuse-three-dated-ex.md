@@ -24,3 +24,9 @@ decision_answer: null
 1933 Prairie Avenue context: reuse three dated exteriors near the fair.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+## Acceptance
+
+- Reuse the dated Shortall–Gregory, Osborn Keith and Glessner exteriors in the July 1933 district. Verify their placements and footprints against the current terrain and street bands.
+- Select the existing lightweight Glessner exterior at 1933 startup. Keep the original 1904 representation available through its existing entry.
+- Verify the compiled selections, exterior-only scene membership and desktop and touch rendering budgets.
