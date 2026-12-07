@@ -174,3 +174,4 @@ T-4056 — Interiors: price the memory, draw-call and triangle ceilings for one 
 T-4057 — Interiors: a dated anachronism list per scene year, checked by a gate
 T-4058 — Interiors: source records for 1871 interior evidence, with rights status
 T-4059 — Interiors: confirm coverage and rights of the 1868-9 Sanborn insurance atlas of Chicago
+T-4060 — Interiors: register and georeference the cleared 1868-9 Sanborn sheets for the business district
