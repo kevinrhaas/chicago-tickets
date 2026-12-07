@@ -1,7 +1,7 @@
 ---
 id: T-4029
 title: 1893 Jackson Park: archive the first dated map registration and checked shoreline traces
-state: claimed
+state: review
 epic: GROUND
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: T-4027
 opened: 2026-12-06
 closed: null
-pr: null
+pr: 2716
 claimed_by: Codex 12/6/2026, 5:31:46 PM CT
 blocked_on: null
 needs_bake: false
