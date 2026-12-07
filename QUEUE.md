@@ -210,3 +210,4 @@ T-4093 — Interiors: the Pumping Station engine room, a grain elevator's workin
 T-4094 — Interiors: people indoors, households, shopkeepers, clerks and workers
 T-4095 — Interiors: calling at a door brings someone to it
 T-4096 — Interiors: inspect and handle furniture, lamps, drawers and documents
+T-4097 — Interiors: room tone, the muffled street and the fire arriving indoors
