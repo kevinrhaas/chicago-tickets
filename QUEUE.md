@@ -99,6 +99,7 @@ T-4043 — 1893 Chicago: walk downtown and travel between Congress Street and Ja
 T-4029 — 1893 Jackson Park: archive the first dated map registration and checked shoreline traces
 T-4028 — 1933 Century of Progress: register historic maps and build a terrain-only Burnham Park and Northerly Island preview
 T-4042 — 1933 Century of Progress: walk the dated fair drives and Burnham Park approaches
+T-4044 — 1933 Prairie Avenue context: reuse three dated exteriors near the fair
 T-4039 — 1933 Century of Progress: archive the April Sanborn registration and terrain traces
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
