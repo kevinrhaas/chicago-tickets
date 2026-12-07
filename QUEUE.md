@@ -202,3 +202,4 @@ T-4085 — Interiors: lift generated interiors with the 1868-9 Sanborn sheets
 T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4087 — Interiors: Crosby's Opera House art gallery, studios and offices
 T-4088 — Interiors: Palmer, Sherman and Tremont House public rooms
+T-4089 — Interiors: walkable hotel guest floors
