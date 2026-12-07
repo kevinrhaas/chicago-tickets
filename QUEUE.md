@@ -170,3 +170,4 @@ T-4048 — Search box in Settings finds any setting across tabs
 T-4049 — Fill the 1904 time-stream with hundreds of sourced Chicago events, a fresh draw each load
 T-4050 — Jaunt start flies up and around during the opening; hosts waiting in view at every stop; numbers voiced as said; Charles's stable lines
 T-4051 — Default jaunt telling: the full M (mature) telling at 11-13 reading
+T-4052 — Go to the Grey house froze: no control after arrival (walking keys let a held card go)
