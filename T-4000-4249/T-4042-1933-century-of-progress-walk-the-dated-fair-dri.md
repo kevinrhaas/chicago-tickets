@@ -1,7 +1,7 @@
 ---
 id: T-4042
 title: 1933 Century of Progress: walk the dated fair drives and Burnham Park approaches
-state: claimed
+state: review
 epic: GROUND
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-06
 closed: null
-pr: null
+pr: 2742
 claimed_by: Codex 12/6/2026, 6:49:38 PM CT
 blocked_on: null
 needs_bake: false
