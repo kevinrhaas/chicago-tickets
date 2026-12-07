@@ -96,6 +96,7 @@ T-4043 — 1893 Chicago: walk downtown and travel between Congress Street and Ja
 T-4053 — 1893 Columbian Exposition fairgrounds Jaunt
 T-4042 — 1933 Century of Progress: walk the dated fair drives and Burnham Park approaches
 T-4044 — 1933 Prairie Avenue context: reuse three dated exteriors near the fair
+T-4054 — 1933 Century of Progress fairgrounds Jaunt
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.
