@@ -213,3 +213,4 @@ T-4096 — Interiors: inspect and handle furniture, lamps, drawers and documents
 T-4097 — Interiors: room tone, the muffled street and the fire arriving indoors
 T-4098 — Interiors: open 1871 interiors district by district
 T-4099 — Interiors: 1835 and 1812 room sets on the same library and generator
+T-4100 — Interiors: 1904 room sets for Prairie Avenue houses, carriage houses and service rooms
