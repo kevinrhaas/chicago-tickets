@@ -32,3 +32,7 @@ Pine boards, lime plaster, wallpaper grounds, grained wood, brick, cast iron and
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
 - The gate refuses an out-of-range base colour.
 - Licences listed in assets/LICENSES.md.
+
+## Work in progress — 2026-12-08
+
+[Draft PR #2767](https://github.com/kevinrhaas/chicago/pull/2767), head cea5f4db4. Added `--derive` (masters from 1K CC0 originals kept outside the repo) and chose four Poly Haven scans, derived and measured inside their ranges in a scratch tree: pine boards wood_floor_worn 0.235, lime plaster white_stucco 0.656, wallpaper ground beige_wall_001 0.273, grained wood dark_wood 0.050. polyhaven.com asset pages were refused by the proxy, so the licence was not read on each page; they are recorded as candidates (license_read false) and no map of them is committed. Glass has no fetchable CC0 set (Poly Haven has none; ambientCG's download host refused). physicallybased.info and the reference pages were refused, so albedo ranges stay verified false. Acceptance not yet met: five materials still pending.
