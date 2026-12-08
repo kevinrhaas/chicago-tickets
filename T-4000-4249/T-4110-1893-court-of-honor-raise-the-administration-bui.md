@@ -24,3 +24,7 @@ decision_answer: null
 1893 Court of Honor: raise the Administration Building on the Grand Basin’s west bank.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+- Register the Administration Building to the 1893 Union News plan and cite the official guide and a period image for the exterior.
+- Show a first-pass exterior with its square wings and central dome from the Court of Honor. Keep the existing Jaunt arrival and approach dry and clear.
+- Verify the footprint, published desktop and Light phone views, and repository checks.
