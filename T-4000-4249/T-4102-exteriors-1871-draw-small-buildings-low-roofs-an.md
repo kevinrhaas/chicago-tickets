@@ -42,3 +42,6 @@ Requested by the owner on 2026-12-07 (thread "Plan interiors for every 1871 Chic
 - The owner approves before-and-after views of each changed kit.
 
 **Owner approval (2026-12-07):** Kevin approved the before-and-after views of every kit for draft PR #2764 ("Yep", in the interiors thread, answering whether the redrawn buildings look right to keep).
+
+**Owner answer (2026-12-08):** Kevin: "Yes cottages at one and a half are ok, nothing too low to stand in should be possible all buildings should be able to be walked into"
+**Share chosen (2026-12-08, draft PR #2764):** half the frame cottages (7,776 of 15,904), chosen by a hash of each building's id (`share_by_id: 0.5` in kit-recipe.json), drawn at one and a half storeys with a gable window and a garret; no source counts 1871 cottages by storeys and the Landmarks reports give both forms without proportion.
