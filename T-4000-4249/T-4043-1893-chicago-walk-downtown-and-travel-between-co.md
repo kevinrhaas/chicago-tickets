@@ -1,7 +1,7 @@
 ---
 id: T-4043
 title: 1893 Chicago: walk downtown and travel between Congress Street and Jackson Park
-state: claimed
+state: review
 epic: GROUND
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-06
 closed: null
-pr: null
+pr: 2777
 claimed_by: Codex 12/7/2026, 11:23:16 PM CT
 blocked_on: null
 needs_bake: false
