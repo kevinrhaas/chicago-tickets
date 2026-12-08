@@ -32,3 +32,5 @@ Register each cleared sheet and pin it with ground-control points; read use, sto
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
 - Sheets pinned with ground-control points and residuals reported.
 - Only sheets whose rights are cleared are used.
+
+- 2026-12-08 (interiors thread, draft PR #2768, commit 47a791534): holder hosts reachable; manifest read via the Leventhal catalogue, sheets fetched as 2000-px IIIF renderings to scratch and deleted. Sheets 9, 10, 14 pinned (RMS 3.1, 10.8, 6.8 m; held-out checks 8.7, 11.5, 15.8 m). Sheets 3, 8, 11, 12 give fewer than four plan crossings; sheet 13 is north of the river, dropped from the district list. Rights as the library gives them: "No known copyright restrictions. No known restrictions on use." Footprint readings (use, storeys, construction) not started.
