@@ -25,6 +25,6 @@ People step aside for horses and teams instead of walking through them.
 
 Kevin, 2026-12-08, on the site's home film: "on the left side, a person walks through a horse ... we can have a ticket for later to fix people walking through horses overall".
 
-Seen in the 1871 fire night (8 Oct 1871, 21:35, the firemen's street): walkers cross a moving fire-engine team and pass through the horses' bodies twice in 11 s (a woman through the lead horse's head about 1.5 s in, a man through the team about 4.5 s in). Footage: chicago-evidence `T-4104/horses/`. The site films were re-cut around it (PR for T-4104 follow-up); the `1871-fire-firemen` film is no longer shown on the site.
+Seen in the 1871 fire night (8 Oct 1871, 21:35, the firemen's street): walkers cross a moving fire-engine team and pass through the horses' bodies twice in 11 s (a woman through the lead horse's head about 1.5 s in, a man through the team about 4.5 s in). Footage: chicago-evidence branch claude/project-thread-966l10 at 7583d22, `T-4104/horses/`. The site films were re-cut around it (kevinrhaas/chicago PR 2774); the `1871-fire-firemen` film is no longer shown on the site.
 
 **Acceptance:** a person on foot never passes through a horse, a team or the vehicle it draws, in any year: walkers yield to, wait for, or walk round a moving team, and a team does not drive through a standing person. Shown by a film of the same fire-night street and a 1904 Prairie Avenue carriage pass with walkers crossing, at desktop and 390×780, with no frame where a body overlaps a horse.
