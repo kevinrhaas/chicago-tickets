@@ -1,7 +1,7 @@
 ---
 id: T-4085
 title: Interiors: lift generated interiors with the 1868-9 Sanborn sheets
-state: blocked-owner
+state: review
 epic: PIPELINE
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 2784
 claimed_by: null
 blocked_on: the owner lifting the interiors hold on dev (owner, 2026-12-07, "I don't want you to merge anything to dev yet"); worked from the interiors thread as draft PRs into dev, never by the loop
 needs_bake: false
