@@ -1,7 +1,7 @@
 ---
 id: T-4111
 title: 1933 fairgrounds: show the Hall of Science and its open court
-state: open
+state: claimed
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-08
 closed: null
 pr: null
-claimed_by: null
+claimed_by: World fairs 1933 12/8/2026, 9:53:15 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-08T15:53:17.125Z
 decision: null
 decision_answer: null
 ---
