@@ -1,7 +1,7 @@
 ---
 id: T-4065
 title: Interiors: plan generator, the connector, stair stack and validator
-state: blocked-owner
+state: review
 epic: PIPELINE
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 2747
 claimed_by: null
 blocked_on: draft PR #2747 open, waiting for the owner to lift the interiors hold on dev (owner, 2026-12-07, "I don't want you to merge anything to dev yet"); worked from the interiors thread as draft PRs into dev, never by the loop
 needs_bake: false
@@ -19,6 +19,7 @@ claimed_run: null
 claimed_at: null
 decision: null
 decision_answer: null
+group: T-4062,T-4064,T-4065
 ---
 
 Interiors: plan generator, the connector, stair stack and validator.
