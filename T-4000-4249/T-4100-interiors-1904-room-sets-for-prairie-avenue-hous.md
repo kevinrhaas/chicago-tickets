@@ -31,3 +31,7 @@ Requested by the owner on 2026-12-07 (thread "Plan interiors for every 1871 Chic
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
 - Every 1904 context house walks inside with its census.
+
+**Owner answer (2026-12-08):** Kevin: "nothing too low to stand in should be possible all buildings should be able to be walked into"
+
+**Work (2026-12-08, interiors thread, draft PR #2763, commits aa2dba289 and f40ea762a):** Goodman (1612) and Sears/Meeker (1815) now open on a sunk vestibule with steps up to the hall, as their records describe, so all 65 K01 houses plan; Walker (1720, K16 frame) plans too (378 of 402 census people housed). 96 of 98 carriage houses plan (interiors/lib/coach.mjs: carriage room, stalls, stair, loft or coachman's room); the draft draws no door on 2011 and 2017 Indiana. tools/test_interiors_1904.mjs now fails on anything planned too low to stand in, or on a building the 1904 scene enters with no plan and no named reason. Left, named in the test: Glessner (authored), K16 houses 2000 and 2010 (street door in a front block), the 1638 cottage (form not read), Robbins 2126 (draft draws no door). Still held off dev.
