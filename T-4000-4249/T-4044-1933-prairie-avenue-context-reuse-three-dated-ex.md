@@ -1,7 +1,7 @@
 ---
 id: T-4044
 title: 1933 Prairie Avenue context: reuse three dated exteriors near the fair
-state: review
+state: done
 epic: GROUND
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-06
-closed: null
+closed: 2026-12-08
 pr: 2775
 claimed_by: Codex 12/7/2026, 8:47:40 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-08T13:54:57Z
 claimed_run: null
 claimed_at: 2026-12-08T02:47:41.732Z
 decision: null
