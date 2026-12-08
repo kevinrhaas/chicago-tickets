@@ -1,7 +1,7 @@
 ---
 id: T-4084
 title: Interiors: work placer for shops, warehouses, factories, sheds and stables
-state: blocked-owner
+state: review
 epic: PIPELINE
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 2750
 claimed_by: null
 blocked_on: draft PR #2750 open, waiting for the owner to lift the interiors hold on dev (owner, 2026-12-07, "I don't want you to merge anything to dev yet"); worked from the interiors thread as draft PRs into dev, never by the loop
 needs_bake: false
