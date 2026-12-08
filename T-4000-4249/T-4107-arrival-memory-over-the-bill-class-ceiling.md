@@ -21,6 +21,8 @@ decision: null
 decision_answer: null
 ---
 
-Arrival memory over the Bill-class ceiling.
+Arrival memory over the Bill-class ceiling (Kevin 2026-12-08, low-end PC performance pass).
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Measured at spawn on the low-end test PC (Intel UHD 630, Bill-class): 1904 uses 827 of 775 MB, 1835 uses 795 of 750 MB, 1871 uses 1332 of 1275 MB. Spread across GPU buffers and textures; no single big holder in a heap snapshot.
+
+**Acceptance:** each year arrives under its Bill-class memory ceiling on that PC, without dropping people/horses/carriages/wagons (lower resolution instead), and without raising the ceilings.

@@ -21,6 +21,8 @@ decision: null
 decision_answer: null
 ---
 
-Walking frame rate on low-power PCs.
+Walking frame rate on low-power PCs (Kevin 2026-12-08: "frame rate should be higher").
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Measured on the low-end test PC (Intel UHD 630, Bill-class), Balanced detail: 17 fps strolling and 10-11 fps walking fast, in 1904, 1871, 1835 and 1812 alike. The main thread is 94% busy, spread across the shadow map (24%), scene draw (25%), humans (7%), town transport (6%) and batch culling.
+
+**Acceptance:** walking frame rate on that PC at Balanced rises measurably in all four years (A/B on the same build), with no loss of people, horses, carriages or wagons (every device keeps the living town) and no change to desktop Full.
