@@ -40,3 +40,5 @@ Requested by the owner on 2026-12-07 (thread "Plan interiors for every 1871 Chic
 - Roof pitches change only where the evidence for that kind of 1871 house says it had a room under the roof; the change is cited.
 - Every front door stands at its stoop's landing.
 - The owner approves before-and-after views of each changed kit.
+
+**Owner approval (2026-12-07):** Kevin approved the before-and-after views of every kit for draft PR #2764 ("Yep", in the interiors thread, answering whether the redrawn buildings look right to keep).
