@@ -148,6 +148,7 @@ T-4054 — 1933 Century of Progress fairgrounds Jaunt
 # HOLD T-4099 — Interiors: 1835 and 1812 room sets on the same library and generator
 # HOLD T-4100 — Interiors: 1904 room sets for Prairie Avenue houses, carriage houses and service rooms
 # HOLD T-4102 — Exteriors 1871: draw small buildings, low roofs and stoops so their interiors can be entered
+# HOLD T-4108 — Interiors: wings, L-shaped footprints and the last 1835 and 1812 buildings walk inside
 
 # --- 3. THE NAVIGATOR — the interface work from the owner's Navigator design doc (owner, 2026-10-16: "then we do all of this
 # ---    interface work, follow that with the balance of buildings in 1904"). Filed into this band in dependency order.
