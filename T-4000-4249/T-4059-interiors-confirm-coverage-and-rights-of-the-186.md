@@ -12,7 +12,7 @@ opened: 2026-12-07
 closed: null
 pr: null
 claimed_by: null
-blocked_on: the owner lifting the interiors hold on dev (owner, 2026-12-07, "I don't want you to merge anything to dev yet"); worked from the interiors thread as draft PRs into dev, never by the loop
+blocked_on: draft PR #2766 open, waiting for the owner to lift the interiors hold on dev (owner, 2026-12-07, "I don't want you to merge anything to dev yet"); worked from the interiors thread as draft PRs into dev, never by the loop
 needs_bake: false
 closed_at: null
 claimed_run: null
@@ -31,3 +31,19 @@ The D.A. Sanborn "Insurance map of Chicago, 1868-9" (Leventhal Map Center) is th
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
 - A source record with coverage, sheet count and rights status, or an owner decision recorded with ticket.mjs ask.
+
+## Findings (T-4059 worker, 2026-12-08; draft PR #2766)
+
+Recorded as `data/sources/sanborn_1868_9_chicago_insurance_map.json`, read from the Leventhal catalogue record, its MODS and IIIF manifest, and reduced views of the index and sheets 9, 29, 30.
+
+- Title: "Insurance map of Chicago, 1868-9", D.A. Sanborn, C.E., 117 Broadway, N.Y.; copyright entered 1869. BPL / Leventhal Map & Education Center, G1409.C6G475 S26 1869.
+- Sheets: index map + 30 numbered double-leaf sheets; 50 ft to an inch (lumber sheets 20-25 smaller).
+- Coverage (index map): South Division business district to about Van Buren; river fronts of the main stem and both branches; West Division river blocks (Monroe-Kinzie, Canal-Des Plaines); North Division west of Dearborn to about Chicago Av; State and Clark St strips to about 22nd; lumber slips; sheets 29-30 railroad specials. Residential districts mostly not drawn.
+- Scans: online, 31 images about 7 950 x 5 960 px, IIIF.
+- Rights: public domain; holder states "No known copyright restrictions. No known restrictions on use."
+
+## Questions for the holder (owner to send)
+
+None is needed for acceptance: coverage and rights are settled from the item itself. Two optional questions, only if a later-corrected state would help the October 1871 date:
+- To the Leventhal Map & Education Center (via the item's Questions/Comments link): "Does your copy of D.A. Sanborn's Insurance Map of Chicago, 1868-9 (G1409.C6G475 S26 1869) carry any pasted correction slips, and if so, of what latest date?"
+- To the Chicago History Museum research center: "Does your Fire Insurance Map Collection hold a copy of D.A. Sanborn's 1868-9 Insurance Map of Chicago, or any Chicago insurance atlas corrected between 1869 and October 1871?"
