@@ -1,7 +1,7 @@
 ---
 id: T-4068
 title: Interiors: the door transition from street to room
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-07
-closed: null
+closed: 2026-12-08
 pr: 2785
 claimed_by: null
 blocked_on: the owner lifting the interiors hold on dev (owner, 2026-12-07, "I don't want you to merge anything to dev yet"); worked from the interiors thread as draft PRs into dev, never by the loop
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-08T20:56:26Z
 claimed_run: null
 claimed_at: null
 decision: null
