@@ -31,3 +31,7 @@ Room kinds and anachronism lists for 1835 (frame stores, log and frame houses, t
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
 - Every 1835 building walks inside with its census; the 1812 fort's buildings walk inside.
+
+**Owner answer (2026-12-08):** Kevin: "nothing too low to stand in should be possible all buildings should be able to be walked into"
+
+**Done (2026-12-08, draft PR #2762, commit 6b8a93006):** the 1835/1812 archetype params now draw every door at 1.9 m or more (137 outbuilding man doors from 1.88 m, both magazines from 1.85 m, 6 log doors) and every storey at standing height (71 outbuilding eaves to 2.25 m, 26 half-storey knee walls lowered, 8 multi-storey eaves raised); the planner keeps rooms, landings and garrets at 2.1 m clear and a new test fails on anything lower. 725 of 750 plan in 1835, 32 of 35 in 1812; the rest are named (wings outside the footprint, L-shaped footprints, root cellars, the doorless lighthouse, non-buildings). The fort builder edit re-bakes the fort meshes in CI.
