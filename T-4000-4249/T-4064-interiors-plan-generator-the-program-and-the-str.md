@@ -1,7 +1,7 @@
 ---
 id: T-4064
 title: Interiors: plan generator, the program and the structural-bay placer for commercial_3
-state: review
+state: done
 epic: PIPELINE
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-07
-closed: null
+closed: 2026-12-08
 pr: 2747
 claimed_by: null
 blocked_on: draft PR #2747 open, waiting for the owner to lift the interiors hold on dev (owner, 2026-12-07, "I don't want you to merge anything to dev yet"); worked from the interiors thread as draft PRs into dev, never by the loop
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-08T17:45:06Z
 claimed_run: null
 claimed_at: null
 decision: null

@@ -1,7 +1,7 @@
 ---
 id: T-4108
 title: Interiors: wings, L-shaped footprints and the last 1835 and 1812 buildings walk inside
-state: review
+state: done
 epic: TOWN
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-08
-closed: null
+closed: 2026-12-08
 pr: 2773
 claimed_by: null
 blocked_on: draft PR #2773 open, waiting for the owner to lift the interiors hold on dev (owner, 2026-12-07, "I don't want you to merge anything to dev yet"); worked from the interiors thread as draft PRs into dev, never by the loop
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-08T17:45:05Z
 claimed_run: null
 claimed_at: null
 decision: null
