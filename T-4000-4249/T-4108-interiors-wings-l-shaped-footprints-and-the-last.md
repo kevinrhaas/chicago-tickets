@@ -12,7 +12,7 @@ opened: 2026-12-08
 closed: null
 pr: null
 claimed_by: null
-blocked_on: worked from the interiors thread as draft PRs into dev, never by the loop; held off dev until the owner lifts the interiors hold (owner, 2026-12-07, "I don't want you to merge anything to dev yet")
+blocked_on: draft PR #2773 open, waiting for the owner to lift the interiors hold on dev (owner, 2026-12-07, "I don't want you to merge anything to dev yet"); worked from the interiors thread as draft PRs into dev, never by the loop
 needs_bake: false
 closed_at: null
 claimed_run: null
