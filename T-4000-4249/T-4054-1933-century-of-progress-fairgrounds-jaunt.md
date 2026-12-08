@@ -1,7 +1,7 @@
 ---
 id: T-4054
 title: 1933 Century of Progress fairgrounds Jaunt
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 2770
 claimed_by: Codex 12/7/2026, 6:18:41 PM CT
 blocked_on: null
 needs_bake: false
