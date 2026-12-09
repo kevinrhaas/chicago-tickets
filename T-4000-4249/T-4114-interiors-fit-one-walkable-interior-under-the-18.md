@@ -1,7 +1,7 @@
 ---
 id: T-4114
 title: Interiors: fit one walkable interior under the 1871 phone memory ceiling
-state: blocked-owner
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-08
 closed: null
-pr: null
+pr: 2794
 claimed_by: null
 blocked_on: worked from the interiors thread as PRs into dev, merged when green (owner, 2026-12-08: "Merge to dev when green"), never by the loop
 needs_bake: false

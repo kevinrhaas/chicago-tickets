@@ -221,5 +221,3 @@ T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign
 T-4106 — Walking frame rate on low-power PCs
 T-4107 — Arrival memory over the Bill-class ceiling
 T-4109 — People step aside for horses and teams instead of walking through them
-# BLOCKED-OWNER T-4114 (opened 2026-12-08, META) — Interiors: fit one walkable interior under the 1871 phone memory ceiling
-#     waits: worked from the interiors thread as PRs into dev, merged when green (owner, 2026-12-08: "Merge to dev when green"), never by the loop
