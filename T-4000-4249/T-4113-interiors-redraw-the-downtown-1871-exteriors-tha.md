@@ -23,10 +23,11 @@ decision_answer: null
 
 Interiors: redraw the downtown 1871 exteriors that disagree with the 1868-9 Sanborn sheets.
 
-## FILED ABOVE BAND 9, BECAUSE IT BLOCKS
+Requested by the owner on 2026-12-08, answering the interiors thread: "Match the Sanborn map". T-4085 (#2784) lifted generated interiors with the 1868-9 Sanborn sheets and found 362 downtown buildings whose drawn exterior disagrees with the sheet on storey count or on brick versus frame (68 more moved from reconstructed to inferred). Their interiors cannot follow the sheets while the exteriors don't.
 
-A follow-up goes to the foot of band 9 unless dev's gate is red on it or the build in hand cannot finish without it (owner, 2026-09-27). This one was placed above band 9 on this reason:
+Worked from the interiors thread as PRs into dev, merged when green (owner, 2026-12-08); never by the loop. Nothing to prod.
 
-> owner chose to match the Sanborn maps
-
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** (state it before working: the definition of done, never weakened to pass)
+- Every one of the 362 disagreeing downtown buildings is drawn with the sheet's storey count and its brick or frame, graded and cited to the sheet; none left disagreeing without a named reason (sheet illegible, lot not on a sheet).
+- The interiors of those buildings follow the sheets (T-4085's lift no longer reports them as disagreeing).
+- Before-and-after views of a sample of the changed blocks, and 1871 phone memory and frame gates no worse than dev.

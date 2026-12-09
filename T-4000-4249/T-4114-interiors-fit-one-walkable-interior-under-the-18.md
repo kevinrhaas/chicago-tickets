@@ -23,10 +23,11 @@ decision_answer: null
 
 Interiors: fit one walkable interior under the 1871 phone memory ceiling.
 
-## FILED ABOVE BAND 9, BECAUSE IT BLOCKS
+T-4056 (#2794) measured the Lake Street slice on CI (run 48193400156) at 390 x 780: control street stand 952.2 MiB after GC without interiors, 1,011.2 with ?interiors=1 at the street, 1,052.4 inside at most, against the phone ceiling of 925. Its model puts about three quarters of a building in the 0.05 m walk grid, and the kit textures at 14.0 MiB compressed but 56.0 MiB through the RGBA8 fallback.
 
-A follow-up goes to the foot of band 9 unless dev's gate is red on it or the build in hand cannot finish without it (owner, 2026-09-27). This one was placed above band 9 on this reason:
+Worked from the interiors thread as PRs into dev, merged when green (owner, 2026-12-08); never by the loop. No existing ceiling is raised: that is the owner's call.
 
-> T-4056 measured no tier fits
-
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** (state it before working: the definition of done, never weakened to pass)
+- What one interior adds over the same stand without interiors, measured on the phone profile, is under T-4056's per-building and kit ceilings.
+- Where the downtown street itself is over the phone ceiling without interiors, that overage is measured, named and filed, not hidden by the interior figures.
+- T-4056's interior-memory gate green for the phone, or the remaining shortfall stated in numbers for the owner.
