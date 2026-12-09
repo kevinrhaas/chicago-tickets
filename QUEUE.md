@@ -222,3 +222,4 @@ T-4106 — Walking frame rate on low-power PCs
 T-4107 — Arrival memory over the Bill-class ceiling
 T-4109 — People step aside for horses and teams instead of walking through them
 T-4113 — Interiors: redraw the downtown 1871 exteriors that disagree with the 1868-9 Sanborn sheets
+T-4114 — Interiors: fit one walkable interior under the 1871 phone memory ceiling
