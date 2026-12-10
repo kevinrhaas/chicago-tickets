@@ -225,3 +225,4 @@ T-4109 — People step aside for horses and teams instead of walking through the
 # BLOCKED-OWNER T-4116 (opened 2026-12-09, META) — Interiors: models for the furniture and dressing pieces
 #     waits: worked from the interiors thread as PRs into dev, merged when green (owner, 2026-12-08), never by the loop
 T-4117 — 1871 streets, tracks, trees and weather from Kevin's Dec 9 testing: dry summer before the fire, fences off streets and tracks (whole Milwaukee line), no track through a building, tracks that join neatly, trees and buildings off the walks, street readout by the University, rail bridges swing for boats and helm stops at bridges, rounder and more hedges
+T-4118 — Navigator menus from Kevin's Dec 9 testing: Jaunts, Go to and Roam on the rail, landing choices in Home, Log book and Pack, Interact faces the pick, flying behind Expert, longer building summaries, drive camera
