@@ -1,7 +1,7 @@
 ---
 id: T-4116
 title: Interiors: models for the furniture and dressing pieces
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-09
-closed: null
+closed: 2026-12-10
 pr: 2799
 claimed_by: null
 blocked_on: worked from the interiors thread as PRs into dev, merged when green (owner, 2026-12-08), never by the loop
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-10T06:01:30Z
 claimed_run: null
 claimed_at: null
 decision: null
