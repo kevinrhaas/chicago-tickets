@@ -220,3 +220,4 @@ T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on th
 T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign and Water Tower Map on cold and switched tiers
 T-4107 — Arrival memory over the Bill-class ceiling
 T-4109 — People step aside for horses and teams instead of walking through them
+T-4115 — Interiors: bind the material library textures on the page, with real glass and textile materials
