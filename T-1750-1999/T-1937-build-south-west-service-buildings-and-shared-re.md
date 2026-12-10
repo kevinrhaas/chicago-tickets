@@ -1,7 +1,7 @@
 ---
 id: T-1937
 title: Refine south-west service buildings and shared Rees coach house
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1837
 opened: 2026-10-01
 closed: null
 pr: null
-claimed_by: run 12/10/2026, 2:14:44 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
-claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/48635649516
-claimed_at: 2026-12-10T20:14:45.305Z
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -88,3 +88,5 @@ Pictures:
 **Released 2026-12-10** (claim of run 12/10/2026, 10:36:53 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/48592029802): PR #2816 (resume: CI gate still queued, no red) refines 2036's alley stable at 21st Street (buckingham_house_2036_prairie_coach_house) in place onto K12: one 18.71 x 9.19 m brick rectangle on the alley line from the lot's north line to the 21st Street line off sheet 35, two storeys, crossed (stable), under the kit's hip_deck with the deck 1.70 m in (the sheet's dashed line meets the north wall: declared difference, the kit hips all four sides), stable sash at the alley wall's one window mark and a street door on 21st Street (the sheet numbers it 222) (L-k12-2036-stable-1937). Image gate: both named pictures show only house fronts on Prairie Avenue, no camera solvable. Still to do: 2108's 2014-photograph camera and alley openings (the image gate); 2126's alley building (needs a K12 alley-side step).
 
 **Released 2026-12-10** (claim of run 12/10/2026, 12:00:54 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/48607868145): this run finished the 2036-stable piece's PR #2816 (resume: only the aggregate gate job queued, all 8 parts green); 2108's camera and 2126's alley building remain on the ticket
+
+**Released 2026-12-10** (claim of run 12/10/2026, 2:14:44 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/48635649516): PR #2824 (resume: CI gate still queued, no red) refines 2126's alley stable (robbins_house_2126_prairie_coach_house) in place onto K12: one crossed two-storey brick building 16.29 x 8.34 m off sheet 35, party walls at both ends, its alley wall set back 1.15 m over its north 11.18 m and stepping out to the alley line over its south 5.11 m, built as the kit's new alley_bay (a two-storey bay against the south party wall under a lean roof running on down the gable's line; every other K12 GLB byte-identical), a stable sash at the bay's one window mark (L-k12-2126-stable-1937). Not in the image gate; no picture known. Still to do: 2108's 2014-photograph camera and alley openings (the image gate).
