@@ -1,7 +1,7 @@
 ---
 id: T-4123
 title: 1871 treks: four short game-like walks on the jaunt framework
-state: claimed
+state: review
 epic: TOWN
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-09
 closed: null
-pr: null
+pr: 2806
 claimed_by: run 12/9/2026, 10:25:07 PM CT
 blocked_on: null
 needs_bake: false
