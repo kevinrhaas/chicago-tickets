@@ -1,7 +1,7 @@
 ---
 id: T-1937
 title: Refine south-west service buildings and shared Rees coach house
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1837
 opened: 2026-10-01
 closed: null
 pr: null
-claimed_by: run 12/10/2026, 8:55:05 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
-claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/48569567303
-claimed_at: 2026-12-10T14:55:06.279Z
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -82,3 +82,5 @@ Pictures:
 **Released 2026-11-30** (claim of run 11/30/2026, 1:52:04 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46498518860): PR #2559 (resume: CI gate still queued, no red) refines 2130's alley building (murdoch_house_2130_prairie_coach_house) in place onto K12: one 13.35 x 9.56 m brick rectangle off sheet 35, crossed (stable), the key's stone-front strip on its yard face (yard_face: stone), party walls at both ends, a stable sash at the alley wall's one window mark (L-k12-2130-stable-1937). Not in the image gate; no picture known. Still to do: 2108's 2014-photograph camera and alley openings; 2036, 2126 and 2140's alley buildings. 2126 is an L on the sheet: its north part's alley wall stands about 7 px (1.3 m) back from the alley line, rows 1373-1432, and its south 5.5 m reaches the alley; the K12 kit has no alley-side step yet, so that building needs a kit option first.
 
 **Released 2026-11-30** (claim of run 11/30/2026, 8:59:25 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46561896880): PR #2595 refines 2140's yard stable (tucker_smith_house_2140_prairie_coach_house) in place onto K12: one 18.53 x 10.15 m brick rectangle standing free in the yard off sheet 35, two storeys, crossed (stable), under the kit's hip_deck with the deck 1.74 m in from the sheet's dashed line; declared difference: the sheet draws no hip on the west (L-k12-2140-stable-1937). Not in the image gate; no picture known. Still to do: 2108's 2014-photograph camera and alley openings; 2036's and 2126's alley buildings (2126 needs a K12 alley-side step); 2140's three-storey CATERER building on the alley.
+
+**Released 2026-12-10** (claim of run 12/10/2026, 8:55:05 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/48569567303): PR #2812 (merged) refines 2140's three-storey alley building at 22nd Street (tucker_smith_house_2140_prairie_alley_building) in place onto the K12 shell: one 27.81 x 7.28 m brick rectangle on the alley line off sheet 35, three storeys (loft_m 6.4) under the kit's flat roof, sash at the sheet's three window marks, a street door on 22nd Street and a wagon door on the alley (L-k12-2140-alley-building-1937). Not built: the stone front on the 22nd Street face (K12 lays stone on its yard wall only), three illegible grey iron trapezoids outside the alley wall, the elevator and fire escape. Not in the image gate; no picture known. Still to do: 2108's 2014-photograph camera and alley openings (the image gate); 2036's and 2126's alley buildings (2126 needs a K12 alley-side step).
