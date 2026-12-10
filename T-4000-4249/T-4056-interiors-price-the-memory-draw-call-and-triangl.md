@@ -1,7 +1,7 @@
 ---
 id: T-4056
 title: Interiors: price the memory, draw-call and triangle ceilings for one walkable interior
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-07
-closed: null
+closed: 2026-12-09
 pr: 2794
 claimed_by: null
 blocked_on: the owner lifting the interiors hold on dev (owner, 2026-12-07, "I don't want you to merge anything to dev yet"); worked from the interiors thread as draft PRs into dev, never by the loop
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-10T05:49:20Z
 claimed_run: null
 claimed_at: null
 decision: null

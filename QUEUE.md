@@ -92,7 +92,6 @@ T-4018 — Show the 1871 Union Depot yard telegraph pole and insulators at their
 T-4008 — Restore 4.5:1 contrast for the five small arrival telemetry and device labels across themes
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
-T-4043 — 1893 Chicago: walk downtown and travel between Congress Street and Jackson Park
 T-4110 — 1893 Court of Honor: raise the Administration Building on the Grand Basin’s west bank
 T-4111 — 1933 fairgrounds: show the Hall of Science and its open court
 
