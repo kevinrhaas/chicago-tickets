@@ -1,7 +1,7 @@
 ---
 id: T-3801
 title: 2140 Prairie's cameras on the 1898 plate, the second Chicagology photograph, the stereograph and the 1928 Tribune, the photo-match worked down and the image-gate sign-off (after the piece before it)
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1929
 opened: 2026-11-27
 closed: null
 pr: null
-claimed_by: run 12/10/2026, 8:44:00 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/48569533845
-claimed_at: 2026-12-10T14:44:01.203Z
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -45,3 +45,5 @@ T-1929 carries an `## Image gate` section. The last of these pieces to close is 
 **Released 2026-11-30** (claim of run 11/30/2026, 1:59:25 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46498503873): PR #2558 lathes the round tower's cap to the pictures (concave cap, moulded ring, open-crested deck; fixed on the plate, print B and Van Osdel) and raises the square tower's crown 1.0 m (on Van Osdel and the plate). Still open in the match records, beyond this run: the 22nd Street octagon ~4 m east (wants the flank refit as a whole), the gabled dormers/wall gables (incl. the cap's dormer), the drum's deep bracketed entablature (0.6-1.0 m taller than the build's, newly recorded), the fence/piers and canopy (T-3786's boundaries). Build on #2558 once it lands.
 
 **Released 2026-11-30** (claim of run 11/30/2026, 8:57:40 PM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/46561914826): PR #2592 (resume: its CI gate was still queued) builds the round tower's drum entablature from print B and the 1898 plate (K01 eaves.frieze: the moulding on a 0.8 m stone frieze, a band and a corbel row; within ~0.2 m on both, which disagree by ~0.4 m), re-reads the cap's silhouette from that raised foot, and fixes the cap's cresting, which floated ~11 m over the deck on dev. Still open in the match records: the gabled dormers/wall gables (incl. the cap's dormer), the 22nd Street octagon ~4 m east (flank refit), the drum's colonnettes and string courses (newly recorded), the fence/piers and canopy. Build on #2592 once it lands.
+
+**Released 2026-12-10** (claim of run 12/10/2026, 8:44:00 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/48569533845): PR #2811 builds the Prairie front's three gabled dormers (narrow at 4.1 m, the broad one at 7.1 m over the curb, a smaller one at 9.75 m), read on the 1898 plate, print A and print B; the match records mark them fixed/within tolerance. Still open for the image gate: the round tower's cap dormer, the polygonal tower's gabled faces, the broad gable's wider wall-gable form (beyond K01's widest single-light dormer), the 22nd Street octagon ~4 m east, the drum's colonnettes, the fence/piers and canopy. Build on #2811 once it lands.
