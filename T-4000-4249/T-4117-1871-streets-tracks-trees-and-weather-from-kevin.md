@@ -1,7 +1,7 @@
 ---
 id: T-4117
 title: 1871 streets, tracks, trees and weather from Kevin's Dec 9 testing: dry summer before the fire, fences off streets and tracks (whole Milwaukee line), no track through a building, tracks that join neatly, trees and buildings off the walks, street readout by the University, rail bridges swing for boats and helm stops at bridges, rounder and more hedges
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-09
-closed: null
+closed: 2026-12-10
 pr: 2809
 claimed_by: claude 12/9/2026, 10:20:32 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-10T12:44:43Z
 claimed_run: null
 claimed_at: 2026-12-10T04:20:33.947Z
 decision: null
