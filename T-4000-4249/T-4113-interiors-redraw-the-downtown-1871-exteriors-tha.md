@@ -1,7 +1,7 @@
 ---
 id: T-4113
 title: Interiors: redraw the downtown 1871 exteriors that disagree with the 1868-9 Sanborn sheets
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-08
-closed: null
+closed: 2026-12-09
 pr: 2796
 claimed_by: null
 blocked_on: worked from the interiors thread as PRs into dev, merged when green (owner, 2026-12-08: "Merge to dev when green"), never by the loop
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-10T04:15:54Z
 claimed_run: null
 claimed_at: null
 decision: null
