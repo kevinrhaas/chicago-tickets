@@ -221,6 +221,5 @@ T-4107 — Arrival memory over the Bill-class ceiling
 T-4109 — People step aside for horses and teams instead of walking through them
 T-4117 — 1871 streets, tracks, trees and weather from Kevin's Dec 9 testing: dry summer before the fire, fences off streets and tracks (whole Milwaukee line), no track through a building, tracks that join neatly, trees and buildings off the walks, street readout by the University, rail bridges swing for boats and helm stops at bridges, rounder and more hedges
 T-4118 — Navigator menus from Kevin's Dec 9 testing: Jaunts, Go to and Roam on the rail, landing choices in Home, Log book and Pack, Interact faces the pick, flying behind Expert, longer building summaries, drive camera
-T-4120 — 1871 shop signs from Kevin's Dec 9 testing: sharp legible lettering close up (name boards, pier boards and glass by the doors), varied weathering and looks, generic trade boards (many SALOON) swept to the directory's own listed proprietors where the record puts one, and unlikely storefront trades (BAKING POWDER) made sensible
 T-4123 — 1871 treks: four short game-like walks on the jaunt framework
 T-4125 — 1871 and 1812 water edge and terrain flicker, fascia flashing, 1812 shoreline rounded, 1812 overhead film reshot
