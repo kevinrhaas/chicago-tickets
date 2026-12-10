@@ -1,7 +1,7 @@
 ---
 id: T-4120
 title: 1871 shop signs from Kevin's Dec 9 testing: sharp legible lettering close up (name boards, pier boards and glass by the doors), varied weathering and looks, generic trade boards (many SALOON) swept to the directory's own listed proprietors where the record puts one, and unlikely storefront trades (BAKING POWDER) made sensible
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-09
 closed: null
-pr: null
+pr: 2805
 claimed_by: run 12/9/2026, 10:22:52 PM CT
 blocked_on: null
 needs_bake: false
