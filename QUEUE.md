@@ -25,7 +25,6 @@
 # --- 1. PERFORMANCE AND GPU — the whole optimization group, cleared first (owner, 2026-10-16: "move all of those gpu and performance
 T-4020 — Keep 1835 Sauganash Hotel Full X-RAY under its 8,900-driver-draw budget
 T-4021 — Land boat passengers on a solid deck or dry shore after releasing the helm
-T-4126 — Interiors: fit the furniture under the phone's 60 draws inside (dev reads 81 at the slice)
 # ---    tickets above all of the house tickets let's clear those first"; earlier the same day: "clear all of the optimization tickets").
 # Owner, 2026-10-16: "in a browser on mobile we get memory crashes and it's getting jittery ... keep it simple and lightweight ... rely on the local cpu gpu". Mobile performance and memory group T-2546..T-2558 (not T-2552), dependency order: measure, cut CPU/geometry, cut textures, smooth frames, then the WebGPU spike (T-2558, ruled (a) 2026-10-16). Same day: "tap into local computing resources ... based on the browser and platform or ... a big package app download that happens up front" added T-2559 (device profile), T-2560 (prebuilt town), T-2561 (download the year to disk).
 # Owner, 2026-11-05 re-rank: dev's red content-build smoke and the phone's shadow-caster cut, moved up from 8b's foot and band 7.
@@ -221,3 +220,5 @@ T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign
 T-4107 — Arrival memory over the Bill-class ceiling
 T-4109 — People step aside for horses and teams instead of walking through them
 T-4123 — 1871 treks: four short game-like walks on the jaunt framework
+# BLOCKED-OWNER T-4126 (opened 2026-12-10, META) — Interiors: fit the furniture under the phone's 60 draws inside (dev reads 81 at the slice)
+#     waits: worked from the interiors thread as PRs into dev, merged when green (owner, 2026-12-08), never by the loop
