@@ -23,10 +23,11 @@ decision_answer: null
 
 Interiors: ship the interiors folder in the site build so 1871 doors open on dev.
 
-## FILED ABOVE BAND 9, BECAUSE IT BLOCKS
+Asked in the interiors thread whether the site build should carry the interiors folder so 1871 doors open on /4d/dev/, the owner answered on 2026-12-10: "Add it". All the interiors code is on dev behind ?interiors=1, but tools/publish.sh never copied chicago/4d/interiors/, so the published page's loadInteriorLibs fails and no door opens.
 
-A follow-up goes to the foot of band 9 unless dev's gate is red on it or the build in hand cannot finish without it (owner, 2026-09-27). This one was placed above band 9 on this reason:
+Worked from the interiors thread as a PR into dev, merged when green; never by the loop. Reaches prod only when the owner promotes.
 
-> no 1871 door opens on /4d/dev/: publish.sh leaves interiors/ out
-
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** (state it before working: the definition of done, never weakened to pass)
+- publish.sh ships what interior-entry.js loads (the interiors modules, room library, lamps, furniture kits) where the published page looks for them, and the materials library's textures under data/textures/.
+- check_published.mjs maps the new copy, and the published tree stays inside the site budget.
+- With ?interiors=1 on the published 1871 page, the Lake Street slice building's door opens and its rooms draw.
