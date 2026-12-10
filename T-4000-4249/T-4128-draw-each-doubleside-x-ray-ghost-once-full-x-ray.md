@@ -1,7 +1,7 @@
 ---
 id: T-4128
 title: Draw each DoubleSide X-RAY ghost once: Full X-RAY at the Hiram shore pose under its 3,870,000 triangle ceiling, pixels compared, the stage-2 landing check holding the triangles
-state: review
+state: done
 epic: RENDERING
 requested_by: loop
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: T-4127
 opened: 2026-12-10
-closed: null
+closed: 2026-12-10
 pr: 2818
 claimed_by: run 12/10/2026, 11:42:53 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-10T20:14:34Z
 claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/48596117728
 claimed_at: 2026-12-10T17:42:53.958Z
 decision: null
