@@ -1,7 +1,7 @@
 ---
 id: T-4131
 title: 1871 shop board at 23 and 25 Randolph (S. D. Haskell & Co.) reads as garbled: one-storey shop boards under the cornice brackets, pier boards cut mid-word, back-to-front trade headings, name struck through by the Tuscan inline
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-10
-closed: null
+closed: 2026-12-10
 pr: 2825
 claimed_by: run 12/10/2026, 2:26:03 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-10T23:33:03Z
 claimed_run: null
 claimed_at: 2026-12-10T20:26:04.899Z
 decision: null
