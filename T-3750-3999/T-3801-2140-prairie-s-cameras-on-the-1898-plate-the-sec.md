@@ -1,7 +1,7 @@
 ---
 id: T-3801
 title: 2140 Prairie's cameras on the 1898 plate, the second Chicagology photograph, the stereograph and the 1928 Tribune, the photo-match worked down and the image-gate sign-off (after the piece before it)
-state: open
+state: claimed
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1929
 opened: 2026-11-27
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/10/2026, 2:54:03 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: null
-claimed_at: null
+claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/48641933958
+claimed_at: 2026-12-10T20:54:03.972Z
 decision: null
 decision_answer: null
 ---
