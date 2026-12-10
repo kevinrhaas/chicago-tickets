@@ -1,7 +1,7 @@
 ---
 id: T-4127
 title: Bring 1835 Full triangles at the Hiram shore landing under the X-RAY 3,870,000 and ordinary 3,630,000 ceilings
-state: open
+state: claimed
 epic: RENDERING
 requested_by: loop
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-10
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/10/2026, 11:10:52 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: null
-claimed_at: null
+claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/48596117728
+claimed_at: 2026-12-10T17:10:52.880Z
 decision: null
 decision_answer: null
 ---
