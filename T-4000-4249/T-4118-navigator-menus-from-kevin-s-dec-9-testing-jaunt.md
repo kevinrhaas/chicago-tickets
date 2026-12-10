@@ -1,7 +1,7 @@
 ---
 id: T-4118
 title: Navigator menus from Kevin's Dec 9 testing: Jaunts, Go to and Roam on the rail, landing choices in Home, Log book and Pack, Interact faces the pick, flying behind Expert, longer building summaries, drive camera
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-09
-closed: null
+closed: 2026-12-10
 pr: 2802
 claimed_by: run 12/9/2026, 10:22:24 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-10T10:51:04Z
 claimed_run: null
 claimed_at: 2026-12-10T04:22:25.114Z
 decision: null

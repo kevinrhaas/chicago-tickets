@@ -220,5 +220,4 @@ T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign
 T-4107 — Arrival memory over the Bill-class ceiling
 T-4109 — People step aside for horses and teams instead of walking through them
 T-4117 — 1871 streets, tracks, trees and weather from Kevin's Dec 9 testing: dry summer before the fire, fences off streets and tracks (whole Milwaukee line), no track through a building, tracks that join neatly, trees and buildings off the walks, street readout by the University, rail bridges swing for boats and helm stops at bridges, rounder and more hedges
-T-4118 — Navigator menus from Kevin's Dec 9 testing: Jaunts, Go to and Roam on the rail, landing choices in Home, Log book and Pack, Interact faces the pick, flying behind Expert, longer building summaries, drive camera
 T-4123 — 1871 treks: four short game-like walks on the jaunt framework
