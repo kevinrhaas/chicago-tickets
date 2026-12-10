@@ -1,7 +1,7 @@
 ---
 id: T-4125
 title: 1871 and 1812 water edge and terrain flicker, fascia flashing, 1812 shoreline rounded, 1812 overhead film reshot
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-10
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/10/2026, 12:35:53 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-10T06:35:54.866Z
 decision: null
 decision_answer: null
 ---
