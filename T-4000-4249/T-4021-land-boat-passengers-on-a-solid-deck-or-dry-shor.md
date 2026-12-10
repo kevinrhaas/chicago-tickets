@@ -1,7 +1,7 @@
 ---
 id: T-4021
 title: Land boat passengers on a solid deck or dry shore after releasing the helm
-state: review
+state: done
 epic: META
 requested_by: loop
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-05
-closed: null
+closed: 2026-12-06
 pr: 2683
 claimed_by: run 12/10/2026, 8:44:24 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-06T17:36:47Z
 claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/48569516481
 claimed_at: 2026-12-10T14:44:25.730Z
 decision: null
