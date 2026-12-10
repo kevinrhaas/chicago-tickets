@@ -220,8 +220,6 @@ T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on th
 T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign and Water Tower Map on cold and switched tiers
 T-4107 — Arrival memory over the Bill-class ceiling
 T-4109 — People step aside for horses and teams instead of walking through them
-# BLOCKED-OWNER T-4115 (opened 2026-12-09, META) — Interiors: bind the material library textures on the page, with real glass and textile materials
-#     waits: worked from the interiors thread as PRs into dev, merged when green (owner, 2026-12-08), never by the loop
 # BLOCKED-OWNER T-4116 (opened 2026-12-09, META) — Interiors: models for the furniture and dressing pieces
 #     waits: worked from the interiors thread as PRs into dev, merged when green (owner, 2026-12-08), never by the loop
 T-4117 — 1871 streets, tracks, trees and weather from Kevin's Dec 9 testing: dry summer before the fire, fences off streets and tracks (whole Milwaukee line), no track through a building, tracks that join neatly, trees and buildings off the walks, street readout by the University, rail bridges swing for boats and helm stops at bridges, rounder and more hedges
