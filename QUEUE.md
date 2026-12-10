@@ -221,3 +221,4 @@ T-4107 — Arrival memory over the Bill-class ceiling
 T-4109 — People step aside for horses and teams instead of walking through them
 # BLOCKED-OWNER T-4126 (opened 2026-12-10, META) — Interiors: fit the furniture under the phone's 60 draws inside (dev reads 81 at the slice)
 #     waits: worked from the interiors thread as PRs into dev, merged when green (owner, 2026-12-08), never by the loop
+T-4131 — 1871 shop board at 23 and 25 Randolph (S. D. Haskell & Co.) reads as garbled: one-storey shop boards under the cornice brackets, pier boards cut mid-word, back-to-front trade headings, name struck through by the Tuscan inline
