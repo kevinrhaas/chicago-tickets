@@ -222,4 +222,3 @@ T-4109 — People step aside for horses and teams instead of walking through the
 T-4117 — 1871 streets, tracks, trees and weather from Kevin's Dec 9 testing: dry summer before the fire, fences off streets and tracks (whole Milwaukee line), no track through a building, tracks that join neatly, trees and buildings off the walks, street readout by the University, rail bridges swing for boats and helm stops at bridges, rounder and more hedges
 T-4118 — Navigator menus from Kevin's Dec 9 testing: Jaunts, Go to and Roam on the rail, landing choices in Home, Log book and Pack, Interact faces the pick, flying behind Expert, longer building summaries, drive camera
 T-4123 — 1871 treks: four short game-like walks on the jaunt framework
-T-4125 — 1871 and 1812 water edge and terrain flicker, fascia flashing, 1812 shoreline rounded, 1812 overhead film reshot
