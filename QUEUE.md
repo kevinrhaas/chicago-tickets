@@ -224,4 +224,5 @@ T-4118 — Navigator menus from Kevin's Dec 9 testing: Jaunts, Go to and Roam on
 T-4120 — 1871 shop signs from Kevin's Dec 9 testing: sharp legible lettering close up (name boards, pier boards and glass by the doors), varied weathering and looks, generic trade boards (many SALOON) swept to the directory's own listed proprietors where the record puts one, and unlikely storefront trades (BAKING POWDER) made sensible
 T-4121 — 1871 locomotive rebuilt from Kevin's Dec 9 testing: the American-type 4-4-0 to period photographs and drawings (proportions, spoked drivers and truck, working rods and crossheads, stack for its fuel, headlamp, bell, domes, wooden cab with its inside, slatted pilot, tender with fuel and lettering, paint, brass, soot), pulsing exhaust, steam and sounds, period coaches and freight cars, then the site's train films reshot
 T-4123 — 1871 treks: four short game-like walks on the jaunt framework
-T-4124 — Interiors: ship the interiors folder in the site build so 1871 doors open on dev
+# BLOCKED-OWNER T-4124 (opened 2026-12-10, META) — Interiors: ship the interiors folder in the site build so 1871 doors open on dev
+#     waits: worked from the interiors thread as a PR into dev, merged when green (owner, 2026-12-10), never by the loop
