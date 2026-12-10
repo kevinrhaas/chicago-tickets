@@ -1,7 +1,7 @@
 ---
 id: T-4124
 title: Interiors: ship the interiors folder in the site build so 1871 doors open on dev
-state: blocked-owner
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-10
 closed: null
-pr: null
+pr: 2804
 claimed_by: null
 blocked_on: worked from the interiors thread as a PR into dev, merged when green (owner, 2026-12-10), never by the loop
 needs_bake: false
