@@ -1,7 +1,7 @@
 ---
 id: T-4020
 title: Keep 1835 Sauganash Hotel Full X-RAY under its 8,900-driver-draw budget
-state: review
+state: done
 epic: RENDERING
 requested_by: loop
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-04
-closed: null
+closed: 2026-12-10
 pr: 2814
 claimed_by: run 12/10/2026, 8:48:47 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-10T16:41:50Z
 claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/48569501658
 claimed_at: 2026-12-10T14:48:48.414Z
 decision: null
