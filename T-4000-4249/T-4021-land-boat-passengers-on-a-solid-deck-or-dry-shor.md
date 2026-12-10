@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-05
 closed: null
 pr: null
-claimed_by: run 12/5/2026, 6:16:40 AM CT
+claimed_by: run 12/10/2026, 8:44:24 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: null
-claimed_at: 2026-12-05T12:16:43.067Z
+claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/48569516481
+claimed_at: 2026-12-10T14:44:25.730Z
 decision: null
 decision_answer: null
 ---
