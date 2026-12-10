@@ -23,10 +23,12 @@ decision_answer: null
 
 Interiors: bind the material library textures on the page, with real glass and textile materials.
 
-## FILED ABOVE BAND 9, BECAUSE IT BLOCKS
+T-4075's sign-off run (#2793) found the rooms drawn as flat colours on the page: T-4063's interior material library and its CC0 textures exist, but the page does not bind them. Window glass from inside (T-4071) is a placeholder, and the dressing kit (T-4074) wants about 22 materials the library does not have, textiles first.
 
-A follow-up goes to the foot of band 9 unless dev's gate is red on it or the build in hand cannot finish without it (owner, 2026-09-27). This one was placed above band 9 on this reason:
+Worked from the interiors thread as PRs into dev, merged when green (owner, 2026-12-08); never by the loop. Nothing to prod. No existing memory ceiling is raised.
 
-> T-4075: rooms draw as flat colours, glass is a placeholder and the dressing kit lacks textiles
-
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** (state it before working: the definition of done, never weakened to pass)
+- Every interior surface the page draws takes its material from the library, with base colour, normal and roughness at each tier, through the KTX2 path with its image fallback.
+- Window glass from inside is a period glass material (slight tint and waviness, reflections from the probe), not a placeholder.
+- Every material the dressing kit names exists in the library with a source and licence, or is named as missing with a reason.
+- The albedo gate passes, and what the textures add stays inside T-4056's kit allowance.

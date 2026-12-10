@@ -23,10 +23,11 @@ decision_answer: null
 
 Interiors: models for the furniture and dressing pieces.
 
-## FILED ABOVE BAND 9, BECAUSE IT BLOCKS
+T-4075's sign-off run (#2793) found that none of the 147 furniture pieces T-4073 places has a model, so neither furniture nor dressing is drawn and the critic cannot score a furnished room.
 
-A follow-up goes to the foot of band 9 unless dev's gate is red on it or the build in hand cannot finish without it (owner, 2026-09-27). This one was placed above band 9 on this reason:
+Worked from the interiors thread as PRs into dev, merged when green (owner, 2026-12-08); never by the loop. Nothing to prod. No existing memory ceiling is raised.
 
-> T-4075: none of the 147 furniture pieces has a model, so furniture and dressing are not drawn
-
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** (state it before working: the definition of done, never weakened to pass)
+- Every furniture and dressing piece kind that T-4073 and T-4074 place has a model, made in the repo (procedural or authored) or from a CC0 source with its record, dated to the scene years it serves.
+- The pieces draw instanced from the shared kit, inside T-4056's kit and draw allowances.
+- Each model is checked against a period reference (catalogue plate, photograph or museum piece) recorded with it.
