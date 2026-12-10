@@ -1,7 +1,7 @@
 ---
 id: T-4129
 title: Bring 1835 Full normal at the Hiram shore pose under the ordinary 3,630,000 triangle ceiling (3,662,253, 32,253 over, with no double draw left in it) or re-budget it from this stand
-state: open
+state: claimed
 epic: RENDERING
 requested_by: loop
 seen: false
@@ -11,12 +11,12 @@ parent: T-4127
 opened: 2026-12-10
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/10/2026, 1:08:22 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: null
-claimed_at: null
+claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/48621917855
+claimed_at: 2026-12-10T19:08:23.418Z
 decision: null
 decision_answer: null
 ---
