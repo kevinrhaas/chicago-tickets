@@ -31,6 +31,7 @@ T-4129 — Bring 1835 Full normal at the Hiram shore pose under the ordinary 3,6
 
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
+T-4130 — The dispatched full smoke is red before it starts: tools/test_shadow_tier_browser.mjs evaluates main.js's applyGovernor alone, and since T-4106 (#2772) it calls setHumanPixelScale, which that page never defines (ReferenceError on run 48631594187)
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
