@@ -1,7 +1,7 @@
 ---
 id: T-4021
 title: Land boat passengers on a solid deck or dry shore after releasing the helm
-state: claimed
+state: review
 epic: META
 requested_by: loop
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-05
 closed: null
-pr: null
+pr: 2683
 claimed_by: run 12/10/2026, 8:44:24 AM CT
 blocked_on: null
 needs_bake: false
