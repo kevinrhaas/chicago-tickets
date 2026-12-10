@@ -1,7 +1,7 @@
 ---
 id: T-3783
 title: 213, 215 and 217 East Twentieth's cameras on the four 2009 photographs, the photo-match worked down and the image-gate sign-off (after the piece before it)
-state: claimed
+state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1939
 opened: 2026-11-26
 closed: null
 pr: null
-claimed_by: run 12/10/2026, 8:45:08 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/48569516481
-claimed_at: 2026-12-10T14:45:09.167Z
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -52,3 +52,5 @@ Draft [PR #2635](https://github.com/kevinrhaas/chicago/pull/2635) raises the mai
 [Warren LeMay's 2022 street photograph](https://www.flickr.com/photos/59081381@N03/52908293829/) (CC BY-SA 2.0) shows the steep gable facing the street above the oriel, with two arched lights. Use that view to correct the earlier flank-gable reading. The projecting copper cornice, gable and dormer fit still need work.
 
 The K01 rebuild, scoped generated records and compressed model passed their local checks. Local Chromium crashed during photo comparison. Keep sign-off open until all four reference views are refreshed and reviewed against the final meshes. [Repository gate](https://github.com/kevinrhaas/chicago/actions/runs/46980472526)
+
+**Released 2026-12-10** (claim of run 12/10/2026, 8:45:08 AM CT, by https://github.com/kevinrhaas/polecat-platform/actions/runs/48569516481): PR #2815 rebuilds 217's corner oriel to its two solved cameras (ring 1.02 m, springing from the corner, silhouette within ~0.1 m of both photographs; was lapping 1.6 m over the flank), lowers its lights, and re-renders and reviews the match records (third-storey light fixed). Still open on 217, so the image gate on T-1939 cannot close: (1) the street-facing gable over the oriel — red brick face, copper rakes and finial, no pinnacles — needs K01's wall gable to take a brick face and drop its pinnacles, a change to k01_frontage.py (hashed by every K01 mesh, so a K01-wide restamp); (2) the slope dormer ~0.8 m low and ~0.8 m back (K01's hip limit); (3) the lower copper cornice on the flank and the oriel's own cornice ~1 m under the wall head (K01 lays no cornice below the wall head and caps an across-corner ring at the eave); (4) the oriel's ~0.7 m copper underside vs the kit's 0.5 m maximum round apron. Each is a kit extension, not a record change.
