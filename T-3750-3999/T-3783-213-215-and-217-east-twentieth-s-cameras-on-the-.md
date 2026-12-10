@@ -11,12 +11,12 @@ parent: T-1939
 opened: 2026-11-26
 closed: null
 pr: null
-claimed_by: Codex 12/2/2026, 3:45:36 PM CT
+claimed_by: run 12/10/2026, 8:45:08 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: null
-claimed_at: 2026-12-02T21:45:36.755Z
+claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/48569516481
+claimed_at: 2026-12-10T14:45:09.167Z
 decision: null
 decision_answer: null
 ---
