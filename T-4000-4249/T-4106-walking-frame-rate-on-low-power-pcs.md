@@ -1,7 +1,7 @@
 ---
 id: T-4106
 title: Walking frame rate on low-power PCs
-state: open
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 2772
 claimed_by: null
 blocked_on: null
 needs_bake: false
