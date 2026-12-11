@@ -1,7 +1,7 @@
 ---
 id: T-4135
 title: Wright 1834 pin register: BPL re-encoded the legend, south-branch and east-edge regions (and serves the forks pin again), so every lap's rederive refuses at read_north_branch_bank_wash
-state: claimed
+state: review
 epic: META
 requested_by: loop
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-10
 closed: null
-pr: null
+pr: 2830
 claimed_by: run 12/10/2026, 5:55:28 PM CT
 blocked_on: null
 needs_bake: false
