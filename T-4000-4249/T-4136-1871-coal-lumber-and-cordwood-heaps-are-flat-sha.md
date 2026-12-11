@@ -1,7 +1,7 @@
 ---
 id: T-4136
 title: 1871 coal, lumber and cordwood heaps are flat-shaded boxes and black faceted domes: make every heap on the docks and in the yards read as a photographed pile, before and after the fire
-state: claimed
+state: review
 epic: GROUND
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-11
 closed: null
-pr: null
+pr: 2843
 claimed_by: claude 1871 walk fixes 12/11/2026, 7:30:29 AM CT
 blocked_on: null
 needs_bake: false
