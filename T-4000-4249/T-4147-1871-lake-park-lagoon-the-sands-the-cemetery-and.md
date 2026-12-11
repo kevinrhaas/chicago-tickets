@@ -1,7 +1,7 @@
 ---
 id: T-4147
 title: 1871 Lake Park lagoon, the Sands, the cemetery and close-up trees read as computer graphics: mirror water, creased sand, box tombstones and flat leaf cards
-state: claimed
+state: review
 epic: GROUND
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-11
 closed: null
-pr: null
+pr: 2848
 claimed_by: claude 1871 walk fixes 12/11/2026, 9:54:20 AM CT
 blocked_on: null
 needs_bake: false
