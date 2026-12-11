@@ -76,3 +76,36 @@ Camera: Film, 4 s at 12 fps, camera following a walker beside the Pittsburgh, Fo
 **Acceptance:** the North-Western, Michigan Southern / Rock Island, Fort Wayne and Great Central yards show the yard's own furniture: engine houses, sheds, platforms, water tanks, switch stands, car stops, wagons and freight on the platforms, and cinder ground, with no shop front standing on its own in a yard. Freight houses have proper openings, doors and platforms. The black slabs on the docks become cargo that reads as cargo. Roofs carry roofing. Freight cars are wooden 1871 cars. Before/after at the cameras below.
 
 The rest of this walk's tickets: T-4136, T-4137, T-4138, T-4140, T-4141, T-4142, T-4143, T-4144, T-4145, T-4146, T-4147, T-4148, T-4149, T-4150.
+
+## Done (PR [#2852](https://github.com/kevinrhaas/chicago/pull/2852), 2026-12-11)
+
+**What changed:**
+- The North-Western, Michigan Southern and Fort Wayne yards each get a reconstructed brick engine house. Each has stall doors (one open), pit rails, smoke jacks and a coal box.
+- The yards get water tanks on trestles and tool houses.
+- All 47 laid switches get a switch stand with a red target. The existing bumpers serve as car stops.
+- Freight houses get plank sliding doors with door tracks, gable doors with end platforms and steps, window sills, heads and sashes, and crates, barrels, sacks and bales on their platforms. The goods are skipped at Light.
+- The North-Western ground now clears the VARIETY STORE and a 4-storey block, and keeps the Kinzie frontage houses.
+- The Michigan Southern ground clears its stand-ins and now covers the grass strip by Fifth Avenue.
+- No street tree stands in a yard.
+- Six drays stand at the freight houses.
+- Coach, baggage and box car bodies show painted vertical board sheathing (shader only; wheels and motion unchanged).
+- Sources: Vose, *Handbook of Railroad Construction* (1857, new source record); Ruger 1868; Andreas v.2. Liberty L-1871-rail-yards-4139.
+
+**Acceptance:**
+- Met: engine houses, sheds, platforms, tanks, switch stands, car stops, wagons, freight on the platforms, cinder ground, no lone shop front in a yard, freight-house doors and platforms, and wooden cars.
+- Great Central already had its roundhouse, tank and tool house; it gains switch stands and platform goods.
+- **Not met:**
+  - Scene 6, the Fort Wayne freight depot's grass-like roof. It is the slate covering baked into its structure GLBs, and their KTX2 web derivatives cannot be built on the Mac. This needs a Linux regeneration or the content bake.
+  - Scene 4, the dock slabs. These are `dock-heaps:1871`, which is T-4136's work (PR #2843).
+
+Before / after, before on the left:
+
+![s1 NW yard air](https://github.com/kevinrhaas/chicago-evidence/blob/8399f5848d89f6d37bcec13558f72f546c638fab/evidence/walk-1871-fixes-2026-12-11/T-4139/s1-nw-yard-air.jpg?raw=true)
+![s2 VARIETY STORE gone](https://github.com/kevinrhaas/chicago-evidence/blob/8399f5848d89f6d37bcec13558f72f546c638fab/evidence/walk-1871-fixes-2026-12-11/T-4139/s2-variety-store.jpg?raw=true)
+![s3 NW freight house gable](https://github.com/kevinrhaas/chicago-evidence/blob/8399f5848d89f6d37bcec13558f72f546c638fab/evidence/walk-1871-fixes-2026-12-11/T-4139/s3-nw-freight-gable.jpg?raw=true)
+![s4 dock slabs, unchanged here](https://github.com/kevinrhaas/chicago-evidence/blob/8399f5848d89f6d37bcec13558f72f546c638fab/evidence/walk-1871-fixes-2026-12-11/T-4139/s4-dock-slabs.jpg?raw=true)
+![s5 MS yard air](https://github.com/kevinrhaas/chicago-evidence/blob/8399f5848d89f6d37bcec13558f72f546c638fab/evidence/walk-1871-fixes-2026-12-11/T-4139/s5-ms-yard-air.jpg?raw=true)
+![s6 FW roof, unchanged here](https://github.com/kevinrhaas/chicago-evidence/blob/8399f5848d89f6d37bcec13558f72f546c638fab/evidence/walk-1871-fixes-2026-12-11/T-4139/s6-fw-freight-roof.jpg?raw=true)
+![s7 FW coach yard, board-sheathed car](https://github.com/kevinrhaas/chicago-evidence/blob/8399f5848d89f6d37bcec13558f72f546c638fab/evidence/walk-1871-fixes-2026-12-11/T-4139/s7-fw-coach-yard-cars.jpg?raw=true)
+![after: FW engine house and tank](https://github.com/kevinrhaas/chicago-evidence/blob/8399f5848d89f6d37bcec13558f72f546c638fab/evidence/walk-1871-fixes-2026-12-11/T-4139/after-fw-engine-house-tank.jpg?raw=true)
+![after: NW water tank](https://github.com/kevinrhaas/chicago-evidence/blob/8399f5848d89f6d37bcec13558f72f546c638fab/evidence/walk-1871-fixes-2026-12-11/T-4139/after-nw-water-tank.jpg?raw=true)
