@@ -71,7 +71,6 @@ T-3725 — 2123 Prairie's camera on the Armour photograph, the photo-match worke
 T-3801 — 2140 Prairie's cameras on the 1898 plate, the second Chicagology photograph, the stereograph and the 1928 Tribune, the photo-match worked down and the image-gate sign-off (after the piece before it)
 T-1937 — Refine south-west service buildings and shared Rees coach house
 T-3783 — 213, 215 and 217 East Twentieth's cameras on the four 2009 photographs, the photo-match worked down and the image-gate sign-off (after the piece before it)
-T-3791 — 2008 Calumet's cameras on the 1883 plate and the engraving, the photo-match worked down and the image-gate sign-off (after the piece before it)
 T-1941 — Refine 2018 Calumet Wheeler-Kohn exterior
 T-3936 — Refine the other Indiana Avenue 16th-18th Street drafts in place (sheet 20, Robinson 1886 plate 10, the Blue Book): 1601, 1615, 1619, 1637, 1641, 1703, 1713, 1727, 1735, 209 E. 16th, the ice-cream works and the alley buildings
 T-3937 — Refine the Indiana Avenue 18th-20th Street drafts in place (sheet 27, the T-3151 census, the Blue Book): 1801-1839 and 1901-1931 and their alley buildings
@@ -90,7 +89,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
 T-3968 — 1871 storefront businesses: discoverable Inspect, directory citations and historical confidence
 T-4013 — Verify current 1871 scene provenance, river-lot census and confidence attributes in the formal city smoke
-T-4134 — Mobile smoke stage 14 red on dev: opening Go-to while a card is inspected leaves the Navigator off Jaunts ('neither key fires while typing in Go-to') Found by the T-4018 run (PR #2827) on dev e1c68b8ed7, published mirror, mobile 390x780, SMOKE_STAGE=14: 148 passed, 1 failed. The failing check is tools/smoke_renderer.mjs ~line 20920. Its message: E typed "e" with Go to open and nothing inspected false, nothing inspected after Escape true. So the keystroke typed into #welcome-search, but after openJaunts('goto') either navigator.app was not 'jaunts' or an Inspect was still current (T-3022: Go to takes the Navigator from Inspect). PR #2827 changes no served file, so this is dev's own state. dev-smoke-state's last mobile part-14 reading is a PASS from 2026-11-30, so this regressed after that. Suspects to read first: T-3978 One Interact key (#2740) and T-4046 roam Starting-at pick (#2722). Acceptance: mobile stage 14 green on that check with the typing assertion unchanged.
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
 T-4136 — 1871 coal, lumber and cordwood heaps are flat-shaded boxes and black faceted domes: make every heap on the docks and in the yards read as a photographed pile, before and after the fire

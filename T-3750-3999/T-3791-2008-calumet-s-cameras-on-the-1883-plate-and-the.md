@@ -1,7 +1,7 @@
 ---
 id: T-3791
 title: 2008 Calumet's cameras on the 1883 plate and the engraving, the photo-match worked down and the image-gate sign-off (after the piece before it)
-state: review
+state: done
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: T-1940
 opened: 2026-11-27
-closed: null
+closed: 2026-12-11
 pr: 2813
 claimed_by: run 12/10/2026, 8:45:23 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-11T09:52:46Z
 claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/48569548942
 claimed_at: 2026-12-10T14:45:24.263Z
 decision: null
