@@ -1,7 +1,7 @@
 ---
 id: T-4156
 title: Interiors: shop fronts on N. Clark St flash as the horse car passes
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-11
 closed: null
-pr: null
+pr: 2859
 claimed_by: run 12/11/2026, 3:12:57 PM CT
 blocked_on: null
 needs_bake: false
