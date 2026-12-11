@@ -1,7 +1,7 @@
 ---
 id: T-4145
 title: 1871 river steamers are white boxes with square portholes, barrels are octagons, and a glass slab floats in the harbour: make the river's craft and cargo photographic
-state: claimed
+state: review
 epic: TOWN
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-11
 closed: null
-pr: null
+pr: 2851
 claimed_by: claude 1871 walk fixes 12/11/2026, 9:54:15 AM CT
 blocked_on: null
 needs_bake: false
