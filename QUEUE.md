@@ -228,3 +228,4 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4109 — People step aside for horses and teams instead of walking through them
 T-4151 — Catch 32-bit browser crashes in the dev gate and the release check
+T-4152 — Riding over bridges: the horse car's Behind view under the Clark Street bridge, and the switching engine's stack through the State Street viaduct
