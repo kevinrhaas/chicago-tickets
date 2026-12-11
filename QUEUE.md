@@ -100,6 +100,7 @@ T-4141 — 1871 downtown is nearly empty of people, horses and carriages on Sund
 T-4142 — 1871 telegraph wires across the streets render as thick black bars and beams: make them thin sagging wires that fade with distance
 T-4143 — The 1871 arrival on "State Street at Madison, looking north" faces a wall from under an awning: frame the view the photo frames
 T-4144 — 1871 downtown fronts are one clean repeated template with slab awnings and dead black windows: weather and vary them toward the ICHi-050225 Dearborn Street look
+T-4145 — 1871 river steamers are white boxes with square portholes, barrels are octagons, and a glass slab floats in the harbour: make the river's craft and cargo photographic
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 T-4110 — 1893 Court of Honor: raise the Administration Building on the Grand Basin’s west bank
