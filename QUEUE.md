@@ -28,7 +28,6 @@
 # Owner, 2026-11-05 re-rank: dev's red content-build smoke and the phone's shadow-caster cut, moved up from 8b's foot and band 7.
 # Owner, 2026-12-11 (thread "Cut low-end PC memory and 1871 load time": "Yes"): T-4107, T-4009, T-4010 up from the queue's foot, T-4107 first; the 1871 low-end load time and freezes folded into T-4107.
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
-T-4010 — Meet the 1871 desktop Light triangle ceiling at the Northwestern sign and Water Tower Map on cold and switched tiers
 
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
@@ -86,7 +85,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     "you can add a chunk of tickets below the south through time and start working them in parallel"). One band for its own
 # ---     agents, worked in parallel: streets and names, surfaces and walks, dense downtown, the fire, the landmarks, people and
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
-T-3968 — 1871 storefront businesses: discoverable Inspect, directory citations and historical confidence
 T-4013 — Verify current 1871 scene provenance, river-lot census and confidence attributes in the formal city smoke
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
