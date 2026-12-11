@@ -95,6 +95,7 @@ T-4136 — 1871 coal, lumber and cordwood heaps are flat-shaded boxes and black 
 T-4137 — Go to the 1871 north pier, the Illinois Central slips or a lumber canal lands under the ground or on the water: land standing on the pier or quay, looking along the slip
 T-4138 — 1871 dirt streets and rail yards read as modern grey asphalt with car-tyre ruts: make them packed earth, mud and cinders
 T-4139 — 1871 rail yards and freight grounds are empty plains with a stray shop and plain boxes: fill the North-Western, Michigan Southern, Fort Wayne and Great Central grounds with the yard's own buildings and gear
+T-4140 — 1871 grass where cinders, quays and streets belong, and a lush spring green in a drought October: dry the city's grass and take it off working ground
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 T-4110 — 1893 Court of Honor: raise the Administration Building on the Grand Basin’s west bank
