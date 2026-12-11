@@ -1,7 +1,7 @@
 ---
 id: T-4010
 title: Meet the 1871 desktop Light triangle ceiling at the Northwestern sign and Water Tower Map on cold and switched tiers
-state: claimed
+state: review
 epic: RENDERING
 requested_by: loop
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-04
 closed: null
-pr: null
+pr: 2842
 claimed_by: low-end PC memory thread 12/11/2026, 8:14:50 AM CT
 blocked_on: null
 needs_bake: false
