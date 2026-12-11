@@ -123,5 +123,5 @@ Each heap is now built from its material, with shape from geometry and surface f
 
 **Local gate on this Mac:**
 - `check.sh` parts 1–4 show only the reds the other groups also see on this Mac. The branch-unique reds were stale derived files (liberties, river front hash, lots, Go-to places); all are re-derived and committed.
-- Smoke: mobile stage 14 PASS (149/0). Mobile stage 3 and desktop stage 14 are below in the report.
+- Smoke, the stages that cover this change: mobile stage 14 PASS (149/0), mobile stage 3 PASS (107/0), desktop stage 14 PASS (149/0).
 - CI is the gate of record.
