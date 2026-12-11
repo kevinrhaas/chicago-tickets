@@ -64,3 +64,22 @@ Camera: e -1500, n -600, 20 m up, bearing 90°, pitch -10°, Sunday 1871-10-08 1
 **Acceptance:** the lagoon's water has ripple and murk and a natural shore; the Sands have no seam or crease lines; the cemetery's stones are carved and weathered markers of the period's shapes; St James has tracery and glazing; trees read as foliage masses close up and from the air. Before/after at the cameras below.
 
 The rest of this walk's tickets: T-4136, T-4137, T-4138, T-4139, T-4140, T-4141, T-4142, T-4143, T-4144, T-4145, T-4146, T-4148, T-4149, T-4150.
+
+## Done (PR [#2848](https://github.com/kevinrhaas/chicago/pull/2848), 2026-12-11)
+
+- **Lagoon** (`lagoon-1871.js`, lagoon only): murky, silt-brown water that reflects less of the sky, a moving ripple, a silty shelf and a wandering strip of bared mud along the bank. The made land's shore stone also reaches a height that varies along the shore, on every 1871 ground. Liberty: L-1871-lagoon-water-4147.
+- **Sands**: the working ground is laid on the terrain's own triangle lines, so no dark creases show.
+- **Cemetery**: the 96 headstones are tablets, obelisks, box tombs and table tombs in NPS Preservation Brief 48's period shapes, lettered and weathered. The head-boards are shaped boards. Liberty: L-old-city-cemetery-markers-4147.
+  - Its web derivative waits on the branch's content build (KTX2 can't be encoded on the Mac).
+- **St James and every context church**: traceried, glazed lancets and louvred belfries in place of black slots. Liberty: L-church-lights-4147.
+- **Trees, all years** (`leaf-soft.js`): edge-on cards fade out, sprays are shaded toward the twig, and leaf rims are antialiased with multisampling.
+
+Before is on the left in each pair.
+
+![lagoon](https://github.com/kevinrhaas/chicago-evidence/blob/1ba0ff13ed18fd9c64aa0df028e1b98c0f4245f2/evidence/walk-1871-fixes-2026-12-11/T-4147/lake.jpg?raw=true)
+![sands](https://github.com/kevinrhaas/chicago-evidence/blob/1ba0ff13ed18fd9c64aa0df028e1b98c0f4245f2/evidence/walk-1871-fixes-2026-12-11/T-4147/sands.jpg?raw=true)
+![cemetery](https://github.com/kevinrhaas/chicago-evidence/blob/1ba0ff13ed18fd9c64aa0df028e1b98c0f4245f2/evidence/walk-1871-fixes-2026-12-11/T-4147/cemetery.jpg?raw=true)
+![cemetery close](https://github.com/kevinrhaas/chicago-evidence/blob/1ba0ff13ed18fd9c64aa0df028e1b98c0f4245f2/evidence/walk-1871-fixes-2026-12-11/T-4147/cemetery-close.jpg?raw=true)
+![st james](https://github.com/kevinrhaas/chicago-evidence/blob/1ba0ff13ed18fd9c64aa0df028e1b98c0f4245f2/evidence/walk-1871-fixes-2026-12-11/T-4147/st-james.jpg?raw=true)
+![west side air](https://github.com/kevinrhaas/chicago-evidence/blob/1ba0ff13ed18fd9c64aa0df028e1b98c0f4245f2/evidence/walk-1871-fixes-2026-12-11/T-4147/west-side-air.jpg?raw=true)
+![1904 trees](https://github.com/kevinrhaas/chicago-evidence/blob/1ba0ff13ed18fd9c64aa0df028e1b98c0f4245f2/evidence/walk-1871-fixes-2026-12-11/T-4147/1904-trees-air.jpg?raw=true)
