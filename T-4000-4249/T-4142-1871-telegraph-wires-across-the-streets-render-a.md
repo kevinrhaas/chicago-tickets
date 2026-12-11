@@ -23,4 +23,38 @@ decision_answer: null
 
 1871 telegraph wires across the streets render as thick black bars and beams: make them thin sagging wires that fade with distance.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Found on Kevin's 1871 walkthrough of 2026-12-11. He asked for "a complete walkthrough of 1871 for as many streets as you can" and every place that "as an impartial observer looks off and not photographic correct or looks badly animated", filed as tickets with the pictures, nothing fixed yet. Seen on the dev preview (`/4d/dev/walk/?year=1871`), desktop, detail full, Apple M5 Max (Metal), 1600×900, fov 55. Positions are local metres (e east, n north); bearing 0° is north.
+
+## What is wrong
+
+Looking down a street, the wire spans that cross it merge into one solid dark beam, like a footbridge across every block. From the air they are thick black lines down every street centre. The fire-alarm wires radiating from the Court House are drawn the same way.
+
+## Scenes
+
+### 1. Lake Street: the wire spans read as a dark bridge across the street.
+
+Camera: e 650, n -110, eye height, bearing 90°, Sunday 1871-10-08 16:00.
+
+![Lake Street: the wire spans read as a dark bridge across the street.](https://github.com/kevinrhaas/chicago-evidence/blob/8e31c57460582e7631c6ea8b3a84ead7f6199bd7/evidence/walk-1871-2026-12-11/lake_st_90.jpg?raw=true)
+
+### 2. Randolph: the same beam across the far block.
+
+Camera: e 700, n -255, eye height, bearing 90°, Sunday 1871-10-08 16:00.
+
+![Randolph: the same beam across the far block.](https://github.com/kevinrhaas/chicago-evidence/blob/8e31c57460582e7631c6ea8b3a84ead7f6199bd7/evidence/walk-1871-2026-12-11/randolph_90.jpg?raw=true)
+
+### 3. Madison: wires as a solid bar.
+
+Camera: e 760, n -537, eye height, bearing 90°, Sunday 1871-10-08 16:00.
+
+![Madison: wires as a solid bar.](https://github.com/kevinrhaas/chicago-evidence/blob/8e31c57460582e7631c6ea8b3a84ead7f6199bd7/evidence/walk-1871-2026-12-11/madison_90.jpg?raw=true)
+
+### 4. Downtown from 700 m: black lines along the street centres.
+
+Camera: e 700, n -500, 700 m up, bearing 0°, pitch -89.9°, Sunday 1871-10-08 16:00.
+
+![Downtown from 700 m: black lines along the street centres.](https://github.com/kevinrhaas/chicago-evidence/blob/8e31c57460582e7631c6ea8b3a84ead7f6199bd7/evidence/walk-1871-2026-12-11/top_dt_0.jpg?raw=true)
+
+**Acceptance:** telegraph and fire-alarm wires are drawn sub-pixel thin with a visible sag, thin out and fade with distance instead of merging into a beam, and are not visible as lines from the air at 700 m. Before/after at the cameras below.
+
+The rest of this walk's tickets: T-4136, T-4137, T-4138, T-4139, T-4140, T-4141, T-4143, T-4144, T-4145, T-4146, T-4147, T-4148, T-4149, T-4150.

@@ -23,4 +23,38 @@ decision_answer: null
 
 1871 after the fire: the burnt district is whole black buildings with lit windows and pale blotches on the ground: make it the photographed field of standing walls and rubble.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Found on Kevin's 1871 walkthrough of 2026-12-11. He asked for "a complete walkthrough of 1871 for as many streets as you can" and every place that "as an impartial observer looks off and not photographic correct or looks badly animated", filed as tickets with the pictures, nothing fixed yet. Seen on the dev preview (`/4d/dev/walk/?year=1871`), desktop, detail full, Apple M5 Max (Metal), 1600×900, fov 55. Positions are local metres (e east, n north); bearing 0° is north.
+
+## What is wrong
+
+The after-fire roam was built (Wednesday 11 October on a day clock, crowds coming and going through fronts). From the air at 10:00, though, most burnt blocks are whole black building volumes with their roofs and some lit windows. The ruins are flat black cut-out walls. Large pale blotchy discs lie on the burnt ground, and sightseers walk as on any day.
+
+## Scenes
+
+### 1. Over the burnt district at 10:00 on Wednesday, 60 m up: whole black volumes with roofs, rather than shells and rubble.
+
+Camera: e 600, n -200, 60 m up, bearing 200°, pitch -18°, Wednesday 1871-10-11 10:00 (after-fire roam).
+
+![Over the burnt district at 10:00 on Wednesday, 60 m up: whole black volumes with roofs, rather than shells and rubble.](https://github.com/kevinrhaas/chicago-evidence/blob/8e31c57460582e7631c6ea8b3a84ead7f6199bd7/evidence/walk-1871-2026-12-11/a_air_200.jpg?raw=true)
+
+### 2. South Branch: pale blotchy discs on the burnt ground.
+
+Camera: e 28, n -392, 8 m up, bearing 228°, pitch -25°, Wednesday 1871-10-11 10:00 (after-fire roam).
+
+![South Branch: pale blotchy discs on the burnt ground.](https://github.com/kevinrhaas/chicago-evidence/blob/8e31c57460582e7631c6ea8b3a84ead7f6199bd7/evidence/walk-1871-2026-12-11/a_coal1air_228.jpg?raw=true)
+
+### 3. State Street: one side of the street stands whole and black beside the other side's cut-out shells.
+
+Camera: e 838, n -300, eye height, bearing 180°, Wednesday 1871-10-11 10:00 (after-fire roam).
+
+![State Street: one side of the street stands whole and black beside the other side's cut-out shells.](https://github.com/kevinrhaas/chicago-evidence/blob/8e31c57460582e7631c6ea8b3a84ead7f6199bd7/evidence/walk-1871-2026-12-11/a_state_180.jpg?raw=true)
+
+### 4. Toward the Court House: the Court House and the fronts along the street stand whole, roofed and black, and sightseers stroll as on any day.
+
+Camera: e 586, n -440, eye height, bearing 0°, Wednesday 1871-10-11 10:00 (after-fire roam).
+
+![Toward the Court House: the Court House and the fronts along the street stand whole, roofed and black, and sightseers stroll as on any day.](https://github.com/kevinrhaas/chicago-evidence/blob/8e31c57460582e7631c6ea8b3a84ead7f6199bd7/evidence/walk-1871-2026-12-11/a_court_0.jpg?raw=true)
+
+**Acceptance:** from the air and from the street, the burnt district matches the post-fire photographs: roofless masonry shells and standing chimneys and walls with sky through the windows, brick and stone rubble piles, ash and charred timber, and frame districts burnt to the ground. No whole roofed black volume and no lit window remains in the burnt area. No pale disc artifacts lie on the ground. Before/after at the cameras below.
+
+The rest of this walk's tickets: T-4136, T-4137, T-4138, T-4139, T-4140, T-4141, T-4142, T-4143, T-4144, T-4145, T-4146, T-4147, T-4148, T-4149.

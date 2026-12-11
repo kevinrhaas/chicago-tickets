@@ -23,4 +23,20 @@ decision_answer: null
 
 The 1871 arrival on "State Street at Madison, looking north" faces a wall from under an awning: frame the view the photo frames.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Found on Kevin's 1871 walkthrough of 2026-12-11. He asked for "a complete walkthrough of 1871 for as many streets as you can" and every place that "as an impartial observer looks off and not photographic correct or looks badly animated", filed as tickets with the pictures, nothing fixed yet. Seen on the dev preview (`/4d/dev/walk/?year=1871`), desktop, detail full, Apple M5 Max (Metal), 1600×900, fov 55. Positions are local metres (e east, n north); bearing 0° is north.
+
+## What is wrong
+
+The default arrival is the first picture anyone sees of 1871. It lands under an awning facing across Madison. The top third of the frame is the flat olive underside of the awning and a diagonal cheek beam, with a building filling the rest. The awning underside has no fabric texture, and the cheek is a flat slab.
+
+## Scenes
+
+### 1. The arrival as it lands: awning underside and a cheek beam across the top third, a building front across Madison.
+
+Camera: The default arrival: Go to › "State Street at Madison, looking north" (anchor sunday_state_street), exactly as it lands, e 862, n -536.
+
+![The arrival as it lands: awning underside and a cheek beam across the top third, a building front across Madison.](https://github.com/kevinrhaas/chicago-evidence/blob/8e31c57460582e7631c6ea8b3a84ead7f6199bd7/evidence/walk-1871-2026-12-11/t0.jpg?raw=true)
+
+**Acceptance:** Go to › "State Street at Madison, looking north", and the first arrival, land on the walk or the crossing looking north up State, with the street, the fronts and the traffic in view and no awning underside or frame in the shot. Before/after.
+
+The rest of this walk's tickets: T-4136, T-4137, T-4138, T-4139, T-4140, T-4141, T-4142, T-4144, T-4145, T-4146, T-4147, T-4148, T-4149, T-4150.
