@@ -1,7 +1,7 @@
 ---
 id: T-4126
 title: Interiors: fit the furniture under the phone's 60 draws inside (dev reads 81 at the slice)
-state: review
+state: done
 epic: META
 requested_by: steward
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-10
-closed: null
+closed: 2026-12-11
 pr: 2820
 claimed_by: null
 blocked_on: worked from the interiors thread as PRs into dev, merged when green (owner, 2026-12-08), never by the loop
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-11T08:19:00Z
 claimed_run: null
 claimed_at: null
 decision: null
