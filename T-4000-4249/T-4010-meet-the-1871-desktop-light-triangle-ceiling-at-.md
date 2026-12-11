@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-04
 closed: null
 pr: null
-claimed_by: 1871 desktop Light verification 12/4/2026, 6:25:49 PM CT
+claimed_by: low-end PC memory thread 12/11/2026, 8:14:50 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-05T00:25:51.768Z
+claimed_at: 2026-12-11T14:14:51.270Z
 decision: null
 decision_answer: null
 ---
