@@ -93,7 +93,6 @@ T-4137 — Go to the 1871 north pier, the Illinois Central slips or a lumber can
 T-4138 — 1871 dirt streets and rail yards read as modern grey asphalt with car-tyre ruts: make them packed earth, mud and cinders
 T-4139 — 1871 rail yards and freight grounds are empty plains with a stray shop and plain boxes: fill the North-Western, Michigan Southern, Fort Wayne and Great Central grounds with the yard's own buildings and gear
 T-4140 — 1871 grass where cinders, quays and streets belong, and a lush spring green in a drought October: dry the city's grass and take it off working ground
-T-4141 — 1871 downtown is nearly empty of people, horses and carriages on Sunday afternoon, and a walker strolls inside a moving train's clearance
 T-4142 — 1871 telegraph wires across the streets render as thick black bars and beams: make them thin sagging wires that fade with distance
 T-4143 — The 1871 arrival on "State Street at Madison, looking north" faces a wall from under an awning: frame the view the photo frames
 T-4145 — 1871 river steamers are white boxes with square portholes, barrels are octagons, and a glass slab floats in the harbour: make the river's craft and cargo photographic
