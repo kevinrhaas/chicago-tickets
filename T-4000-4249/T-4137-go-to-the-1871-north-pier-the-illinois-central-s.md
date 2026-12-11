@@ -59,3 +59,33 @@ Camera: Go to › "Joy's Canal" (slip:joys_canal), as landed: e -1006, n -3830, 
 **Acceptance:** every Go to place that is a pier, slip or canal (the north and south piers, Illinois Central Slips A and B and the outer slip, and the six lumber canals: Stetson's, Sampson's, Throop's, Allen's, Mason's and Joy's) lands the walker standing on a walkable deck, pier or quay at eye height, facing along the water, with the sky overhead. A check walks every such place through the picker and fails if the camera is below the ground or on the water.
 
 The rest of this walk's tickets: T-4136, T-4138, T-4139, T-4140, T-4141, T-4142, T-4143, T-4144, T-4145, T-4146, T-4147, T-4148, T-4149, T-4150.
+
+## Done (PR [#2844](https://github.com/kevinrhaas/chicago/pull/2844), 2026-12-11)
+
+Go to now lands piers on the quay at their root facing out along the pier, and slips and canals on the quay at their head facing the mouth, at least 2 m above the water (`tools/build_goto_places.mjs`, `data/goto/1871.json`). The `--check` gate step refuses any pier or slip stand that breaks this, and `tools/qa_goto_waterside_t4137.mjs` walks all 12 waterside places through the picker; all pass on desktop and 390×780.
+
+Before (left) and after (right), at the ticket's cameras:
+
+![north_pier_1871](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4137/north_pier_1871.jpg?raw=true)
+
+![south_pier_1871](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4137/south_pier_1871.jpg?raw=true)
+
+![breakwater_east_1871](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4137/breakwater_east_1871.jpg?raw=true)
+
+![ic_slip_a](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4137/ic_slip_a.jpg?raw=true)
+
+![ic_slip_b](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4137/ic_slip_b.jpg?raw=true)
+
+![ic_outer_slip](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4137/ic_outer_slip.jpg?raw=true)
+
+![stetsons_canal](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4137/stetsons_canal.jpg?raw=true)
+
+![sampsons_canal](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4137/sampsons_canal.jpg?raw=true)
+
+![throops_canal](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4137/throops_canal.jpg?raw=true)
+
+![allens_canal](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4137/allens_canal.jpg?raw=true)
+
+![masons_canal](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4137/masons_canal.jpg?raw=true)
+
+![joys_canal](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4137/joys_canal.jpg?raw=true)

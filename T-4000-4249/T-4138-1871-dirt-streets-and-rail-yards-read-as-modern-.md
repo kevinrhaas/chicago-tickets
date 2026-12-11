@@ -71,3 +71,23 @@ Camera: e 1130, n -125, eye height, bearing 85°, Sunday 1871-10-08 16:00.
 **Acceptance:** no 1871 street or yard at street level reads as asphalt. Dirt streets are brown or ochre packed earth, dusty in a dry October, with hoof-churned centres, horse droppings and narrow iron-tyre ruts; yards are cinders and ballast in black-brown with ties, spilled coal and puddle stains. Nicholson block and stone-flag surfaces are unchanged. Before/after at the cameras below.
 
 The rest of this walk's tickets: T-4136, T-4137, T-4139, T-4140, T-4141, T-4142, T-4143, T-4144, T-4145, T-4146, T-4147, T-4148, T-4149, T-4150.
+
+## Done (PR [#2844](https://github.com/kevinrhaas/chicago/pull/2844), 2026-12-11)
+
+1871 dirt streets are now ochre packed earth: dusty, with hoof-churned centres, droppings, dried puddle stains and narrow iron-tyre grooves on a 1.52 m track instead of a broad car-tyre pair (`street-surfaces-1871.js`). Cinder yards are black-brown with ballast, spilled coal, puddle stains and stray ties (the 1871 grounds shader in `landmarks.js`). Nicholson block and stone flags are unchanged (the Clark pair). Liberty L-1871-street-dirt-4138.
+
+Before (left) and after (right), at the ticket's cameras:
+
+![dearborn](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4138/dearborn.jpg?raw=true)
+
+![lasalle](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4138/lasalle.jpg?raw=true)
+
+![vanburen](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4138/vanburen.jpg?raw=true)
+
+![nw_coal](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4138/nw_coal.jpg?raw=true)
+
+![nw_freight](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4138/nw_freight.jpg?raw=true)
+
+![great_central](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4138/great_central.jpg?raw=true)
+
+![clark](https://github.com/kevinrhaas/chicago-evidence/blob/bff5001f90083f86496f470e5b783d111f4925ed/evidence/walk-1871-fixes-2026-12-11/T-4138/clark.jpg?raw=true)
