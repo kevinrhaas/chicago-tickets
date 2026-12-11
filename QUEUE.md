@@ -98,6 +98,7 @@ T-4139 — 1871 rail yards and freight grounds are empty plains with a stray sho
 T-4140 — 1871 grass where cinders, quays and streets belong, and a lush spring green in a drought October: dry the city's grass and take it off working ground
 T-4141 — 1871 downtown is nearly empty of people, horses and carriages on Sunday afternoon, and a walker strolls inside a moving train's clearance
 T-4142 — 1871 telegraph wires across the streets render as thick black bars and beams: make them thin sagging wires that fade with distance
+T-4143 — The 1871 arrival on "State Street at Madison, looking north" faces a wall from under an awning: frame the view the photo frames
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 T-4110 — 1893 Court of Honor: raise the Administration Building on the Grand Basin’s west bank
