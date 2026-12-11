@@ -1,7 +1,7 @@
 ---
 id: T-4159
 title: 1871: paint on the buildings what their cards say is painted on them (Booksellers' Row's Western News Company wall and shop boards)
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-11
 closed: null
-pr: null
+pr: 2864
 claimed_by: run 12/11/2026, 3:18:40 PM CT
 blocked_on: null
 needs_bake: false
