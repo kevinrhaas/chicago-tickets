@@ -88,3 +88,40 @@ Camera: e 100, n -960, eye height, bearing 237°, pitch -6°, Wednesday 1871-10-
 **Acceptance:** every coal, lumber and cordwood heap in 1871 (the merged `dock-heaps:1871` mesh, the lumber yards, the lumber district and the twelve after-fire coal heaps) reads as a pile of the material at walking distance: coal as a lumpy, granular, conical or ridged heap that spills and frays into the ground around it; lumber as stacked boards whose ends, gaps and stickers show; cordwood as ricks of split log ends. No flat-shaded facets, no banded boxes with lids, no single-colour domes. After the fire, coal heaps smoulder as low, glowing, smoking piles, with the glow in the heap rather than flame cards stuck on its top. Before/after pictures at the cameras below, at eye height and from the air.
 
 The rest of this walk's tickets: T-4137, T-4138, T-4139, T-4140, T-4141, T-4142, T-4143, T-4144, T-4145, T-4146, T-4147, T-4148, T-4149, T-4150.
+
+## Done (PR [#2843](https://github.com/kevinrhaas/chicago/pull/2843), 2026-12-11)
+
+Each heap is now built from its material, with shape from geometry and surface from a texture-free shader pattern. The pattern fades to its mean colour at a distance. The code is in `renderers/web/js/heap-surfaces-1871.js`. Liberty: L-1871-heaps-4136.
+
+- **Coal on the docks** (`dock-heaps:1871`, 114 heaps):
+  - a smooth mound on its patch's outline, with a ridge along long heaps;
+  - a skirt of spilt coal that frays into the planks;
+  - lumps at three sizes, each with its own tilt and shade, dark between and a few glinting;
+  - relief from a bump on Full and Balanced (not on Light).
+- **Lumber on the docks and in the yards** (Chapin & Foss, the lumber district):
+  - piles in lifts, with upper lifts narrower and a dark sticker gap between lifts;
+  - board edges and butt joints on the sides, sawn ends at the ends;
+  - one pile in three keeps its board cover; the rest are open. The band-and-lid boxes are gone.
+  - The yard piles use the new material `lumber_pile`.
+- **Cordwood**: ricks of a few cords each, at slightly different heights. Their faces are log ends (round, half and quarter split, with bark on the rounds), with a stake at each end.
+- **After the fire** (`api.postFire.coalHeaps`, 12 heaps): low, ragged mounds, grey with ash, with red glow drifting and breathing in the crevices, and their smoke. No flame cards: `city-fire.js` now draws smoke for something that has no flames.
+
+**Cost:** the dock heaps went from 21,204 to 46,518 triangles on Full/Balanced and from 13,344 to 21,048 on Light. The after-fire coal heaps are one instanced shape of 476 triangles (126 on Light). The yards lose two gables in three.
+
+**Acceptance:** met for the coal piles before and after the fire, the cordwood, and the dock and yard lumber, at the ticket's cameras (left before, right after). Partly met for lumber: from a distance it reads as boards in lifts, but within a few metres it is a flat pattern, not modelled boards. The lumber district's ground (scene 7) is still one flat colour; that was not in this change.
+
+![Scene 1: north bank coal heap, eye height](https://github.com/kevinrhaas/chicago-evidence/blob/038546ed27da5907f0a36b1f5ca73d54311e9d54/evidence/walk-1871-fixes-2026-12-11/T-4136/T-4136_s1.jpg?raw=true)
+![Scene 2: from 7 m up](https://github.com/kevinrhaas/chicago-evidence/blob/038546ed27da5907f0a36b1f5ca73d54311e9d54/evidence/walk-1871-fixes-2026-12-11/T-4136/T-4136_s2.jpg?raw=true)
+![Scene 3: dock lumber](https://github.com/kevinrhaas/chicago-evidence/blob/038546ed27da5907f0a36b1f5ca73d54311e9d54/evidence/walk-1871-fixes-2026-12-11/T-4136/T-4136_s3.jpg?raw=true)
+![Scene 4: dock lumber piles](https://github.com/kevinrhaas/chicago-evidence/blob/038546ed27da5907f0a36b1f5ca73d54311e9d54/evidence/walk-1871-fixes-2026-12-11/T-4136/T-4136_s4.jpg?raw=true)
+![Scene 5: Chapin & Foss](https://github.com/kevinrhaas/chicago-evidence/blob/038546ed27da5907f0a36b1f5ca73d54311e9d54/evidence/walk-1871-fixes-2026-12-11/T-4136/T-4136_s5.jpg?raw=true)
+![Scene 6: lumber district](https://github.com/kevinrhaas/chicago-evidence/blob/038546ed27da5907f0a36b1f5ca73d54311e9d54/evidence/walk-1871-fixes-2026-12-11/T-4136/T-4136_s6.jpg?raw=true)
+![Scene 7: lumber district from 25 m up](https://github.com/kevinrhaas/chicago-evidence/blob/038546ed27da5907f0a36b1f5ca73d54311e9d54/evidence/walk-1871-fixes-2026-12-11/T-4136/T-4136_s7.jpg?raw=true)
+![Scene 8: after the fire](https://github.com/kevinrhaas/chicago-evidence/blob/038546ed27da5907f0a36b1f5ca73d54311e9d54/evidence/walk-1871-fixes-2026-12-11/T-4136/T-4136_s8.jpg?raw=true)
+![Scene 9: after the fire, South Branch](https://github.com/kevinrhaas/chicago-evidence/blob/038546ed27da5907f0a36b1f5ca73d54311e9d54/evidence/walk-1871-fixes-2026-12-11/T-4136/T-4136_s9.jpg?raw=true)
+![Scene 8 from the air](https://github.com/kevinrhaas/chicago-evidence/blob/038546ed27da5907f0a36b1f5ca73d54311e9d54/evidence/walk-1871-fixes-2026-12-11/T-4136/T-4136_s8air.jpg?raw=true)
+
+**Local gate on this Mac:**
+- `check.sh` parts 1–4 show only the reds the other groups also see on this Mac. The branch-unique reds were stale derived files (liberties, river front hash, lots, Go-to places); all are re-derived and committed.
+- Smoke: mobile stage 14 PASS (149/0). Mobile stage 3 and desktop stage 14 are below in the report.
+- CI is the gate of record.
