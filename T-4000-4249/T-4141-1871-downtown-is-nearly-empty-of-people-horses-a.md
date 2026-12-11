@@ -1,7 +1,7 @@
 ---
 id: T-4141
 title: 1871 downtown is nearly empty of people, horses and carriages on Sunday afternoon, and a walker strolls inside a moving train's clearance
-state: claimed
+state: review
 epic: TOWN
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-11
 closed: null
-pr: null
+pr: 2847
 claimed_by: claude 1871 walk fixes 12/11/2026, 7:32:11 AM CT
 blocked_on: null
 needs_bake: false
