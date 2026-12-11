@@ -64,3 +64,20 @@ Camera: e 682, n -560, eye height, bearing 0°, Sunday 1871-10-08 16:00.
 **Acceptance:** along the jaunt streets (State, Dearborn, Clark, Lake, Randolph, Washington, Madison) no two neighbouring fronts share a template. Fronts carry soot, rain streaks and paint wear, glazing reflects and shows shop interiors or blinds, and signs, painted wall names and boards are as dense as in ICHi-050225. Awnings are canvas with sag, valance and scallops, one per shop over two bays, some rolled up. Before/after at the cameras below, with ICHi-050225 beside the Dearborn view.
 
 The rest of this walk's tickets: T-4136, T-4137, T-4138, T-4139, T-4140, T-4141, T-4142, T-4143, T-4145, T-4146, T-4147, T-4148, T-4149, T-4150.
+
+## Done (PR [#2845](https://github.com/kevinrhaas/chicago/pull/2845), 2026-12-11)
+
+- **No repeated templates:** each generic shop front round the stops now gets its own window heads, top storey, cornice, window width and trim paint, and never matches the front beside it on the same face. The census reports `repeatedTemplates` 0 on Full and Light.
+- **Weathering and glass:** walls carry soot rising with height, rain streaks and worn paint. Panes reflect the sky and show goods, a blind, lace or the dark room, including the far stand-ins' shop windows.
+- **Awnings and boards:** awnings sag, rolled-up ones show their roll, and far awnings get a scalloped valance. Lettered boards stand on awning frames and A-boards on the walk (Full and Balanced).
+- **Cost:** detail fronts rose 1.4% in triangles on Full and 0.1% on Light. Sign texture memory is unchanged.
+- **Not met:** scene 1's buildings are the St. James Hotel (pictured) and Field & Leiter (a landmark); both are outside the fronts system and unchanged. Scene 5's red hooks are the Madison/Dearborn corner block's window hoods seen from inside that landmark; not fixed. No copy of ICHi-050225 is held, so the museum record (https://images.chicagohistory.org/asset/20046) stands beside the Dearborn view instead.
+- Liberty L-1871-fronts-variety-4144.
+
+Before (left) / after (right):
+
+![State at Washington](https://github.com/kevinrhaas/chicago-evidence/blob/3ac58d93626731a35b767d60d520b44685909e59/evidence/walk-1871-fixes-2026-12-11/T-4144/1_state_washington_e830_n-400_b0.jpg?raw=true)
+![Washington](https://github.com/kevinrhaas/chicago-evidence/blob/3ac58d93626731a35b767d60d520b44685909e59/evidence/walk-1871-fixes-2026-12-11/T-4144/2_washington_e640_n-400_b90.jpg?raw=true)
+![Dearborn at Madison, with the ICHi-050225 record](https://github.com/kevinrhaas/chicago-evidence/blob/3ac58d93626731a35b767d60d520b44685909e59/evidence/walk-1871-fixes-2026-12-11/T-4144/3_dearborn_madison_e700_n-560_b180.jpg?raw=true)
+![Variety Store](https://github.com/kevinrhaas/chicago-evidence/blob/3ac58d93626731a35b767d60d520b44685909e59/evidence/walk-1871-fixes-2026-12-11/T-4144/4_variety_store_e122_n136_b250.jpg?raw=true)
+![Inside the corner block](https://github.com/kevinrhaas/chicago-evidence/blob/3ac58d93626731a35b767d60d520b44685909e59/evidence/walk-1871-fixes-2026-12-11/T-4144/5_inside_dearborn_e682_n-560_b0.jpg?raw=true)
