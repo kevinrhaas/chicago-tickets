@@ -34,3 +34,19 @@ So: Booksellers' Row gets the Western News Company's painted south wall and the 
 ## Image gate
 
 booksellers_row_1871, washington_street_block_east_of_field_leiter_1871
+
+## Done (PR #2864, into dev)
+
+Booksellers' Row's south wall carries "121 & 123 STATE STREET. / THE WESTERN NEWS COMPANY / BOOKSELLERS & STATIONERS" painted over its brick, and its State Street front the four shop boards Andreas's engraving letters (vol. 2, p. 484). The two Madison Street fronts behind it are drawn at the engraving's three storeys so the wall shows. The sweep of all 256 1871 building cards found one more stated sign missing, the board on the Washington Street block east of Field & Leiter, now lettered "A. R. WING REAL ESTATE 35" from the 1871 directory (reconstructed). Awnings, cupolas, towers and clocks the other cards name were already built. Each pair is before (dev) on the left, after on the right.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a970d75cc447a266e1bbcb1447d6e89849c28e79/evidence/T-4159/engraving.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a970d75cc447a266e1bbcb1447d6e89849c28e79/evidence/T-4159/aerial-wall.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a970d75cc447a266e1bbcb1447d6e89849c28e79/evidence/T-4159/madison-corner.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a970d75cc447a266e1bbcb1447d6e89849c28e79/evidence/T-4159/state-boards.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a970d75cc447a266e1bbcb1447d6e89849c28e79/evidence/T-4159/washington-board.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a970d75cc447a266e1bbcb1447d6e89849c28e79/evidence/T-4159/phone-corner.png?raw=true" width="500">
