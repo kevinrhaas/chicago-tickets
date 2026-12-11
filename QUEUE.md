@@ -29,7 +29,6 @@
 
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
-T-4135 — Wright 1834 pin register: BPL re-encoded the legend, south-branch and east-edge regions (and serves the forks pin again), so every lap's rederive refuses at read_north_branch_bank_wash
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
@@ -87,7 +86,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
 T-3968 — 1871 storefront businesses: discoverable Inspect, directory citations and historical confidence
 T-4013 — Verify current 1871 scene provenance, river-lot census and confidence attributes in the formal city smoke
-T-4018 — Show the 1871 Union Depot yard telegraph pole and insulators at their reconstructed confidence grade
 T-4134 — Mobile smoke stage 14 red on dev: opening Go-to while a card is inspected leaves the Navigator off Jaunts ('neither key fires while typing in Go-to') Found by the T-4018 run (PR #2827) on dev e1c68b8ed7, published mirror, mobile 390x780, SMOKE_STAGE=14: 148 passed, 1 failed. The failing check is tools/smoke_renderer.mjs ~line 20920. Its message: E typed "e" with Go to open and nothing inspected false, nothing inspected after Escape true. So the keystroke typed into #welcome-search, but after openJaunts('goto') either navigator.app was not 'jaunts' or an Inspect was still current (T-3022: Go to takes the Navigator from Inspect). PR #2827 changes no served file, so this is dev's own state. dev-smoke-state's last mobile part-14 reading is a PASS from 2026-11-30, so this regressed after that. Suspects to read first: T-3978 One Interact key (#2740) and T-4046 roam Starting-at pick (#2722). Acceptance: mobile stage 14 green on that check with the typing assertion unchanged.
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).

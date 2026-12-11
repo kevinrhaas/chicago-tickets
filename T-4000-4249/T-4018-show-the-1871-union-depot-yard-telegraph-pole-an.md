@@ -1,7 +1,7 @@
 ---
 id: T-4018
 title: Show the 1871 Union Depot yard telegraph pole and insulators at their reconstructed confidence grade
-state: review
+state: done
 epic: META
 requested_by: steward
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-04
-closed: null
+closed: 2026-12-11
 pr: 2827
 claimed_by: run 12/10/2026, 3:06:32 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-11T08:20:33Z
 claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/48644670749
 claimed_at: 2026-12-10T21:06:32.764Z
 decision: null
