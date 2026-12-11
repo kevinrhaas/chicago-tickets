@@ -41,3 +41,18 @@ Camera: Film, 4 s, camera riding beside the engine of trip cbq-in-133 on the Ill
 **Acceptance:** a running engine trails a plume from its stack that starts at the stack, streams back with the train's speed and the wind and thins out, with no smoke detached from the engine. Film before/after beside the engine.
 
 The rest of this walk's tickets: T-4136, T-4137, T-4138, T-4139, T-4140, T-4141, T-4142, T-4143, T-4144, T-4145, T-4147, T-4148, T-4149, T-4150.
+
+## Done (PR [#2841](https://github.com/kevinrhaas/chicago/pull/2841), 2026-12-11)
+
+The exhaust is now a continuous column instead of one puff thrown high per beat:
+- 16 puffs a second, laid along the stack's path through each frame.
+- Each keeps 85 % of the engine's velocity and loses it to drag, then rises slowly, widening and thinning over 4 to 6 s.
+- The beats thicken the column, and their sounds are unchanged.
+
+Puffs are aged against the frame's end, and an engine's first frame near the eye lays none, so no stray puff is left hanging. Wood-burners smoke thicker and wider. Liberty L-1871-engine-plume-4146; test_trains_1871 passes.
+
+Film beside cbq-in-133 on the IC trestle, 4 s at 12 fps, before left, after right; frames 0, 6, 13, 20, 26, 33, 40, 47:
+
+![Trestle film](https://github.com/kevinrhaas/chicago-evidence/blob/e1ce5e77371f0b965e78e7ecb53f5192a801dc48/evidence/walk-1871-fixes-2026-12-11/T-4142/t4146_trestle_film.jpg?raw=true)
+
+Videos: [before](https://github.com/kevinrhaas/chicago-evidence/blob/e1ce5e77371f0b965e78e7ecb53f5192a801dc48/evidence/walk-1871-fixes-2026-12-11/T-4142/t4146_trestle_before.mp4?raw=true) · [after](https://github.com/kevinrhaas/chicago-evidence/blob/e1ce5e77371f0b965e78e7ecb53f5192a801dc48/evidence/walk-1871-fixes-2026-12-11/T-4142/t4146_trestle_after.mp4?raw=true). Wood-burner (mc-out-127) after: ![](https://github.com/kevinrhaas/chicago-evidence/blob/e1ce5e77371f0b965e78e7ecb53f5192a801dc48/evidence/walk-1871-fixes-2026-12-11/T-4142/t4146_wood_burner_after_strip.jpg?raw=true)
