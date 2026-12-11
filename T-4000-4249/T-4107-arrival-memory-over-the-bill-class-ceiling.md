@@ -1,7 +1,7 @@
 ---
 id: T-4107
 title: Arrival memory over the Bill-class ceiling
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 2839
 claimed_by: low-end PC memory thread 12/11/2026, 3:02:27 AM CT
 blocked_on: null
 needs_bake: false
