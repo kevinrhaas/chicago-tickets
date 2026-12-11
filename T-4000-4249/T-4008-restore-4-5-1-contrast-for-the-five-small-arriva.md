@@ -1,7 +1,7 @@
 ---
 id: T-4008
 title: Restore 4.5:1 contrast for the five small arrival telemetry and device labels across themes
-state: review
+state: done
 epic: META
 requested_by: steward
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-04
-closed: null
+closed: 2026-12-10
 pr: 2833
 claimed_by: run 12/10/2026, 7:07:34 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-11T03:49:14Z
 claimed_run: https://github.com/kevinrhaas/polecat-platform/actions/runs/48674471260
 claimed_at: 2026-12-11T01:07:34.994Z
 decision: null

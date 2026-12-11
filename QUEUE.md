@@ -89,7 +89,6 @@ T-3968 — 1871 storefront businesses: discoverable Inspect, directory citations
 T-4013 — Verify current 1871 scene provenance, river-lot census and confidence attributes in the formal city smoke
 T-4018 — Show the 1871 Union Depot yard telegraph pole and insulators at their reconstructed confidence grade
 T-4134 — Mobile smoke stage 14 red on dev: opening Go-to while a card is inspected leaves the Navigator off Jaunts ('neither key fires while typing in Go-to') Found by the T-4018 run (PR #2827) on dev e1c68b8ed7, published mirror, mobile 390x780, SMOKE_STAGE=14: 148 passed, 1 failed. The failing check is tools/smoke_renderer.mjs ~line 20920. Its message: E typed "e" with Go to open and nothing inspected false, nothing inspected after Escape true. So the keystroke typed into #welcome-search, but after openJaunts('goto') either navigator.app was not 'jaunts' or an Inspect was still current (T-3022: Go to takes the Navigator from Inspect). PR #2827 changes no served file, so this is dev's own state. dev-smoke-state's last mobile part-14 reading is a PASS from 2026-11-30, so this regressed after that. Suspects to read first: T-3978 One Interact key (#2740) and T-4046 roam Starting-at pick (#2722). Acceptance: mobile stage 14 green on that check with the typing assertion unchanged.
-T-4008 — Restore 4.5:1 contrast for the five small arrival telemetry and device labels across themes
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 T-4110 — 1893 Court of Honor: raise the Administration Building on the Grand Basin’s west bank
@@ -221,4 +220,3 @@ T-4107 — Arrival memory over the Bill-class ceiling
 T-4109 — People step aside for horses and teams instead of walking through them
 # BLOCKED-OWNER T-4126 (opened 2026-12-10, META) — Interiors: fit the furniture under the phone's 60 draws inside (dev reads 81 at the slice)
 #     waits: worked from the interiors thread as PRs into dev, merged when green (owner, 2026-12-08), never by the loop
-T-4132 — 1904 crashed loading on Bill Tyre's PC (browser short of room): let go of house models while building, fewer decoder threads, spot and say a 32-bit browser
