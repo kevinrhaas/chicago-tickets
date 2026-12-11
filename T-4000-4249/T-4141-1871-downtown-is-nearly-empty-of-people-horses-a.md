@@ -64,3 +64,18 @@ Camera: Film, 4 s at 12 fps, camera following a walker beside the Pittsburgh, Fo
 **Acceptance:** at 16:00 on the scene's Sunday, a fixed camera on State, Clark, Randolph, Lake and Dearborn downtown sees a believable Sunday crowd: several people in every block face, with carriages, hacks and horse cars moving, without anyone popping in or out. No walker's path lies inside a railway track's clearance, and a person never overlaps a moving car or engine. Films before and after at the cameras below.
 
 The rest of this walk's tickets: T-4136, T-4137, T-4138, T-4139, T-4140, T-4142, T-4143, T-4144, T-4145, T-4146, T-4147, T-4148, T-4149, T-4150.
+
+## Done (PR [#2847](https://github.com/kevinrhaas/chicago/pull/2847), 2026-12-11)
+
+- **People:** a Sunday street crowd on every 1871 street (`town-crowd-1871.js`): people walk 120-300 m stretches on the walks, door to door, by an hour table for a Sunday and a weekday, thickest downtown; light detail draws 0.6 of them, never none. At 16:00 every block face at the State, Dearborn, Randolph, Clark and Lake cameras has several people on every tier (State 97/93 full, 52/50 light).
+- **Carriages:** hacks round the Court House square and by Randolph and Dearborn, and private carriages on the Sunday drive by Michigan Avenue, six on each round, drawn procedurally with a pair and a driver on the box; up to 6/4/3 built by tier, besides the horse cars.
+- **Railways:** no stretch, day leg or stand lies within 2.6 m of a running track; a figure or crowd walker about to step into a moving car or engine waits for it to pass. Probe at the Fort Wayne freight house with the train passing: 0 people inside a car, 0 walking in clearance.
+- Liberties `L-1871-street-crowd-4141`, `L-1871-hacks-4141`. Union Depot's "five men once, then gone" did not reproduce in either film.
+
+State Street: ![State Street before/after](https://github.com/kevinrhaas/chicago-evidence/blob/6c5ce40cbfbcc0bd0f7ccfa4eca267f305240275/evidence/walk-1871-fixes-2026-12-11/T-4141/state_before_after.jpg?raw=true)
+Dearborn at Madison: ![Dearborn before/after](https://github.com/kevinrhaas/chicago-evidence/blob/6c5ce40cbfbcc0bd0f7ccfa4eca267f305240275/evidence/walk-1871-fixes-2026-12-11/T-4141/dearborn_before_after.jpg?raw=true)
+Randolph: ![Randolph before/after](https://github.com/kevinrhaas/chicago-evidence/blob/6c5ce40cbfbcc0bd0f7ccfa4eca267f305240275/evidence/walk-1871-fixes-2026-12-11/T-4141/randolph_before_after.jpg?raw=true)
+Clark: ![Clark before/after](https://github.com/kevinrhaas/chicago-evidence/blob/6c5ce40cbfbcc0bd0f7ccfa4eca267f305240275/evidence/walk-1871-fixes-2026-12-11/T-4141/clark_before_after.jpg?raw=true)
+Lake: ![Lake before/after](https://github.com/kevinrhaas/chicago-evidence/blob/6c5ce40cbfbcc0bd0f7ccfa4eca267f305240275/evidence/walk-1871-fixes-2026-12-11/T-4141/lake_before_after.jpg?raw=true)
+Union Depot: ![Union Depot before/after](https://github.com/kevinrhaas/chicago-evidence/blob/6c5ce40cbfbcc0bd0f7ccfa4eca267f305240275/evidence/walk-1871-fixes-2026-12-11/T-4141/union_before_after.jpg?raw=true)
+Fort Wayne freight house: ![Fort Wayne before/after](https://github.com/kevinrhaas/chicago-evidence/blob/6c5ce40cbfbcc0bd0f7ccfa4eca267f305240275/evidence/walk-1871-fixes-2026-12-11/T-4141/fortwayne_before_after.jpg?raw=true)
