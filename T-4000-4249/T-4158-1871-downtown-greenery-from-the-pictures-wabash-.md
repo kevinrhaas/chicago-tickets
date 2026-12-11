@@ -1,7 +1,7 @@
 ---
 id: T-4158
 title: 1871 downtown greenery from the pictures: Wabash Avenue's churches and house fronts planted on both walks, Trinity churchyard trees, Drake Block front bare, business core left bare as photographed
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-11
 closed: null
-pr: null
+pr: 2861
 claimed_by: run 12/11/2026, 3:16:48 PM CT
 blocked_on: null
 needs_bake: false
