@@ -1,7 +1,7 @@
 ---
 id: T-4146
 title: The 1871 4-4-0 runs without smoke from its stack while a detached grey blob hangs in the sky above
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-11
 closed: null
-pr: null
+pr: 2841
 claimed_by: claude 1871 walk fixes 12/11/2026, 7:31:10 AM CT
 blocked_on: null
 needs_bake: false
