@@ -391,3 +391,18 @@ Before / after (desktop, then phone) / new weeding pose:
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/be703b06a4ed9bbd90244c12ef8410be801be8f1/evidence/gardening-T-3553/after-phone-frances-court.jpg?raw=true" width="320">
 
 <img src="//github.com/kevinrhaas/chicago-evidence/blob/be703b06a4ed9bbd90244c12ef8410be801be8f1/evidence/gardening-T-3553/weed-pose-side.jpg?raw=true" width="640">
+
+## Click or tap again closes what it opened (Kevin 2026-12-11, PR 2866)
+
+Kevin: "when you go up to a person and click to interact and you get their menu that you could click on then again and close dismiss that, probably the same with everything"; business buildings already worked that way (T-2954).
+
+- A second click or tap on the person, building or thing whose Nearby page is up closes the menu (was: stayed up on desktop, swapped to their card on a phone). Also a role card's figure and the Board list a click on a car opened.
+- A person's card a click opened closes on a click on the same person, Inspect, People screen (1871 no-house townspeople) or drawer; walk-up cards unchanged.
+- Document cards close on a town click, like a building's. The open screen's rail key closes the Navigator (pointer clicks only; keyboard Enter still selects).
+- main.js clickClosesNearby / clickClosesPersonCard; nearby-menu.js holds(); nav-rail.js `again`. Diagnostic: tools/click_toggle_shots.mjs [--phone] [--ref origin/dev].
+
+Desktop (open, before, now) / phone:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/4c929bae9ce2753501ed2f778df868d13c3d7951/evidence/T-3553/click-desk.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/4c929bae9ce2753501ed2f778df868d13c3d7951/evidence/T-3553/click-phone.png?raw=true" width="600">
