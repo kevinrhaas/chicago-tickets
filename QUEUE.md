@@ -103,6 +103,7 @@ T-4144 — 1871 downtown fronts are one clean repeated template with slab awning
 T-4145 — 1871 river steamers are white boxes with square portholes, barrels are octagons, and a glass slab floats in the harbour: make the river's craft and cargo photographic
 T-4146 — The 1871 4-4-0 runs without smoke from its stack while a detached grey blob hangs in the sky above
 T-4147 — 1871 Lake Park lagoon, the Sands, the cemetery and close-up trees read as computer graphics: mirror water, creased sand, box tombstones and flat leaf cards
+T-4148 — The 1871 Great Fire is flat flame cards and round smoke discs, and from the air at 2:30 it is a scatter of small fires: make the fire read as the photographs and accounts describe
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 T-4110 — 1893 Court of Honor: raise the Administration Building on the Grand Basin’s west bank
