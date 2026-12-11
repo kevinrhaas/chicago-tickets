@@ -233,3 +233,4 @@ T-4153 — Keep trek walkers on the street over the LaSalle tunnel and make the 
 T-4154 — Docks, decks and bridges solid seen from below, all years
 T-4155 — 1871 IC rail yard and ball-ground approach flicker: ground pieces laid doubled at one height
 T-4156 — Interiors: shop fronts on N. Clark St flash as the horse car passes
+T-4157 — 1871 passenger trains at every depot: Great Central shed opened, Kinzie Street depot, passengers on platforms, per-road engines and cars, railroads and stations on the maps
