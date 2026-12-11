@@ -234,3 +234,4 @@ T-4154 — Docks, decks and bridges solid seen from below, all years
 T-4155 — 1871 IC rail yard and ball-ground approach flicker: ground pieces laid doubled at one height
 T-4156 — Interiors: shop fronts on N. Clark St flash as the horse car passes
 T-4157 — 1871 passenger trains at every depot: Great Central shed opened, Kinzie Street depot, passengers on platforms, per-road engines and cars, railroads and stations on the maps
+T-4158 — 1871 downtown greenery from the pictures: Wabash Avenue's churches and house fronts planted on both walks, Trinity churchyard trees, Drake Block front bare, business core left bare as photographed
