@@ -406,3 +406,29 @@ Desktop (open, before, now) / phone:
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/4c929bae9ce2753501ed2f778df868d13c3d7951/evidence/T-3553/click-desk.png?raw=true" width="900">
 
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/4c929bae9ce2753501ed2f778df868d13c3d7951/evidence/T-3553/click-phone.png?raw=true" width="600">
+
+## Every ride is walked onto and off (Kevin 2026-12-11, PR 2860)
+
+Kevin: "everywhere there is a get on and get off the machine or thing, horse wagon, carriage train, trolley boats, all of them should have a boarding and deboarding animation not just flash jump and you are driving".
+
+- One shared eye path, renderers/web/js/board-way.js: walk to the vehicle's near side, climb its step, settle into the seat, saddle or helm; reverse to get off, ending beside it facing it (0.8-4.2 s). Reduced motion keeps the old cut. Liberty L-board-way-3553.
+- Horse cars, omnibuses and the train fallback (transit-ride.js), saddle horses (riding.js), every helm (boat-pilot.js: 1812 paddles, 1835 vessels, 1871 fleet; ashore lands back where you boarded), Lake Tunnel cage and earth car (tunnels-1871.js). Teams, 1871 trains, 1812 crossings and the Glessner cab already climbed.
+- Leftover: the Lake Tunnel cage is not pictured (its cage takes about 90 s to come up); covered by test_tunnels_1871.
+
+Saddle horse (before, after) / pirogue (before, after) / horse car (before, after) / schooner (before, after):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1f52170b9e2c4a2bf6bb792d932a0aa368d3251f/evidence/T-3553-boarding-way/horse-1812-before.jpg?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1f52170b9e2c4a2bf6bb792d932a0aa368d3251f/evidence/T-3553-boarding-way/horse-1812-after.jpg?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1f52170b9e2c4a2bf6bb792d932a0aa368d3251f/evidence/T-3553-boarding-way/pirogue-1812-before.jpg?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1f52170b9e2c4a2bf6bb792d932a0aa368d3251f/evidence/T-3553-boarding-way/pirogue-1812-after.jpg?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1f52170b9e2c4a2bf6bb792d932a0aa368d3251f/evidence/T-3553-boarding-way/horsecar-1871-before.jpg?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1f52170b9e2c4a2bf6bb792d932a0aa368d3251f/evidence/T-3553-boarding-way/horsecar-1871-after.jpg?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1f52170b9e2c4a2bf6bb792d932a0aa368d3251f/evidence/T-3553-boarding-way/schooner-1871-before.jpg?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1f52170b9e2c4a2bf6bb792d932a0aa368d3251f/evidence/T-3553-boarding-way/schooner-1871-after.jpg?raw=true" width="900">
