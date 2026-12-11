@@ -11,12 +11,12 @@ parent: T-3803
 opened: 2026-12-02
 closed: null
 pr: 2632
-claimed_by: interactive ChatGPT
+claimed_by: low-end PC memory thread 12/11/2026, 9:11:43 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-02T20:20:00Z
+claimed_at: 2026-12-11T15:11:43.590Z
 decision: null
 decision_answer: null
 ---
