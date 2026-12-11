@@ -1,7 +1,7 @@
 ---
 id: T-3968
 title: 1871 storefront businesses: discoverable Inspect, directory citations and historical confidence
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: T-3803
 opened: 2026-12-02
 closed: null
-pr: 2632
+pr: 2842
 claimed_by: low-end PC memory thread 12/11/2026, 9:11:43 AM CT
 blocked_on: null
 needs_bake: false
