@@ -96,7 +96,6 @@ T-4140 — 1871 grass where cinders, quays and streets belong, and a lush spring
 T-4141 — 1871 downtown is nearly empty of people, horses and carriages on Sunday afternoon, and a walker strolls inside a moving train's clearance
 T-4142 — 1871 telegraph wires across the streets render as thick black bars and beams: make them thin sagging wires that fade with distance
 T-4143 — The 1871 arrival on "State Street at Madison, looking north" faces a wall from under an awning: frame the view the photo frames
-T-4144 — 1871 downtown fronts are one clean repeated template with slab awnings and dead black windows: weather and vary them toward the ICHi-050225 Dearborn Street look
 T-4145 — 1871 river steamers are white boxes with square portholes, barrels are octagons, and a glass slab floats in the harbour: make the river's craft and cargo photographic
 T-4146 — The 1871 4-4-0 runs without smoke from its stack while a detached grey blob hangs in the sky above
 T-4147 — 1871 Lake Park lagoon, the Sands, the cemetery and close-up trees read as computer graphics: mirror water, creased sand, box tombstones and flat leaf cards

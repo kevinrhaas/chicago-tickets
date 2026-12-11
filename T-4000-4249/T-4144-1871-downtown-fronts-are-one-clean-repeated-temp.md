@@ -1,7 +1,7 @@
 ---
 id: T-4144
 title: 1871 downtown fronts are one clean repeated template with slab awnings and dead black windows: weather and vary them toward the ICHi-050225 Dearborn Street look
-state: review
+state: done
 epic: TOWN
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-11
-closed: null
+closed: 2026-12-11
 pr: 2845
 claimed_by: claude 1871 walk fixes 12/11/2026, 7:31:25 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-11T17:34:12Z
 claimed_run: null
 claimed_at: 2026-12-11T13:31:41.934Z
 decision: null
