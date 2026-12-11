@@ -105,6 +105,7 @@ T-4146 — The 1871 4-4-0 runs without smoke from its stack while a detached gre
 T-4147 — 1871 Lake Park lagoon, the Sands, the cemetery and close-up trees read as computer graphics: mirror water, creased sand, box tombstones and flat leaf cards
 T-4148 — The 1871 Great Fire is flat flame cards and round smoke discs, and from the air at 2:30 it is a scatter of small fires: make the fire read as the photographs and accounts describe
 T-4149 — During the 1871 Great Fire people idle and walk calmly, buildings stand whole and lit behind the front, and nobody reaches the Sands: make the crowd flee and the burnt fronts fall
+T-4150 — 1871 after the fire: the burnt district is whole black buildings with lit windows and pale blotches on the ground: make it the photographed field of standing walls and rubble
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 T-4110 — 1893 Court of Honor: raise the Administration Building on the Grand Basin’s west bank
