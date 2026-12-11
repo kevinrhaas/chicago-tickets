@@ -36,3 +36,29 @@ Kevin, 2026-12-11 ("Yes" to folding them here rather than filing a new ticket): 
 - Released CPU arrays wait for collection; streaming the building upload in pieces would lower the load peak.
 
 **Acceptance (added):** on that PC, 1871 loads well under its 2026-11-30 time again or the remaining time is accounted for stage by stage, with no single main-thread freeze over 2 s, and the Great Fire jaunt runs under the 1871 ceiling. The original acceptance above still holds.
+
+## Completion (2026-12-11, PR 2839)
+
+[PR 2839](https://github.com/kevinrhaas/chicago/pull/2839) merged into dev at 13:41 UTC (74e6c369d). Measured on the Bill-class test PC (i5-10400, UHD 630, 64-bit Edge) against live dev, round 7:
+
+![Low-end PC load: ready time, longest freeze and graphics CPU, live dev vs with the fix, 1871 and 1904](https://github.com/kevinrhaas/chicago-evidence/blob/14a76e6d9e92d5c7ef0df948a496ca25fad70d40/evidence/2026-12-11-t4107-load-time/t4107-pc-load.png?raw=true)
+
+| | 1871 before | 1871 after | 1904 before | 1904 after |
+|---|---|---|---|---|
+| Ready | 189 s (one run 224 s) | 172–182 s | 157 s | 132 s |
+| Longest freeze | 5.4–7 s | 3.5–3.9 s | | |
+| Freezes over 2 s | 3–5 | 1–2 | 1 | 1 |
+| Graphics-process CPU | ~690 core-s | ~270 core-s | 361 core-s | 170 core-s |
+
+The biggest single cost was the graphics driver compiling the town's shaders about ten at a time. On this GPU, compiling pixel shaders side by side costs up to 15 times the CPU. The boot now compiles at most two new materials at a time. Season-patched buildings and railway are patched before their first compile instead of being linked twice. The longest freezes in the city build now pause for paint every 150 ms.
+
+**Against the acceptance:**
+- 1871 arrival memory on the PC: 1,221 MiB, under its 1,275 ceiling (met).
+- The load time is accounted for stage by stage (met).
+- No freeze over 2 s: not met. One or two tasks of 3.5–3.9 s remain.
+- 1904 and 1835 arrival memory on the PC were not changed here.
+
+Leftovers, with no new tickets:
+- The 3.5–3.9 s task at the start of the last stage.
+- Storefront tasks of 1.8–2.5 s.
+- Shadow and variant shaders linking at the first frames (2–3.5 s).
