@@ -70,3 +70,24 @@ Camera: e 616, n 1400, eye height, bearing 3°, 1871-10-09 14:00 (fire roam).
 **Acceptance:** in the fire roam, people near the fire front hurry away from it carrying bundles, with wagons and carts loaded, and nobody idles beside a burning building. A building whose burning_by time has passed shows as a smoking ruin with fallen pieces, not a whole black or lit volume. The Sands, the lake shore and Lincoln Park fill with refugees from about 03:00 on Monday. Trees burn with their buildings. Every person's head is a head. Before/after at these stops and times.
 
 The rest of this walk's tickets: T-4136, T-4137, T-4138, T-4139, T-4140, T-4141, T-4142, T-4143, T-4144, T-4145, T-4146, T-4147, T-4148, T-4150.
+
+## Done (PR [#2850](https://github.com/kevinrhaas/chicago/pull/2850), 2026-12-11)
+
+In the fire roam:
+- **People flee.** A jaunt stop's people, where the fire is on their street, watch about 5 s and then hurry off along the street away from it, in at a front. The street's fleeing groups play beside them. Townspeople whose home or work the fire reaches within 2 h leave their everyday round, without any drawn figure popping.
+- **Refugees.** The Sands, the beach and Lincoln Park fill with refugees, holding bundles and beds, from about 03:00 Monday. The Sands crowd is at the water's edge from 07:00 to 13:00 (Tree, Andreas v2 p.744).
+- **Broken shells.** Named stone shells past their catch are broken off and roofless, with fallen stone at their feet. Reopening the roam no longer shows St Paul's whole.
+- **Trees** within 14 m of a named building burn with it.
+- **Heads.** Staged figures in a cook's or maid's body wear an 1871 townsperson's dress, so the orange-blob head cloth is gone.
+- **Paperwork.** Liberty L-1871-fire-refuges-4149; test `tools/test_fire_refuges.mjs`.
+
+Field & Leiter at 05:30 is correct per its burning_by 08:00. Ogden at 14:00 is in the authored spared radius.
+
+Before (left) and after (right):
+
+![Crosby's 03:00](https://github.com/kevinrhaas/chicago-evidence/blob/e02b18a0ebf82c9f68678fe0e148b3e5e914af51/evidence/walk-1871-fixes-2026-12-11/T-4149/crosbys_0.jpg?raw=true)
+![Sherman 02:10](https://github.com/kevinrhaas/chicago-evidence/blob/e02b18a0ebf82c9f68678fe0e148b3e5e914af51/evidence/walk-1871-fixes-2026-12-11/T-4149/sherman_343.jpg?raw=true)
+![Field & Leiter 05:30](https://github.com/kevinrhaas/chicago-evidence/blob/e02b18a0ebf82c9f68678fe0e148b3e5e914af51/evidence/walk-1871-fixes-2026-12-11/T-4149/fieldleiter_38.jpg?raw=true)
+![The Sands 10:00](https://github.com/kevinrhaas/chicago-evidence/blob/e02b18a0ebf82c9f68678fe0e148b3e5e914af51/evidence/walk-1871-fixes-2026-12-11/T-4149/sands_18.jpg?raw=true)
+![St Paul's 23:15](https://github.com/kevinrhaas/chicago-evidence/blob/e02b18a0ebf82c9f68678fe0e148b3e5e914af51/evidence/walk-1871-fixes-2026-12-11/T-4149/stpauls_40.jpg?raw=true)
+![Ogden 14:00](https://github.com/kevinrhaas/chicago-evidence/blob/e02b18a0ebf82c9f68678fe0e148b3e5e914af51/evidence/walk-1871-fixes-2026-12-11/T-4149/ogden_3.jpg?raw=true)
