@@ -76,3 +76,26 @@ Camera: e -2087, n -279, eye height, bearing 271°, Sunday 1871-10-08 16:00.
 **Acceptance:** 1871 grass and leaves read as early October after a dry summer: browned, thin and dusty grass, trees beginning to turn, with the green kept to watered gardens and parks. No grass on yards, quays, docks, tracks or works ground. The "residential streets north of the river" place shows streets and houses. No track runs over grass without a roadbed. Before/after at the cameras below.
 
 The rest of this walk's tickets: T-4136, T-4137, T-4138, T-4139, T-4141, T-4142, T-4143, T-4144, T-4145, T-4146, T-4147, T-4148, T-4149, T-4150.
+
+## Done (PR [#2854](https://github.com/kevinrhaas/chicago/pull/2854), 2026-12-11)
+
+- **Drought:** a dated drought spell (drought-1871, 7 July to 31 October, at full strength from 29 September) drives a new season uniform. On those days, in 1871 only:
+  - Open ground, the sward and the city's grass go to straw, hay and dust with bare patches.
+  - Prairie plants go to straw.
+  - Leaves dull and turn earlier (0.76 on 8 October).
+- **Parks stay greener:** park grass is marked watered and rasterised into a terrain mask, so the parks and Court House Square's new lawn keep a duller green.
+- **Worked ground:** each works and gas works now stands in cinders, and each lumber yard in bark, sawdust and earth (the derived ground works_yards_1871). Streets cross them as lanes, and yards stop at the top of a river bank. The Great Central Depot's fill runs to Michigan Avenue.
+- **North residential place:** "residential streets north of the river" now opens on Superior Street between Clark and Dearborn (E 630 N 987, facing east).
+- **Not done:** the North Chicago horse railway's track still crosses the west side of the old City Cemetery's graves. Clearing them needs the cemetery model rebuilt, and its web derivative's KTX2 encoder runs only on Linux. Rerouting the road east ran it through the LaSalle Street school. This is recorded in L-1871-dry-grass-4140.
+- **Trees:** they change only modestly.
+
+Before (left) / after (right), Sunday 8 Oct 1871, 16:00, eye height:
+
+![north residential, as given](https://github.com/kevinrhaas/chicago-evidence/blob/d546d812f03aa6afff95c8c68e4d07bc6c2dc324/evidence/walk-1871-fixes-2026-12-11/T-4140/sbs_north_res.jpg?raw=true)
+![north residential, new stand on Superior Street](https://github.com/kevinrhaas/chicago-evidence/blob/d546d812f03aa6afff95c8c68e4d07bc6c2dc324/evidence/walk-1871-fixes-2026-12-11/T-4140/sbs_north_res_anchor.jpg?raw=true)
+![old City Cemetery (track not fixed)](https://github.com/kevinrhaas/chicago-evidence/blob/d546d812f03aa6afff95c8c68e4d07bc6c2dc324/evidence/walk-1871-fixes-2026-12-11/T-4140/sbs_cemetery.jpg?raw=true)
+![North Chicago Rolling Mill](https://github.com/kevinrhaas/chicago-evidence/blob/d546d812f03aa6afff95c8c68e4d07bc6c2dc324/evidence/walk-1871-fixes-2026-12-11/T-4140/sbs_rolling_mill.jpg?raw=true)
+![lumber yard](https://github.com/kevinrhaas/chicago-evidence/blob/d546d812f03aa6afff95c8c68e4d07bc6c2dc324/evidence/walk-1871-fixes-2026-12-11/T-4140/sbs_lumber1.jpg?raw=true)
+![Great Central Depot](https://github.com/kevinrhaas/chicago-evidence/blob/d546d812f03aa6afff95c8c68e4d07bc6c2dc324/evidence/walk-1871-fixes-2026-12-11/T-4140/sbs_great_central.jpg?raw=true)
+![Washington Square (watered, kept greener)](https://github.com/kevinrhaas/chicago-evidence/blob/d546d812f03aa6afff95c8c68e4d07bc6c2dc324/evidence/walk-1871-fixes-2026-12-11/T-4140/sbs_wash_sq.jpg?raw=true)
+![Union Park](https://github.com/kevinrhaas/chicago-evidence/blob/d546d812f03aa6afff95c8c68e4d07bc6c2dc324/evidence/walk-1871-fixes-2026-12-11/T-4140/sbs_union_park.jpg?raw=true)
