@@ -1,7 +1,7 @@
 ---
 id: T-4149
 title: During the 1871 Great Fire people idle and walk calmly, buildings stand whole and lit behind the front, and nobody reaches the Sands: make the crowd flee and the burnt fronts fall
-state: review
+state: done
 epic: TOWN
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-11
-closed: null
+closed: 2026-12-11
 pr: 2850
 claimed_by: claude 1871 walk fixes 12/11/2026, 9:54:16 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-11T22:11:00Z
 claimed_run: null
 claimed_at: 2026-12-11T15:54:22.497Z
 decision: null

@@ -1,7 +1,7 @@
 ---
 id: T-4137
 title: Go to the 1871 north pier, the Illinois Central slips or a lumber canal lands under the ground or on the water: land standing on the pier or quay, looking along the slip
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-11
-closed: null
+closed: 2026-12-11
 pr: 2844
 claimed_by: claude 1871 walk fixes 12/11/2026, 7:31:25 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-11T22:19:34Z
 claimed_run: null
 claimed_at: 2026-12-11T13:31:41.770Z
 decision: null
