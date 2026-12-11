@@ -68,3 +68,18 @@ The actual `whole_city` anchor at E3000 N−1400, altitude 4,204 m, facing 270°
 The overview reductions came primarily from authored structures (1,129,014 → 449,466 triangles), rail (640,840 → 199,637), city context (2,039,540 → 1,703,031), and fleet (230,148 → 57,580). The context switch explicitly disposes the old context and discarded rebuilds. Frame attribution counts submitted meshes; resource counts lack ownership and retention histories, so the extra 343 geometries cannot establish leaked or duplicate live assets. The bounded static subdivision trial stays experimental because CPU, draw and memory costs rose. The runtime path correction remains separately reviewable. Current combined-head native and switched desktop runs, phone checks, and broad-tier acceptance remain outstanding. No threshold or actor/vehicle population change.
 
 **Placed-structure range audit, 2026-12-06.** The frozen aa363e0d39 candidate rendered native Light at the unchanged whole-city camera, then 80 m east and at a 10° yaw. Reconciled primary-view structure triangles (overview / east / yaw) were desktop 647,495 / 647,489 / 630,042, mobile 464,091 / 476,440 / 441,719. For every submitted range we tested the existing colour alternatives against the actual drawing-buffer projection and active pixel bound. The total additional eligible reduction across all six frames was 0 triangles. Preserve authored geometry, selection limits and the registry picking path. The [range evidence and reproduction](../evidence/T-4010/aa363e0d-overview-structures/README.md) include source IDs, draw ranges, projected bounds and per-camera totals. No gate status or ticket state changed.
+
+## Completion (2026-12-11, PR 2842)
+
+[PR 2842](https://github.com/kevinrhaas/chicago/pull/2842) adds a third Light colour twin for far landmarks, cut at 2.4 m (`far-colour.js` `FAR_CELL_M`). It is swapped in only where its reach projects within the tier's pixel bound.
+
+- At the Northwestern Publishing Co. far fascia (desktop, Full boot switched to Light), the frame went from 1,327,714 to 1,254,541 triangles, pixel-identical.
+- The sign check (`smoke_1871_business_inspect.mjs`) is green at every tier on desktop and phone.
+- Kevin's card of 2026-12-11 raised 1871 Full/Balanced to 5,615,000 / 4,590,000. Light is unchanged.
+
+Pictures are in T-3968's completion note.
+
+Not re-read here (leftovers, no new tickets):
+- The Water Tower → Map pose.
+- The `whole_city` overview anchor, which is still far above Light.
+- A native Light boot on desktop.
