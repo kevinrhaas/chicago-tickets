@@ -1,7 +1,7 @@
 ---
 id: T-4148
 title: The 1871 Great Fire is flat flame cards and round smoke discs, and from the air at 2:30 it is a scatter of small fires: make the fire read as the photographs and accounts describe
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-11
 closed: null
 pr: null
-claimed_by: null
+claimed_by: claude 1871 walk fixes 12/11/2026, 7:31:58 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-11T13:32:11.203Z
 decision: null
 decision_answer: null
 ---
