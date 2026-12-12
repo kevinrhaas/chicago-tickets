@@ -30,3 +30,10 @@ decision_answer: null
 ## Image gate
 
 Every building built here has a picture: NBY 1421, 1704, 1692, 1275. Each gets a camera in data/reference_views/<id>/ and a side-by-side from tools/photo_match.mjs, worked down until a visitor would notice nothing more.
+
+- `fassetts_art_gallery_1871` — NBY 1421 (data/reference_views/fassetts_art_gallery_1871/newberry_1421.json)
+- `house_beside_first_presbyterian_1871` — NBY 1704 (data/reference_views/house_beside_first_presbyterian_1871/newberry_95.json)
+
+## Findings
+
+- 2026-12-12: NBY 1692 (Trinity) shows on its right Trinity's own nave side and fence, not a neighbour, and on its left a house behind bare trees too blurred to read storeys, roof or openings; NBY 1275 (Wabash Avenue Methodist, from Harrison Street) shows the houses north of the church small and behind street trees. Neither gives a neighbour a visitor-level picture, so neither is built here.
