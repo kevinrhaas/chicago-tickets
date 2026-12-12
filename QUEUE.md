@@ -95,7 +95,6 @@ T-4142 — 1871 telegraph wires across the streets render as thick black bars an
 T-4143 — The 1871 arrival on "State Street at Madison, looking north" faces a wall from under an awning: frame the view the photo frames
 T-4145 — 1871 river steamers are white boxes with square portholes, barrels are octagons, and a glass slab floats in the harbour: make the river's craft and cargo photographic
 T-4146 — The 1871 4-4-0 runs without smoke from its stack while a detached grey blob hangs in the sky above
-T-4148 — The 1871 Great Fire is flat flame cards and round smoke discs, and from the air at 2:30 it is a scatter of small fires: make the fire read as the photographs and accounts describe
 T-4150 — 1871 after the fire: the burnt district is whole black buildings with lit windows and pale blotches on the ground: make it the photographed field of standing walls and rubble
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
@@ -227,7 +226,6 @@ T-4151 — Catch 32-bit browser crashes in the dev gate and the release check
 T-4153 — Keep trek walkers on the street over the LaSalle tunnel and make the trek card say the goal
 T-4154 — Docks, decks and bridges solid seen from below, all years
 T-4155 — 1871 IC rail yard and ball-ground approach flicker: ground pieces laid doubled at one height
-T-4156 — Interiors: shop fronts on N. Clark St flash as the horse car passes
 T-4157 — 1871 passenger trains at every depot: Great Central shed opened, Kinzie Street depot, passengers on platforms, per-road engines and cars, railroads and stations on the maps
 T-4158 — 1871 downtown greenery from the pictures: Wabash Avenue's churches and house fronts planted on both walks, Trinity churchyard trees, Drake Block front bare, business core left bare as photographed
 T-4159 — 1871: paint on the buildings what their cards say is painted on them (Booksellers' Row's Western News Company wall and shop boards)
