@@ -1,7 +1,7 @@
 ---
 id: T-4163
 title: 1871 desktop memory back under its 1,675 MB ceiling, Light applied while running, a smaller minimap canvas
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-12
 closed: null
-pr: null
+pr: 2880
 claimed_by: run 12/12/2026, 11:15:09 AM CT
 blocked_on: null
 needs_bake: false
