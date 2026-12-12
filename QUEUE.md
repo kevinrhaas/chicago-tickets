@@ -89,7 +89,6 @@ T-4013 — Verify current 1871 scene provenance, river-lot census and confidence
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
 T-4139 — 1871 rail yards and freight grounds are empty plains with a stray shop and plain boxes: fill the North-Western, Michigan Southern, Fort Wayne and Great Central grounds with the yard's own buildings and gear
-T-4140 — 1871 grass where cinders, quays and streets belong, and a lush spring green in a drought October: dry the city's grass and take it off working ground
 T-4142 — 1871 telegraph wires across the streets render as thick black bars and beams: make them thin sagging wires that fade with distance
 T-4143 — The 1871 arrival on "State Street at Madison, looking north" faces a wall from under an awning: frame the view the photo frames
 T-4145 — 1871 river steamers are white boxes with square portholes, barrels are octagons, and a glass slab floats in the harbour: make the river's craft and cargo photographic
