@@ -1,7 +1,7 @@
 ---
 id: T-4172
 title: 1871 town at work and loose ends: cargo, workers, ball crowd, readables, crib, room tone, time stream, ship detail, life stories for everyone
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-12
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/12/2026, 10:05:08 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-12T16:05:09.150Z
 decision: null
 decision_answer: null
 ---
