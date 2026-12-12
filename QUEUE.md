@@ -94,6 +94,7 @@ T-4165 — App and site loose ends: keep downloaded years after a reload, 1835 r
 T-4166 — 1871 missing and mismatched buildings: Great Central passenger house, Davis keys 29 and 31, Adams House, KAM, Grace M.E., unpictured corners
 T-4167 — 1871 streets and lots cleanup: buildings over walks, hedges at churches, Pine St, coplanar roofs, Water Works ground, street numbers, alarm boxes, car barns
 T-4168 — 1871 surfaces up close: lumber pattern, Court House and landmark photo maps, cemetery track, Fort Wayne roof, Real Estate Journal band
+T-4169 — 1871 outskirts and districts: University, observatory, Douglas tomb, canal lock, Stock Yards, lumber slip docks, south parks, Michigan-Wabash rows, North Side streets
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
 
