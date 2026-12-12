@@ -23,4 +23,18 @@ decision_answer: null
 
 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Filed on the owner's word, 2026-12-12 (thread "Develop five 1871 trek story concepts"), by decision card: "Add the five missing 1871 places to the model now?" → "File one grouped ticket". Earlier the same day: "if you know of others in history that should be there that aren't let's add them to the story and 1871 buildings". The story campaigns in [The Great Fire: story concepts](https://claude.ai/artifact/2vtFXDyRuhsyXB244u2sf9) use each place below.
+
+## Items
+
+- **P1 Pinkerton's National Detective Agency office.** Not in the model (no landmark, no front). The agency's early records burned in 1871 (Library of Congress). Edwards 1871 lists "Pinkerton Allan, Pinkerton's Nat. Detective Agency" with W. Monroe 554 (likely his house, p. 719); find the office address in the classified section or Andreas before placing it.
+- **P2 Union Rolling Mill Co.** Not in the model. Bessemer steel works on the South Branch, "the only facility west of Cleveland where steel is made by the Bessemer method" (greatchicagofire.org timeline, 28 July 1871). Edwards: supt. Thomas Robinson, "Ashland av. cor. ..." (p. 762). Find the works' site (Andreas vol. 3 or a bird's-eye view) and build it as works, converter house and stacks.
+- **P3 The three abstract firms.** They already stand as directory fronts: Chase Bros. & Co., 48 LaSalle; Jones & Sellers, 70 Washington; Shortall & Hoard, 10 Clark (data/context/1871/directory_fronts.json / occupancy.json). Make sure each front's sign and card say what they were (abstracts of title, conveyancers) and that the card notes how their books were saved in the fire. No new buildings unless a picture shows one.
+- **P4 Lull & Holmes planing mill, Canal Street.** The Saturday night fire of 7 October started here (Andreas pp. 705-706, already cited in data/fire/1871.json). Check whether a mill stands on its lot; if not, add it, and burnt for the fire and after-fire years.
+- **P5 Chicago Relief and Aid Society offices after the fire.** Edwards names O. C. Gibbs as secretary (p. 353). Find where the society worked after 9 October 1871 (Andreas; the society's 1874 report) and add it for the after-fire roam.
+
+## Notes
+
+Build from pictures where they exist (Andreas, CHM, Newberry, bird's-eye views). Where none is found, build at the reconstructed tier with a liberty, or write why it stays as is. Re-check each item on today's dev before starting.
+
+**Acceptance:** every item above is done on dev and visible, with before and after pictures rendered in the PR body and in this ticket's completion note; or, where one truly cannot be done (no source found), this ticket says why, item by item. One review round, then ship: anything still left is listed here, not filed as a new ticket (owner, 2026-11-15).
