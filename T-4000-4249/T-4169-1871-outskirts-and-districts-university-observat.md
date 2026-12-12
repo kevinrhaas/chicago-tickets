@@ -1,7 +1,7 @@
 ---
 id: T-4169
 title: 1871 outskirts and districts: University, observatory, Douglas tomb, canal lock, Stock Yards, lumber slip docks, south parks, Michigan-Wabash rows, North Side streets
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-12
 closed: null
-pr: null
+pr: 2886
 claimed_by: run 12/12/2026, 10:05:30 AM CT
 blocked_on: null
 needs_bake: false
