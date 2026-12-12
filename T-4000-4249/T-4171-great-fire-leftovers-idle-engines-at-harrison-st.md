@@ -1,7 +1,7 @@
 ---
 id: T-4171
 title: Great Fire leftovers: idle engines at Harrison St, fire sounds, carried goods, Smith & Nixon's Hall burnt, shells' shadows, one fire front from the air
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-12
 closed: null
-pr: null
+pr: 2899
 claimed_by: run 12/12/2026, 10:06:01 AM CT
 blocked_on: null
 needs_bake: false
