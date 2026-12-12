@@ -1,7 +1,7 @@
 ---
 id: T-4161
 title: Rain you can see and hear: wet ground, puddles, splashes, lightning, thicker haze and rain sound
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-12
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/12/2026, 10:20:46 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-12T16:20:47.274Z
 decision: null
 decision_answer: null
 ---
