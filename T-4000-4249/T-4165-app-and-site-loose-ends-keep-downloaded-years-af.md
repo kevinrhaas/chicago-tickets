@@ -17,7 +17,7 @@ needs_bake: false
 closed_at: null
 claimed_run: null
 claimed_at: 2026-12-12T16:05:50.452Z
-decision: null
+decision: pending
 decision_answer: null
 ---
 
@@ -42,3 +42,14 @@ A1 first: it is the one every return visit feels. A7 spends money (hosted import
 Re-check each item on today's dev before starting, and drop any a later PR already did (say so here). Items with a source above: read that PR's or ticket's own words first.
 
 **Acceptance:** every item above is done on dev and visible, with before and after pictures rendered in the PR body and in this ticket's completion note; or, where one truly cannot be done (no source found, a spend not approved), this ticket says why, item by item. One review round, then ship: anything still left is listed here, not filed as a new ticket (owner, 2026-11-15).
+
+## Decision needed
+
+**Question:** A7 only: may I spend money to host the private Places import (a paid cloud CPU converter plus storage on a separate Firebase project on the pay-as-you-go plan, with a budget alert) and turn on the live cross-project staff view in Visitors? The rest of T-4165 goes ahead either way.
+
+- (a) Not now: leave Places uploads off and waitlist-only; T-4165 records A7 as waiting on a spend
+- (b) Yes: provision the hosted import and the live staff view with a small monthly budget cap
+
+**Recommendation:** (a) Not now: leave Places uploads off and waitlist-only; T-4165 records A7 as waiting on a spend — Places is switched off on dev and prod with a waitlist; nobody is blocked, and hosting means a standing monthly bill and a second Firebase project to look after.
+
+**Asked:** 2026-12-12. Answer on Manager's 4D Board, or set `decision: answered` and `decision_answer: <letter>` in this file.
