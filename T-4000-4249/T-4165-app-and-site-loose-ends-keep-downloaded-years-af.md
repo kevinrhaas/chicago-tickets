@@ -53,3 +53,39 @@ Re-check each item on today's dev before starting, and drop any a later PR alrea
 **Recommendation:** (a) Not now: leave Places uploads off and waitlist-only; T-4165 records A7 as waiting on a spend — Places is switched off on dev and prod with a waitlist; nobody is blocked, and hosting means a standing monthly bill and a second Firebase project to look after.
 
 **Asked:** 2026-12-12. Answer on Manager's 4D Board, or set `decision: answered` and `decision_answer: <letter>` in this file.
+
+## Completion (PR #2884, 12 December 2026)
+
+Every item but A7 is built in [PR 2884](https://github.com/kevinrhaas/chicago/pull/2884) (dev preview half of A1: [chicago-dev#2](https://github.com/kevinrhaas/chicago-dev/pull/2)).
+
+**A1** Unchanged files keep their cache tags across deploys (content-derived mtimes before the Pages upload), so a downloaded year answers 304 instead of coming down again; the loader shows what came from the device. Before (dev, reload counted as a download) and after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ce8b487a7325f70bc2e8352f6874672ff9998c55/evidence/T-4165/a1-before.png?raw=true" width="360"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ce8b487a7325f70bc2e8352f6874672ff9998c55/evidence/T-4165/a1-after.png?raw=true" width="360">
+
+**A2** 1835 anonymous roof card in visitor words:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ce8b487a7325f70bc2e8352f6874672ff9998c55/evidence/T-4165/a2-before.png?raw=true" width="360"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ce8b487a7325f70bc2e8352f6874672ff9998c55/evidence/T-4165/a2-after.png?raw=true" width="360">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ce8b487a7325f70bc2e8352f6874672ff9998c55/evidence/T-4165/a2-hh-before.png?raw=true" width="360"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ce8b487a7325f70bc2e8352f6874672ff9998c55/evidence/T-4165/a2-hh-after.png?raw=true" width="360">
+
+**A3** Settings › Display › Describe the town: a description on the 3D view and one spoken line on coming to rest somewhere new.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ce8b487a7325f70bc2e8352f6874672ff9998c55/evidence/T-4165/a3-after.png?raw=true" width="340">
+
+**A4** Flights see tree crowns and bank round a lone tower (paths from the test rig, old against new):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ce8b487a7325f70bc2e8352f6874672ff9998c55/evidence/T-4165/a4-tree.png?raw=true" width="600">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ce8b487a7325f70bc2e8352f6874672ff9998c55/evidence/T-4165/a4-tower.png?raw=true" width="600">
+
+**A5** Class roster stacks on a narrow Navigator:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ce8b487a7325f70bc2e8352f6874672ff9998c55/evidence/T-4165/a5-before.png?raw=true" width="320"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ce8b487a7325f70bc2e8352f6874672ff9998c55/evidence/T-4165/a5-after.png?raw=true" width="320">
+
+**A6** The rides page's 1904 film inside the Glessner brougham (14 s, cut from the app). Old poster, then a frame of the film:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ce8b487a7325f70bc2e8352f6874672ff9998c55/evidence/T-4165/a6-before.png?raw=true" width="360"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ce8b487a7325f70bc2e8352f6874672ff9998c55/evidence/T-4165/a6-after.png?raw=true" width="360">
+
+**A7** Not built: Kevin chose Not now on spending for hosted private imports (12 December).
+
+**Leftovers (not ticketed):** no real screen reader has listened to A3 yet; the cache-tag fix reaches production only with a promote, and the first deploy after it still changes every tag once; the 1835 card's Built line still ends "(rule F-T)".
