@@ -214,4 +214,3 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 # BLOCKED-TECH T-3958 (opened 2026-11-30, PIPELINE) — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded besi…
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4109 — People step aside for horses and teams instead of walking through them
-T-4160 — 1871 Wabash churches' neighbours photo-matched: Fassett's Art and Photograph Gallery beside St. Paul's with its rooftop sign lettered as photographed, and the houses beside First Presbyterian, Trinity and Wabash Avenue Methodist from Clark's photographs

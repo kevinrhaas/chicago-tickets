@@ -1,7 +1,7 @@
 ---
 id: T-4160
 title: 1871 Wabash churches' neighbours photo-matched: Fassett's Art and Photograph Gallery beside St. Paul's with its rooftop sign lettered as photographed, and the houses beside First Presbyterian, Trinity and Wabash Avenue Methodist from Clark's photographs
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-11
-closed: null
+closed: 2026-12-12
 pr: 2873
 claimed_by: run 12/11/2026, 11:19:32 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-12T14:40:48Z
 claimed_run: null
 claimed_at: 2026-12-12T05:19:33.552Z
 decision: null
