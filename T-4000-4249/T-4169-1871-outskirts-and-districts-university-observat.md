@@ -41,3 +41,45 @@ Each from its picture or map (Davis, Mitchell, the 1870 map); where only a plan 
 Re-check each item on today's dev before starting, and drop any a later PR already did (say so here). Items with a source above: read that PR's or ticket's own words first.
 
 **Acceptance:** every item above is done on dev and visible, with before and after pictures rendered in the PR body and in this ticket's completion note; or, where one truly cannot be done (no source found, a spend not approved), this ticket says why, item by item. One review round, then ship: anything still left is listed here, not filed as a new ticket (owner, 2026-11-15).
+
+## Completion note (2026-12-12, PR [#2886](https://github.com/kevinrhaas/chicago/pull/2886))
+
+Re-checked on dev a7aaffabc first. Gate parts 1-4 green on the branch. Liberty `L-1871-outskirts-4169`.
+
+- **W18 done.** Grove, Thorn, Gardner, Nursery and Crooked streets read on the 1870 map and laid as streets.
+- **W15 done** for Groveland, Woodland and Ellis parks. Union Park's drive and pond stay as drawn: no pre-1872 plan or picture of them was found.
+- **W14 done.** Timber docks (crib face, piles, plank deck) along both walls of all six lumber slips; no stand-in building inside a lumber yard.
+- **W11:** the Douglas tomb rebuilt as it stood in 1871 (pale limestone sepulchre with empty corner pedestals, no column yet, per its National Register nomination) and its own ground cleared of houses. The University's windows and tower were already fixed by T-3953; the observatory's dome sits low behind its drum as the photo shows. The canal basin and lock are left undrawn on purpose: the 1870 map draws no basin at Bridgeport, and the lock was taken out in July 1871.
+- **W13 not done, why:** the 1871 Stock Yards stand past the scene's south edge (Egan Avenue), where there is no ground, water or track to join them to, and no 1865-71 source documents elevated roadways or a water tower there. The 1904 Yards stay on the 1893 guide, the nearest plan found.
+- **W16 already done on dev** by PR 2653: no commercial rows remain between Wabash and Michigan from Washington to Twelfth.
+
+Left over: the Stock Yards items (W13) and Union Park's drive and pond, for the reasons above.
+
+### Before and after (left: dev, right: this PR)
+
+Grove and Thorn streets
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/38645ecc1e96577a139583c3e538232748c02bae/evidence/T-4169-outskirts/grove-thorn-desktop-pair.jpg?raw=true" width="100%">
+
+Gardner Street
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/38645ecc1e96577a139583c3e538232748c02bae/evidence/T-4169-outskirts/gardner-desktop-pair.jpg?raw=true" width="100%">
+
+Nursery and Crooked streets
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/38645ecc1e96577a139583c3e538232748c02bae/evidence/T-4169-outskirts/nursery-crooked-desktop-pair.jpg?raw=true" width="100%">
+
+Groveland and Woodland parks
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/38645ecc1e96577a139583c3e538232748c02bae/evidence/T-4169-outskirts/groveland-woodland-desktop-pair.jpg?raw=true" width="100%">
+
+Ellis Park
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/38645ecc1e96577a139583c3e538232748c02bae/evidence/T-4169-outskirts/ellis-park-desktop-pair.jpg?raw=true" width="100%">
+
+The Douglas tomb and its ground
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/38645ecc1e96577a139583c3e538232748c02bae/evidence/T-4169-outskirts/douglas-tomb-desktop-pair.jpg?raw=true" width="100%">
+
+Lumber slip docks
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/38645ecc1e96577a139583c3e538232748c02bae/evidence/T-4169-outskirts/lumber-slips-desktop-pair.jpg?raw=true" width="100%">
+
+Lumber yards from above
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/38645ecc1e96577a139583c3e538232748c02bae/evidence/T-4169-outskirts/lumber-yards-top-desktop-pair.jpg?raw=true" width="100%">
+
+Phone (390×780): the tomb and the parks
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/38645ecc1e96577a139583c3e538232748c02bae/evidence/T-4169-outskirts/douglas-tomb-mobile-pair.jpg?raw=true" width="49%"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/38645ecc1e96577a139583c3e538232748c02bae/evidence/T-4169-outskirts/groveland-woodland-mobile-pair.jpg?raw=true" width="49%">
