@@ -88,9 +88,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 T-4013 — Verify current 1871 scene provenance, river-lot census and confidence attributes in the formal city smoke
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
-T-4142 — 1871 telegraph wires across the streets render as thick black bars and beams: make them thin sagging wires that fade with distance
-T-4143 — The 1871 arrival on "State Street at Madison, looking north" faces a wall from under an awning: frame the view the photo frames
-T-4146 — The 1871 4-4-0 runs without smoke from its stack while a detached grey blob hangs in the sky above
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 T-4110 — 1893 Court of Honor: raise the Administration Building on the Grand Basin’s west bank
