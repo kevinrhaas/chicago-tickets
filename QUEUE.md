@@ -90,6 +90,7 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 T-4013 — Verify current 1871 scene provenance, river-lot census and confidence attributes in the formal city smoke
 T-4161 — Rain you can see and hear: wet ground, puddles, splashes, lightning, thicker haze and rain sound
 T-4162 — Sky leftovers: Expert cloud controls and the night sky's planets, Milky Way, moonlight on clouds and the Moon in the water
+T-4165 — App and site loose ends: keep downloaded years after a reload, 1835 roof card, screen readers, jaunt flights round trees, class roster, 1904 ride film, Places
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
 
