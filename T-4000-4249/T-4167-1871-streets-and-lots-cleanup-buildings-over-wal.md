@@ -1,7 +1,7 @@
 ---
 id: T-4167
 title: 1871 streets and lots cleanup: buildings over walks, hedges at churches, Pine St, coplanar roofs, Water Works ground, street numbers, alarm boxes, car barns
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-12
 closed: null
-pr: null
+pr: 2883
 claimed_by: run 12/12/2026, 10:05:57 AM CT
 blocked_on: null
 needs_bake: false
