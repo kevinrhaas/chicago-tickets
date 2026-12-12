@@ -1,7 +1,7 @@
 ---
 id: T-4162
 title: Sky leftovers: Expert cloud controls and the night sky's planets, Milky Way, moonlight on clouds and the Moon in the water
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-12
 closed: null
-pr: null
+pr: 2881
 claimed_by: Claude thread: Add sky controls, planets and Milky Way 12/12/2026, 10:05:49 AM CT
 blocked_on: null
 needs_bake: false
