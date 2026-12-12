@@ -39,3 +39,35 @@ W22 needs a texture rebuild through the content bake, which CI can run (it rebui
 Re-check each item on today's dev before starting, and drop any a later PR already did (say so here). Items with a source above: read that PR's or ticket's own words first.
 
 **Acceptance:** every item above is done on dev and visible, with before and after pictures rendered in the PR body and in this ticket's completion note; or, where one truly cannot be done (no source found, a spend not approved), this ticket says why, item by item. One review round, then ship: anything still left is listed here, not filed as a new ticket (owner, 2026-11-15).
+
+## Done (PR #2889, into dev)
+
+Every picture is before (left) and after (right), noon 8 October 1871. All four items were still open on dev a7aaffabc.
+
+**W25 lumber.** The dock and yard piles no longer tile in bands and each pile weathers by its own lot; flat-car lumber loads are packs in staggered courses; train cars' grime is seeded per car.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c4f0567653542ab6c1920da3ea7e4ec368854d7e/evidence/T-4168/lumber-pile.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c4f0567653542ab6c1920da3ea7e4ec368854d7e/evidence/T-4168/lumber-yard.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c4f0567653542ab6c1920da3ea7e4ec368854d7e/evidence/T-4168/lumber-cars.png?raw=true" width="900">
+
+**W10 Court House and W22 Fort Wayne roof.** A landmark can opt into `"finish": "photo"` (CC0 ashlar, sooted limestone, slate). The Court House and both Fort Wayne freight depots do; the depot roofs are slate, no longer grass-like. Other landmarks byte-identical.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c4f0567653542ab6c1920da3ea7e4ec368854d7e/evidence/T-4168/court-house.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c4f0567653542ab6c1920da3ea7e4ec368854d7e/evidence/T-4168/court-house-ne.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c4f0567653542ab6c1920da3ea7e4ec368854d7e/evidence/T-4168/fw-roof.png?raw=true" width="900">
+
+**W22 cemetery track.** North Clark's horse railway follows the City Cemetery's west front 4.5 m out, on a packed-earth roadbed, off the graves.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c4f0567653542ab6c1920da3ea7e4ec368854d7e/evidence/T-4168/cemetery.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c4f0567653542ab6c1920da3ea7e4ec368854d7e/evidence/T-4168/track.png?raw=true" width="900">
+
+**W9 journal band.** CHICAGO REAL ESTATE JOURNAL lettered on the Dearborn and Washington corner block from CHM ICHi-050225.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c4f0567653542ab6c1920da3ea7e4ec368854d7e/evidence/T-4168/journal.png?raw=true" width="900">
+
+**Leftovers (not ticketed):** the Fort Wayne depots' web GLBs grow about 1 MB each; the journal lettering is pale on pale stone and reads only close up; the pile change is modest on a single pile seen head-on; the cemetery roadbed stands in for a North Clark Street the plan does not draw there.
