@@ -1,7 +1,7 @@
 ---
 id: T-4155
 title: 1871 IC rail yard and ball-ground approach flicker: ground pieces laid doubled at one height
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-11
-closed: null
+closed: 2026-12-12
 pr: 2863
 claimed_by: run 12/11/2026, 3:06:11 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-12T08:22:10Z
 claimed_run: null
 claimed_at: 2026-12-11T21:06:12.172Z
 decision: null

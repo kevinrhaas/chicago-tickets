@@ -1,7 +1,7 @@
 ---
 id: T-4153
 title: Keep trek walkers on the street over the LaSalle tunnel and make the trek card say the goal
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-11
-closed: null
+closed: 2026-12-12
 pr: 2856
 claimed_by: run 12/11/2026, 2:18:57 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-12T08:22:10Z
 claimed_run: null
 claimed_at: 2026-12-11T20:18:58.390Z
 decision: null

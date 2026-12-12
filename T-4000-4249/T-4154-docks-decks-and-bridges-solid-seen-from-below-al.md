@@ -1,7 +1,7 @@
 ---
 id: T-4154
 title: Docks, decks and bridges solid seen from below, all years
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-11
-closed: null
+closed: 2026-12-12
 pr: 2867
 claimed_by: run 12/11/2026, 2:33:22 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-12T08:22:10Z
 claimed_run: null
 claimed_at: 2026-12-11T20:33:23.627Z
 decision: null

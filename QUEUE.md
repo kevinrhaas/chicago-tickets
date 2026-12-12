@@ -219,10 +219,5 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 # BLOCKED-TECH T-3958 (opened 2026-11-30, PIPELINE) — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded besi…
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4109 — People step aside for horses and teams instead of walking through them
-T-4153 — Keep trek walkers on the street over the LaSalle tunnel and make the trek card say the goal
-T-4154 — Docks, decks and bridges solid seen from below, all years
-T-4155 — 1871 IC rail yard and ball-ground approach flicker: ground pieces laid doubled at one height
 T-4157 — 1871 passenger trains at every depot: Great Central shed opened, Kinzie Street depot, passengers on platforms, per-road engines and cars, railroads and stations on the maps
-T-4158 — 1871 downtown greenery from the pictures: Wabash Avenue's churches and house fronts planted on both walks, Trinity churchyard trees, Drake Block front bare, business core left bare as photographed
-T-4159 — 1871: paint on the buildings what their cards say is painted on them (Booksellers' Row's Western News Company wall and shop boards)
 T-4160 — 1871 Wabash churches' neighbours photo-matched: Fassett's Art and Photograph Gallery beside St. Paul's with its rooftop sign lettered as photographed, and the houses beside First Presbyterian, Trinity and Wabash Avenue Methodist from Clark's photographs
