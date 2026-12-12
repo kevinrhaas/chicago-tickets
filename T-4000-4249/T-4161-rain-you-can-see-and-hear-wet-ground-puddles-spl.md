@@ -36,3 +36,43 @@ Measure the cost on a UHD 630-class PC and a phone before and after; every devic
 Re-check each item on today's dev before starting, and drop any a later PR already did (say so here). Items with a source above: read that PR's or ticket's own words first.
 
 **Acceptance:** every item above is done on dev and visible, with before and after pictures rendered in the PR body and in this ticket's completion note; or, where one truly cannot be done (no source found, a spend not approved), this ticket says why, item by item. One review round, then ship: anything still left is listed here, not filed as a new ticket (owner, 2026-11-15).
+
+## Done (PR [#2879](https://github.com/kevinrhaas/chicago/pull/2879), 2026-12-12, in review)
+
+Re-checked on dev a7aaffabc: none of S1 existed (PR 2711 listed all of it as not done). All of it is now in PR 2879:
+
+- **Wet ground and puddles.** Up-facing surfaces darken and slick in rain. Dirt roads, carriageways and bare yard earth also hold standing water with rain rings. Walks and lawns only darken, and water and rooms stay dry. In Auto, streets stay wet up to 4 h and puddles last up to 6 h after rain.
+- **Splashes** land at your feet (900 / 600 / 300 by Scene detail).
+- **Thicker grey haze**: up to 2.4x in rain and 3.6x in snow.
+- **Lightning** in warm heavy rain: at most 3 flashes a second (WCAG 2.3.1), and a third as bright with reduced motion.
+- **Rain sound and thunder** from three CC0 Freesound recordings, listed in assets/LICENSES.md and hosted on R2. Thunder arrives after distance / 343 m/s.
+
+Same frame in heavy rain. Before is the T-4035 rain, after is this PR.
+
+1835, South Water & Lake, before and after:
+
+![1835 before](https://github.com/kevinrhaas/chicago-evidence/blob/baf9d606e88c6a7ad9e861442d6df77a9379ae6d/evidence/T-4161/1835-old.png?raw=true)
+![1835 after](https://github.com/kevinrhaas/chicago-evidence/blob/baf9d606e88c6a7ad9e861442d6df77a9379ae6d/evidence/T-4161/1835-new.png?raw=true)
+
+1904, Prairie Avenue, before and after:
+
+![1904 before](https://github.com/kevinrhaas/chicago-evidence/blob/baf9d606e88c6a7ad9e861442d6df77a9379ae6d/evidence/T-4161/1904-old.png?raw=true)
+![1904 after](https://github.com/kevinrhaas/chicago-evidence/blob/baf9d606e88c6a7ad9e861442d6df77a9379ae6d/evidence/T-4161/1904-new.png?raw=true)
+
+1871, Madison & State, before and after:
+
+![1871 before](https://github.com/kevinrhaas/chicago-evidence/blob/baf9d606e88c6a7ad9e861442d6df77a9379ae6d/evidence/T-4161/1871-old.png?raw=true)
+![1871 after](https://github.com/kevinrhaas/chicago-evidence/blob/baf9d606e88c6a7ad9e861442d6df77a9379ae6d/evidence/T-4161/1871-new.png?raw=true)
+
+Phone, 390×780, before and after:
+
+![phone before](https://github.com/kevinrhaas/chicago-evidence/blob/baf9d606e88c6a7ad9e861442d6df77a9379ae6d/evidence/T-4161/phone-old.png?raw=true)
+![phone after](https://github.com/kevinrhaas/chicago-evidence/blob/baf9d606e88c6a7ad9e861442d6df77a9379ae6d/evidence/T-4161/phone-new.png?raw=true)
+
+A lightning flash, 1904:
+
+![flash](https://github.com/kevinrhaas/chicago-evidence/blob/baf9d606e88c6a7ad9e861442d6df77a9379ae6d/evidence/T-4161/1904-flash.png?raw=true)
+
+**Cost:** UHD 630 PC readings are in the PR body. No real phone could be reached; the phone viewport was checked in the cloud browser, and Light draws the fewest splashes.
+
+**Left (no new tickets):** thunder doesn't duck the other sounds; roofs don't run with water and gutters don't spout; puddles reflect the sky's light, not the buildings.
