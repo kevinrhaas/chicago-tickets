@@ -432,3 +432,18 @@ Saddle horse (before, after) / pirogue (before, after) / horse car (before, afte
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/1f52170b9e2c4a2bf6bb792d932a0aa368d3251f/evidence/T-3553-boarding-way/schooner-1871-before.jpg?raw=true" width="900">
 
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/1f52170b9e2c4a2bf6bb792d932a0aa368d3251f/evidence/T-3553-boarding-way/schooner-1871-after.jpg?raw=true" width="900">
+
+## Leftovers from past work, folded here (Kevin 2026-12-12)
+
+Kevin asked for every leftover named by past PRs to be filed and worked ("Ok yes please file all these tickets you have in the doc put them in queue and start working them in parallel", thread "List unfinished leftovers from past work"). The people items come here rather than to new tickets, per the 2026-11-12 consolidation. Codes match the list [Leftovers from past work](https://claude.ai/artifact/S7eugtfigqrQd6rYgyThQi). Re-check each on today's dev first.
+
+- **P1** Bow ties, ascots, wing and turned-down collars, diagonal tie stripes (source: PR 2532)
+- **P2** Riders' hands lie open instead of gripping the reins; no riding habit as a dress; a woman's lower leg shows riding astride (source: PRs 2178, 2169)
+- **P3** A figure going in at a plain door vanishes at the leaf; staged castmates can appear late on slow devices; the Pullman groom drops 0.23 m at the courtyard steps (source: PR 2685)
+- **P4** Far crowd's feet sink at a plank-walk edge for a frame; a child brushes another at the 1835 garrison door (source: PR 2670)
+- **P5** Hoe's lower hand palm up; hands round the hips go loose; tools slightly off the hand at some frames; five work spans have no task (source: PRs 2650, 2468)
+- **P6** Clothes polish: maid's apron bib as drawn, trims not drawn at a distance, a set-down basket still shows in the crowd, coachman's armpit crease (source: PRs 2359-2378, 2224)
+- **P7** Inside the Brougham the back corners show through to the outside (source: PR 2162)
+- **P8** 1812 battle: other warriors unpainted; the signal cannon at the burns stop and the magazine's cannon have no gun (source: PR 2589)
+- **P9** 1812 Errands: the last stop is an overlook 13 m above the sally port, so the runner hangs in the air (source: PR 2352)
+- **P10** Potawatomi man's breechcloth corner and legging selvage; soldiers' stripes on bending sleeves unchecked; 1835 women's garments (source: T-3553)

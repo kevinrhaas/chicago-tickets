@@ -28,6 +28,7 @@
 # Owner, 2026-11-05 re-rank: dev's red content-build smoke and the phone's shadow-caster cut, moved up from 8b's foot and band 7.
 # Owner, 2026-12-11 (thread "Cut low-end PC memory and 1871 load time": "Yes"): T-4107, T-4009, T-4010 up from the queue's foot, T-4107 first; the 1871 low-end load time and freezes folded into T-4107.
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
+# Owner, 2026-12-12 (thread "List unfinished leftovers from past work": "file all these tickets ... put them in queue and start working them in parallel"): T-4163, T-4164, the speed and memory leftovers.
 T-4163 — 1871 desktop memory back under its 1,675 MB ceiling, Light applied while running, a smaller minimap canvas
 T-4164 — No freezes on long trips and first loads: route planning off the frame, weak-PC 1871 load stalls, jaunt starts and 1812 group set-offs
 
@@ -88,6 +89,7 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     agents, worked in parallel: streets and names, surfaces and walks, dense downtown, the fire, the landmarks, people and
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
 T-4013 — Verify current 1871 scene provenance, river-lot census and confidence attributes in the formal city smoke
+# Owner, 2026-12-12 (same thread): leftovers from past work, worked in parallel, one thread per ticket: T-4161, T-4162 and T-4165 (all years), T-4166..T-4172 (1871). People leftovers went into T-3553.
 T-4161 — Rain you can see and hear: wet ground, puddles, splashes, lightning, thicker haze and rain sound
 T-4162 — Sky leftovers: Expert cloud controls and the night sky's planets, Milky Way, moonlight on clouds and the Moon in the water
 T-4165 — App and site loose ends: keep downloaded years after a reload, 1835 roof card, screen readers, jaunt flights round trees, class roster, 1904 ride film, Places

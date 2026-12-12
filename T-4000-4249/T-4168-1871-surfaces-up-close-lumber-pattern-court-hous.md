@@ -23,4 +23,19 @@ decision_answer: null
 
 1871 surfaces up close: lumber pattern, Court House and landmark photo maps, cemetery track, Fort Wayne roof, Real Estate Journal band.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Filed on the owner's word, 2026-12-12 (thread "List unfinished leftovers from past work"): "Ok yes please file all these tickets you have in the doc put them in queue and start working them in parallel". Each item below was named as left undone by an earlier PR or ticket. The codes match the list [Leftovers from past work](https://claude.ai/artifact/S7eugtfigqrQd6rYgyThQi).
+
+## Items
+
+- **W9** The target photo's corner-block band lettering (CHICAGO REAL ESTATE JOURNAL) (checked: not on dev) (source: PR 2718)
+- **W10** Court House reads flat grey close up; landmark materials have no photo maps (source: PRs 2710, 2615)
+- **W22** Horse-car track across the City Cemetery's graves; Fort Wayne freight depot's grass-like roof (Linux bake) (source: PRs 2854, 2852)
+- **W25** Lumber up close still reads as a repeated pattern (the wear is one made pattern on every load of a kind). (source: PRs 2843, 2664)
+
+## Notes
+
+W22 needs a texture rebuild through the content bake, which CI can run (it rebuilt the cemetery's markers for PR 2848). W9 is the band lettering on Kevin's target photo (CHM ICHi-050225).
+
+Re-check each item on today's dev before starting, and drop any a later PR already did (say so here). Items with a source above: read that PR's or ticket's own words first.
+
+**Acceptance:** every item above is done on dev and visible, with before and after pictures rendered in the PR body and in this ticket's completion note; or, where one truly cannot be done (no source found, a spend not approved), this ticket says why, item by item. One review round, then ship: anything still left is listed here, not filed as a new ticket (owner, 2026-11-15).
