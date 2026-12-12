@@ -1,7 +1,7 @@
 ---
 id: T-4150
 title: 1871 after the fire: the burnt district is whole black buildings with lit windows and pale blotches on the ground: make it the photographed field of standing walls and rubble
-state: review
+state: done
 epic: TOWN
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-11
-closed: null
+closed: 2026-12-12
 pr: 2855
 claimed_by: claude 1871 walk fixes 12/11/2026, 9:54:24 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-12T09:38:14Z
 claimed_run: null
 claimed_at: 2026-12-11T15:54:26.002Z
 decision: null
