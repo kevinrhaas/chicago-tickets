@@ -46,4 +46,10 @@ The rest of this walk's tickets: T-4136, T-4137, T-4138, T-4139, T-4140, T-4141,
 
 The anchor sunday_state_street moved from e 862, n -540 (under the awnings on Madison's south walk, east of State) to the north-west corner of the crossing, e 828, n -512. It looks north up State (bearing 4, pitch 2): the west walk and its people, the roadway and horse-car tracks, both rows of fronts and the wires. I tried the south-west corner first, but the Madison Street cars stand across State there and fill the frame. Go to and The Last Sunday's State Street stop use this anchor. The Go to places, the lots' input hash and the ground reading were re-derived. Note: the bare scene spawn (e 900, n -534, used when nothing picks a start) is unchanged. It has no awning in shot, but it looks across Madison, not up State. The Free roam default is the Court House. Before left, after right:
 
+**Before** (the arrival as the walkthrough found it):
+
+![The arrival as it lands: awning underside and a cheek beam across the top third, a building front across Madison.](https://github.com/kevinrhaas/chicago-evidence/blob/8e31c57460582e7631c6ea8b3a84ead7f6199bd7/evidence/walk-1871-2026-12-11/t0.jpg?raw=true)
+
+**After:**
+
 ![State and Madison](https://github.com/kevinrhaas/chicago-evidence/blob/e1ce5e77371f0b965e78e7ecb53f5192a801dc48/evidence/walk-1871-fixes-2026-12-11/T-4142/t4143_state_madison.jpg?raw=true)
