@@ -41,3 +41,38 @@ Build from pictures where they exist (Davis, Ruger, Flint views, Andreas, CHM, N
 Re-check each item on today's dev before starting, and drop any a later PR already did (say so here). Items with a source above: read that PR's or ticket's own words first.
 
 **Acceptance:** every item above is done on dev and visible, with before and after pictures rendered in the PR body and in this ticket's completion note; or, where one truly cannot be done (no source found, a spend not approved), this ticket says why, item by item. One review round, then ship: anything still left is listed here, not filed as a new ticket (owner, 2026-11-15).
+
+## Completion (PR #2887, 2026-12-12)
+
+- **W1** done: the Great Central's passenger house stands west of the shed across the carriage way, with its spired tower and GREAT CENTRAL DEPOT board (Davis's view and Andreas's 1868 view; Wikipedia's "Water Street" recorded as a disagreement). The Tremont omnibus sets down at its door.
+- **W2** done: north-east corner tower added. Davis's south-east tower is not built, because the 1863 stereograph and Andreas's 1868 view show that corner plain.
+- **W3** key 29 was already done before this ticket (`panhandle_kinzie_depot_1871` massing). Key 31 done: the North Side gas works on Andreas's block by the canal.
+- **W4** done: Adams House and Grace Methodist Church built to their Andreas engravings (cameras solved, image gate `matches`); KAM synagogue built reconstructed (no picture found).
+- **W5** Trinity's two neighbours done from Andreas p. 670. Wabash Avenue Methodist's neighbours stay as they are: no readable picture (NBY 1275 is blurred and tree-hidden) and none turned up.
+- **W6** stays as is: no picture of any of the four places found. The St. James Hotel already stands as a named front and the other three as generic fronts; a new reconstruction would only swap one guess for another.
+
+Before (left) and after (right):
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/bf7fa4fff23f4c7ee52ae2181b2c3506b879f26d/evidence/T-4166/adams-house.jpg?raw=true" width="900">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/bf7fa4fff23f4c7ee52ae2181b2c3506b879f26d/evidence/T-4166/gc-west-air.jpg?raw=true" width="900">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/bf7fa4fff23f4c7ee52ae2181b2c3506b879f26d/evidence/T-4166/gc-north-air.jpg?raw=true" width="900">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/bf7fa4fff23f4c7ee52ae2181b2c3506b879f26d/evidence/T-4166/grace.jpg?raw=true" width="900">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/bf7fa4fff23f4c7ee52ae2181b2c3506b879f26d/evidence/T-4166/kam.jpg?raw=true" width="900">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/bf7fa4fff23f4c7ee52ae2181b2c3506b879f26d/evidence/T-4166/gasworks-air.jpg?raw=true" width="900">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/bf7fa4fff23f4c7ee52ae2181b2c3506b879f26d/evidence/T-4166/trinity.jpg?raw=true" width="900">
+
+Engraving and model through the solved cameras:
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/bf7fa4fff23f4c7ee52ae2181b2c3506b879f26d/evidence/T-4166/match-adams.jpg?raw=true" width="900">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/bf7fa4fff23f4c7ee52ae2181b2c3506b879f26d/evidence/T-4166/match-grace.jpg?raw=true" width="900">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/blob/bf7fa4fff23f4c7ee52ae2181b2c3506b879f26d/evidence/T-4166/match-trinity.jpg?raw=true" width="900">
+
+**Leftovers (not filed):** Davis's key 29 head house with its cupola; Grace Church's buttress set-offs and tracery simpler than the engraving's.
