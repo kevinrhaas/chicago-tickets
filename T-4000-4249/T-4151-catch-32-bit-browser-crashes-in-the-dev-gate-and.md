@@ -1,7 +1,7 @@
 ---
 id: T-4151
 title: Catch 32-bit browser crashes in the dev gate and the release check
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-11
-closed: null
+closed: 2026-12-11
 pr: 2853
 claimed_by: run 12/11/2026, 12:08:38 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-12T00:38:16Z
 claimed_run: null
 claimed_at: 2026-12-11T18:08:38.921Z
 decision: null

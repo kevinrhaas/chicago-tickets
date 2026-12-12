@@ -222,7 +222,6 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 # BLOCKED-TECH T-3958 (opened 2026-11-30, PIPELINE) — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded besi…
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4109 — People step aside for horses and teams instead of walking through them
-T-4151 — Catch 32-bit browser crashes in the dev gate and the release check
 T-4153 — Keep trek walkers on the street over the LaSalle tunnel and make the trek card say the goal
 T-4154 — Docks, decks and bridges solid seen from below, all years
 T-4155 — 1871 IC rail yard and ball-ground approach flicker: ground pieces laid doubled at one height
