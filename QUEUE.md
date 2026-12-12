@@ -90,7 +90,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
 T-4013 — Verify current 1871 scene provenance, river-lot census and confidence attributes in the formal city smoke
 # Owner, 2026-12-12 (same thread): leftovers from past work, worked in parallel, one thread per ticket: T-4161, T-4162 and T-4165 (all years), T-4166..T-4172 (1871). People leftovers went into T-3553.
-T-4161 — Rain you can see and hear: wet ground, puddles, splashes, lightning, thicker haze and rain sound
 T-4162 — Sky leftovers: Expert cloud controls and the night sky's planets, Milky Way, moonlight on clouds and the Moon in the water
 T-4165 — App and site loose ends: keep downloaded years after a reload, 1835 roof card, screen readers, jaunt flights round trees, class roster, 1904 ride film, Places
 #   ? T-4165 DECISION: A7 only: may I spend money to host the private Places import (a paid cloud CPU converter plus storage on a separate Firebase project on the pay-as-you-go plan, with a budget alert) and turn on the live cross-project staff view in Visitors? The rest of T-4165 goes ahead either way. — (a) Not now: leave Places uploads off and waitlist-only; T-4165 records A7 as waiting on a spend  (b) Yes: provision the hosted import and the live staff view with a small monthly budget cap — recommended: (a)
