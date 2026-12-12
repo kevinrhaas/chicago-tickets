@@ -97,6 +97,7 @@ T-4168 — 1871 surfaces up close: lumber pattern, Court House and landmark phot
 T-4169 — 1871 outskirts and districts: University, observatory, Douglas tomb, canal lock, Stock Yards, lumber slip docks, south parks, Michigan-Wabash rows, North Side streets
 T-4170 — 1871 rail and horse cars: trains wait for open swing bridges, rails across bridge decks, depot coaches, omnibus yield, ride views, Washington St tunnel
 T-4171 — Great Fire leftovers: idle engines at Harrison St, fire sounds, carried goods, Smith & Nixon's Hall burnt, shells' shadows, one fire front from the air
+T-4172 — 1871 town at work and loose ends: cargo, workers, ball crowd, readables, crib, room tone, time stream, ship detail, life stories for everyone
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
 
