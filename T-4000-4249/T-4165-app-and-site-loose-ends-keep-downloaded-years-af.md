@@ -17,8 +17,8 @@ needs_bake: false
 closed_at: null
 claimed_run: null
 claimed_at: 2026-12-12T16:05:50.452Z
-decision: pending
-decision_answer: null
+decision: answered
+decision_answer: a
 ---
 
 App and site loose ends: keep downloaded years after a reload, 1835 roof card, screen readers, jaunt flights round trees, class roster, 1904 ride film, Places.
