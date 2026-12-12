@@ -1,7 +1,7 @@
 ---
 id: T-4160
 title: 1871 Wabash churches' neighbours photo-matched: Fassett's Art and Photograph Gallery beside St. Paul's with its rooftop sign lettered as photographed, and the houses beside First Presbyterian, Trinity and Wabash Avenue Methodist from Clark's photographs
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-11
 closed: null
-pr: null
+pr: 2873
 claimed_by: run 12/11/2026, 11:19:32 PM CT
 blocked_on: null
 needs_bake: false
@@ -37,3 +37,25 @@ Every building built here has a picture: NBY 1421, 1704, 1692, 1275. Each gets a
 ## Findings
 
 - 2026-12-12: NBY 1692 (Trinity) shows on its right Trinity's own nave side and fence, not a neighbour, and on its left a house behind bare trees too blurred to read storeys, roof or openings; NBY 1275 (Wabash Avenue Methodist, from Harrison Street) shows the houses north of the church small and behind street trees. Neither gives a neighbour a visitor-level picture, so neither is built here.
+
+## Completion
+
+2026-12-12, PR #2873. Built Fassett's Art and Photograph Gallery with its rooftop sign lettered as photographed, and the house next north of First Presbyterian, each matched to its photograph. The neighbours of Trinity and of Wabash Avenue Methodist could not be read in their photographs (see Findings), so they were not built.
+
+The roof sign, before (dev) and after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1633b03a6ab60266527e44f376110922091a6d2a/evidence/T-4160/sign.png?raw=true" width="900">
+
+The corner at Wabash and Van Buren, before and after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1633b03a6ab60266527e44f376110922091a6d2a/evidence/T-4160/corner.png?raw=true" width="900">
+
+The house beside First Presbyterian, before and after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1633b03a6ab60266527e44f376110922091a6d2a/evidence/T-4160/fphouse.png?raw=true" width="900">
+
+Photo matches (photograph left, model right):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1633b03a6ab60266527e44f376110922091a6d2a/evidence/T-4160/match-gallery.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1633b03a6ab60266527e44f376110922091a6d2a/evidence/T-4160/match-fphouse.png?raw=true" width="900">
