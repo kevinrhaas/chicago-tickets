@@ -73,6 +73,6 @@ A lightning flash, 1904:
 
 ![flash](https://github.com/kevinrhaas/chicago-evidence/blob/baf9d606e88c6a7ad9e861442d6df77a9379ae6d/evidence/T-4161/1904-flash.png?raw=true)
 
-**Cost:** UHD 630 PC readings are in the PR body. No real phone could be reached; the phone viewport was checked in the cloud browser, and Light draws the fewest splashes.
+**Cost on the UHD 630 test PC** (Edge, Balanced, 1920×1080, 2026-12-12): in 1904, once the town had warmed up, the new rain ran at 9.3 fps. That matches the old streaks-only rain on dev (9.3 fps) and dry weather (9.5 fps), at about 4 ms more GPU time than dry. The splashes are the only part that registers: turning them off saves about 6 ms of CPU and 6 ms of GPU per frame. The wet ground and haze cost nothing measurable. 1871 could not be measured: on dev and in dry weather too, it booted in 470-590 s and then lost its WebGL context, so this is not the rain's doing. No real phone could be reached; the phone viewport was checked in the cloud browser, and Light draws the fewest splashes.
 
 **Left (no new tickets):** thunder doesn't duck the other sounds; roofs don't run with water and gutters don't spout; puddles reflect the sky's light, not the buildings.
