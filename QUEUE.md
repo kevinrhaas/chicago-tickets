@@ -91,7 +91,6 @@ T-4013 — Verify current 1871 scene provenance, river-lot census and confidence
 T-4139 — 1871 rail yards and freight grounds are empty plains with a stray shop and plain boxes: fill the North-Western, Michigan Southern, Fort Wayne and Great Central grounds with the yard's own buildings and gear
 T-4142 — 1871 telegraph wires across the streets render as thick black bars and beams: make them thin sagging wires that fade with distance
 T-4143 — The 1871 arrival on "State Street at Madison, looking north" faces a wall from under an awning: frame the view the photo frames
-T-4145 — 1871 river steamers are white boxes with square portholes, barrels are octagons, and a glass slab floats in the harbour: make the river's craft and cargo photographic
 T-4146 — The 1871 4-4-0 runs without smoke from its stack while a detached grey blob hangs in the sky above
 T-4150 — 1871 after the fire: the burnt district is whole black buildings with lit windows and pale blotches on the ground: make it the photographed field of standing walls and rubble
 
