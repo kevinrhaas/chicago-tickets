@@ -23,4 +23,10 @@ decision_answer: null
 
 Path-traced stills of the town: offline Cycles renders of showpiece views beside the app's own frame.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Kevin 2026-12-12 asked whether the app uses ray tracing to look hyper-real, then said "Yes let's do it" to offline path-traced stills (no cost to the live app; Bill's PC and phones keep the same renderer).
+
+**Acceptance:**
+- A tool exports the town as the app holds it around a camera pose (buildings, ground, trees, people, vehicles, at that hour and season) and renders it offline with a physically based path tracer (Blender Cycles: sun + sky, bounce light, soft shadows, denoised).
+- Pilot: showpiece views in at least three years (1812 fort, 1871 Court House, 1904 Prairie Avenue / Glessner), each shown beside the app's own frame from the same pose.
+- Runs in a cloud container (CPU) and on a machine with a GPU; documented in the tool's README.
+- Nothing in the app changes; no new runtime download.
