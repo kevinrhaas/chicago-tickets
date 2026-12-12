@@ -1,7 +1,7 @@
 ---
 id: T-4139
 title: 1871 rail yards and freight grounds are empty plains with a stray shop and plain boxes: fill the North-Western, Michigan Southern, Fort Wayne and Great Central grounds with the yard's own buildings and gear
-state: review
+state: done
 epic: TOWN
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-11
-closed: null
+closed: 2026-12-12
 pr: 2852
 claimed_by: claude 1871 walk fixes 12/11/2026, 9:54:02 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-12T11:28:07Z
 claimed_run: null
 claimed_at: 2026-12-11T15:54:22.903Z
 decision: null
