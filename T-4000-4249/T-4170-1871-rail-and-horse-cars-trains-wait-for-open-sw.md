@@ -1,7 +1,7 @@
 ---
 id: T-4170
 title: 1871 rail and horse cars: trains wait for open swing bridges, rails across bridge decks, depot coaches, omnibus yield, ride views, Washington St tunnel
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-12
 closed: null
-pr: null
+pr: 2888
 claimed_by: run 12/12/2026, 10:05:51 AM CT
 blocked_on: null
 needs_bake: false
