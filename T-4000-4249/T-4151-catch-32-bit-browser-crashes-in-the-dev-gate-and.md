@@ -24,3 +24,17 @@ decision_answer: null
 Catch 32-bit browser crashes in the dev gate and the release check.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+## Completion (2026-12-12)
+
+**What.** PR #2853 (into dev). Every PR now loads 1904 and 1871 as Bill's PC sees them (32-bit Chrome on 64-bit Windows, UHD 630) in a `32-bit browser room` job that the required gate waits on: it goes red if any WebAssembly heap asks for more than 256 MB of room, if the page does not read 32-bit, or if the load's peak passes that year's ceiling. Every promotion runs the same check over all six years (1812, 1835, 1871, 1893, 1904, 1933) from dev before the merge. `tools/pc_32bit_check.mjs` is the real 32-bit Chrome pass on the test PC, and `docs/RELEASE-CHECK.md` writes the whole release check down.
+
+**It catches the crash.** Dev before the T-4132 fixes (c1706b470) goes red on both years: four uncapped transcoder threads (4,206 MB set aside, more than a whole 32-bit tab) and no 32-bit routing. Dev today is green; the self-test goes red in 4 s.
+
+Before the T-4132 fixes and dev today:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1caada65e377a870262e9ad6970dcdcc3ffeb36a/evidence/T-4151/room.png?raw=true" width="720">
+
+**Test PC, real 32-bit Chrome 159, dev preview (2026-12-11 19:14 UTC):** 3/3 PASS. 1904 ready 165 s and 133 s, peak virtual 3,278 and 3,390 MB; 1871 ready 170 s, 3,344 MB. Tabs died at 3.42-3.61 GB before T-4132, so the ceilings are held to the reading plus the smaller of 5 % and 100 MiB.
+
+**CI on the PR head:** all gate parts and the room job green (1904 2,846 MB committed, 1871 3,097 MB, 311 MB set aside each).
