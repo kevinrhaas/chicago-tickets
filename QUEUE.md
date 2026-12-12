@@ -94,6 +94,7 @@ T-4162 — Sky leftovers: Expert cloud controls and the night sky's planets, Mil
 T-4165 — App and site loose ends: keep downloaded years after a reload, 1835 roof card, screen readers, jaunt flights round trees, class roster, 1904 ride film, Places
 #   ? T-4165 DECISION: A7 only: may I spend money to host the private Places import (a paid cloud CPU converter plus storage on a separate Firebase project on the pay-as-you-go plan, with a budget alert) and turn on the live cross-project staff view in Visitors? The rest of T-4165 goes ahead either way. — (a) Not now: leave Places uploads off and waitlist-only; T-4165 records A7 as waiting on a spend  (b) Yes: provision the hosted import and the live staff view with a small monthly budget cap — recommended: (a)
 T-4166 — 1871 missing and mismatched buildings: Great Central passenger house, Davis keys 29 and 31, Adams House, KAM, Grace M.E., unpictured corners
+T-4175 — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society
 T-4167 — 1871 streets and lots cleanup: buildings over walks, hedges at churches, Pine St, coplanar roofs, Water Works ground, street numbers, alarm boxes, car barns
 T-4168 — 1871 surfaces up close: lumber pattern, Court House and landmark photo maps, cemetery track, Fort Wayne roof, Real Estate Journal band
 T-4169 — 1871 outskirts and districts: University, observatory, Douglas tomb, canal lock, Stock Yards, lumber slip docks, south parks, Michigan-Wabash rows, North Side streets
