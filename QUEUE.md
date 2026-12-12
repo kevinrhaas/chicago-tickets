@@ -229,3 +229,4 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4109 — People step aside for horses and teams instead of walking through them
 T-4173 — Path-traced stills of the town: offline Cycles renders of showpiece views beside the app's own frame
+T-4174 — Ultra graphics: ambient occlusion, real water reflections and finer sun shadows for strong computers
