@@ -23,6 +23,8 @@ decision_answer: null
 
 1871 drawn to the traced 1868-9 Sanborn sheets: footprints, empty lots, storeys, brick or frame and street numbers.
 
+**After:** T-4182 (batch by batch) and T-4167 (#2883).
+
 Filed on the owner's word, 2026-12-13 (thread "Assess finishing the 1868-69 Sanborn tracing", decision card "File which Sanborn tickets into the 1871 band?": "All three (register, trace, draw)"). One of three, worked in order: T-4181 register, T-4182 trace, T-4183 draw. They extend T-4059 (#2766), T-4060 (#2768), T-4085 (#2784) and T-4113 (#2796) and redo none of them.
 
 What dev had on 2026-12-13 (3cc9a921b): readings on sheets 9, 10 and 14 only (186 + 136 + 74 = 396 in `data/traces/sanborn_1868_9/readings.json`). They are not full tracings: T-4085 cast rays from each EXISTING 1871 building's centre to the nearest walls, so each reading is the main block round a building the town already draws. Buildings the sheet draws where the town has none, wings and L-shapes, lot widths, printed firm names (357 of 396 have no use) and street numbers were never read. T-4113 changed storeys and brick or frame on generated forms; no footprint changed. Sheets 3, 8, 11, 12 and 13 were fetched at 2000 px and not registered. Source record: `data/sources/sanborn_1868_9_chicago_insurance_map.json` (public domain; holder: "No known copyright restrictions. No known restrictions on use."). Scans are never committed; work from scratch copies and delete them, as T-4060/T-4085 did.
