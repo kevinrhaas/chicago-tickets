@@ -94,6 +94,7 @@ T-4182 — 1868-9 Sanborn atlas: trace every building on every registered sheet,
 T-4183 — 1871 drawn to the traced 1868-9 Sanborn sheets: footprints, empty lots, storeys, brick or frame and street numbers
 T-4175 — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society
 T-4184 — 1871 Union Depot train shed opened: walk in to the coaches
+T-4186 — 1812 and 1835 people tell their own record where it has enough: Tell me your story beyond 1871 and 1904
 T-4185 — Crowd extras get a person: tales and questions for the walkers, fire crowd and sightseers
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
