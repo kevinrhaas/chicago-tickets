@@ -93,6 +93,7 @@ T-4181 — 1868-9 Sanborn atlas: a ledger of all 30 sheets and every sheet regis
 T-4182 — 1868-9 Sanborn atlas: trace every building on every registered sheet, area by area
 T-4183 — 1871 drawn to the traced 1868-9 Sanborn sheets: footprints, empty lots, storeys, brick or frame and street numbers
 T-4175 — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society
+T-4184 — 1871 Union Depot train shed opened: walk in to the coaches
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
 
@@ -223,4 +224,3 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 T-4109 — People step aside for horses and teams instead of walking through them
 T-4176 — Trailer recut as an action-mystery game trailer: the burnt-records story, fast cuts of the fire, waterfront, trains, storm and night sky, the Fort Dearborn burning, new opening film and site films shot on Ultra
 T-4180 — 1871 light and air: coal-smoke haze, shadows that match the sky, darker corners, glass that reflects, and State Street facades that vary with window displays
-T-4184 — 1871 Union Depot train shed opened: walk in to the coaches
