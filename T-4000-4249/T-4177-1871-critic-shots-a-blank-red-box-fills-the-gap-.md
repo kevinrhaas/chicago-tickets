@@ -1,7 +1,7 @@
 ---
 id: T-4177
 title: 1871 critic shots: a blank red box fills the gap downtown and the Court House view is swallowed by an awning
-state: open
+state: review
 epic: TOWN
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-12
 closed: null
-pr: null
+pr: 2902
 claimed_by: null
 blocked_on: null
 needs_bake: false
