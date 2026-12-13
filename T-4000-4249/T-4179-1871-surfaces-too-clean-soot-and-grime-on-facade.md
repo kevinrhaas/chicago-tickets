@@ -21,6 +21,6 @@ decision: null
 decision_answer: null
 ---
 
-1871 surfaces too clean: soot and grime on facades, mud and manure on paving, worn walks, and real bark and leaves in place of the diamond trunk and leaf cards.
+Kevin asked (Dec 13) to lift the 1871 streets toward 8 of 10. The Dec 12 critic scored 1871 materials 5 of 10: facades look freshly painted with no soot, paving and flagstones are too large and clean, and the trees use a stylized diamond-pattern bark and thin repeated leaf cards (south_residential, west_working, north_residential).
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** coal soot and grime on facades (heavier low and on downtown and working districts), mud, dung and wear on paving and crossings, worn and smaller walk stones, and bark and canopy that read as real trees at walking distance. No memory ceiling raised.

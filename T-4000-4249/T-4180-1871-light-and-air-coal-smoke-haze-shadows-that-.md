@@ -21,6 +21,6 @@ decision: null
 decision_answer: null
 ---
 
-1871 light and air: coal-smoke haze, shadows that match the sky, darker corners, glass that reflects, and State Street facades that vary with window displays.
+Kevin asked (Dec 13) to lift the 1871 streets toward 8 of 10. The Dec 12 critic scored lighting 5 and atmosphere 4.5: the Court House murky, flat window glass, repeated facades on State Street, little depth in corners.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** a coal-smoke haze over downtown that thickens with distance, shadows that agree with the sky (soft under overcast), contact darkening where walls meet ground and in recesses, window glass that reflects the street, and State Street fronts that vary in height, colour and trim with goods in the shop windows. Phone frame time and memory stay inside their ceilings.
