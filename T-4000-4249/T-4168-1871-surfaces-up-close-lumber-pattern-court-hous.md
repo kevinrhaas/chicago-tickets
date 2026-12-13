@@ -1,7 +1,7 @@
 ---
 id: T-4168
 title: 1871 surfaces up close: lumber pattern, Court House and landmark photo maps, cemetery track, Fort Wayne roof, Real Estate Journal band
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-12
-closed: null
+closed: 2026-12-13
 pr: 2892
 claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-13T16:52:57Z
 claimed_run: null
 claimed_at: null
 decision: null
