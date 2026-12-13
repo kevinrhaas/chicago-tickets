@@ -40,3 +40,26 @@ The survey is 1868-9, two to three years before October 1871: a reading is `infe
 - Every sheet that has four or more well-spread controls in the drawn streets is registered, with residuals and a held-out check; the count of registered sheets and their RMS in this ticket's completion note.
 - `register_sanborn_1868_9.py --check` and `--self-test` pass; no exterior, lot or interior changes in this PR.
 - An overlay picture per newly registered sheet (sheet over the town's streets), rendered in the PR body and in the completion note.
+
+## Completion (PR #2908)
+
+19 of 30 sheets registered (22 fits) against the streets the 1871 town draws by name; 11 not, each with its reason in `data/traces/sanborn_1868_9/ledger.json`. Held-out residuals mostly 1-5 m (sheet 10 at 11 m, lumber sheet 20 at 15 m); 13 crossings picked on two sheets agree within 2.4-14.3 m. readings.json unchanged, so nothing in the town moves. The owner asked on 2026-12-13 that the 11 unregistered sheets be registered too; that work is in T-4182.
+
+Before: sheets 9, 10 and 14 only were registered. After: the town's drawn streets (red) over each newly registered sheet:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/87ef3c547dca0b379abd8fadae255e817435872a/evidence/T-4181/s01.png?raw=true" width="640" alt="s01.png">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/87ef3c547dca0b379abd8fadae255e817435872a/evidence/T-4181/s02.png?raw=true" width="640" alt="s02.png">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/87ef3c547dca0b379abd8fadae255e817435872a/evidence/T-4181/s03.png?raw=true" width="640" alt="s03.png">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/87ef3c547dca0b379abd8fadae255e817435872a/evidence/T-4181/s04.png?raw=true" width="640" alt="s04.png">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/87ef3c547dca0b379abd8fadae255e817435872a/evidence/T-4181/s05.png?raw=true" width="640" alt="s05.png">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/87ef3c547dca0b379abd8fadae255e817435872a/evidence/T-4181/s06.png?raw=true" width="640" alt="s06.png">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/87ef3c547dca0b379abd8fadae255e817435872a/evidence/T-4181/s07.png?raw=true" width="640" alt="s07.png">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/87ef3c547dca0b379abd8fadae255e817435872a/evidence/T-4181/s08.png?raw=true" width="640" alt="s08.png">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/87ef3c547dca0b379abd8fadae255e817435872a/evidence/T-4181/s11.png?raw=true" width="640" alt="s11.png">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/87ef3c547dca0b379abd8fadae255e817435872a/evidence/T-4181/s15.png?raw=true" width="640" alt="s15.png">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/87ef3c547dca0b379abd8fadae255e817435872a/evidence/T-4181/s16.png?raw=true" width="640" alt="s16.png">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/87ef3c547dca0b379abd8fadae255e817435872a/evidence/T-4181/s17.png?raw=true" width="640" alt="s17.png">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/87ef3c547dca0b379abd8fadae255e817435872a/evidence/T-4181/s20.png?raw=true" width="640" alt="s20.png">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/87ef3c547dca0b379abd8fadae255e817435872a/evidence/T-4181/s26.png?raw=true" width="640" alt="s26.png">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/87ef3c547dca0b379abd8fadae255e817435872a/evidence/T-4181/s27.png?raw=true" width="640" alt="s27.png">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/87ef3c547dca0b379abd8fadae255e817435872a/evidence/T-4181/s29.png?raw=true" width="640" alt="s29.png">
