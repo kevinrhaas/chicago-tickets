@@ -39,3 +39,24 @@ Measure on the Bill-class PC recipe (UHD 630, the 32-bit browser check) before a
 Re-check each item on today's dev before starting, and drop any a later PR already did (say so here). Items with a source above: read that PR's or ticket's own words first.
 
 **Acceptance:** every item above is done on dev and visible, with before and after pictures rendered in the PR body and in this ticket's completion note; or, where one truly cannot be done (no source found, a spend not approved), this ticket says why, item by item. One review round, then ship: anything still left is listed here, not filed as a new ticket (owner, 2026-11-15).
+
+## Completion (PR #2885)
+
+- **F2 done.** Go to, Follow and jaunt legs are planned off the frame in 20 ms slices; "Finding the way to …" shows meanwhile. 1812 Lee's place to the fort: 7.8 s freeze on dev, 0.05 s now; 1871 Go to on a phone 1.3 s to 0.22 s. On the UHD 630 PC: Lake Park 1.34 s on dev, 0.37–0.51 s now; Bridgeport walks worst 0.19–0.30 s.
+- **F6 done.** Walks longer than one planned stretch (1.9 km phone, 2.9 km computer) go on foot in stages instead of flying. The 1812 first jaunt went from 1.32 s to 0.46–0.72 s; what is left there is tree planting, not routes.
+- **F7 not reproduced on dev** (8 clock jumps of 40 s, worst task 0.15 s). Townspeople's long ways are found off the frame anyway.
+- **F3 done in part.** The 0.9 s confidence read and 0.2 s street registration are gone from the 1871 first frame. The "8–10 min load" on the UHD 630 PC came from the test's own launch flags; with normal flags dev is ready in 220–290 s, this branch 216–275 s, and T-4107's shader link width 2 stays (204 s mean against 232 s with it off). The lost graphics were D3D's shader compiler running out of stack on the after-fire broken-tops cut (PR 2855): fire night and the after-fire roam both lost the picture on dev; both are clean on the PC now (fire night 3 of 3, roam 2 of 2).
+
+Longest stall, dev and this change:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a97d31f6b5572ea5a80577cacf5dca2e732d20d7/evidence/T-4164/stalls.png?raw=true" width="640">
+
+1871 phone, a 4.7 km walk: flown on dev, walked in stages now:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a97d31f6b5572ea5a80577cacf5dca2e732d20d7/evidence/T-4164/walk.png?raw=true" width="360">
+
+After-fire roam, dev (left) and this change (right), the same broken tops:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a97d31f6b5572ea5a80577cacf5dca2e732d20d7/evidence/T-4164/ruins-dev.png?raw=true" width="420"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/a97d31f6b5572ea5a80577cacf5dca2e732d20d7/evidence/T-4164/ruins.png?raw=true" width="420">
+
+**Left (no tickets):** on the UHD 630 PC, starting the fire night and opening the after-fire roam each still freeze for 33–37 s while their shaders compile (the same on dev); 1812's first jaunt keeps a 0.46–0.72 s tree-planting task; the first walk after an 1871 boot can wait several seconds while the town is still loading (not a freeze).
