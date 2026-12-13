@@ -43,6 +43,8 @@ Per building: the whole outline (wings and L-shapes, not just the main block), s
 
 Batches whose sheet T-4181 could not register wait for it and say so; they are not fitted by hand to the town.
 
+**Unregistered sheets (owner, 2026-12-13: "Are you addressing this also? 11 sheets don't line up yet."):** register them here too, before their batch is traced: tie the State/Clark strips (15-19) to their registered neighbours where sheets overlap and add crossings from the 1870 Mitchell map where the town omits a street; register the lumber and river sheets (13 north_water, 21-25, 28) on Mitchell's streets, the river bank and the slips the town cuts; the depot grounds and specials (12, 29, 30) on the depot tracks and shore where they can be; any area still unplaced is named with its reason.
+
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
 - Every registered sheet traced, each batch reporting traced, illegible, matched and unmatched counts; every unregistered sheet named with its reason.
 - `register_sanborn_1868_9.py --check`, `tools/test_interiors_sanborn_*.mjs` and the manifest checks pass; T-4085's census reports the new totals.
