@@ -40,7 +40,7 @@ Re-check each item on today's dev before starting, and drop any a later PR alrea
 
 **Acceptance:** every item above is done on dev and visible, with before and after pictures rendered in the PR body and in this ticket's completion note; or, where one truly cannot be done (no source found, a spend not approved), this ticket says why, item by item. One review round, then ship: anything still left is listed here, not filed as a new ticket (owner, 2026-11-15).
 
-## Done (PR #2889, into dev)
+## Done (PR #2889, landed in dev in batch PR #2892)
 
 Every picture is before (left) and after (right), noon 8 October 1871. All four items were still open on dev a7aaffabc.
 
