@@ -1,7 +1,7 @@
 ---
 id: T-4176
 title: Trailer recut as an action-mystery game trailer: the burnt-records story, fast cuts of the fire, waterfront, trains, storm and night sky, the Fort Dearborn burning, new opening film and site films shot on Ultra
-state: claimed
+state: review
 epic: META
 requested_by: steward
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-12
 closed: null
-pr: null
+pr: 2905
 claimed_by: run 12/12/2026, 1:58:28 PM CT
 blocked_on: null
 needs_bake: false
