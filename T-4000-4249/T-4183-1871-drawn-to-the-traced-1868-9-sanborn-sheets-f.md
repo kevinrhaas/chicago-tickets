@@ -40,11 +40,13 @@ Extend T-4113's `lay_sanborn` in `generators/city_1871_emit.py` from storeys and
 - **Footprints and frontage**: where a traced building and the drawn one disagree in width or depth by more than a lot's tolerance, redraw the drawn one to the trace (fitted to its own block face, since the registration is good to 3-16 m); add buildings the sheet draws and the town lacks; leave a lot empty or a yard where the sheet shows none.
 - **Names and numbers**: printed firm names and street numbers line up with Edwards 1871 (`occupancy.json`, `residents.json`, `directory_fronts.json`, `business_placements.json`); where they agree the card says so, where they conflict, investigate rather than overwrite.
 - **Never** over a landmark matched to a photograph, a `finish: photo` building or an owner ruling; such a clash is listed with its reason.
+- **Never onto a way** (owner, 2026-12-13: "just make sure you don't start needing to shift things to block roads or rails or walkways etc"): no building is moved, widened or added so that it covers a drawn street, sidewalk, alley, rail line or yard track, bridge approach, dock or quay access, or a walk route. Where the trace and the town's streets disagree, the street stays and the building is fitted to its block face; a building that cannot fit without crossing a way keeps its current form and is listed with that reason. A gate check counts buildings over ways and must stay at dev's count.
 - Interiors follow on their own (T-4085's lift); report its census.
 - Regenerate the downstream 1871 files the way #2796 did (walls, lots, housing, occupancy, residents, people, households, river front, tunnels, furniture and trees, goto, sidecar people).
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
 - Every traced building is drawn to its reading or listed with a named reason (illegible, changed 1869-71 with a source, photo-matched landmark, owner ruling).
+- No building over a street, walk, alley, rail, bridge approach or quay access that dev does not already have (gate check).
 - 1871 phone and desktop memory, triangle and frame gates no worse than dev; the 32-bit check passes.
 - Before and after pictures of a sample of changed blocks in each area (downtown, river, North Division, West Division, strips), desktop and phone, rendered in the PR body and in this ticket's completion note.
 - One review round, then ship; leftovers listed here, not filed (owner, 2026-11-15).
