@@ -1,7 +1,7 @@
 ---
 id: T-4165
 title: App and site loose ends: keep downloaded years after a reload, 1835 roof card, screen readers, jaunt flights round trees, class roster, 1904 ride film, Places
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-12
-closed: null
+closed: 2026-12-12
 pr: 2884
 claimed_by: run 12/12/2026, 10:05:49 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-13T03:11:10Z
 claimed_run: null
 claimed_at: 2026-12-12T16:05:50.452Z
 decision: answered

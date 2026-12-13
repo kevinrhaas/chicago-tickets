@@ -89,8 +89,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
 T-4013 — Verify current 1871 scene provenance, river-lot census and confidence attributes in the formal city smoke
 # Owner, 2026-12-12 (same thread): leftovers from past work, worked in parallel, one thread per ticket: T-4161, T-4162 and T-4165 (all years), T-4166..T-4172 (1871). People leftovers went into T-3553.
-T-4165 — App and site loose ends: keep downloaded years after a reload, 1835 roof card, screen readers, jaunt flights round trees, class roster, 1904 ride film, Places
-#   ? T-4165 DECISION: A7 only: may I spend money to host the private Places import (a paid cloud CPU converter plus storage on a separate Firebase project on the pay-as-you-go plan, with a budget alert) and turn on the live cross-project staff view in Visitors? The rest of T-4165 goes ahead either way. — (a) Not now: leave Places uploads off and waitlist-only; T-4165 records A7 as waiting on a spend  (b) Yes: provision the hosted import and the live staff view with a small monthly budget cap — recommended: (a)
 T-4166 — 1871 missing and mismatched buildings: Great Central passenger house, Davis keys 29 and 31, Adams House, KAM, Grace M.E., unpictured corners
 T-4175 — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society
 T-4167 — 1871 streets and lots cleanup: buildings over walks, hedges at churches, Pine St, coplanar roofs, Water Works ground, street numbers, alarm boxes, car barns
@@ -227,6 +225,5 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 # BLOCKED-TECH T-3958 (opened 2026-11-30, PIPELINE) — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded besi…
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4109 — People step aside for horses and teams instead of walking through them
-T-4173 — Path-traced stills of the town: offline Cycles renders of showpiece views beside the app's own frame
 T-4174 — Ultra graphics: ambient occlusion, real water reflections and finer sun shadows for strong computers
 T-4176 — Trailer recut as an action-mystery game trailer: the burnt-records story, fast cuts of the fire, waterfront, trains, storm and night sky, the Fort Dearborn burning, new opening film and site films shot on Ultra
