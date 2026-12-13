@@ -1,7 +1,7 @@
 ---
 id: T-4186
 title: 1812 and 1835 people tell their own record where it has enough: Tell me your story beyond 1871 and 1904
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-13
 closed: null
-pr: null
+pr: 2912
 claimed_by: run 12/13/2026, 12:28:43 PM CT
 blocked_on: null
 needs_bake: false
