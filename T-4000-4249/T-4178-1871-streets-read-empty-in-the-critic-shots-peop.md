@@ -1,7 +1,7 @@
 ---
 id: T-4178
 title: 1871 streets read empty in the critic shots: people, drays, carriages and horse-cars on downtown, State, Lake and Crosby streets, with shop signs
-state: review
+state: done
 epic: TOWN
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-12
-closed: null
+closed: 2026-12-13
 pr: 2903
 claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-13T11:59:24Z
 claimed_run: null
 claimed_at: null
 decision: null
