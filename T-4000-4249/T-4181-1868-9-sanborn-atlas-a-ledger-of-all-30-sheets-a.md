@@ -1,7 +1,7 @@
 ---
 id: T-4181
 title: 1868-9 Sanborn atlas: a ledger of all 30 sheets and every sheet registered against the 1871 town's drawn streets
-state: claimed
+state: review
 epic: PAPERS
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-13
 closed: null
-pr: null
+pr: 2908
 claimed_by: run 12/13/2026, 12:10:56 PM CT
 blocked_on: null
 needs_bake: false
