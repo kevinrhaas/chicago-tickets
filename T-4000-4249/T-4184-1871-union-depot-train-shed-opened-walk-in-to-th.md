@@ -30,3 +30,24 @@ T-4170 opened the Great Central, Wells Street and Michigan Southern sheds so a v
 - A visitor walks in from Canal Street / the depot and along the tracks to the coach standing at the platform; the route planner plans to it.
 - The walker still meets the shed's walls.
 - Before and after pictures (outside and inside), in the PR body and the completion note.
+
+## Completion (PR #2910)
+
+The Union Depot's passenger shed is now open at both ends, where its tracks run in. Its walls and roof are drawn from inside as well: the roof's underside, tie beams, the inside windows, and each gable boarded down to the eaves. The walker and the route planner now meet only its two long walls, so you can walk in from the depot's end, from the yard or from Canal Street to the Pittsburgh, Fort Wayne & Chicago coach at the platform. Liberty L-1871-union-shed-open-4184.
+
+**South end, from the yard (before, after):**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/e110f7825b508616e7211c71180b6f149604d616/evidence/T-4184/south-before.png?raw=true" width="640">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/e110f7825b508616e7211c71180b6f149604d616/evidence/T-4184/south-after.png?raw=true" width="640">
+
+**North end, looking into the shed (before, after):**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/e110f7825b508616e7211c71180b6f149604d616/evidence/T-4184/north-before.png?raw=true" width="640">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/e110f7825b508616e7211c71180b6f149604d616/evidence/T-4184/north-after.png?raw=true" width="640">
+
+**At the coach. Before, you couldn't stand inside; after, you stand beside the coach:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/e110f7825b508616e7211c71180b6f149604d616/evidence/T-4184/inside-before.png?raw=true" width="640">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/e110f7825b508616e7211c71180b6f149604d616/evidence/T-4184/coach-after.png?raw=true" width="640">
+
+**Leftover:** no picture of this shed has been read, so its form stays reconstructed.
