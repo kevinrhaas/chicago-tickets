@@ -23,4 +23,26 @@ decision_answer: null
 
 1871 drawn to the traced 1868-9 Sanborn sheets: footprints, empty lots, storeys, brick or frame and street numbers.
 
+Filed on the owner's word, 2026-12-13 (thread "Assess finishing the 1868-69 Sanborn tracing", decision card "File which Sanborn tickets into the 1871 band?": "All three (register, trace, draw)"). One of three, worked in order: T-4181 register, T-4182 trace, T-4183 draw. They extend T-4059 (#2766), T-4060 (#2768), T-4085 (#2784) and T-4113 (#2796) and redo none of them.
+
+What dev had on 2026-12-13 (3cc9a921b): readings on sheets 9, 10 and 14 only (186 + 136 + 74 = 396 in `data/traces/sanborn_1868_9/readings.json`). They are not full tracings: T-4085 cast rays from each EXISTING 1871 building's centre to the nearest walls, so each reading is the main block round a building the town already draws. Buildings the sheet draws where the town has none, wings and L-shapes, lot widths, printed firm names (357 of 396 have no use) and street numbers were never read. T-4113 changed storeys and brick or frame on generated forms; no footprint changed. Sheets 3, 8, 11, 12 and 13 were fetched at 2000 px and not registered. Source record: `data/sources/sanborn_1868_9_chicago_insurance_map.json` (public domain; holder: "No known copyright restrictions. No known restrictions on use."). Scans are never committed; work from scratch copies and delete them, as T-4060/T-4085 did.
+
+The survey is 1868-9, two to three years before October 1871: a reading is `inferred` for 1871, never `attested`; buildings raised or altered 1869-71 are checked against photographs, Edwards 1871 and newspaper notices, not overwritten.
+
+## What to do
+
+Waits for T-4182's batches (work batch by batch as they merge) and for T-4167 (#2883), which changes the same 1871 lots.
+
+Extend T-4113's `lay_sanborn` in `generators/city_1871_emit.py` from storeys and brick or frame to the building itself, for every traced sheet:
+- **Storeys and construction** on the newly traced sheets, the same way #2796 did downtown.
+- **Footprints and frontage**: where a traced building and the drawn one disagree in width or depth by more than a lot's tolerance, redraw the drawn one to the trace (fitted to its own block face, since the registration is good to 3-16 m); add buildings the sheet draws and the town lacks; leave a lot empty or a yard where the sheet shows none.
+- **Names and numbers**: printed firm names and street numbers line up with Edwards 1871 (`occupancy.json`, `residents.json`, `directory_fronts.json`, `business_placements.json`); where they agree the card says so, where they conflict, investigate rather than overwrite.
+- **Never** over a landmark matched to a photograph, a `finish: photo` building or an owner ruling; such a clash is listed with its reason.
+- Interiors follow on their own (T-4085's lift); report its census.
+- Regenerate the downstream 1871 files the way #2796 did (walls, lots, housing, occupancy, residents, people, households, river front, tunnels, furniture and trees, goto, sidecar people).
+
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+- Every traced building is drawn to its reading or listed with a named reason (illegible, changed 1869-71 with a source, photo-matched landmark, owner ruling).
+- 1871 phone and desktop memory, triangle and frame gates no worse than dev; the 32-bit check passes.
+- Before and after pictures of a sample of changed blocks in each area (downtown, river, North Division, West Division, strips), desktop and phone, rendered in the PR body and in this ticket's completion note.
+- One review round, then ship; leftovers listed here, not filed (owner, 2026-11-15).
