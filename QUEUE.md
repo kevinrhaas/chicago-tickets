@@ -88,13 +88,9 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
 T-4013 — Verify current 1871 scene provenance, river-lot census and confidence attributes in the formal city smoke
 # Owner, 2026-12-12 (same thread): leftovers from past work, worked in parallel, one thread per ticket: T-4161, T-4162 and T-4165 (all years), T-4166..T-4172 (1871). People leftovers went into T-3553.
-T-4166 — 1871 missing and mismatched buildings: Great Central passenger house, Davis keys 29 and 31, Adams House, KAM, Grace M.E., unpictured corners
 T-4175 — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society
 T-4167 — 1871 streets and lots cleanup: buildings over walks, hedges at churches, Pine St, coplanar roofs, Water Works ground, street numbers, alarm boxes, car barns
 T-4168 — 1871 surfaces up close: lumber pattern, Court House and landmark photo maps, cemetery track, Fort Wayne roof, Real Estate Journal band
-T-4169 — 1871 outskirts and districts: University, observatory, Douglas tomb, canal lock, Stock Yards, lumber slip docks, south parks, Michigan-Wabash rows, North Side streets
-T-4170 — 1871 rail and horse cars: trains wait for open swing bridges, rails across bridge decks, depot coaches, omnibus yield, ride views, Washington St tunnel
-T-4172 — 1871 town at work and loose ends: cargo, workers, ball crowd, readables, crib, room tone, time stream, ship detail, life stories for everyone
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
 

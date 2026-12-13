@@ -1,7 +1,7 @@
 ---
 id: T-4168
 title: 1871 surfaces up close: lumber pattern, Court House and landmark photo maps, cemetery track, Fort Wayne roof, Real Estate Journal band
-state: review
+state: open
 epic: META
 requested_by: owner
 seen: false
@@ -10,13 +10,13 @@ legacy_id: null
 parent: null
 opened: 2026-12-12
 closed: null
-pr: 2889
-claimed_by: run 12/12/2026, 10:04:43 AM CT
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-12T16:04:44.768Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -71,3 +71,5 @@ Every picture is before (left) and after (right), noon 8 October 1871. All four 
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/c4f0567653542ab6c1920da3ea7e4ec368854d7e/evidence/T-4168/journal.png?raw=true" width="900">
 
 **Leftovers (not ticketed):** the Fort Wayne depots' web GLBs grow about 1 MB each; the journal lettering is pale on pale stone and reads only close up; the pile change is modest on a single pile seen head-on; the cemetery roadbed stands in for a North Clark Street the plan does not draw there.
+
+**Reopened 2026-12-13:** PR #2889 was closed without merging.
