@@ -1,7 +1,7 @@
 ---
 id: T-4174
 title: Ultra graphics: ambient occlusion, real water reflections and finer sun shadows for strong computers
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-12
-closed: null
+closed: 2026-12-13
 pr: 2896
 claimed_by: run 12/12/2026, 1:52:47 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-13T07:56:39Z
 claimed_run: null
 claimed_at: 2026-12-12T19:52:48.584Z
 decision: null

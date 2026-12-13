@@ -223,7 +223,6 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 # BLOCKED-TECH T-3958 (opened 2026-11-30, PIPELINE) — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded besi…
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4109 — People step aside for horses and teams instead of walking through them
-T-4174 — Ultra graphics: ambient occlusion, real water reflections and finer sun shadows for strong computers
 T-4176 — Trailer recut as an action-mystery game trailer: the burnt-records story, fast cuts of the fire, waterfront, trains, storm and night sky, the Fort Dearborn burning, new opening film and site films shot on Ultra
 T-4177 — 1871 critic shots: a blank red box fills the gap downtown and the Court House view is swallowed by an awning
 T-4178 — 1871 streets read empty in the critic shots: people, drays, carriages and horse-cars on downtown, State, Lake and Crosby streets, with shop signs
