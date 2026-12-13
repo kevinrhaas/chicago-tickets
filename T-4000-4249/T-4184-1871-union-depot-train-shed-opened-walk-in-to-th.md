@@ -1,7 +1,7 @@
 ---
 id: T-4184
 title: 1871 Union Depot train shed opened: walk in to the coaches
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-13
-closed: null
+closed: 2026-12-13
 pr: 2910
 claimed_by: run 12/13/2026, 12:25:06 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-13T23:14:35Z
 claimed_run: null
 claimed_at: 2026-12-13T18:25:07.003Z
 decision: null

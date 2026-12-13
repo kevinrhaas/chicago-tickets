@@ -1,7 +1,7 @@
 ---
 id: T-4185
 title: Crowd extras get a person: tales and questions for the walkers, fire crowd and sightseers
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-13
-closed: null
+closed: 2026-12-13
 pr: 2912
 claimed_by: run 12/13/2026, 12:28:40 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-13T23:14:35Z
 claimed_run: null
 claimed_at: 2026-12-13T18:28:41.558Z
 decision: null

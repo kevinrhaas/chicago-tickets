@@ -1,7 +1,7 @@
 ---
 id: T-4187
 title: Ships take a Detail change without a reload (1871 fleet re-tiers live)
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-13
-closed: null
+closed: 2026-12-13
 pr: 2912
 claimed_by: run 12/13/2026, 12:28:46 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-13T23:14:35Z
 claimed_run: null
 claimed_at: 2026-12-13T18:28:47.681Z
 decision: null
