@@ -90,6 +90,7 @@ T-4013 — Verify current 1871 scene provenance, river-lot census and confidence
 # Owner, 2026-12-12 (same thread): leftovers from past work, worked in parallel, one thread per ticket: T-4161, T-4162 and T-4165 (all years), T-4166..T-4172 (1871). People leftovers went into T-3553.
 T-4175 — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society
 T-4167 — 1871 streets and lots cleanup: buildings over walks, hedges at churches, Pine St, coplanar roofs, Water Works ground, street numbers, alarm boxes, car barns
+T-4181 — 1868-9 Sanborn atlas: a ledger of all 30 sheets and every sheet registered against the 1871 town's drawn streets
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
 
