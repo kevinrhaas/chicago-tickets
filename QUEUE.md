@@ -219,5 +219,4 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4109 — People step aside for horses and teams instead of walking through them
 T-4176 — Trailer recut as an action-mystery game trailer: the burnt-records story, fast cuts of the fire, waterfront, trains, storm and night sky, the Fort Dearborn burning, new opening film and site films shot on Ultra
-T-4179 — 1871 surfaces too clean: soot and grime on facades, mud and manure on paving, worn walks, and real bark and leaves in place of the diamond trunk and leaf cards
 T-4180 — 1871 light and air: coal-smoke haze, shadows that match the sky, darker corners, glass that reflects, and State Street facades that vary with window displays
