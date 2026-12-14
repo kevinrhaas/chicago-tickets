@@ -221,3 +221,4 @@ T-4189 — 1893 and 1933 fairgrounds: map and draw the exhibition districts and 
 T-4190 — 1933 fairgrounds: walk the North Bridge from the entrance plaza to Northerly Island
 T-4083 — Interiors: business placer for commercial_2 to commercial_6
 T-4098 — Interiors: open 1871 interiors district by district
+T-4191 — Interiors: daylight that reads indoors: light falling off from the windows, dark corners and contact shadows, visible sun patches, a darker key
