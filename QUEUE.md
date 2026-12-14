@@ -225,3 +225,4 @@ T-4212 — 1893 Court of Honor: fly the flags in the wind, plant the urns, textu
 T-4214 — 1893 fair: walk the three elevated station stairways and other exterior stairs in both directions
 T-4215 — 1933 fair photo matches for the museum campus, GM, island, cabins, model homes and pavilions
 T-4216 — 1933 after dark, light the photographed exhibit facades and fairground lamps
+T-4218 — 1893 White City exterior details from original views of Administration, Terminal Station, Manufactures, Electricity and the Peristyle
