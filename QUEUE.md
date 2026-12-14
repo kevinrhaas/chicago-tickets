@@ -223,7 +223,6 @@ T-4190 — 1933 fairgrounds: walk the North Bridge from the entrance plaza to No
 T-4199 — 1933 fairgrounds: cross Science Bridge and the curved Venetian shopping bridge
 T-4202 — 1933 fairgrounds: build the surrounding South Side context city from pre-fair maps and surviving buildings
 T-4191 — Interiors: daylight that reads indoors: light falling off from the windows, dark corners and contact shadows, visible sun patches, a darker key
-T-4197 — Loading sound button, 1904 night people glowing, trailer walker through McVicker's columns
 T-4198 — 1893 Grand Basin: place the Republic and the Columbian and electric fountains from period views
 T-4200 — 1893 Hyde Park and Woodlawn: fill the streets around the fair from period evidence
 T-4203 — 1893 exhibition halls: compare the Court of Honor and Golden Door elevations with period photographs
