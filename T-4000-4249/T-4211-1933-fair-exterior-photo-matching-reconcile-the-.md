@@ -1,7 +1,7 @@
 ---
 id: T-4211
 title: 1933 fair exterior photo matching. Reconcile the Dairy Building, General Exhibits and Hall of Science elevations with the guide photographs, retain the measured site plan, document the camera estimates and verify walking routes. Compare the Illinois Central yards with the 1933 panoramas and add the documented overhead structures to the electric line.
-state: claimed
+state: review
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-14
 closed: null
-pr: null
+pr: 2937
 claimed_by: run 12/14/2026, 10:15:40 AM CT
 blocked_on: null
 needs_bake: false
