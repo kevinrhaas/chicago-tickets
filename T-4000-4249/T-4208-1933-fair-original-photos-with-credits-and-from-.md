@@ -24,3 +24,7 @@ decision_answer: null
 1933 fair: original photos with credits and From this spot in Inspect and Go to.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+- Give 1933 fair buildings a visitor explanation with evidence and uncertainties when examined, without adding interiors.
+- Show original contemporary photos with credits and source links on fair cards. Keep the bytes in the image store, out of the visitor's initial load.
+- Use Go to Photos and From this spot for supported ground-level views only, check walkability, and verify both phone and desktop Inspect.
