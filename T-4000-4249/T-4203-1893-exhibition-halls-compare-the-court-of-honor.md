@@ -24,3 +24,7 @@ decision_answer: null
 1893 exhibition halls: compare the Court of Honor and Golden Door elevations with period photographs.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+- Compare six fair district elevations with photographs. Cover Manufactures, Electricity, Mines, Agriculture, Machinery and Transportation including the Golden Door. Record the sight lines, residuals and visible differences.
+- Replace their generic elevations with individually drawn architectural profiles in the 1893 district tiles, retaining the mapped ground plan, picks and ten Jaunt stops. Compare both detail levels. Keep conjectural elements explicit and identify further refinements.
+- Check walking routes, verify the published view, and update the survey and handover. These are procedural district meshes rather than individual structure GLBs. Use temporary exports of the actual meshes for the reference view comparison.
