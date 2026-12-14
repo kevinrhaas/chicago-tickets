@@ -1,7 +1,7 @@
 ---
 id: T-4215
 title: 1933 fair photo matches for the museum campus, GM, island, cabins, model homes and pavilions
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-14
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/14/2026, 12:29:19 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-14T18:29:20.680Z
 decision: null
 decision_answer: null
 ---
