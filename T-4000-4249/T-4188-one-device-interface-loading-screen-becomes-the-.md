@@ -1,7 +1,7 @@
 ---
 id: T-4188
 title: One-device interface: loading screen becomes the Navigator, Welcome folds onto the rail, one shared panel kit, a tracker top-left for jaunts/treks/rides/fire, prompts by the reticle, and a full-screen pause menu on Esc
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-13
 closed: null
-pr: null
+pr: 2914
 claimed_by: run 12/13/2026, 2:12:59 PM CT
 blocked_on: null
 needs_bake: false
