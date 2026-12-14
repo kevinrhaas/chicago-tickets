@@ -24,3 +24,6 @@ decision_answer: null
 1893 Grand Basin: place the Republic and the Columbian and electric fountains from period views.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+- Register the Republic, the sculptural fountain and the pair of electric fountains against period evidence and the existing 1893 ground. Record inferred dimensions and positions.
+- Give all four groups distinct, inspectable forms in both detail levels. Keep electric jets off during the day. Check the result against period photographs.
+- Preserve all ten dry Jaunt stops and both 1893 tested walking routes, including the Grand Basin promenade. Update map and collision footprints, inventory and handover. Keep the work scoped to 1893.
