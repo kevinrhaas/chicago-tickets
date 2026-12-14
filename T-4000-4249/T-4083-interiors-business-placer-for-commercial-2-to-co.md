@@ -1,7 +1,7 @@
 ---
 id: T-4083
 title: Interiors: business placer for commercial_2 to commercial_6
-state: blocked-owner
+state: open
 epic: PIPELINE
 requested_by: owner
 seen: true
@@ -12,7 +12,7 @@ opened: 2026-12-07
 closed: null
 pr: null
 claimed_by: null
-blocked_on: the owner lifting the interiors hold on dev (owner, 2026-12-07, "I don't want you to merge anything to dev yet"); worked from the interiors thread as draft PRs into dev, never by the loop
+blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null

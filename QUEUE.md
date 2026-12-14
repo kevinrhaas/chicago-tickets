@@ -219,3 +219,4 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4109 — People step aside for horses and teams instead of walking through them
 T-4189 — 1893 and 1933 fairgrounds: map and draw the exhibition districts and track unresolved structures
+T-4083 — Interiors: business placer for commercial_2 to commercial_6
