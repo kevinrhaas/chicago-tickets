@@ -1,7 +1,7 @@
 ---
 id: T-4180
 title: 1871 light and air: coal-smoke haze, shadows that match the sky, darker corners, glass that reflects, and State Street facades that vary with window displays
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-12
-closed: null
+closed: 2026-12-13
 pr: 2911
 claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-14T00:03:09Z
 claimed_run: null
 claimed_at: null
 decision: null
