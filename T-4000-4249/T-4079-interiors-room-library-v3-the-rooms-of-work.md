@@ -34,7 +34,7 @@ Stable stalls, carriage floor, harness room, hay loft, warehouse bay with hoist,
 
 ## Completion (PR #2895, 2026-12-14)
 
-Built in PR #2895 (merged to dev): stable, livery, smithy and workshop schemes now plan their rooms of work, each furnished from the period kit with its sources (`interiors/library/rooms-1871.json`, `period-kit.json`): stable floor (stalls, mangers, feed bins), carriage floor (carriage, trough), harness room (pegs, saddle rack, bench, stove), hay loft under the roof (hay, pitchfork, chute), warehouse hoist floor (crab and tackle), factory floor (lathes under line shafting), forge floor (forge on its brick hearth, anvil, coal bin, tool rack) and boiler room (boiler and engine on brick). Gate test: `tools/test_interiors_work_rooms.mjs`.
+Built in PR #2895 (merged to dev): stable, livery, smithy and workshop schemes now plan their rooms of work, each furnished from the period kit with its sources (`interiors/library/rooms-1871.json`, `interiors/furniture/period-kit.json`): stable floor (stalls, mangers, feed bins), carriage floor (carriage, trough), harness room (pegs, saddle rack, bench, stove), hay loft under the roof (hay, pitchfork, chute), warehouse hoist floor (crab and tackle), factory floor (lathes under line shafting), forge floor (forge on its brick hearth, anvil, coal bin, tool rack) and boiler room (boiler and engine on brick). Gate test: `tools/test_interiors_work_rooms.mjs`.
 
 Each kind rendered standalone (`tools/interior_room_shots.mjs`, the page's own interior code in a bare scene, 11:00, the same stand before and after; "before" is dev just ahead of PR #2895, where these buildings got plain shop rooms).
 
