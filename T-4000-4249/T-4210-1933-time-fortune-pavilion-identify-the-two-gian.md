@@ -1,7 +1,7 @@
 ---
 id: T-4210
 title: 1933 Time–Fortune pavilion. Identify the two giant magazine covers for July from dated photographs. Find original color art, check reuse rights and reproduce the verified panels at full resolution inside their modeled frames. Keep inferred artwork labeled.
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-14
 closed: null
-pr: null
+pr: 2937
 claimed_by: run 12/14/2026, 9:56:34 AM CT
 blocked_on: null
 needs_bake: false
