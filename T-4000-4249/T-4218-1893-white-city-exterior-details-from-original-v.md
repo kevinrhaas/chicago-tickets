@@ -24,3 +24,7 @@ decision_answer: null
 1893 White City exterior details from original views of Administration, Terminal Station, Manufactures, Electricity and the Peristyle.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+- Compare the Administration Building, Terminal Station, Electricity, Manufactures and the Peristyle against original views. Refine the visible exterior geometry in Full and Light. State the plate, the dimensions held fixed and the remaining discrepancies.
+- Improve the shared 1893 materials at walking height without losing the wind response, the stair approaches or established picking. Verify the Court from the supplied angle and the new details from close range.
+- Compare render costs and show both desktop and touch views. Run the district and repository checks and update the handover.
