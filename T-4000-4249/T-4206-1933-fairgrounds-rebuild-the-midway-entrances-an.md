@@ -24,3 +24,7 @@ decision_answer: null
 1933 fairgrounds: rebuild the Midway, entrances and Lincoln Group from 1933 views.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+- Reconstruct the Lincoln Group and selected Midway and entrance facades from Sanborn and dated views, with references and remaining uncertainties for each.
+- Keep the mapped outlines, route access and picking intact on both graphics settings. Inspect the new exteriors in rendered comparison views.
+- Preserve the distinction between a built structure in a season photograph and a proposed view or an illustration.
