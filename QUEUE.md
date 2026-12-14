@@ -223,6 +223,7 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 T-4109 — People step aside for horses and teams instead of walking through them
 T-4190 — 1933 fairgrounds: walk the North Bridge from the entrance plaza to Northerly Island
 T-4199 — 1933 fairgrounds: cross Science Bridge and the curved Venetian shopping bridge
+T-4202 — 1933 fairgrounds: build the surrounding South Side context city from pre-fair maps and surviving buildings
 T-4083 — Interiors: business placer for commercial_2 to commercial_6
 T-4098 — Interiors: open 1871 interiors district by district
 T-4191 — Interiors: daylight that reads indoors: light falling off from the windows, dark corners and contact shadows, visible sun patches, a darker key
