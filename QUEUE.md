@@ -87,7 +87,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     agents, worked in parallel: streets and names, surfaces and walks, dense downtown, the fire, the landmarks, people and
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
 # Owner, 2026-12-12 (same thread): leftovers from past work, worked in parallel, one thread per ticket: T-4161, T-4162 and T-4165 (all years), T-4166..T-4172 (1871). People leftovers went into T-3553.
-T-4182 — 1868-9 Sanborn atlas: trace every building on every registered sheet, area by area
 T-4183 — 1871 drawn to the traced 1868-9 Sanborn sheets: footprints, empty lots, storeys, brick or frame and street numbers
 T-4192 — 1871 downtown buildings from Andreas engravings and the Lind Block fire survivor: Hooley's Opera House, Republic Life, banks, Insurance Building, library and hall rooms
 T-4193 — 1871 institutions, seminaries, convents and schools still missing: Home for the Friendless, Chicago Theological and Baptist seminaries, Dearborn Seminary, two convents, academies, Reform School
@@ -223,8 +222,6 @@ T-4109 — People step aside for horses and teams instead of walking through the
 T-4190 — 1933 fairgrounds: walk the North Bridge from the entrance plaza to Northerly Island
 T-4199 — 1933 fairgrounds: cross Science Bridge and the curved Venetian shopping bridge
 T-4202 — 1933 fairgrounds: build the surrounding South Side context city from pre-fair maps and surviving buildings
-T-4083 — Interiors: business placer for commercial_2 to commercial_6
-T-4098 — Interiors: open 1871 interiors district by district
 T-4191 — Interiors: daylight that reads indoors: light falling off from the windows, dark corners and contact shadows, visible sun patches, a darker key
 T-4197 — Loading sound button, 1904 night people glowing, trailer walker through McVicker's columns
 T-4198 — 1893 Grand Basin: place the Republic and the Columbian and electric fountains from period views

@@ -1,7 +1,7 @@
 ---
 id: T-4182
 title: 1868-9 Sanborn atlas: trace every building on every registered sheet, area by area
-state: review
+state: done
 epic: PAPERS
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-13
-closed: null
+closed: 2026-12-14
 pr: 2926
 claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-14T06:04:45Z
 claimed_run: null
 claimed_at: null
 decision: null
