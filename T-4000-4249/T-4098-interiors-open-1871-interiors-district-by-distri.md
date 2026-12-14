@@ -1,7 +1,7 @@
 ---
 id: T-4098
 title: Interiors: open 1871 interiors district by district
-state: open
+state: claimed
 epic: TOWN
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-07
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/13/2026, 9:12:13 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-14T03:12:14.407Z
 decision: null
 decision_answer: null
 ---
