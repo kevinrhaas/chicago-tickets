@@ -228,3 +228,4 @@ T-4098 — Interiors: open 1871 interiors district by district
 T-4191 — Interiors: daylight that reads indoors: light falling off from the windows, dark corners and contact shadows, visible sun patches, a darker key
 T-4197 — Loading sound button, 1904 night people glowing, trailer walker through McVicker's columns
 T-4198 — 1893 Grand Basin: place the Republic and the Columbian and electric fountains from period views
+T-4200 — 1893 Hyde Park and Woodlawn: fill the streets around the fair from period evidence
