@@ -1,7 +1,7 @@
 ---
 id: T-4202
 title: 1933 fairgrounds: build the surrounding South Side context city from pre-fair maps and surviving buildings
-state: review
+state: done
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-13
-closed: null
+closed: 2026-12-14
 pr: 2927
 claimed_by: 1933 lagoon 12/13/2026, 11:59:44 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-14T13:48:14Z
 claimed_run: null
 claimed_at: 2026-12-14T05:59:46.022Z
 decision: null
