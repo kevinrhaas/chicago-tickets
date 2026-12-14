@@ -29,3 +29,4 @@ decision_answer: null
 - Let the visitor return to the photographer’s position from Inspect and Go to when the measured view has an accessible, dry standing position. Explain why the other pictures remain in the gallery.
 - Include historical information and evidence for the fair exhibits when examined. Preserve the existing routes, 1904 pictures and controls. Interiors are deferred.
 - Review the published visitor experience, scene and repository checks, and carry the evidence limits into the fair handover.
+- Compare Midway lettering, sign layouts and surface details to the original photographs. Use measured or hand-drawn forms where supported and record uncertain readings.
