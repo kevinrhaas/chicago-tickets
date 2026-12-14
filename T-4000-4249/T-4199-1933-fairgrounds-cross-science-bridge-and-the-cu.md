@@ -19,6 +19,7 @@ claimed_run: null
 claimed_at: 2026-12-14T05:34:01.454Z
 decision: null
 decision_answer: null
+group: T-4199,T-4202
 ---
 
 1933 fairgrounds: cross Science Bridge and the curved Venetian shopping bridge.
