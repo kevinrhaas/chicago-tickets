@@ -24,3 +24,7 @@ decision_answer: null
 1893 Midway Plaisance: restore the photographed concession fronts along the promenade.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+- Compare views of Street in Cairo, Java Village, Old Vienna, German Village, the Chinese Village and Theater and Libbey Glass with the surviving photographs or illustrations. Record control points, visible differences and important uncertainties in the district survey.
+- Replace repeated concession elevations at the registered sites with distinct, photo-informed façades and rooflines at both detail levels. Keep the mapped footprints, picking and promenade access.
+- Review the published scene, both district walks and the ten Jaunt stops. Retain a reproducible comparison of the temporary meshes exported from the actual procedural district geometry. Update the handover.
