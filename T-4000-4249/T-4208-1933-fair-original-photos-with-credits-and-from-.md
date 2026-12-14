@@ -1,7 +1,7 @@
 ---
 id: T-4208
 title: 1933 fair: original photos with credits and From this spot in Inspect and Go to
-state: claimed
+state: review
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-14
 closed: null
-pr: null
+pr: 2937
 claimed_by: run 12/14/2026, 9:01:47 AM CT
 blocked_on: null
 needs_bake: false
