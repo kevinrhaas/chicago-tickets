@@ -23,4 +23,21 @@ decision_answer: null
 
 1871 vice districts from a period source: Wells Street, Conley's Patch, Lou Harper's, Carrie Watson's, the Randolph Street gambling row.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Filed on the owner's word, 2026-12-14 (thread "Find 1871 buildings and places still missing"), by decision card: "File the missing 1871 places as grouped tickets?" -> "File all five groups". Kevin's ask: "tell me if anything at all is missing" (libraries, hospitals, parks, ball fields, schools, picnic areas, beach sheds, street stands, markets, brothels, notable houses; then "seminaries and nunneries", "any other cemeteries", "cathedrals or any other major religious buildings"). The audit, with what is already built and what is correctly absent: project file 1871-missing-places-audit/1871-missing-places-2026-12-14.md. Sources read: Edwards' 1871 directory (archive.org edwardsannualdir141871chic, its City and County Record lists) and Andreas, History of Chicago vol. 2 (archive.org historyofchicago02andr; page numbers below are its list of illustrations).
+
+## Items
+
+Kevin asked for brothels, treated historically. The app is rated M; keep it factual, no explicit content: buildings, signs only where a source shows one, and building cards that say what the place was.
+
+- **V1 Find a period source first.** What was found so far is secondary (local-history blogs drawing on Asbury's Gem of the Prairie, 1940). Look for Chicago Tribune police-court reports and the police department's annual reports for 1868-71, Andreas, and directory addresses. Draw only what a period source places.
+- **V2 Wells Street ("Fifth Avenue")**: the city's oldest red-light street; houses north of Randolph in the 1860s (e.g. "Gentle Annie" Stafford's, 155 N. Fifth Av).
+- **V3 Conley's Patch** round Monroe and Wells/Franklin, burned 1871. The town already lays shanties south of Monroe (T-4007): check they match the Patch. Lou Harper's house, old 219 W. Monroe between Wells and Franklin, from at least 1866.
+- **V4 Carrie Watson's**, old 441 S. Clark, from 1868; south of the fire line, so it outlives the fire.
+- **V5 The Randolph Street gambling row** between Clark and State (the "Hairtrigger Block"; Cap Hyman's at 81 Randolph).
+- **Not in 1871:** Roger Plant's "Under the Willow" (Wells & Monroe) closed 1868; the Sands' brothels were razed in 1857 (the scene's few Sands shanties follow Colbert & Chamberlin).
+
+## Notes
+
+Build from pictures where they exist (Andreas engravings, CHM, Newberry, bird's-eye views, and for buildings still standing, today's photographs). Where none is found, build at the reconstructed tier with a liberty, or write why it stays as is. Re-check each item on today's dev before starting. Rooms inside other buildings get a sign and a building card on the right front, not a new building. Mind the phone Light triangle line downtown (chicago-1871-building-types-4007 note: little headroom).
+
+**Acceptance:** every item done on dev and visible, with before and after pictures rendered in the PR body and in this ticket's completion note; or, where one truly cannot be done (no source), this ticket says why, item by item. One review round, then ship: anything still left is listed here, not filed as a new ticket (owner, 2026-11-15).
