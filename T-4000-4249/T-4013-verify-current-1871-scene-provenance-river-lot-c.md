@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-04
 closed: null
 pr: null
-claimed_by: 1871 formal smoke verification 12/4/2026, 6:28:55 PM CT
+claimed_by: run 12/13/2026, 8:01:20 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-05T00:28:57.315Z
+claimed_at: 2026-12-14T02:01:21.968Z
 decision: null
 decision_answer: null
 ---
