@@ -1,7 +1,7 @@
 ---
 id: T-4198
 title: 1893 Grand Basin: place the Republic and the Columbian and electric fountains from period views
-state: claimed
+state: review
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-13
 closed: null
-pr: null
+pr: 2932
 claimed_by: 1893 Grand Basin 12/13/2026, 11:32:02 PM CT
 blocked_on: null
 needs_bake: false

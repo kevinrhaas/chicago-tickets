@@ -1,7 +1,7 @@
 ---
 id: T-4200
 title: 1893 Hyde Park and Woodlawn: fill the streets around the fair from period evidence
-state: claimed
+state: review
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-13
 closed: null
-pr: null
+pr: 2932
 claimed_by: 1893 street fronts 12/13/2026, 11:58:01 PM CT
 blocked_on: null
 needs_bake: false
