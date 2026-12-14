@@ -1,7 +1,7 @@
 ---
 id: T-4013
 title: Verify current 1871 scene provenance, river-lot census and confidence attributes in the formal city smoke
-state: review
+state: done
 epic: META
 requested_by: steward
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-04
-closed: null
+closed: 2026-12-13
 pr: 2925
 claimed_by: run 12/13/2026, 8:01:20 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-14T05:41:26Z
 claimed_run: null
 claimed_at: 2026-12-14T02:01:21.968Z
 decision: null
