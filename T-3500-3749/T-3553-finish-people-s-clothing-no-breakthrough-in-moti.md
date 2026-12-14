@@ -447,3 +447,7 @@ Kevin asked for every leftover named by past PRs to be filed and worked ("Ok yes
 - **P8** 1812 battle: other warriors unpainted; the signal cannon at the burns stop and the magazine's cannon have no gun (source: PR 2589)
 - **P9** 1812 Errands: the last stop is an overlook 13 m above the sally port, so the runner hangs in the air (source: PR 2352)
 - **P10** Potawatomi man's breechcloth corner and legging selvage; soldiers' stripes on bending sleeves unchecked; 1835 women's garments (source: T-3553)
+
+## 1871 town animals (Kevin 2026-12-14, thread "Find 1871 buildings and places still missing", decision card "Add the second-pass finds to the tickets just filed?" -> "Add to existing tickets")
+
+- **P11** 1871 draws no town animals at all. The lots (tools/lay_1871_lots.py) lay cow sheds, pig pens and hen coops, but nothing lives in them: no cows, pigs, hens, dogs or cats, not even the O'Learys' five cows in the barn where the fire began. Colbert & Chamberlin (pp. 226-227) describe the West Division blocks as "thickly studded with one-story frame dwellings, cow-stables, pig-sties, corn-cribs, sheds". Add cows in the sheds and on the lots that have them (the O'Leary five first, for the fire jaunt), pigs in the pens, hens in the runs, and dogs and cats about the streets and yards. Build them from pictures as rigs and motion, never from boxes (the owner's rule, PR 2712), and keep them cheap on phones.
