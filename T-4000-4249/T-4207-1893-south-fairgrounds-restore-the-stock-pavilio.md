@@ -24,3 +24,6 @@ decision_answer: null
 1893 south fairgrounds: restore the Stock Pavilion, Dairy and Anthropological Building from period views.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+- Read a period image of each of the three southern exhibition buildings. Use the mapped site and show distinct silhouettes, entrances, openings and roof structure. Explain how measured dimensions and pictorial evidence affect the design.
+- Check the Full and Light districts and the south walk. Preserve picking, existing routes, map outlines and the ten Jaunt stops. Include camera readings, reconstruction limits and a reproducible photo comparison of the district meshes in the survey and handover.
