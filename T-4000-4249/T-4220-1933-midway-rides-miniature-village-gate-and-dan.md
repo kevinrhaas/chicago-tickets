@@ -1,7 +1,7 @@
 ---
 id: T-4220
 title: 1933 Midway rides, miniature village gate and Dance Ship from street photographs
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-14
 closed: null
-pr: null
+pr: 2942
 claimed_by: run 12/14/2026, 3:30:33 PM CT
 blocked_on: null
 needs_bake: false
