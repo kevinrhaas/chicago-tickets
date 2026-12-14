@@ -1,7 +1,7 @@
 ---
 id: T-4109
 title: People step aside for horses and teams instead of walking through them
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 2929
 claimed_by: run 12/13/2026, 7:50:50 PM CT
 blocked_on: null
 needs_bake: false
