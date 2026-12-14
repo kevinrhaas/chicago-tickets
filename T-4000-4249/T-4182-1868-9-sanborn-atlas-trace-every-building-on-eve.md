@@ -1,7 +1,7 @@
 ---
 id: T-4182
 title: 1868-9 Sanborn atlas: trace every building on every registered sheet, area by area
-state: open
+state: review
 epic: PAPERS
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-13
 closed: null
-pr: null
+pr: 2926
 claimed_by: null
 blocked_on: null
 needs_bake: false
@@ -50,3 +50,28 @@ Batches whose sheet T-4181 could not register wait for it and say so; they are n
 - `register_sanborn_1868_9.py --check`, `tools/test_interiors_sanborn_*.mjs` and the manifest checks pass; T-4085's census reports the new totals.
 - A sample of traced outlines over the sheet, per batch, rendered in the PR body and in the completion note.
 - One review round, then ship; leftovers listed here, not filed (owner, 2026-11-15).
+
+## Completion (2026-12-14)
+
+Every registered sheet is traced: **12,549 outlines on all 26 registered sheets** (12,340 placed in `tracings.json`; outlines in framed insets and unregistered areas stay on their sheet files). PRs: #2916 (downtown 3, 8-11, 14), #2921 (river and rail 4, 18, 19, 26-29), #2926 (North and West 1, 2, 5-7; strips and lumber 15-17, 20, 21, 24, 25; and sheet 12, the lake-front depots, registered in T-4182 batch 1 and in no batch). Each batch's PR reports traced, storeys-read, matched and unmatched counts per sheet; `--check`, the gate and the staged smoke passed on each.
+
+Unregistered, with their reasons in `registration.json`: sheets 13, 22, 23 and 30, and the framed insets.
+
+**Before / after, sheet 17 (State and Clark from Polk to Twelfth):** the scan, then the traced outlines with storeys read (red brick, blue frame).
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fbe43082cddf9b3dd84d3f445bf84a0f2ff9dc14/evidence/T-4182/b3s17zb.png?raw=true" width="640">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/cea89a73e8430e8a9f05cb0927069d27f203dd83/evidence/T-4182/b3s17z.png?raw=true" width="640">
+
+**Before / after, sheet 2 (North Division) in the 1871 town:** the town's buildings alone (grey), then the tracings placed on them (orange frame, red brick).
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fbe43082cddf9b3dd84d3f445bf84a0f2ff9dc14/evidence/T-4182/b3town02b.png?raw=true" width="640">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/cea89a73e8430e8a9f05cb0927069d27f203dd83/evidence/T-4182/b3town02.png?raw=true" width="640">
+
+**Two sheets, one building:** checked across all 12,340 placed outlines. No outline on one sheet overlaps one on another sheet by more than half their union (best IoU 0.46), so no building is recorded twice. 22 outlines overlap a neighbour sheet's outline by over 30% of the smaller one: on the sheet 15/16 strip edge (13), and on 4/8, 8/20, 17/18, 3/11 and 18/19. Their storeys mostly differ, so they are edge misfits of a few metres, not one building read twice; T-4183 fits each building to its block face.
+
+**Leftovers (listed, not filed):**
+- North Side and lumber sheets have few controls. Many of their outlines carry `beyond_controls_m` (sheet 6: 692 of 969). Their places are approximate.
+- Framed insets are held back on sheets 4, 8, 11, 14, 20, 21, 24, 25 and 26: breweries, tanneries, planing mills and works drawn apart from the plan.
+- The 22 edge overlaps above.
