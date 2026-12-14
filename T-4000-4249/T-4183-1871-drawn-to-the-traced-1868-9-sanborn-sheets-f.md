@@ -1,7 +1,7 @@
 ---
 id: T-4183
 title: 1871 drawn to the traced 1868-9 Sanborn sheets: footprints, empty lots, storeys, brick or frame and street numbers
-state: claimed
+state: open
 epic: TOWN
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-13
 closed: null
 pr: null
-claimed_by: run 12/14/2026, 12:05:43 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-14T06:05:44.082Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -50,3 +50,5 @@ Extend T-4113's `lay_sanborn` in `generators/city_1871_emit.py` from storeys and
 - 1871 phone and desktop memory, triangle and frame gates no worse than dev; the 32-bit check passes.
 - Before and after pictures of a sample of changed blocks in each area (downtown, river, North Division, West Division, strips), desktop and phone, rendered in the PR body and in this ticket's completion note.
 - One review round, then ship; leftovers listed here, not filed (owner, 2026-11-15).
+
+**Released 2026-12-14** (claim of run 12/14/2026, 12:05:43 AM CT): Paused on the owner's word (2026-12-14, credits nearly out) before any code changed; nothing pushed. Where it stands: all 12,549 outlines of T-4182 are on dev (tracings.json, 12,340 placed). On the traced ground the town draws 4,007 buildings; 4,444 traced outlines meet no town building (2,949 of them under 40 m2, sheds and privies the lots layer already draws generically; 1,495 at 40 m2 or more, half beyond their sheet's controls); 88 town buildings have no outline within 4 m; 1,209 outlines lie 30%+ on a drawn street (registration error and Mitchell 1870 street lines), so each block's outlines must first be shifted onto its own block between its streets and walks. Town buildings over street/walk/crossing surfaces in that window today: 0 (the baseline for the new gate check). Plan: (1) tools/check_1871_buildings_off_ways.py, gate count at dev's; (2) per-block shift (<=12 m) of outlines onto free ground, clipped to the block; (3) lay_sanborn reads tracings.json not readings.json, sets b.sanborn to the outline id, storeys and brick or frame by the T-4113 form search; (4) redraw matched buildings beyond 2 m, add unmatched outlines of 40 m2+ with a kit by construction, storeys and size, empty lots only in well-fitted blocks; never touch ids pinned by tools/tests (grep context1871_ in tools/) or street-walls named rows; (5) interiors/lib/sanborn.mjs sanbornIndex keyed on b.sanborn over tracings (test_interiors_sanborn_lift.mjs asserts b.sanborn == readings id today); (6) regen chain as T-4117's memory note lists; watch 1871 memory gates, since adds raise instance counts. Do not read sidecars/landmarks in the emitter: that couples every landmark PR to the emit --check.
