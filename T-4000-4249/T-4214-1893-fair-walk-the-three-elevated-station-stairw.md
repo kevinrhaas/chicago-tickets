@@ -1,7 +1,7 @@
 ---
 id: T-4214
 title: 1893 fair: walk the three elevated station stairways and other exterior stairs in both directions
-state: open
+state: claimed
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-14
 closed: null
 pr: null
-claimed_by: null
+claimed_by: 1893 station 12/14/2026, 10:32:22 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-14T16:32:25.490Z
 decision: null
 decision_answer: null
+group: T-4209,T-4212,T-4214
 ---
 
 1893 fair: walk the three elevated station stairways and other exterior stairs in both directions.
