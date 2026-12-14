@@ -95,7 +95,6 @@ T-4175 — 1871 places the story campaigns need: Pinkerton's agency office, Unio
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
-T-4111 — 1933 fairgrounds: show the Hall of Science and its open court
 
 # --- 7D. INTERIORS — every building enterable, 1871 first, then every year (owner, 2026-12-07, thread "Plan interiors for every
 #     1871 Chicago building": "you can file the tickets and I would like you to start work on them … I don't want you to merge
