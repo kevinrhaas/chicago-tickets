@@ -225,3 +225,4 @@ T-4205 — 1893 Midway Plaisance: restore the photographed concession fronts alo
 T-4206 — 1933 fairgrounds: rebuild the Midway, entrances and Lincoln Group from 1933 views
 T-4207 — 1893 south fairgrounds: restore the Stock Pavilion, Dairy and Anthropological Building from period views
 T-4208 — 1933 fair: original photos with credits and From this spot in Inspect and Go to
+T-4209 — 1893 fairgrounds: show the original views, From this spot and exhibit notes in Inspect
