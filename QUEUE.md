@@ -227,3 +227,4 @@ T-4210 — 1933 Time–Fortune pavilion. Identify the two giant magazine covers 
 T-4209 — 1893 fairgrounds: show the original views, From this spot and exhibit notes in Inspect
 T-4211 — 1933 fair exterior photo matching. Reconcile the Dairy Building, General Exhibits and Hall of Science elevations with the guide photographs, retain the measured site plan, document the camera estimates and verify walking routes. Compare the Illinois Central yards with the 1933 panoramas and add the documented overhead structures to the electric line.
 T-4212 — 1893 Court of Honor: fly the flags in the wind, plant the urns, texture the walks and facades
+T-4213 — 1933 fair landscaping and finishes. Fly the flags in the scene wind. Enrich trees, hedges, flowers and planters at walking height. Add material grain and relief across building surfaces and paving. Check both detail levels and keep the comparisons in the repository.

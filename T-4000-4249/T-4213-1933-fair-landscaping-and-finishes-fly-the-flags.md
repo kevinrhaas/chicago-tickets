@@ -1,0 +1,26 @@
+---
+id: T-4213
+title: 1933 fair landscaping and finishes. Fly the flags in the scene wind. Enrich trees, hedges, flowers and planters at walking height. Add material grain and relief across building surfaces and paving. Check both detail levels and keep the comparisons in the repository.
+state: open
+epic: SOUTH_TIME
+requested_by: owner
+seen: false
+effort: M
+legacy_id: null
+parent: null
+opened: 2026-12-14
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+1933 fair landscaping and finishes. Fly the flags in the scene wind. Enrich trees, hedges, flowers and planters at walking height. Add material grain and relief across building surfaces and paving. Check both detail levels and keep the comparisons in the repository..
+
+**Acceptance:** (state it before working — the definition of done, never weakened to pass)
