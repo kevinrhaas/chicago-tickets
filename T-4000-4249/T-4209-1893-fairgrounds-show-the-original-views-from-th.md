@@ -1,7 +1,7 @@
 ---
 id: T-4209
 title: 1893 fairgrounds: show the original views, From this spot and exhibit notes in Inspect
-state: review
+state: done
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-14
-closed: null
+closed: 2026-12-14
 pr: 2940
 claimed_by: 1893 exhibit photographs 12/14/2026, 09:04:05 AM CT 12/14/2026, 9:04:06 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-14T21:34:39Z
 claimed_run: null
 claimed_at: 2026-12-14T15:04:07.754Z
 decision: null

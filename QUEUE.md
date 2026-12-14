@@ -220,9 +220,6 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 # BLOCKED-TECH T-4175 (opened 2026-12-12, META) — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes pl…
 #     waits: Paused 2026-12-14 on Kevin's word (credits nearly out). P1-P5 done in PR #2931 (draft into dev; the gate and the smoke have not run). P6 ball players not done: the work so far is saved as a patch (/mnt/project-files/1871-story-places-T-4175/p6-ball-players-wip.patch: uniforms from period papers, bat/ball motions, a looping stage), not wired into the game or tested. The story-doc stand-ins were not started. There are no before/after pictures yet.
-T-4209 — 1893 fairgrounds: show the original views, From this spot and exhibit notes in Inspect
-T-4212 — 1893 Court of Honor: fly the flags in the wind, plant the urns, texture the walks and facades
-T-4214 — 1893 fair: walk the three elevated station stairways and other exterior stairs in both directions
 T-4215 — 1933 fair photo matches for the museum campus, GM, island, cabins, model homes and pavilions
 T-4216 — 1933 after dark, light the photographed exhibit facades and fairground lamps
 T-4218 — 1893 White City exterior details from original views of Administration, Terminal Station, Manufactures, Electricity and the Peristyle
