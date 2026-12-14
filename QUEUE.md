@@ -227,3 +227,4 @@ T-4215 — 1933 fair photo matches for the museum campus, GM, island, cabins, mo
 T-4216 — 1933 after dark, light the photographed exhibit facades and fairground lamps
 T-4218 — 1893 White City exterior details from original views of Administration, Terminal Station, Manufactures, Electricity and the Peristyle
 T-4219 — Columbian Exposition Midway, match the Egyptian Theatre and Cairo Street to period photographs and walk the theatre steps
+T-4220 — 1933 Midway rides, miniature village gate and Dance Ship from street photographs
