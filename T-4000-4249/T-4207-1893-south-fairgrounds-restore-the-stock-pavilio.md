@@ -1,7 +1,7 @@
 ---
 id: T-4207
 title: 1893 south fairgrounds: restore the Stock Pavilion, Dairy and Anthropological Building from period views
-state: open
+state: claimed
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-14
 closed: null
 pr: null
-claimed_by: null
+claimed_by: 1893 south exhibits 12/14/2026, 7:20:03 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-14T13:20:03.978Z
 decision: null
 decision_answer: null
 ---
