@@ -226,5 +226,6 @@ T-4191 — Interiors: daylight that reads indoors: light falling off from the wi
 T-4197 — Loading sound button, 1904 night people glowing, trailer walker through McVicker's columns
 T-4198 — 1893 Grand Basin: place the Republic and the Columbian and electric fountains from period views
 T-4200 — 1893 Hyde Park and Woodlawn: fill the streets around the fair from period evidence
+T-4203 — 1893 exhibition halls: compare the Court of Honor and Golden Door elevations with period photographs
 # BLOCKED-TECH T-4175 (opened 2026-12-12, META) — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes pl…
 #     waits: Paused 2026-12-14 on Kevin's word (credits nearly out). P1-P5 done in PR #2931 (draft into dev; the gate and the smoke have not run). P6 ball players not done: the work so far is saved as a patch (/mnt/project-files/1871-story-places-T-4175/p6-ball-players-wip.patch: uniforms from period papers, bat/ball motions, a looping stage), not wired into the game or tested. The story-doc stand-ins were not started. There are no before/after pictures yet.
