@@ -1,7 +1,7 @@
 ---
 id: T-4216
 title: 1933 after dark, light the photographed exhibit facades and fairground lamps
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-14
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/14/2026, 12:29:23 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-14T18:29:24.334Z
 decision: null
 decision_answer: null
 ---
