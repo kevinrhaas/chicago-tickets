@@ -1,7 +1,7 @@
 ---
 id: T-4206
 title: 1933 fairgrounds: rebuild the Midway, entrances and Lincoln Group from 1933 views
-state: claimed
+state: review
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-14
 closed: null
-pr: null
+pr: 2935
 claimed_by: 1933 Midway 12/14/2026, 7:17:31 AM CT
 blocked_on: null
 needs_bake: false
