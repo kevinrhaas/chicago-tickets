@@ -1,7 +1,7 @@
 ---
 id: T-4190
 title: 1933 fairgrounds: walk the North Bridge from the entrance plaza to Northerly Island
-state: claimed
+state: review
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-13
 closed: null
-pr: null
+pr: 2927
 claimed_by: 1933 North Bridge 12/13/2026, 9:39:16 PM CT
 blocked_on: null
 needs_bake: false
