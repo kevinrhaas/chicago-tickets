@@ -19,6 +19,7 @@ claimed_run: null
 claimed_at: 2026-12-14T05:32:03.920Z
 decision: null
 decision_answer: null
+group: T-4198,T-4200
 ---
 
 1893 Grand Basin: place the Republic and the Columbian and electric fountains from period views.
