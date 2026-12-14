@@ -24,3 +24,7 @@ decision_answer: null
 Columbian Exposition Midway, match the Egyptian Theatre and Cairo Street to period photographs and walk the theatre steps.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+- Compare the Egyptian Theatre entrance, ticket booth, painted pylons and street by the minaret to the 1893 photographs. Improve their surface detail in the existing Full and Light meshes. Distinguish legible notices from conjecture and document differences between the views.
+- Keep the approach open and let visitors walk up the three visible steps and return to the Midway. Stop at the closed door. Keep the registered footprint and nearby concessions intact.
+- Verify geometry and cost at both detail levels. Check the new views in the app, include the sources in the handover and run the repository checks alongside T-4218.
