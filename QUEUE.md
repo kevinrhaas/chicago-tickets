@@ -220,11 +220,6 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 # BLOCKED-TECH T-4175 (opened 2026-12-12, META) — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes pl…
 #     waits: Paused 2026-12-14 on Kevin's word (credits nearly out). P1-P5 done in PR #2931 (draft into dev; the gate and the smoke have not run). P6 ball players not done: the work so far is saved as a patch (/mnt/project-files/1871-story-places-T-4175/p6-ball-players-wip.patch: uniforms from period papers, bat/ball motions, a looping stage), not wired into the game or tested. The story-doc stand-ins were not started. There are no before/after pictures yet.
-T-4207 — 1893 south fairgrounds: restore the Stock Pavilion, Dairy and Anthropological Building from period views
-T-4208 — 1933 fair: original photos with credits and From this spot in Inspect and Go to
-T-4210 — 1933 Time–Fortune pavilion. Identify the two giant magazine covers for July from dated photographs. Find original color art, check reuse rights and reproduce the verified panels at full resolution inside their modeled frames. Keep inferred artwork labeled.
 T-4209 — 1893 fairgrounds: show the original views, From this spot and exhibit notes in Inspect
-T-4211 — 1933 fair exterior photo matching. Reconcile the Dairy Building, General Exhibits and Hall of Science elevations with the guide photographs, retain the measured site plan, document the camera estimates and verify walking routes. Compare the Illinois Central yards with the 1933 panoramas and add the documented overhead structures to the electric line.
 T-4212 — 1893 Court of Honor: fly the flags in the wind, plant the urns, texture the walks and facades
-T-4213 — 1933 fair landscaping and finishes. Fly the flags in the scene wind. Enrich trees, hedges, flowers and planters at walking height. Add material grain and relief across building surfaces and paving. Check both detail levels and keep the comparisons in the repository.
 T-4214 — 1893 fair: walk the three elevated station stairways and other exterior stairs in both directions
