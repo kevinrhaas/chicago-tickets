@@ -236,6 +236,7 @@ T-4233 — Check both fair environments against July 1 of 1893 and 1933
 T-4235 — 1893 banks and the Marine Café at the lagoon
 T-4236 — 1893 Great Landing Pier and water transportation
 T-4237 — 1893 eight flagged paths and obstructed photo stations
+T-4271 — 1893 Prairie Avenue physical survivors and neighborhood stop
 T-4270 — Chicago 4D building phase and street reuse across eras for 1893
 T-4266 — 1893 remaining exhibits, source register and July opening evidence
 T-4265 — 1893 Wooded Island planting, north inlet and service districts
