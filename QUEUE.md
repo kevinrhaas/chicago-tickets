@@ -280,5 +280,4 @@ T-4335 — 1893 Woodlawn and Hyde Park measured street fronts and lodging on 59t
 T-4336 — 1893 Prairie Avenue approaches and walking checks for reused house models
 T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4338 — Ride the 1933 Greyhound buses, lagoon craft, electric rail, Sky Ride and Midway attractions using the shared boarding controls
-T-4340 — Both Midways at walking height on July 1, 1893 and 1933: photographed shopfronts, village entrances and show booths
 T-4341 — Break up the flat sprays inside broadleaf crowns and street elms at walking distance
