@@ -1,7 +1,7 @@
 ---
 id: T-4247
 title: Chicago 1933 audit 41 and 44. Compare Adler’s approach and three lagoon crossings with terrace and landing photographs
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-14
-closed: null
+closed: 2026-12-15
 pr: 2957
 claimed_by: run 12/14/2026, 10:09:39 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-15T09:52:14Z
 claimed_run: null
 claimed_at: 2026-12-15T04:09:42.554Z
 decision: null

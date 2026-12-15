@@ -227,24 +227,3 @@ T-4262 — 1893 downtown streets, Congress terminal and lakefront
 T-4261 — 1893 Midway concessions, compounds, Ferris Wheel and eastern and western gates
 T-4260 — 1893 state buildings, independent plans and elevations
 T-4259 — 1893 Intramural Railway, Union terminal and railway exhibits
-T-4238 — Chicago 1933 audit 30–33 and 57. Reconcile the western gallery, lagoon, island and village paths and retest the 59 reported walking exceptions
-T-4240 — Chicago 1933 audit 34. Place the five lagoon shuttle landings, launches, gondolas and verified expedition mooring
-T-4241 — Chicago 1933 audit 35. Restore North Entrance Greyhound loading and period auto-liners with route evidence
-T-4242 — Chicago 1933 audit 36. Verify the Flying Turns trough, station, street entrance and neighboring concessions
-T-4243 — Chicago 1933 audit 37 and 40. Register the 31st Street viaduct and verify the southern approach to Oakwood
-T-4244 — Chicago 1933 audit 38. Fit skyline silhouettes, railway approaches, parked trains and station platforms to the Koss and Kaufmann and Fabry panoramas
-T-4246 — Chicago 1933 audit 39. Verify eleven homes against the guide and complete the individually documented exteriors and settings
-T-4247 — Chicago 1933 audit 41 and 44. Compare Adler’s approach and three lagoon crossings with terrace and landing photographs
-T-4248 — Chicago 1933 audit 42. Check Sky Ride sag, equipment, terminals and operating dates against photographs
-T-4249 — Chicago 1933 audit 43 and 45. Refine Hall of Science courtyard, Avenue of Flags and garden edges
-T-4251 — Chicago 1933 audit 46. Verify unplaced concessions and restore documented Midway stalls, queue rails, awnings and advertising
-T-4252 — Chicago 1933 audit 47. Refine Travel and Transport, Chrysler, GM, Air Show, railway displays and the pageant grandstand
-T-4253 — Chicago 1933 audit 48. Review waterfront reflections and nighttime light spill at the Electrical Group, entrances and shows
-T-4254 — Chicago 1933 audit 49. Reconcile surviving South Side building masses and Prairie Avenue infill against 1933 evidence
-T-4255 — Chicago 1933 audit 50. Refine garden layouts, planting and shade structures along the fair walks
-T-4256 — Chicago 1933 audit 51. Check Glessner House in 1933 against dated views and restore the recessed arch, stonework and street elevation
-T-4257 — Chicago 1933 audit 52. Check the Keith House steps, front garden, roof and neighboring plots against 1933 evidence
-T-4258 — Chicago 1933 audit 53. Verify the Shortall–Gregory House grounds, entrance gate and side elevations as of July 1933
-T-4267 — Index the dated Chicago structure phases across years and distinguish known construction and loss from first and last sightings
-T-4268 — Reuse documented 1871 and 1904 Chicago buildings on the 1933 map, with dated survival and material evidence
-T-4269 — Check 1871 and 1904 street alignments against the 1933 city and restore supported missing connections
