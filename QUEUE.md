@@ -220,10 +220,6 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 # BLOCKED-TECH T-4175 (opened 2026-12-12, META) — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes pl…
 #     waits: Paused 2026-12-14 on Kevin's word (credits nearly out). P1-P5 done in PR #2931 (draft into dev; the gate and the smoke have not run). P6 ball players not done: the work so far is saved as a patch (/mnt/project-files/1871-story-places-T-4175/p6-ball-players-wip.patch: uniforms from period papers, bat/ball motions, a looping stage), not wired into the game or tested. The story-doc stand-ins were not started. There are no before/after pictures yet.
-T-4227 — 1893 fair canal crossings and Wooded Island access
-T-4235 — 1893 banks and the Marine Café at the lagoon
-T-4236 — 1893 Great Landing Pier and water transportation
-T-4237 — 1893 eight flagged paths and obstructed photo stations
 T-4271 — 1893 Prairie Avenue physical survivors and neighborhood stop
 T-4270 — Chicago 4D building phase and street reuse across eras for 1893
 T-4266 — 1893 remaining exhibits, source register and July opening evidence
