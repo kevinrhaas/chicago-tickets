@@ -27,3 +27,7 @@ group: T-4259,T-4260,T-4261,T-4263
 **Acceptance**
 
 Trace the two loops and elevated double track. Account for all eleven stations. Resolve station placement, stairs and raised platforms, the Perron and Jackson Park connections, a four-car train and power facilities. Test track, column clearance and station access. Record any unlocated exhibits, including Vanderbilt.
+
+## Coordination with the 1893 register · December 15, 2026
+
+The T-4264–4266 register review found Barrett p. 295 counts both return loops among the eleven stops. Pages 291–292 place the south loop between Agriculture and Krupp near South Pond. Flinn p. 21 corroborates the terminus. Please include this site when reconciling station counts. The station build stays with this group.

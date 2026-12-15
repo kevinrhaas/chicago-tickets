@@ -27,3 +27,7 @@ group: T-4266,T-4264,T-4265
 **Acceptance**
 
 Track every unconfirmed attraction or auxiliary in the owner audit including Siam, north village, 56th Street, Midway rides and southern boundary. Separate mapped proposals, photographed appearances and dated operations. Preserve the intact Cold Storage Building.
+
+## Coordination with the 1893 register · December 15, 2026
+
+This group owns the 1893 exhibit register, Court and hall work, island planting, north inlet and service yards (T-4264–4266). It will integrate the other groups’ merged geometry, preserve the #2950 promenade and defer shared finishes and camera infrastructure to #2951. Please keep the existing claims for crossings and shoreline (T-4227 group), railway and Midway (T-4259 group), and downtown (T-4262 group).

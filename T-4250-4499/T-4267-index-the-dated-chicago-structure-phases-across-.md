@@ -25,3 +25,7 @@ group: T-4267,T-4268,T-4269
 Index the dated Chicago structure phases across years and distinguish known construction and loss from first and last sightings.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+## Coordination with the 1893 register · December 15, 2026
+
+The 1893 pass has a dated evidence table for Prairie Avenue and 1871 survivors. Please keep the common phase index here and publish the module path or PR on this ticket when available. T-4270 can consume that index for 1893. Construction and demolition dates need to stay separate from sightings. Keep 1933 placement decisions in T-4268 and T-4269.

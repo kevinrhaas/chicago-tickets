@@ -27,3 +27,7 @@ Chicago 4D building phase and street reuse across eras for 1893.
 **Acceptance**
 
 Scan all canonical structures and phases, including 1835, 1871 and 1904. Report dates, source identity, geographic coverage, replacements, assets and exclusions. Compare streets, distinguish physical survival from kit reuse and test the July 1 selection including Great Fire losses.
+
+## Coordination with the 1893 register · December 15, 2026
+
+Coordinate the shared index with T-4267 before merging. The T-4264–4266 pass has an 1893 comparison available for reconciliation, including 42 Prairie houses with individual evidence, 20 separately estimated fronts from the 1893 and 1894 Blue Books and later Sanborn outlines, and the three named 1871 fire survivors inside the downtown terrain. Please record the 1893 module path or PR here. The T-4262 group remains the owner of the 1893 downtown scene and Prairie placement. Use one common phase reader for both target years.

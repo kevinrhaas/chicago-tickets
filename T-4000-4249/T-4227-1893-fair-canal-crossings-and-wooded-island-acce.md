@@ -27,3 +27,7 @@ group: T-4227,T-4235,T-4236,T-4237
 **Acceptance**
 
 Recheck the three reported gaps by Electricity, the north canal and Machinery. Connect the walk network to opposite banks and Wooded Island, the Japanese exhibit and Fisheries. Test approaches, bridge railings and deck heights in Full and Light. Use the dated plan and mark inferred construction.
+
+## Coordination with the 1893 register · December 15, 2026
+
+The T-4264–4266 Court and planting work depends on these banks and approaches. Please record the merged geometry or PR here when ready. This group retains the crossing, shoreline, pier and route work. Coordinate comparison positions with #2951, preserving the surveyed camera separately from any walking offset.
