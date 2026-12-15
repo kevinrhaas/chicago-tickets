@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 Prairie Avenue physical survivors and neighborhood stop.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Use dated Prairie Avenue structures and verified street evidence for July 1, 1893. Reuse model assets without copying the later scene, residents, or later infrastructure. Check access, dates and rendering.
