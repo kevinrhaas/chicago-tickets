@@ -228,3 +228,4 @@ T-4221 — 1893 Water Gate: reconcile the banks, reconstruct both crossings, wal
 T-4223 — 1893 Germany Pavilion on the lagoon, restore the tower, roofs and three entrances from plate 72
 T-4224 — 1893 close the see-through roof ends next to the Germany Pavilion
 T-4225 — 1893 national pavilions from Spain to Ceylon and the Americas, restore sixteen exteriors from dated views
+T-4226 — 1893 shaded walks and benches around the lagoon pavilions
