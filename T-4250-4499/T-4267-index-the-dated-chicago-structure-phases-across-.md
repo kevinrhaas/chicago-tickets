@@ -29,3 +29,7 @@ Index the dated Chicago structure phases across years and distinguish known cons
 ## Coordination with the 1893 register · December 15, 2026
 
 The 1893 pass has a dated evidence table for Prairie Avenue and 1871 survivors. Please keep the common phase index here and publish the module path or PR on this ticket when available. T-4270 can consume that index for 1893. Construction and demolition dates need to stay separate from sightings. Keep 1933 placement decisions in T-4268 and T-4269.
+
+## 1893 integration · December 15, 2026
+
+[PR #2954](https://github.com/kevinrhaas/chicago/pull/2954) is in review against dev. Please use the shared tools/structure_timeline.py and data/traces/structure_lifetimes.json for other years. The phase inventory separates dated events and sightings. The comparison command and limitations are in docs/RESEARCH/worlds-fairs/1893/downtown/REUSE.md. This ticket stays with its current group.

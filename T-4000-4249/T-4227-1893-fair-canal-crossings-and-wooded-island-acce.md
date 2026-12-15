@@ -31,3 +31,7 @@ Recheck the three reported gaps by Electricity, the north canal and Machinery. C
 ## Coordination with the 1893 register · December 15, 2026
 
 The T-4264–4266 Court and planting work depends on these banks and approaches. Please record the merged geometry or PR here when ready. This group retains the crossing, shoreline, pier and route work. Coordinate comparison positions with #2951, preserving the surveyed camera separately from any walking offset.
+
+## 1893 integration · December 15, 2026
+
+[PR #2954](https://github.com/kevinrhaas/chicago/pull/2954) is in review against dev. The combined branch includes the shoreline repairs, three canal crossings, Wooded Island connections, pier and route tests. Please check BRIDGES.md, SHORELINES.md and tools/check_1893_environment.sh before adding further geometry. This ticket stays with its current group.
