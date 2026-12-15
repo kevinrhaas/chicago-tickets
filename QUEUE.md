@@ -251,3 +251,4 @@ T-4252 — Chicago 1933 audit 47. Refine Travel and Transport, Chrysler, GM, Air
 T-4253 — Chicago 1933 audit 48. Review waterfront reflections and nighttime light spill at the Electrical Group, entrances and shows
 T-4254 — Chicago 1933 audit 49. Reconcile surviving South Side building masses and Prairie Avenue infill against 1933 evidence
 T-4255 — Chicago 1933 audit 50. Refine garden layouts, planting and shade structures along the fair walks
+T-4256 — Chicago 1933 audit 51. Check Glessner House in 1933 against dated views and restore the recessed arch, stonework and street elevation
