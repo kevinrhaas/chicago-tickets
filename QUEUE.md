@@ -283,3 +283,4 @@ T-4332 — 1893 Grand Basin sculpture and Court roof profiles from period photog
 T-4333 — 1893 fair walks: reconcile the 57 remaining endpoints with steps, doorways and pavilion walls
 T-4334 — 1933 model homes at walking height: refine the exhibition entrances, glazing and visible interiors
 T-4335 — 1893 Woodlawn and Hyde Park measured street fronts and lodging on 59th Street
+T-4336 — 1893 Prairie Avenue approaches and walking checks for reused house models
