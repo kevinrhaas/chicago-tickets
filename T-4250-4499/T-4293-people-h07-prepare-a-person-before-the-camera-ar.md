@@ -1,7 +1,7 @@
 ---
 id: T-4293
 title: People H07 — Prepare a person before the camera arrives
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/15/2026, 9:54:27 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-15T15:54:28.462Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -37,3 +37,5 @@ P0 · Streaming · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 - [ ] Warm 1904 walk has zero stand-in seconds inside 10 m and at least 99% requested detail inside 20 m. Report cold first-ready time and p95 queue depth. No visible host arrives after speech starts.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+**Released 2026-12-15** (claim of run 12/15/2026, 9:54:27 AM CT): Apple M5 Max, Chromium 153, Metal, dev 6b51c2c1a9 with the local host guard and fixture. Two continuous 139 s Prairie walks at Full 2560x1440. First lap reached all ready at 1.303 s, 98.66% requested detail inside 20 m, p95 queue 1. Warm lap reached 99.70%, p95 queue 0, zero stand-in seconds inside 10 m. No page errors. People-Mac/readiness/report.json and checks/test_jaunt_hosts.log. Focused host test passed. Actual speech timing across tours, the timeout path in-world, predictive prefetch and integration remain open.
