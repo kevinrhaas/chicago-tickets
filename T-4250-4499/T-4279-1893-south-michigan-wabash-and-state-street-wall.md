@@ -1,7 +1,7 @@
 ---
 id: T-4279
 title: 1893 South Michigan, Wabash and State street walls from Congress toward Prairie Avenue
-state: review
+state: done
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-15
 pr: 2962
 claimed_by: run 12/15/2026, 6:55:39 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-15T15:38:32Z
 claimed_run: null
 claimed_at: 2026-12-15T12:55:40.212Z
 decision: null
