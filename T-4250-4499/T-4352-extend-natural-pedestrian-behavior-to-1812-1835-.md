@@ -1,7 +1,7 @@
 ---
 id: T-4352
 title: Extend natural pedestrian behavior to 1812, 1835 and 1904
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-15
 closed: null
-pr: null
+pr: 2982
 claimed_by: run 12/15/2026, 5:29:44 PM CT
 blocked_on: null
 needs_bake: false
