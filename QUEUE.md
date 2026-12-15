@@ -242,3 +242,4 @@ T-4241 — Chicago 1933 audit 35. Restore North Entrance Greyhound loading and p
 T-4242 — Chicago 1933 audit 36. Verify the Flying Turns trough, station, street entrance and neighboring concessions
 T-4243 — Chicago 1933 audit 37 and 40. Register the 31st Street viaduct and verify the southern approach to Oakwood
 T-4244 — Chicago 1933 audit 38. Fit skyline silhouettes, railway approaches, parked trains and station platforms to the Koss and Kaufmann and Fabry panoramas
+T-4246 — Chicago 1933 audit 39. Verify eleven homes against the guide and complete the individually documented exteriors and settings
