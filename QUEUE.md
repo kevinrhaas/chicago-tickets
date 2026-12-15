@@ -247,3 +247,4 @@ T-4247 — Chicago 1933 audit 41 and 44. Compare Adler’s approach and three la
 T-4248 — Chicago 1933 audit 42. Check Sky Ride sag, equipment, terminals and operating dates against photographs
 T-4249 — Chicago 1933 audit 43 and 45. Refine Hall of Science courtyard, Avenue of Flags and garden edges
 T-4251 — Chicago 1933 audit 46. Verify unplaced concessions and restore documented Midway stalls, queue rails, awnings and advertising
+T-4252 — Chicago 1933 audit 47. Refine Travel and Transport, Chrysler, GM, Air Show, railway displays and the pageant grandstand
