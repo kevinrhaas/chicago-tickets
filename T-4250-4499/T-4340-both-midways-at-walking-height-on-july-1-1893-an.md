@@ -23,4 +23,4 @@ decision_answer: null
 
 Both Midways at walking height on July 1, 1893 and 1933: photographed shopfronts, village entrances and show booths.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Improve photographed fronts at walking height on the 1893 Midway Plaisance and 1933 Midway, including village architecture, shopfronts, show entrances and concessions. Keep the July 1 sites and walk routes, distinguish reconstruction estimates from contemporary evidence, verify Full and Light and inspect visitor views on mobile and desktop. No people.
