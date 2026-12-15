@@ -279,3 +279,4 @@ T-4332 — 1893 Grand Basin sculpture and Court roof profiles from period photog
 T-4335 — 1893 Woodlawn and Hyde Park measured street fronts and lodging on 59th Street
 T-4336 — 1893 Prairie Avenue approaches and walking checks for reused house models
 T-4337 — Give 1871 pedestrians natural shopfront pauses and passing conversations
+T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
