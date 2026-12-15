@@ -26,3 +26,5 @@ decision_answer: null
 **Acceptance**
 
 Connect the pavilion entrances to the lagoon walks without cutting through buildings or water. Provide period-informed lamp, shade and bench groups, keep approaches open and check the view back to Germany on foot and from above. Record where planting and furniture placement is inferred.
+
+[Reconstruction notes and checks](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/docs/RESEARCH/worlds-fairs/1893/PROMENADE.md)

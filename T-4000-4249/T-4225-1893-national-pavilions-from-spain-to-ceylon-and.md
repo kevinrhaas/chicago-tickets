@@ -26,3 +26,7 @@ decision_answer: null
 **Acceptance**
 
 Use the Union News lots for the sixteen neighbors of Germany and the period photographs or illustrations that can be identified for each. Keep uncertain elevations and identifications explicit. Verify the new entrances in both directions, picking, district batching and Full and Light views. Include references and limitations in the handover.
+
+[Reconstruction notes and checks](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/docs/RESEARCH/worlds-fairs/1893/NATIONAL-PAVILIONS.md)
+
+[Ten original photographs, with credits and file checksums](https://github.com/kevinrhaas/chicago-images/pull/26)

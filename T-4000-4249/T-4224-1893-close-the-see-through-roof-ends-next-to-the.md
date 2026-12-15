@@ -23,4 +23,8 @@ decision_answer: null
 
 1893 close the see-through roof ends next to the Germany Pavilion.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Check the original gabled and hipped roof forms in Full and Light from both ends with outward face tests. Repeat the 039° view over Germany and Spain. Keep the 1933 faces unchanged.
+
+[Reconstruction notes and checks](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/docs/RESEARCH/worlds-fairs/1893/NATIONAL-PAVILIONS.md)
