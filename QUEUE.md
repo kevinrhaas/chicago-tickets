@@ -282,3 +282,4 @@ T-4345 — Break up the flat fans in distant elm and broadleaf crowns
 T-4346 — Keep walking in stride while crowds load on cold streets
 T-4347 — 1893 fair visitors and staff at admissions, concessions and public walks
 T-4349 — Scatter summer visitors and staff the counters and entrances of the 1933 fair
+T-4350 — July 1 fair photographs and six visitor districts in 1893 and 1933. Refine the Court of Honor, Wooded Island, both Midways, Hall of Science and Sky Ride surroundings and track the photographic evidence per site.
