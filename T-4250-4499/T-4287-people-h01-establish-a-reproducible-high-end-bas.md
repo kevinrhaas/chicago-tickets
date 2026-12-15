@@ -45,3 +45,21 @@ The owner’s Mac handoff bundle contains Mac-tools/people-frames.mjs and its RE
 **Released 2026-12-15** (claim of Codex people audit — Mac harness 12/15/2026, 9:53:06 AM CT): First pass delivered for the Mac handoff. See the findings above and use the supplied Chicago-4D-People bundle. Remaining checks need hardware, visual review or integration. No code changes have shipped.
 
 **Released 2026-12-15** (claim of run 12/15/2026, 9:57:05 AM CT, by Mac hardware testing): M5 Max on AC, Metal Chromium 153, dev 6b51c2c1a9, 2560x1440 at 120 Hz fixed. Accepted 26 one-minute traces with no missing graphics assets. Full / existing Ultra warm submissions per second across three repeats each were Prairie 46.58 / 38.88, Lake 64.12 / 47.29, Fort 22.80 / 27.31 and Court House 19.75 / 17.05. All missed the proposed p95 and p99 thresholds. Prairie stalls up to 1.54 s Full and 1.31 s Ultra. Separate browser trace windows showed 57.75 / 55.11 presents per second. Timing varies with other work. A lighter Prairie Full control reached 60.55. Local People-Mac/HANDOFF.md, routes.csv, measurements.csv, presentation/intervals.csv and stalls.csv. Keep open for idle-machine repeats, stall attribution and 4K60 on a supported display.
+
+## Metal follow-up · 15 December 2026
+
+[PR #2978](https://github.com/kevinrhaas/chicago/pull/2978) at 05960244a,
+integrated as 96dcbbb5b. Metal on M5 Max, 48 GiB, macOS 26.6.2, AC,
+internal 120 Hz, Chromium 153.0.8010.12, 1280 × 720 at 2×, fixed Full.
+Three 60 s warm passes per route and mode plus one first Prairie entry per
+mode. The recorder rejected three initial Court House passes missing the
+room atlas. All three replacements used the verified published atlas.
+Full p95/p99 submission intervals in ms were 25.1/27.2 on Prairie,
+15.6/16.8 on Lake at Canal, 44.8/50.6 at the Fort and 71/126.6 at
+the Court House fire. Separate 15 s Full compositor traces averaged
+63.66, 77.14, 33.37 and 19.22 displayed frames/s respectively.
+
+No route met the proposed 1440p120 thresholds. Background loads varied
+between runs. Repeat under matched idle conditions and on a 4K60 display.
+The local People-Next folder holds routes.csv, measurements.csv, stalls.csv,
+presentation/intervals.csv, profiles.html and the original traces.

@@ -53,3 +53,17 @@ Keep this item open. The switch still changes the shoe silhouette and can
 show pale patches at the waistband and stocking gaps. Check contact on
 slopes, carried objects, turns and far cards. Local recordings remain on
 the Mac under People-Next/metal, with synchronized review.html.
+
+## Metal follow-up · 15 December 2026
+
+The [#2978](https://github.com/kevinrhaas/chicago/pull/2978) follow-up
+matched x positions and pose selection over 9,536 blended person-frames.
+A second 416-frame Metal course through two turns, three 16 cm steps and
+two far fades with a shoulder bundle retained a body and load in every
+frame on both e799fbf62 and 05960244a. A bundle anchor moved up to
+16.9 cm relative to the body during a switch (18.2 cm on the control).
+At frame 233 the lowest shoe vertex was about 16.8 cm below the sampled
+stair surface on both builds. This terrain fixture has no explicit foot
+constraints. Check foot placement on production stairs, the bundle anchor
+and the doubled silhouette within a dithered fade. Local paired video,
+frames and data are in People-Next/metal.

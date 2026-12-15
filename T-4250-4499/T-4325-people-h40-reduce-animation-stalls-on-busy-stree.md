@@ -53,3 +53,20 @@ bounds neither an individual operation nor total people time. The first
 Prairie Avenue colour pass fell below 2 ms in two prewarmed captures
 under load. Other stalls and latency to nearby detail still need analysis.
 Local results remain on the Mac under People-Next/cold and mips-boot.
+
+## Metal follow-up · 15 December 2026
+
+[PR #2978](https://github.com/kevinrhaas/chicago/pull/2978) landed as
+96dcbbb5b. Two cold pairs per route on M5 Max Metal showed the longest
+synchronous shared callback drop from 54.2 to 8.6 ms on Lake Street and
+44.7 to 10.0 ms on Prairie. Outdoor totals were 1,560 and 171.
+Median time until no shared bodies were waiting was 1.323 → 1.330 s and
+2.176 → 2.415 s. Two transient stand-ins differed in one Lake sample.
+
+One 1,172 ms Prairie submission gap ended before the first shared build.
+Cloth-worker replies continued during the gap. Two more traced pairs had
+worst gaps of 152.6–160.1 ms across both revisions. Cause still open.
+On the 1871 Court House fire pan the Full profile includes the close-actor
+build queue in 1,303 of 8,405 samples. Investigate that queue alongside
+the town render before changing crowd size or quality. Local People-Next
+holds the paired cold entries, profiles and frame timings.
