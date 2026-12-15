@@ -228,3 +228,4 @@ T-4224 — 1893 close the see-through roof ends next to the Germany Pavilion
 T-4225 — 1893 national pavilions from Spain to Ceylon and the Americas, restore sixteen exteriors from dated views
 T-4226 — 1893 shaded walks and benches around the lagoon pavilions
 T-4227 — 1893 fair canal crossings and Wooded Island access
+T-4228 — Check the 1893 and 1933 fair photographs against the built scenes and their sightlines
