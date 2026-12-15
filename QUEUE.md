@@ -280,3 +280,4 @@ T-4333 — 1893 fair walks: reconcile the 57 remaining endpoints with steps, doo
 T-4334 — 1933 model homes at walking height: refine the exhibition entrances, glazing and visible interiors
 T-4335 — 1893 Woodlawn and Hyde Park measured street fronts and lodging on 59th Street
 T-4336 — 1893 Prairie Avenue approaches and walking checks for reused house models
+T-4337 — Give 1871 pedestrians natural shopfront pauses and passing conversations
