@@ -1,7 +1,7 @@
 ---
 id: T-4289
 title: People H03 — Correct middle-distance stride and foot travel
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-15
 pr: 2974
 claimed_by: run 12/15/2026, 11:23:27 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-15T20:55:11Z
 claimed_run: Mac crowd continuity
 claimed_at: 2026-12-15T17:23:27.918Z
 decision: null

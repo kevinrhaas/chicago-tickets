@@ -1,7 +1,7 @@
 ---
 id: T-4335
 title: 1893 Woodlawn and Hyde Park measured street fronts and lodging on 59th Street
-state: review
+state: done
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-15
 pr: 2970
 claimed_by: run 12/15/2026, 10:41:59 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-15T20:56:22Z
 claimed_run: null
 claimed_at: 2026-12-15T16:41:59.739Z
 decision: null

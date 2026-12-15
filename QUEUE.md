@@ -182,8 +182,6 @@ T-4196 — 1871 vice districts from a period source: Wells Street, Conley's Patc
 # PEOPLE-REALISM.md maps the work and prerequisites. T-3553 retains H23. Reuse the completed portable human work.
 # Start together • Mac hardware, crowd stride, foot diagnostics and references
 T-4287 — People H01 — Establish a reproducible high-end baseline
-T-4289 — People H03 — Correct middle-distance stride and foot travel
-T-4339 — Fix the published browser failures on desktop and mobile for the people merge
 T-4290 — People H04 — Separate touchdown and toe-off from planted slip
 T-4288 — People H02 — Build a reference and review set
 # High-end settings, streaming and the first portrait pair
@@ -276,7 +274,5 @@ T-4331 — People H46 — Roll out and certify all four scenes
 # BLOCKED-TECH T-4175 (opened 2026-12-12, META) — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes pl…
 #     waits: Paused 2026-12-14 on Kevin's word (credits nearly out). P1-P5 done in PR #2931 (draft into dev; the gate and the smoke have not run). P6 ball players not done: the work so far is saved as a patch (/mnt/project-files/1871-story-places-T-4175/p6-ball-players-wip.patch: uniforms from period papers, bat/ball motions, a looping stage), not wired into the game or tested. The story-doc stand-ins were not started. There are no before/after pictures yet.
 T-4332 — 1893 Grand Basin sculpture and Court roof profiles from period photographs
-T-4335 — 1893 Woodlawn and Hyde Park measured street fronts and lodging on 59th Street
-T-4336 — 1893 Prairie Avenue approaches and walking checks for reused house models
 T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4338 — Ride the 1933 Greyhound buses, lagoon craft, electric rail, Sky Ride and Midway attractions using the shared boarding controls
