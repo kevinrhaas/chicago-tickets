@@ -281,3 +281,4 @@ T-4285 — Fix the 1835 lot fence visibility check from the Randolph and Wells a
 T-4286 — Give tree crowns, flower heads and the ground beneath them depth and seasonal detail in all six eras
 T-4332 — 1893 Grand Basin sculpture and Court roof profiles from period photographs
 T-4333 — 1893 fair walks: reconcile the 57 remaining endpoints with steps, doorways and pavilion walls
+T-4334 — 1933 model homes at walking height: refine the exhibition entrances, glazing and visible interiors
