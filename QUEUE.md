@@ -276,8 +276,6 @@ T-4331 — People H46 — Roll out and certify all four scenes
 #     waits: Paused 2026-12-14 on Kevin's word (credits nearly out). P1-P5 done in PR #2931 (draft into dev; the gate and the smoke have not run). P6 ball players not done: the work so far is saved as a patch (/mnt/project-files/1871-story-places-T-4175/p6-ball-players-wip.patch: uniforms from period papers, bat/ball motions, a looping stage), not wired into the game or tested. The story-doc stand-ins were not started. There are no before/after pictures yet.
 T-4286 — Give tree crowns, flower heads and the ground beneath them depth and seasonal detail in all six eras
 T-4332 — 1893 Grand Basin sculpture and Court roof profiles from period photographs
-T-4333 — 1893 fair walks: reconcile the 57 remaining endpoints with steps, doorways and pavilion walls
-T-4334 — 1933 model homes at walking height: refine the exhibition entrances, glazing and visible interiors
 T-4335 — 1893 Woodlawn and Hyde Park measured street fronts and lodging on 59th Street
 T-4336 — 1893 Prairie Avenue approaches and walking checks for reused house models
 T-4337 — Give 1871 pedestrians natural shopfront pauses and passing conversations
