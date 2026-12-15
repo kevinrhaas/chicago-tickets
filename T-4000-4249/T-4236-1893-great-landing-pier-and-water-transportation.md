@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 Great Landing Pier and water transportation.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Reconstruct the Great Landing Pier, shelters, passenger landings and returning sidewalk using contemporary sources. Verify July 1 operation separately from physical presence. Place documented transportation and mooring details, recording uncertainties and leaving navigation open.

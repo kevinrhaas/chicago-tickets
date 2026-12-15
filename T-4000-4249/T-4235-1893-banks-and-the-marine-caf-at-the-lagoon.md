@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 banks and the Marine Café at the lagoon.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Recheck Music Hall, Casino, Peristyle, Agriculture, Illinois, La Rábida, the fire and guard station and northern exhibits against the post-Water Gate shore. Document wet and dry boundaries. Restore the Marine Café from its photograph with roofs, terraces and an approach that meets the island crossing.

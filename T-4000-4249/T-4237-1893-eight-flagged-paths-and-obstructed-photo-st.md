@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 eight flagged paths and obstructed photo stations.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Reproduce the Transportation Annex, gallery, Colorado, New South Wales, Illinois, north and south Horticulture and Polish Café reports. Test the actual routes and note usable detours. Recheck Java, 60th Street and the conflicts around French Colonies, Anthropology, Agriculture, Cairo and Libbey. Mark a picture walkable only if tested on actual ground.

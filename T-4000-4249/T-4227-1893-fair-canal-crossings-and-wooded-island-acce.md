@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 fair canal crossings and Wooded Island access.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Recheck the three reported gaps by Electricity, the north canal and Machinery. Connect the walk network to opposite banks and Wooded Island, the Japanese exhibit and Fisheries. Test approaches, bridge railings and deck heights in Full and Light. Use the dated plan and mark inferred construction.
