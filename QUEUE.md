@@ -262,3 +262,4 @@ T-4255 — Chicago 1933 audit 50. Refine garden layouts, planting and shade stru
 T-4256 — Chicago 1933 audit 51. Check Glessner House in 1933 against dated views and restore the recessed arch, stonework and street elevation
 T-4257 — Chicago 1933 audit 52. Check the Keith House steps, front garden, roof and neighboring plots against 1933 evidence
 T-4258 — Chicago 1933 audit 53. Verify the Shortall–Gregory House grounds, entrance gate and side elevations as of July 1933
+T-4267 — Index the dated Chicago structure phases across years and distinguish known construction and loss from first and last sightings
