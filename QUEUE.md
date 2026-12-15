@@ -225,3 +225,4 @@ T-4274 — Check more 1871 and 1904 structures for July 1933 using the shared st
 T-4275 — Round the remaining naturally curved walks in the 1933 fair and keep the formal edges and entrances clear
 T-4276 — 1893 Court of Honor at street level, photographed entrance ornament and roof silhouettes
 T-4278 — Keep elm branches and leaves from looking like flat fans as the viewer moves away
+T-4279 — 1893 South Michigan, Wabash and State street walls from Congress toward Prairie Avenue
