@@ -278,3 +278,4 @@ T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4338 — Ride the 1933 Greyhound buses, lagoon craft, electric rail, Sky Ride and Midway attractions using the shared boarding controls
 T-4342 — 1893 cross-year structure evidence and Prairie Avenue lots, yards and entrances
 T-4343 — 1893 downtown commercial street fronts and transportation approaches
+T-4344 — 1893 Woodlawn directory checks, rear plots and the Marine Café waterfront
