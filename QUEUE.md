@@ -183,6 +183,7 @@ T-4196 — 1871 vice districts from a period source: Wells Street, Conley's Patc
 # Start together • Mac hardware, crowd stride, foot diagnostics and references
 T-4287 — People H01 — Establish a reproducible high-end baseline
 T-4289 — People H03 — Correct middle-distance stride and foot travel
+T-4339 — Fix the published browser failures on desktop and mobile for the people merge
 T-4290 — People H04 — Separate touchdown and toe-off from planted slip
 T-4288 — People H02 — Build a reference and review set
 # High-end settings, streaming and the first portrait pair
