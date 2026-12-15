@@ -250,3 +250,4 @@ T-4251 — Chicago 1933 audit 46. Verify unplaced concessions and restore docume
 T-4252 — Chicago 1933 audit 47. Refine Travel and Transport, Chrysler, GM, Air Show, railway displays and the pageant grandstand
 T-4253 — Chicago 1933 audit 48. Review waterfront reflections and nighttime light spill at the Electrical Group, entrances and shows
 T-4254 — Chicago 1933 audit 49. Reconcile surviving South Side building masses and Prairie Avenue infill against 1933 evidence
+T-4255 — Chicago 1933 audit 50. Refine garden layouts, planting and shade structures along the fair walks
