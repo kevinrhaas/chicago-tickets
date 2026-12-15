@@ -282,3 +282,4 @@ T-4336 — 1893 Prairie Avenue approaches and walking checks for reused house mo
 T-4337 — Give 1871 pedestrians natural shopfront pauses and passing conversations
 T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4338 — Ride the 1933 Greyhound buses, lagoon craft, electric rail, Sky Ride and Midway attractions using the shared boarding controls
+T-4340 — Both Midways at walking height on July 1, 1893 and 1933: photographed shopfronts, village entrances and show booths
