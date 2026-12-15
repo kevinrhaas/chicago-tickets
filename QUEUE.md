@@ -277,7 +277,6 @@ T-4331 — People H46 — Roll out and certify all four scenes
 T-4272 — Extend the July 1933 South Side streetscape with street-level detail on Prairie and Calumet using the evidence for each frontage
 T-4274 — Check more 1871 and 1904 structures for July 1933 using the shared structure registry, Sanborn sheets and directories
 T-4275 — Round the remaining naturally curved walks in the 1933 fair and keep the formal edges and entrances clear
-T-4285 — Fix the 1835 lot fence visibility check from the Randolph and Wells alley
 T-4286 — Give tree crowns, flower heads and the ground beneath them depth and seasonal detail in all six eras
 T-4332 — 1893 Grand Basin sculpture and Court roof profiles from period photographs
 T-4333 — 1893 fair walks: reconcile the 57 remaining endpoints with steps, doorways and pavilion walls

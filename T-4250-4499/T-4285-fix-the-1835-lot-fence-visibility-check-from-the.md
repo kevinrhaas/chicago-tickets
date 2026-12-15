@@ -1,7 +1,7 @@
 ---
 id: T-4285
 title: Fix the 1835 lot fence visibility check from the Randolph and Wells alley
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-15
 pr: 2965
 claimed_by: run 12/15/2026, 7:59:38 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-15T16:50:55Z
 claimed_run: null
 claimed_at: 2026-12-15T13:59:39.912Z
 decision: null
