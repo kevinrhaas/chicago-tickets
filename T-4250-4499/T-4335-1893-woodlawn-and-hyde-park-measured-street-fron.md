@@ -24,4 +24,6 @@ group: T-4335,T-4336
 
 1893 Woodlawn and Hyde Park measured street fronts and lodging on 59th Street.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Trace Hyde Park and Woodlawn lots against the 1895 Sanborn and 1893 address evidence. Show which numbers have period support, protect vacant stretches, refine domestic profiles and the 59th Street hotels, and check the streets in both detail modes. Leave Court geometry and mapped fair walks with T-4332 and T-4333. Recompile any shared 1893 context after integration.

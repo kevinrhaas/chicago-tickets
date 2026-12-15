@@ -24,4 +24,6 @@ group: T-4335,T-4336
 
 1893 Prairie Avenue approaches and walking checks for reused house models.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Check the 69 downtown Prairie models without a stair grid against the reused geometry. Provide walkable entrances where the source meshes support them, record limits and exercise the approaches with the real walker. Leave other years and people unchanged.
