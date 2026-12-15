@@ -1,7 +1,7 @@
 ---
 id: T-4266
 title: 1893 remaining exhibits, source register and July opening evidence
-state: claimed
+state: review
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-14
 closed: null
-pr: null
+pr: 2954
 claimed_by: 1893 exhibit register 12/14/2026, 10:52:41 PM CT
 blocked_on: null
 needs_bake: false
