@@ -228,3 +228,4 @@ T-4279 — 1893 South Michigan, Wabash and State street walls from Congress towa
 T-4281 — 1893 Illinois Central Station and the Twelfth Street lakefront approach
 T-4283 — Inspect and improve the 1893 and 1933 waterfront at walking height, including pier, landing, vessel and bridge details
 T-4284 — Walk the full 1893 fair path register and repair the six water approaches at the Court, South Pond and La Rábida
+T-4285 — Fix the 1835 lot fence visibility check from the Randolph and Wells alley
