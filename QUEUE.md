@@ -264,3 +264,4 @@ T-4257 — Chicago 1933 audit 52. Check the Keith House steps, front garden, roo
 T-4258 — Chicago 1933 audit 53. Verify the Shortall–Gregory House grounds, entrance gate and side elevations as of July 1933
 T-4267 — Index the dated Chicago structure phases across years and distinguish known construction and loss from first and last sightings
 T-4268 — Reuse documented 1871 and 1904 Chicago buildings on the 1933 map, with dated survival and material evidence
+T-4269 — Check 1871 and 1904 street alignments against the 1933 city and restore supported missing connections
