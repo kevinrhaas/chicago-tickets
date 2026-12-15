@@ -23,4 +23,19 @@ decision_answer: null
 
 Keep walking in stride while crowds load on cold streets.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Continue from #2974 with the matching T-4318 and T-4325 follow-up. On Full,
+keep drawn stride error below 5% and root error below 5 cm through straight
+handoffs. Require a single forward-moving body on every measured frame.
+Check both controlled rates and a Metal display running at 120 Hz.
+
+Break up simultaneous cold body builds without leaving pedestrians waiting
+behind close rigs. Check arrival times and the slowest turns on the same
+street. Retain counts, detail, garment simulation, animation data and card
+images. Exercise cancellation, both published viewports, the full regression
+gate and the PR checks before merging to dev.
+
+Keep broader motion, device and sustained frame-budget requirements on
+T-4318 and T-4325 open. The display refresh rate alone cannot establish
+scene performance.
