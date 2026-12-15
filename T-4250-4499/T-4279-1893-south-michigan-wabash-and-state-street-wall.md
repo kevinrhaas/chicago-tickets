@@ -31,3 +31,5 @@ Reconstruct State, Wabash and Michigan from Congress to Sixteenth with road conn
 **Coordination**
 
 This pair covers the separate 1893 downtown scene south of Congress. T-4276 retains the Court buildings. T-4283 retains the Jackson Park waterways. No changes here to 1933, the shared tree shader or those fairground exhibits.
+
+Published 1893 downtown arrivals passed at 390 × 780 and 1280 × 800. Both visits covered eight stops in both directions. For T-4285, a separate published dev control at 50eb8a3353 reproduced the 1835 mobile alley result exactly (mean 0.27, worst 8, Chromium 1194). The downtown changes give the same reading. Leaving that unrelated fix with the T-4285 group.
