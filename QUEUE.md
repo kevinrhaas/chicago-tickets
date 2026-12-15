@@ -223,4 +223,5 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 T-4215 — 1933 fair photo matches for the museum campus, GM, island, cabins, model homes and pavilions
 T-4216 — 1933 after dark, light the photographed exhibit facades and fairground lamps
 T-4220 — 1933 Midway rides, miniature village gate and Dance Ship from street photographs
+T-4222 — Chicago 1933 lagoon walk photo study of Sky Ride cars and decks, Adler zodiac, Jehol roofs, bridge carpentry and platform trains
 T-4221 — 1893 Water Gate: reconcile the banks, reconstruct both crossings, walk the promenade and restore the dedications
