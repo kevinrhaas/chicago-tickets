@@ -23,4 +23,6 @@ decision_answer: null
 
 Inspect and improve the 1893 and 1933 waterfront at walking height, including pier, landing, vessel and bridge details.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Compare the water crossings, launches and passenger landings at both July fairs with period views and contemporary accounts. Improve the visible waterfront details on both sides of the lagoon walks and at the 1893 lake pier. Separate estimates from date evidence. Verify crossing and boarding routes in both directions, include both detail levels and check published walking views on mobile and desktop. Preserve existing paths, dates and visitor access and exclude people.
