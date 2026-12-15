@@ -1,7 +1,7 @@
 ---
 id: T-4287
 title: People H01 — Establish a reproducible high-end baseline
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/15/2026, 9:57:05 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: Mac hardware testing
-claimed_at: 2026-12-15T15:57:06.615Z
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -43,3 +43,5 @@ P0 · Performance · 4D Chicago people audit, 2026-12-15. [Programme and handoff
 The owner’s Mac handoff bundle contains Mac-tools/people-frames.mjs and its README. This runner counts successful town scene submissions at normal browser pacing and records route, resolution, actor detail and stalls. Synthetic browser checks passed. Run Full first on clean dev, then pair Ultra on eligible hardware. Record a separate presentation trace. No Mac timings or release verdict yet.
 
 **Released 2026-12-15** (claim of Codex people audit — Mac harness 12/15/2026, 9:53:06 AM CT): First pass delivered for the Mac handoff. See the findings above and use the supplied Chicago-4D-People bundle. Remaining checks need hardware, visual review or integration. No code changes have shipped.
+
+**Released 2026-12-15** (claim of run 12/15/2026, 9:57:05 AM CT, by Mac hardware testing): M5 Max on AC, Metal Chromium 153, dev 6b51c2c1a9, 2560x1440 at 120 Hz fixed. Accepted 26 one-minute traces with no missing graphics assets. Full / existing Ultra warm submissions per second across three repeats each were Prairie 46.58 / 38.88, Lake 64.12 / 47.29, Fort 22.80 / 27.31 and Court House 19.75 / 17.05. All missed the proposed p95 and p99 thresholds. Prairie stalls up to 1.54 s Full and 1.31 s Ultra. Separate browser trace windows showed 57.75 / 55.11 presents per second. Timing varies with other work. A lighter Prairie Full control reached 60.55. Local People-Mac/HANDOFF.md, routes.csv, measurements.csv, presentation/intervals.csv and stalls.csv. Keep open for idle-machine repeats, stall attribution and 4K60 on a supported display.
