@@ -1,7 +1,7 @@
 ---
 id: T-4284
 title: Walk the full 1893 fair path register and repair the six water approaches at the Court, South Pond and La Rábida
-state: claimed
+state: review
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-15
 closed: null
-pr: null
+pr: 2961
 claimed_by: run 12/15/2026, 7:02:48 AM CT
 blocked_on: null
 needs_bake: false
