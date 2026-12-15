@@ -236,6 +236,7 @@ T-4233 — Check both fair environments against July 1 of 1893 and 1933
 T-4235 — 1893 banks and the Marine Café at the lagoon
 T-4236 — 1893 Great Landing Pier and water transportation
 T-4237 — 1893 eight flagged paths and obstructed photo stations
+T-4260 — 1893 state buildings, independent plans and elevations
 T-4259 — 1893 Intramural Railway, Union terminal and railway exhibits
 T-4238 — Chicago 1933 audit 30–33 and 57. Reconcile the western gallery, lagoon, island and village paths and retest the 59 reported walking exceptions
 T-4240 — Chicago 1933 audit 34. Place the five lagoon shuttle landings, launches, gondolas and verified expedition mooring
