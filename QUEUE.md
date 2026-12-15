@@ -280,3 +280,4 @@ T-4275 — Round the remaining naturally curved walks in the 1933 fair and keep 
 T-4285 — Fix the 1835 lot fence visibility check from the Randolph and Wells alley
 T-4286 — Give tree crowns, flower heads and the ground beneath them depth and seasonal detail in all six eras
 T-4332 — 1893 Grand Basin sculpture and Court roof profiles from period photographs
+T-4333 — 1893 fair walks: reconcile the 57 remaining endpoints with steps, doorways and pavilion walls
