@@ -1,7 +1,7 @@
 ---
 id: T-4222
 title: Chicago 1933 lagoon walk photo study of Sky Ride cars and decks, Adler zodiac, Jehol roofs, bridge carpentry and platform trains
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-14
 closed: null
-pr: null
+pr: 2952
 claimed_by: run 12/14/2026, 6:23:36 PM CT
 blocked_on: null
 needs_bake: false
