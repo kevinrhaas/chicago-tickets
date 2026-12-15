@@ -19,6 +19,7 @@ claimed_run: null
 claimed_at: 2026-12-15T16:41:10.469Z
 decision: null
 decision_answer: null
+group: T-4334,T-4333
 ---
 
 1933 model homes at walking height: refine the exhibition entrances, glazing and visible interiors.
