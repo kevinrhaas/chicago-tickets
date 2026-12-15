@@ -37,3 +37,7 @@ P0 · Performance · 4D Chicago people audit, 2026-12-15. [Programme and handoff
 
 - [ ] Three 60 s traces per route and target device include frame intervals, people counts by tier, residency, stalls and clock alignment. Identify software renderers and reject their speed results.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## First pass · 2026-12-15 · dev 6b51c2c1a9
+
+The owner’s Mac handoff bundle contains Mac-tools/people-frames.mjs and its README. This runner counts successful town scene submissions at normal browser pacing and records route, resolution, actor detail and stalls. Synthetic browser checks passed. Run Full first on clean dev, then pair Ultra on eligible hardware. Record a separate presentation trace. No Mac timings or release verdict yet.

@@ -29,7 +29,7 @@ P1 · Rendering · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 **Baseline** — Standard and strong desktops use Full with different sharpness and worker settings. Pose strides, hair budgets and card poses constrain motion. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/renderers/web/js/device-profile.js#L241-L253). Recheck current dev. Reuse [T-3555](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3500-3749/T-3555-a-living-town-at-a-phone-s-cost-far-people-as-im.md).
 
-**Work** — Interpolate skipped actor poses at display time. Test directional atlas resolution and more walk poses only where visible. Include run, stop, carried object and seated silhouettes as needed. 
+**Work** — Interpolate skipped actor poses at display time. Test directional atlas resolution and more walk poses only where visible. Include run, stop, carried object and seated silhouettes as needed.
 
 **Start in** [crowd.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/crowd.js).
 

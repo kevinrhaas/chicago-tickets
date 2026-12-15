@@ -29,7 +29,7 @@ P1 · Rigging · 4D Chicago people audit, 2026-12-15. [Programme and handoffs](.
 
 **Baseline** — Full admits four expressive heads with six runtime fields. Expressions operate within 8 m. Test head priority and transitions. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/renderers/web/js/human-expression.js#L28-L36). Recheck current dev. Reuse [T-3902](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3750-3999/T-3902-natural-human-expressions-with-coordinated-eyes-.md).
 
-**Work** — Extend the six runtime fields with independent upper and lower lips, asymmetric brows, cheeks and eyelid correctives. Separate expression and speech controls. Provide expressive headroom for staged groups. 
+**Work** — Extend the six runtime fields with independent upper and lower lips, asymmetric brows, cheeks and eyelid correctives. Separate expression and speech controls. Provide expressive headroom for staged groups.
 
 **Start in** [human-expression.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/human-expression.js).
 

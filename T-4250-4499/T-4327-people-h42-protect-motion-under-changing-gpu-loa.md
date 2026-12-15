@@ -29,7 +29,7 @@ P1 · Performance · 4D Chicago people audit, 2026-12-15. [Programme and handoff
 
 **Baseline** — Software rendering cannot certify desktop performance. Use real hardware counters and vsync traces with the full town rendered. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/tools/measure_frame_costs.mjs#L1-L32). Recheck current dev. Reuse [T-3555](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3500-3749/T-3555-a-living-town-at-a-phone-s-cost-far-people-as-im.md).
 
-**Work** — Use rolling frame-time headroom to stage optional detail changes with cooldown. Preserve the speaker and moving bodies. Expose real render dimensions, pose rate and governor transitions. 
+**Work** — Use rolling frame-time headroom to stage optional detail changes with cooldown. Preserve the speaker and moving bodies. Expose real render dimensions, pose rate and governor transitions.
 
 **Start in** [frame-governor.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/frame-governor.js).
 

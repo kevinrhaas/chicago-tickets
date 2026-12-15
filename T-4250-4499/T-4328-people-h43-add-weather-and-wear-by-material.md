@@ -29,7 +29,7 @@ P2 · Look development · 4D Chicago people audit, 2026-12-15. [Programme and ha
 
 **Baseline** — Full detail portraits show hard hair edges, low eye contrast, broad flat materials and angular costume seams. See the paired audit plates. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/renderers/web/js/human-skin.js#L1791-L1809). Recheck current dev. Reuse [T-3856](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3750-3999/T-3856-1871-in-every-season-snow-on-its-streets-and-pla.md).
 
-**Work** — Blend plausible dampness, dust, mud and wear by surface, garment construction and exposure. Match era, season and work. Keep variation deterministic and restrained. 
+**Work** — Blend plausible dampness, dust, mud and wear by surface, garment construction and exposure. Match era, season and work. Keep variation deterministic and restrained.
 
 **Start in** [fabric.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/fabric.js).
 

@@ -29,7 +29,7 @@ P1 · Performance · 4D Chicago people audit, 2026-12-15. [Programme and handoff
 
 **Baseline** — 35 non-fixture LOD0 exports share 56 joints and three face targets. 32 have only idle and walk embedded. Runtime layers add behaviour. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/tools/human_export.py). Recheck current dev. Reuse [T-3555](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3500-3749/T-3555-a-living-town-at-a-phone-s-cost-far-people-as-im.md).
 
-**Work** — Investigate higher LOD3 triangle counts for Bardwell and the anonymous driver. Compare skinning, batch count and material cost. Share immutable geometry, pack textures and track GPU allocations. 
+**Work** — Investigate higher LOD3 triangle counts for Bardwell and the anonymous driver. Compare skinning, batch count and material cost. Share immutable geometry, pack textures and track GPU allocations.
 
 **Start in** [human_export.py](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/tools/human_export.py).
 

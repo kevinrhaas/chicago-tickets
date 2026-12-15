@@ -29,7 +29,7 @@ P1 · Animation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 **Baseline** — Near gait passes the planted-foot unit checks. A separate 8 mm proximity window also counts movement at contact boundaries. Validate by phase. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/tools/human_walk_strip.html#L231-L275). Recheck current dev. Reuse [T-3904](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3750-3999/T-3904-keep-planted-human-shoes-grounded-through-walkin.md).
 
-**Work** — Plan a stopping foot, braking distance and lead leg. Blend by velocity and stance across walk, jog, run and planted turns. Use pelvis and torso anticipation on short paths and reversals. 
+**Work** — Plan a stopping foot, braking distance and lead leg. Blend by velocity and stance across walk, jog, run and planted turns. Use pelvis and torso anticipation on short paths and reversals.
 
 **Start in** [humans.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/humans.js).
 

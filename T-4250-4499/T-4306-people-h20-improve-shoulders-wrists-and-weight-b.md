@@ -29,7 +29,7 @@ P1 · Rigging · 4D Chicago people audit, 2026-12-15. [Programme and handoffs](.
 
 **Baseline** — 35 non-fixture LOD0 exports share 56 joints and three face targets. 32 have only idle and walk embedded. Runtime layers add behaviour. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/tools/human_export.py). Recheck current dev. Reuse [T-3903](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3750-3999/T-3903-natural-carrying-thumbs-and-seated-driver-finger.md).
 
-**Work** — Add pose-space correctives or twist support for arms, shoulders, pelvis and knees while preserving the 56-joint contract for existing exports. Align skin, gloves and sleeve weights. 
+**Work** — Add pose-space correctives or twist support for arms, shoulders, pelvis and knees while preserving the 56-joint contract for existing exports. Align skin, gloves and sleeve weights.
 
 **Start in** [human_export.py](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/tools/human_export.py).
 

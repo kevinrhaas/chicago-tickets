@@ -29,7 +29,7 @@ P1 · Animation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 **Baseline** — 35 non-fixture LOD0 exports share 56 joints and three face targets. 32 have only idle and walk embedded. Runtime layers add behaviour. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/tools/human_export.py). Recheck current dev. Reuse [T-3554](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3500-3749/T-3554-everyday-motion-for-people-exported-talk-gesture.md).
 
-**Work** — Capture or license full-body idle, slow, brisk, loaded walk, run, pivots, reach and seated transitions. Fit the shared rig. Store speed, contacts, root track, phase markers and rights. 
+**Work** — Capture or license full-body idle, slow, brisk, loaded walk, run, pivots, reach and seated transitions. Fit the shared rig. Store speed, contacts, root track, phase markers and rights.
 
 **Start in** [human-gait.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/human-gait.js).
 

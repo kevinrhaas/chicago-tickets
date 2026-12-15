@@ -29,7 +29,7 @@ P1 · Rendering · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 **Baseline** — The middle crowd advances 181.25 mm per sample at default pace. On four adult meshes the near-ground surface retreats only about 90 mm. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/renderers/web/js/crowd.js#L530-L532). Recheck current dev. Reuse [T-3555](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3500-3749/T-3555-a-living-town-at-a-phone-s-cost-far-people-as-im.md).
 
-**Work** — Transfer contact foot, phase, pace, heading, outfit, carried items and ground height between actor, shared mesh and card. Blend by projected size with hysteresis. Reconcile dev overlap slots. 
+**Work** — Transfer contact foot, phase, pace, heading, outfit, carried items and ground height between actor, shared mesh and card. Blend by projected size with hysteresis. Reconcile dev overlap slots.
 
 **Start in** [crowd-walkers.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/crowd-walkers.js).
 

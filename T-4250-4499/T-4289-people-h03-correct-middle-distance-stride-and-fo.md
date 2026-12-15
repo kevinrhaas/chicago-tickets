@@ -37,3 +37,7 @@ P0 · Animation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 - [ ] All eligible bodies pass a shoe-only test at 0.8, 1.25 and 1.6 m/s with three scales. Median loaded-sole travel under 10 mm per 1/8 cycle at default pace, no cadence doubling or run regression. Verify walking past 28 m.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## First pass · 2026-12-15 · dev 6b51c2c1a9
+
+A local candidate in the Mac handoff (Patches/T-4289.patch) bakes the procedural walk, stores body stride and scales phase with actual travel. SHA-256 4f0570bd9904a82b660b7ad8713151022242f8bed7a16d4c855e7e907ef73940. A CPU test of 35 bodies × 3 scales × 3 speeds passed. The largest per-body median horizontal footwear drift was 1.75 mm per interval across the tested scales. 11,735 crowd checks and 68 fire checks passed. Idle and run texture samples matched across all 35 bodies. Confirm first-load construction cost and walking transitions around 28 m on hardware. This patch has not landed. Check for concurrent work before applying it.

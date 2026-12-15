@@ -29,7 +29,7 @@ P1 · Rendering · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 **Baseline** — Full detail portraits show hard hair edges, low eye contrast, broad flat materials and angular costume seams. See the paired audit plates. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/renderers/web/js/human-skin.js#L1791-L1809). Recheck current dev. Reuse [T-3792](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3750-3999/T-3792-scalable-period-hair-with-controlled-motion-and-.md).
 
-**Work** — Compare filtered alpha coverage and improved sampling against existing multisampling. Prototype temporal resolve only with accurate previous skinned poses, disocclusion resets and cut detection. 
+**Work** — Compare filtered alpha coverage and improved sampling against existing multisampling. Prototype temporal resolve only with accurate previous skinned poses, disocclusion resets and cut detection.
 
 **Start in** [main.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/main.js).
 

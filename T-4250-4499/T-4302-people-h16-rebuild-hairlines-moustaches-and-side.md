@@ -29,7 +29,7 @@ P1 · Groom art · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 **Baseline** — Full detail portraits show hard hair edges, low eye contrast, broad flat materials and angular costume seams. See the paired audit plates. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/renderers/web/js/human-skin.js#L1791-L1809). Recheck current dev. Reuse [T-3792](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3750-3999/T-3792-scalable-period-hair-with-controlled-motion-and-.md).
 
-**Work** — Layer tapered groom cards or strand clusters over scalp coverage. Break up hard outlines and density. Align highlights with fibres. Bind facial hair to deforming skin. 
+**Work** — Layer tapered groom cards or strand clusters over scalp coverage. Break up hard outlines and density. Align highlights with fibres. Bind facial hair to deforming skin.
 
 **Start in** [human-hair.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/human-hair.js).
 

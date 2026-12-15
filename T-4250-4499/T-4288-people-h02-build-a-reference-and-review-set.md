@@ -29,7 +29,7 @@ P0 · Art direction · 4D Chicago people audit, 2026-12-15. [Programme and hando
 
 **Baseline** — Full detail portraits show hard hair edges, low eye contrast, broad flat materials and angular costume seams. See the paired audit plates. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/renderers/web/js/human-skin.js#L1791-L1809). Recheck current dev. Reuse [T-3417](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3250-3499/T-3417-a-paired-still-acceptance-rig-for-people-referen.md).
 
-**Work** — Match lenses, lighting and scale for John, Frances, Mary, a labourer, a settler and a child. Add a 1871 street group. Use dated records for dress and licensed living references for movement. 
+**Work** — Match lenses, lighting and scale for John, Frances, Mary, a labourer, a settler and a child. Add a 1871 street group. Use dated records for dress and licensed living references for movement.
 
 **Start in** [people_match.mjs](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/tools/people_match.mjs).
 
@@ -37,3 +37,7 @@ P0 · Art direction · 4D Chicago people audit, 2026-12-15. [Programme and hando
 
 - [ ] Archive front, side, three-quarter, rear, talk and walk views at 1.5, 3 and 10 m with evidence grades. Two reviewers agree on the top visible errors per role.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## First pass · 2026-12-15 · dev 6b51c2c1a9
+
+Reference-review.md and reference-capture.mjs in the Mac handoff cover six role instances and a separate 1871 State Street view. Two software-rendered smoke shots passed, Mary talking at 1.5 m and Isabella walking at 3 m. Remaining work includes 108 stage views, the group check, licensed movement comparisons and two independent reviews.

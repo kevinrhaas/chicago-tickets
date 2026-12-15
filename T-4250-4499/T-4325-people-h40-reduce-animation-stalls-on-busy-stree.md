@@ -29,7 +29,7 @@ P1 · Performance · 4D Chicago people audit, 2026-12-15. [Programme and handoff
 
 **Baseline** — Software rendering cannot certify desktop performance. Use real hardware counters and vsync traces with the full town rendered. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/tools/measure_frame_costs.mjs#L1-L32). Recheck current dev. Reuse [T-3555](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3500-3749/T-3555-a-living-town-at-a-phone-s-cost-far-people-as-im.md).
 
-**Work** — Profile skeleton, variation, cloth, expression and preparation time separately. Pool scratch state, schedule jobs and move measured bottlenecks to workers where beneficial. Preserve interaction and near-pose frequency. 
+**Work** — Profile skeleton, variation, cloth, expression and preparation time separately. Pool scratch state, schedule jobs and move measured bottlenecks to workers where beneficial. Preserve interaction and near-pose frequency.
 
 **Start in** [humans.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/humans.js).
 

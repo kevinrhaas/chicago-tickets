@@ -29,7 +29,7 @@ P1 · Character art · 4D Chicago people audit, 2026-12-15. [Programme and hando
 
 **Baseline** — Full detail portraits show hard hair edges, low eye contrast, broad flat materials and angular costume seams. See the paired audit plates. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/renderers/web/js/human-skin.js#L1791-L1809). Recheck current dev. Reuse [T-3836](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3750-3999/T-3836-realistic-human-eyes-visible-pupils-natural-eyel.md).
 
-**Work** — Fit cornea, iris depth, sclera shading, tear line and lid contact. Derive catchlights from actual light sources. Include spectacles, lashes and hat occlusion. 
+**Work** — Fit cornea, iris depth, sclera shading, tear line and lid contact. Derive catchlights from actual light sources. Include spectacles, lashes and hat occlusion.
 
 **Start in** [human-skin.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/human-skin.js).
 

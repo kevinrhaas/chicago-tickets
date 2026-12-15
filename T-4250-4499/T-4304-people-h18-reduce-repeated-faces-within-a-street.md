@@ -29,7 +29,7 @@ P1 · Population · 4D Chicago people audit, 2026-12-15. [Programme and handoffs
 
 **Baseline** — The rollout fixture assigns 50 distinct generic faces to 1,046 generic people from a catalogue of 320. Measure local repetition in scenes. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/tools/test_photo_face_rollout.mjs#L41-L62). Recheck current dev. Reuse [T-3556](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3500-3749/T-3556-put-everyone-of-1835-in-the-town-with-a-day-as-1.md).
 
-**Work** — Measure repeated face, build, wardrobe and gait combinations among neighbours by year. Widen compatible licensed options for generic residents. Store stable assignments and protect chosen likenesses. 
+**Work** — Measure repeated face, build, wardrobe and gait combinations among neighbours by year. Widen compatible licensed options for generic residents. Store stable assignments and protect chosen likenesses.
 
 **Start in** [human-variation.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/human-variation.js).
 

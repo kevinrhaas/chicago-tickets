@@ -29,7 +29,7 @@ P1 · Look development · 4D Chicago people audit, 2026-12-15. [Programme and ha
 
 **Baseline** — Full detail portraits show hard hair edges, low eye contrast, broad flat materials and angular costume seams. See the paired audit plates. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/renderers/web/js/human-skin.js#L1791-L1809). Recheck current dev. Reuse [T-3881](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3750-3999/T-3881-moderate-photographic-skin-mottling-and-join-fac.md).
 
-**Work** — Author calibrated albedo, micro-normal, roughness and thickness data. Compare energy-bounded diffusion and ear transmission options. Carry the same colour model into neck, hands and ears. 
+**Work** — Author calibrated albedo, micro-normal, roughness and thickness data. Compare energy-bounded diffusion and ear transmission options. Carry the same colour model into neck, hands and ears.
 
 **Start in** [human-skin.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/human-skin.js).
 

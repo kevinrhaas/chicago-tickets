@@ -29,7 +29,7 @@ P1 · Technical art · 4D Chicago people audit, 2026-12-15. [Programme and hando
 
 **Baseline** — Standard and strong desktops use Full with different sharpness and worker settings. Pose strides, hair budgets and card poses constrain motion. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/renderers/web/js/device-profile.js#L241-L253). Recheck current dev. Reuse [T-3905](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3750-3999/T-3905-fill-interior-scalp-gaps-while-preserving-natura.md).
 
-**Work** — Scale hair budgets by projected coverage. Constrain loose ends near ears, collar and hat. Dampen by length and attachment. Blend budget changes rather than resetting the spring. 
+**Work** — Scale hair budgets by projected coverage. Constrain loose ends near ears, collar and hat. Dampen by length and attachment. Blend budget changes rather than resetting the spring.
 
 **Start in** [human-hair-dynamics.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/human-hair-dynamics.js).
 

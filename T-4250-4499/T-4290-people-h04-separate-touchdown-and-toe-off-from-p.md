@@ -37,3 +37,7 @@ P0 · Animation QA · 4D Chicago people audit, 2026-12-15. [Programme and handof
 
 - [ ] At 30, 60 and 120 Hz report maximum and p95 slip by phase on all bodies. Keep existing 4 mm turn test. Classify every event over 10 mm against 0.25× playback before changing the solver.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## First pass · 2026-12-15 · dev 6b51c2c1a9
+
+The Mac handoff contains a diagnostics-only candidate (Patches/T-4290.patch) and First-pass/T-4290/phase-summary.csv. At 30, 60 and 120 Hz on John and Mary, the largest loaded per-interval median shoe movement was 0.437 mm. Of 97 flagged segments, 70 were near-ground swing and 27 crossed phase boundaries. None was a steady loaded segment. The close gait solver is unchanged. Check the remaining 33 bodies and review flagged segments visually at quarter speed. No code PR yet.

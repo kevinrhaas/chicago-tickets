@@ -29,7 +29,7 @@ P1 · Audio animation · 4D Chicago people audit, 2026-12-15. [Programme and han
 
 **Baseline** — Tour host jaw follows voice level or an automatic beat. Timed word shapes need a new input. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/renderers/web/js/jaunt-hosts.js#L28-L35). Recheck current dev. Reuse [T-3554](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3500-3749/T-3554-everyday-motion-for-people-exported-talk-gesture.md).
 
-**Work** — Generate reviewed phoneme timings per voiced track, map to mouth shapes and blend neighbouring sounds. Add jaw, teeth and tongue articulation. Keep amplitude fallback for unaligned audio. 
+**Work** — Generate reviewed phoneme timings per voiced track, map to mouth shapes and blend neighbouring sounds. Add jaw, teeth and tongue articulation. Keep amplitude fallback for unaligned audio.
 
 **Start in** [jaunt-hosts.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/jaunt-hosts.js).
 
