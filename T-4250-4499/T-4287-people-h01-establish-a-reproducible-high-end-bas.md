@@ -1,7 +1,7 @@
 ---
 id: T-4287
 title: People H01 — Establish a reproducible high-end baseline
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: Codex people audit — Mac harness 12/15/2026, 9:53:06 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-15T15:53:08.052Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -41,3 +41,5 @@ P0 · Performance · 4D Chicago people audit, 2026-12-15. [Programme and handoff
 ## First pass · 2026-12-15 · dev 6b51c2c1a9
 
 The owner’s Mac handoff bundle contains Mac-tools/people-frames.mjs and its README. This runner counts successful town scene submissions at normal browser pacing and records route, resolution, actor detail and stalls. Synthetic browser checks passed. Run Full first on clean dev, then pair Ultra on eligible hardware. Record a separate presentation trace. No Mac timings or release verdict yet.
+
+**Released 2026-12-15** (claim of Codex people audit — Mac harness 12/15/2026, 9:53:06 AM CT): First pass delivered for the Mac handoff. See the findings above and use the supplied Chicago-4D-People bundle. Remaining checks need hardware, visual review or integration. No code changes have shipped.

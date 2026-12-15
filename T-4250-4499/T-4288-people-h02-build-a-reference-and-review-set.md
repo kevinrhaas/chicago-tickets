@@ -1,7 +1,7 @@
 ---
 id: T-4288
 title: People H02 — Build a reference and review set
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: Codex people audit — shot matrix 12/15/2026, 9:53:12 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-15T15:53:13.654Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -41,3 +41,5 @@ P0 · Art direction · 4D Chicago people audit, 2026-12-15. [Programme and hando
 ## First pass · 2026-12-15 · dev 6b51c2c1a9
 
 Reference-review.md and reference-capture.mjs in the Mac handoff cover six role instances and a separate 1871 State Street view. Two software-rendered smoke shots passed, Mary talking at 1.5 m and Isabella walking at 3 m. Remaining work includes 108 stage views, the group check, licensed movement comparisons and two independent reviews.
+
+**Released 2026-12-15** (claim of Codex people audit — shot matrix 12/15/2026, 9:53:12 AM CT): First pass delivered for the Mac handoff. See the findings above and use the supplied Chicago-4D-People bundle. Remaining checks need hardware, visual review or integration. No code changes have shipped.
