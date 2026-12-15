@@ -1,7 +1,7 @@
 ---
 id: T-4346
 title: Keep walking in stride while crowds load on cold streets
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-15
 pr: 2978
 claimed_by: run 12/15/2026, 3:47:42 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-15T23:28:56Z
 claimed_run: People cold walks
 claimed_at: 2026-12-15T21:47:43.207Z
 decision: null
