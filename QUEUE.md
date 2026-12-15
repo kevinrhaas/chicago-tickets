@@ -274,9 +274,6 @@ T-4331 — People H46 — Roll out and certify all four scenes
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 # BLOCKED-TECH T-4175 (opened 2026-12-12, META) — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes pl…
 #     waits: Paused 2026-12-14 on Kevin's word (credits nearly out). P1-P5 done in PR #2931 (draft into dev; the gate and the smoke have not run). P6 ball players not done: the work so far is saved as a patch (/mnt/project-files/1871-story-places-T-4175/p6-ball-players-wip.patch: uniforms from period papers, bat/ball motions, a looping stage), not wired into the game or tested. The story-doc stand-ins were not started. There are no before/after pictures yet.
-T-4272 — Extend the July 1933 South Side streetscape with street-level detail on Prairie and Calumet using the evidence for each frontage
-T-4274 — Check more 1871 and 1904 structures for July 1933 using the shared structure registry, Sanborn sheets and directories
-T-4275 — Round the remaining naturally curved walks in the 1933 fair and keep the formal edges and entrances clear
 T-4286 — Give tree crowns, flower heads and the ground beneath them depth and seasonal detail in all six eras
 T-4332 — 1893 Grand Basin sculpture and Court roof profiles from period photographs
 T-4333 — 1893 fair walks: reconcile the 57 remaining endpoints with steps, doorways and pavilion walls
