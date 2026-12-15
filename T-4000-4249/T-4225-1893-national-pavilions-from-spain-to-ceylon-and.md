@@ -1,7 +1,7 @@
 ---
 id: T-4225
 title: 1893 national pavilions from Spain to Ceylon and the Americas, restore sixteen exteriors from dated views
-state: claimed
+state: review
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-14
 closed: null
-pr: null
+pr: 2950
 claimed_by: 1893 crossings 12/14/2026, 8:24:06 PM CT
 blocked_on: null
 needs_bake: false
@@ -19,6 +19,7 @@ claimed_run: null
 claimed_at: 2026-12-15T02:24:06.949Z
 decision: null
 decision_answer: null
+group: T-4224,T-4225,T-4226
 ---
 
 1893 national pavilions from Spain to Ceylon and the Americas, restore sixteen exteriors from dated views.
