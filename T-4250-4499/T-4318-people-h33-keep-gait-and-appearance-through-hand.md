@@ -37,3 +37,19 @@ P1 · Rendering · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 - [ ] Cross both boundaries in both directions twenty times, including camera reversal. Zero lost or doubled frames, outfit changes or reversed steps. At near handoff foot phase difference under 5% of cycle and root error below 5 cm.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## 15 December 2026 · Straight walks after T-4289
+
+[T-4346, PR #2978](https://github.com/kevinrhaas/chicago/pull/2978) tests
+the Full shared mesh and close rig on level ground. Commit 05960244a
+on Apple M5 Max, Chromium 153 ANGLE Metal, internal display set to 120 Hz.
+The 320 live crossings had no blank, doubled or backward-moving frames.
+Worst displayed phase error was 1.40%, worst root error under 0.004 mm.
+The separate 30-person fixture filled all 24 rig slots through four reversals.
+The isolated test averaged 116.45 callbacks/s. Controlled 20, 30, 60 and
+120 Hz worst displayed error fell from 6.86% on e799fbf62 to 1.14%.
+
+Keep this item open. The switch still changes the shoe silhouette and can
+show pale patches at the waistband and stocking gaps. Check contact on
+slopes, carried objects, turns and far cards. Local recordings remain on
+the Mac under People-Next/metal, with synchronized review.html.

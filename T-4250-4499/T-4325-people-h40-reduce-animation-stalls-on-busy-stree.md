@@ -37,3 +37,19 @@ P1 · Performance · 4D Chicago people audit, 2026-12-15. [Programme and handoff
 
 - [ ] Attach CPU flame graphs and per-pass timings. Proposed people CPU p95 at most 3 ms on the reference 60 Hz route. Zero people-attributed tasks over 50 ms after warmup and unchanged visible IDs.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## 15 December 2026 · Shared-body work after T-4289
+
+[T-4346, PR #2978](https://github.com/kevinrhaas/chicago/pull/2978) divides
+the shared builds and primes the colour sampler. On an M5 Max with Node
+22.24.0 the longest cold turn across two three-body batches fell from
+98.75 ms (e799fbf62) to 10.35 ms (05960244a). The longest warm turn
+across eight batches fell from 57.67 to 4.41 ms. All 105 digests matched.
+In Chromium 153 Metal, generating both atlas mip chains once per row
+kept 83,267,296 RGBA bytes identical across the three tiers.
+
+Keep the full frame budget and hardware targets open. A 3 ms queue target
+bounds neither an individual operation nor total people time. The first
+Prairie Avenue colour pass fell below 2 ms in two prewarmed captures
+under load. Other stalls and latency to nearby detail still need analysis.
+Local results remain on the Mac under People-Next/cold and mips-boot.
