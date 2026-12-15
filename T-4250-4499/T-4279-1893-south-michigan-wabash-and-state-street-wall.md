@@ -24,4 +24,10 @@ group: T-4279,T-4281
 
 1893 South Michigan, Wabash and State street walls from Congress toward Prairie Avenue.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Reconstruct State, Wabash and Michigan from Congress to Sixteenth with road connections, walking surfaces and street walls matched to period maps and directories. Keep estimates separate from known building identities. Check the 1871 and 1904 reference surveys and guard against losses, duplicate footprints and later building names.
+
+**Coordination**
+
+This pair covers the separate 1893 downtown scene south of Congress. T-4276 retains the Court buildings. T-4283 retains the Jackson Park waterways. No changes here to 1933, the shared tree shader or those fairground exhibits.
