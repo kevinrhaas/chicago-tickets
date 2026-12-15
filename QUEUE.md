@@ -225,3 +225,4 @@ T-4216 — 1933 after dark, light the photographed exhibit facades and fairgroun
 T-4220 — 1933 Midway rides, miniature village gate and Dance Ship from street photographs
 T-4222 — Chicago 1933 lagoon walk photo study of Sky Ride cars and decks, Adler zodiac, Jehol roofs, bridge carpentry and platform trains
 T-4221 — 1893 Water Gate: reconcile the banks, reconstruct both crossings, walk the promenade and restore the dedications
+T-4223 — 1893 Germany Pavilion on the lagoon, restore the tower, roofs and three entrances from plate 72
