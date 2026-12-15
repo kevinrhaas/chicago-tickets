@@ -240,3 +240,4 @@ T-4238 — Chicago 1933 audit 30–33 and 57. Reconcile the western gallery, lag
 T-4240 — Chicago 1933 audit 34. Place the five lagoon shuttle landings, launches, gondolas and verified expedition mooring
 T-4241 — Chicago 1933 audit 35. Restore North Entrance Greyhound loading and period auto-liners with route evidence
 T-4242 — Chicago 1933 audit 36. Verify the Flying Turns trough, station, street entrance and neighboring concessions
+T-4243 — Chicago 1933 audit 37 and 40. Register the 31st Street viaduct and verify the southern approach to Oakwood
