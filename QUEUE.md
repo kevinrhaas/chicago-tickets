@@ -236,6 +236,7 @@ T-4233 — Check both fair environments against July 1 of 1893 and 1933
 T-4235 — 1893 banks and the Marine Café at the lagoon
 T-4236 — 1893 Great Landing Pier and water transportation
 T-4237 — 1893 eight flagged paths and obstructed photo stations
+T-4264 — 1893 Court sculpture, exhibition hall elevations and visible interiors
 T-4263 — 1893 57th Street corner shops, Woodlawn, hotels and west grounds
 T-4262 — 1893 downtown streets, Congress terminal and lakefront
 T-4261 — 1893 Midway concessions, compounds, Ferris Wheel and eastern and western gates
