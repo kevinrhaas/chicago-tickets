@@ -1,7 +1,7 @@
 ---
 id: T-4288
 title: People H02 — Build a reference and review set
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: null
+claimed_by: Codex people audit — shot matrix 12/15/2026, 9:53:12 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-15T15:53:13.654Z
 decision: null
 decision_answer: null
 ---
