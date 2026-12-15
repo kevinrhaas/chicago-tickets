@@ -230,3 +230,4 @@ T-4226 — 1893 shaded walks and benches around the lagoon pavilions
 T-4227 — 1893 fair canal crossings and Wooded Island access
 T-4228 — Check the 1893 and 1933 fair photographs against the built scenes and their sightlines
 T-4230 — Give 1893 and 1933 fair windows, doors and architectural finishes depth at walking distance
+T-4231 — Refine paving, edges and surface wear at the 1893 and 1933 fairs
