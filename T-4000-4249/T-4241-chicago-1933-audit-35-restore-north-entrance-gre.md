@@ -1,7 +1,7 @@
 ---
 id: T-4241
 title: Chicago 1933 audit 35. Restore North Entrance Greyhound loading and period auto-liners with route evidence
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: true
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-14
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/14/2026, 10:09:39 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-15T04:09:42.553Z
 decision: null
 decision_answer: null
+group: T-4238,T-4240,T-4241,T-4242,T-4243,T-4244,T-4246,T-4247,T-4248,T-4249
 ---
 
 Chicago 1933 audit 35. Restore North Entrance Greyhound loading and period auto-liners with route evidence.
