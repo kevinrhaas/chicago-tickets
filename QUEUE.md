@@ -236,6 +236,7 @@ T-4233 — Check both fair environments against July 1 of 1893 and 1933
 T-4235 — 1893 banks and the Marine Café at the lagoon
 T-4236 — 1893 Great Landing Pier and water transportation
 T-4237 — 1893 eight flagged paths and obstructed photo stations
+T-4266 — 1893 remaining exhibits, source register and July opening evidence
 T-4265 — 1893 Wooded Island planting, north inlet and service districts
 T-4264 — 1893 Court sculpture, exhibition hall elevations and visible interiors
 T-4263 — 1893 57th Street corner shops, Woodlawn, hotels and west grounds
