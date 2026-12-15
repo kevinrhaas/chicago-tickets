@@ -3,7 +3,7 @@ id: T-4224
 title: 1893 close the see-through roof ends next to the Germany Pavilion
 state: claimed
 epic: SOUTH_TIME
-requested_by: 1893 crossings
+requested_by: steward
 seen: false
 effort: S
 legacy_id: null
