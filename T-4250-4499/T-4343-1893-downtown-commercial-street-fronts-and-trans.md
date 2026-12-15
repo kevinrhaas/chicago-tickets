@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 downtown commercial street fronts and transportation approaches.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Improve individually documented commercial sites and transportation in the 1893 downtown scene. Check scale, pedestrian clearances and both renderer tiers. Keep later Loop construction out.

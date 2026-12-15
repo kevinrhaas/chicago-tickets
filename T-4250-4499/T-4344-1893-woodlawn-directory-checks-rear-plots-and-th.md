@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 Woodlawn directory checks, rear plots and the Marine Café waterfront.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Review Woodlawn against directory and map evidence, add documented rear development where possible and improve the Marine Café and fair architecture against period views. Preserve walking routes and identify uncertainties. Leave the Grand Basin and Court of Honor to T-4332.

@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 cross-year structure evidence and Prairie Avenue lots, yards and entrances.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Extend the shared building registry with dated evidence and tests for cross-year reuse. Review the seven Robinson candidates, protect known exclusions and use period plans to improve the Prairie district from the street. Keep inferred dates distinct from observed ones.
