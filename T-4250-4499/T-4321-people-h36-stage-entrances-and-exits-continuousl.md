@@ -1,0 +1,39 @@
+---
+id: T-4321
+title: People H36 — Stage entrances and exits continuously
+state: open
+epic: RENDERING
+requested_by: owner
+seen: true
+effort: M
+legacy_id: null
+parent: null
+opened: 2026-12-15
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+## H36 · Stage entrances and exits continuously
+
+P1 · Simulation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs](../PEOPLE-REALISM.md)
+
+**Prerequisites** — T-4293, T-4315, T-4320. Check dependencies before taking integration work. Independent fixtures and evidence may proceed early.
+
+**Baseline** — Reproduce the named remaining item on current dev before repair. Skip any resolved part and add a regression test. [Audit source](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3500-3749/T-3553-finish-people-s-clothing-no-breakthrough-in-moti.md). Recheck current dev. Reuse [T-3553 P3](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3500-3749/T-3553-finish-people-s-clothing-no-breakthrough-in-moti.md).
+
+**Work** — Coordinate approach, handle reach, leaf movement, threshold crossing and occlusion. Keep exterior and interior identities aligned. Preload castmates at the previous tour stop. Own the door-leaf visibility portion of T-3553 P3. Confirm real occlusion, including slow arrival.
+
+**Start in** [human-days.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/human-days.js).
+
+**Acceptance**
+
+- [ ] Twenty entry/exit cycles at plain and opening doors. No figure disappears while unobscured, arrives late, walks through a closed door or appears twice. Test blocked entrances.
+- [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.

@@ -178,10 +178,64 @@ T-4196 — 1871 vice districts from a period source: Wells Street, Conley's Patc
 # Owner, 2026-11-07, thread "Research and place 1812 people": "maybe you should do a multi agent research sweep to identify and place and fill in any possible people, and do reconstructions for the balance in 1812 since we dont have many". T-3461 cards first; T-3462..T-3467 place each group.
 
 # --- 8C. PORTABLE HUMANS — Blender is canonical; browser/three.js first, Unreal is a later consumer
-# Owner, 2026-11-12, thread "Consolidate ticket queue": "a lot has been done and there probably are only a few items left ... consolidated
-# into a limited number of tickets that will be faster to complete". 8C, 8D and 8E were pulled into the eight tickets below
-# (T-3553..T-3560); each lists what dev already has, to reuse, and a short acceptance. Add findings to them; don't file per-person tickets.
+# Owner, 2026-12-15, people audit. File all 46, consolidate overlap, queue in recommended order and start in parallel.
+# PEOPLE-REALISM.md maps the work and prerequisites. T-3553 retains H23. Reuse the completed portable human work.
+# Start together • Mac hardware, crowd stride, foot diagnostics and references
+T-4287 — People H01 — Establish a reproducible high-end baseline
+T-4289 — People H03 — Correct middle-distance stride and foot travel
+T-4290 — People H04 — Separate touchdown and toe-off from planted slip
+T-4288 — People H02 — Build a reference and review set
+# High-end settings, streaming and the first portrait pair
+T-4291 — People H05 — Give strong desktops independent people settings
+T-4292 — People H06 — Keep multiple nearby faces sharp
+T-4293 — People H07 — Prepare a person before the camera arrives
+T-4294 — People H08 — Prove a close-up head and outfit together
+# Measure cost, check provenance and build reference motions
+T-4325 — People H40 — Reduce animation stalls on busy streets
+T-4326 — People H41 — Audit draw calls, mesh levels and memory
+T-4305 — People H19 — Audit likeness provenance before rollout
+T-4312 — People H27 — Build a reference motion library
+# Faces, speech and hair
+T-4295 — People H09 — Fit head shape in profile and expression
+T-4296 — People H10 — Raise usable face texture resolution
+T-4297 — People H11 — Make skin respond to light as skin
+T-4298 — People H12 — Seat and light the eyes correctly
+T-4300 — People H14 — Articulate speech and facial emotion
+T-4301 — People H15 — Drive lips from timed sounds
+T-4302 — People H16 — Rebuild hairlines, moustaches and sideburns
+# Body, hands, costume materials and transitions
+T-4306 — People H20 — Improve shoulders, wrists and weight-bearing joints
+T-4307 — People H21 — Make hands hold objects and reins
+T-4308 — People H22 — Correct collars, cuffs, ties and apron edges
+T-4309 — People H24 — Differentiate wool, cotton, silk, felt and leather
+T-4313 — People H28 — Fix confirmed landing and release errors
+T-4314 — People H29 — Make starts, stops and pivots carry momentum
+# Handoffs, lighting, regression tests and the Prairie encounter
+T-4318 — People H33 — Keep gait and appearance through handoffs
+T-4323 — People H38 — Connect people to pavement and interiors
+T-4329 — People H44 — Automate visual and motion regression checks
+T-4330 — People H45 — Prove one complete street encounter
+# Extend the approved approach to the wider cast
+T-4299 — People H13 — Move eyes, lids, head and shoulders together
+T-4303 — People H17 — Preserve hair under motion and hats
+T-4304 — People H18 — Reduce repeated faces within a street
 T-3553 — Finish people's clothing: no breakthrough in motion, better collars and seats, the six-role wardrobe reviewed beside period photographs, coat tails that sway
+T-4310 — People H25 — Give skirts, aprons and tails weight
+T-4311 — People H26 — Fit seated riders and passengers
+# Terrain, tasks, distant movement and interactions
+T-4315 — People H30 — Plant feet independently on real ground
+T-4316 — People H31 — Give movement individual weight and timing
+T-4317 — People H32 — Connect work, idle and locomotion
+T-4319 — People H34 — Smooth distant poses and card movement
+T-4320 — People H35 — Anticipate other people and transport
+T-4321 — People H36 — Stage entrances and exits continuously
+# Temporal quality and performance under load
+T-4324 — People H39 — Stabilize thin edges in motion
+T-4327 — People H42 — Protect motion under changing GPU load
+# Groups, weather and final certification
+T-4322 — People H37 — Make groups respond to one another
+T-4328 — People H43 — Add weather and wear by material
+T-4331 — People H46 — Roll out and certify all four scenes
 
 # --- 8D. PERIOD CARRIAGES AND WAGONS — the Glessner carriage ride first (owner, 2026-11-09), then the photographic vehicles (epic T-2791)
 # T-2795 and T-2801 closed with the waiting Glessner team (#1908).

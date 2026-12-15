@@ -1,0 +1,39 @@
+---
+id: T-4329
+title: People H44 — Automate visual and motion regression checks
+state: open
+epic: RENDERING
+requested_by: owner
+seen: true
+effort: M
+legacy_id: null
+parent: null
+opened: 2026-12-15
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+## H44 · Automate visual and motion regression checks
+
+P1 · QA · 4D Chicago people audit, 2026-12-15. [Programme and handoffs](../PEOPLE-REALISM.md)
+
+**Prerequisites** — T-4289, T-4290, T-4294. Check dependencies before taking integration work. Independent fixtures and evidence may proceed early.
+
+**Baseline** — Near gait passes the planted-foot unit checks. A separate 8 mm proximity window also counts movement at contact boundaries. Validate by phase. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/tools/human_walk_strip.html#L231-L275). Recheck current dev. Reuse [T-3553](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3500-3749/T-3553-finish-people-s-clothing-no-breakthrough-in-moti.md).
+
+**Work** — Extend current motion reports with phase-aware shoe slip, body/prop contact, pose discontinuities, page churn, visible substitutions and timing. Save the failing frame and neighbours. Separate deterministic errors from art review. 
+
+**Start in** [qa_people_motion_t3553.mjs](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/tools/qa_people_motion_t3553.mjs).
+
+**Acceptance**
+
+- [ ] Inject one synthetic defect of each class in fixtures and detect all of them. Three clean repeats agree. Ratchet confirmed errors in CI and retain human review for perceptual changes.
+- [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.

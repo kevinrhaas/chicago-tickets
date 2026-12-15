@@ -1,0 +1,39 @@
+---
+id: T-4288
+title: People H02 — Build a reference and review set
+state: open
+epic: RENDERING
+requested_by: owner
+seen: true
+effort: M
+legacy_id: null
+parent: null
+opened: 2026-12-15
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+## H02 · Build a reference and review set
+
+P0 · Art direction · 4D Chicago people audit, 2026-12-15. [Programme and handoffs](../PEOPLE-REALISM.md)
+
+**Prerequisites** — Independent start. May start in parallel.
+
+**Baseline** — Full detail portraits show hard hair edges, low eye contrast, broad flat materials and angular costume seams. See the paired audit plates. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/renderers/web/js/human-skin.js#L1791-L1809). Recheck current dev. Reuse [T-3417](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3250-3499/T-3417-a-paired-still-acceptance-rig-for-people-referen.md).
+
+**Work** — Match lenses, lighting and scale for John, Frances, Mary, a labourer, a settler and a child. Add a 1871 street group. Use dated records for dress and licensed living references for movement. 
+
+**Start in** [people_match.mjs](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/tools/people_match.mjs).
+
+**Acceptance**
+
+- [ ] Archive front, side, three-quarter, rear, talk and walk views at 1.5, 3 and 10 m with evidence grades. Two reviewers agree on the top visible errors per role.
+- [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.

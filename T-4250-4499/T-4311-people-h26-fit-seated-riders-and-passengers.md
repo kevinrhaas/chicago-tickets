@@ -1,0 +1,39 @@
+---
+id: T-4311
+title: People H26 — Fit seated riders and passengers
+state: open
+epic: RENDERING
+requested_by: owner
+seen: true
+effort: M
+legacy_id: null
+parent: null
+opened: 2026-12-15
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: true
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+## H26 · Fit seated riders and passengers
+
+P1 · Animation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs](../PEOPLE-REALISM.md)
+
+**Prerequisites** — T-4307, T-4310. Check dependencies before taking integration work. Independent fixtures and evidence may proceed early.
+
+**Baseline** — Reproduce the named remaining item on current dev before repair. Skip any resolved part and add a regression test. [Audit source](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3500-3749/T-3553-finish-people-s-clothing-no-breakthrough-in-moti.md). Recheck current dev. Reuse [T-3553 P2 P7](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3500-3749/T-3553-finish-people-s-clothing-no-breakthrough-in-moti.md).
+
+**Work** — Bind pelvis, hands and feet to moving supports during sit, ride, board and alight. Fit riding clothing to posture. Check brougham interior corners separately from pose errors. Own the seat, habit and cabin clearances in T-3553 P2/P7. Use the grip solution from T-4307.
+
+**Start in** [human-seat.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/human-seat.js).
+
+**Acceptance**
+
+- [ ] From passenger and exterior views hips stay within 15 mm of seat under normal movement, reins stay gripped, clothing covers legs as intended and corners do not reveal exterior holes.
+- [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.

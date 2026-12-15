@@ -451,3 +451,35 @@ Kevin asked for every leftover named by past PRs to be filed and worked ("Ok yes
 ## 1871 town animals (Kevin 2026-12-14, thread "Find 1871 buildings and places still missing", decision card "Add the second-pass finds to the tickets just filed?" -> "Add to existing tickets")
 
 - **P11** 1871 draws no town animals at all. The lots (tools/lay_1871_lots.py) lay cow sheds, pig pens and hen coops, but nothing lives in them: no cows, pigs, hens, dogs or cats, not even the O'Learys' five cows in the barn where the fire began. Colbert & Chamberlin (pp. 226-227) describe the West Division blocks as "thickly studded with one-story frame dwellings, cow-stables, pig-sties, corn-cribs, sheds". Add cows in the sheds and on the lots that have them (the O'Leary five first, for the fire jaunt), pigs in the pens, hens in the runs, and dogs and cats about the streets and yards. Build them from pictures as rigs and motion, never from boxes (the owner's rule, PR 2712), and keep them cheap on phones.
+
+## H23 · Give garments an accurate cut and silhouette
+
+P1 · Costume · 4D Chicago people audit, 2026-12-15. [Programme and handoffs](../PEOPLE-REALISM.md)
+
+**Prerequisites** — T-4288, T-4306. Check dependencies before taking integration work. Independent fixtures and evidence may proceed early.
+
+**Baseline** — Reproduce the named remaining item on current dev before repair. Skip any resolved part and add a regression test. [Audit source](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3500-3749/T-3553-finish-people-s-clothing-no-breakthrough-in-moti.md). Recheck current dev. Reuse Existing wardrobe work above.
+
+**Work** — Use pattern-based hero garments with period ease, lining, stiffeners and believable fastenings. Review 1835 dresses, 1812 garment borders and bending sleeve trim. Keep lighter generated versions. This existing ticket is the single owner for H23, including P10. Preserve all prior evidence and acceptance. Keep unrelated remaining work here.
+
+**Start in** [human-drape.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/human-drape.js).
+
+**Acceptance**
+
+- [ ] Six catalogue roles and flagged outliers pass front, side, back and seated review with dated plates. Resolve unverified sleeve details explicitly. No skin-tight seat, missing layers or body breakthrough.
+- [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+### Single owners for the overlapping items
+
+Keep past work and all existing acceptance here. Use the following results once and link back here. Do not run duplicate fixes. P10 stays here. Unrelated items are unchanged.
+
+- T-4308 · Own neckwear, apron edges and trim from T-3553 P1/P6. The existing wardrobe ticket retains period cut and silhouette.
+- T-4307 · Own the grip system, including reins, from T-3553 P2/P5. The seating ticket consumes its sockets.
+- T-4311 · Own the seat, habit and cabin clearances in T-3553 P2/P7. Use the grip solution from T-4307.
+- T-4293 · Own late cast readiness from T-3553 P3. Door visibility and step heights have separate owners.
+- T-4321 · Own the door-leaf visibility portion of T-3553 P3. Confirm real occlusion, including slow arrival.
+- T-4315 · Own the surface and destination portions of T-3553 P3/P4/P9.
+- T-4320 · Own garrison crowd clearance from T-3553 P4 and test against the already merged T-4109 avoidance.
+- T-4317 · Own the activity spans and basket lifecycle from T-3553 P5/P6. Reuse hand sockets.
+- T-4310 · Own the dynamic cloth component of T-3553 P6, including the coachman’s underarm in motion.
+- T-4331 · Compile release evidence from the owners of individual changes. Reuse the 1280×800 and 390×780 in-scene pairs for T-3553. The original four audit routes are the approval set. Check shared-renderer compatibility on newer scenes where applicable.

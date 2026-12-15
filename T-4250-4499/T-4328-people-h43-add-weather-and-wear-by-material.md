@@ -1,0 +1,39 @@
+---
+id: T-4328
+title: People H43 — Add weather and wear by material
+state: open
+epic: RENDERING
+requested_by: owner
+seen: true
+effort: M
+legacy_id: null
+parent: null
+opened: 2026-12-15
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+## H43 · Add weather and wear by material
+
+P2 · Look development · 4D Chicago people audit, 2026-12-15. [Programme and handoffs](../PEOPLE-REALISM.md)
+
+**Prerequisites** — T-4309, T-4323. Check dependencies before taking integration work. Independent fixtures and evidence may proceed early.
+
+**Baseline** — Full detail portraits show hard hair edges, low eye contrast, broad flat materials and angular costume seams. See the paired audit plates. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/renderers/web/js/human-skin.js#L1791-L1809). Recheck current dev. Reuse [T-3856](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3750-3999/T-3856-1871-in-every-season-snow-on-its-streets-and-pla.md).
+
+**Work** — Blend plausible dampness, dust, mud and wear by surface, garment construction and exposure. Match era, season and work. Keep variation deterministic and restrained. 
+
+**Start in** [fabric.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/fabric.js).
+
+**Acceptance**
+
+- [ ] Show one worker and one passerby through dry, wet and recovery states at 3 and 10 m. No wetness indoors without cause, repeated stain pattern, popping or lost material distinction.
+- [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.

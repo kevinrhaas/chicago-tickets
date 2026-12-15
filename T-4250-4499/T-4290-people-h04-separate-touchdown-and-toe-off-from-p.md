@@ -1,0 +1,39 @@
+---
+id: T-4290
+title: People H04 — Separate touchdown and toe-off from planted slip
+state: open
+epic: RENDERING
+requested_by: owner
+seen: true
+effort: M
+legacy_id: null
+parent: null
+opened: 2026-12-15
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+## H04 · Separate touchdown and toe-off from planted slip
+
+P0 · Animation QA · 4D Chicago people audit, 2026-12-15. [Programme and handoffs](../PEOPLE-REALISM.md)
+
+**Prerequisites** — Independent start. May start in parallel.
+
+**Baseline** — Near gait passes the planted-foot unit checks. A separate 8 mm proximity window also counts movement at contact boundaries. Validate by phase. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/tools/human_walk_strip.html#L231-L275). Recheck current dev. Reuse [T-3904](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3750-3999/T-3904-keep-planted-human-shoes-grounded-through-walkin.md).
+
+**Work** — Log heel, toe and sole points relative to the support plane, gait phase and shoe mesh. Split impact, steady load, push-off and near-ground swing. Recheck Mary and John first. The original 60 Hz fixture reports 62 mm for John’s left foot and 89 mm for Mary’s over an entire contact window. Reproduce the baseline before interpreting these as slide. Use the support surface as reference.
+
+**Start in** [human_walk_strip.html](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/tools/human_walk_strip.html).
+
+**Acceptance**
+
+- [ ] At 30, 60 and 120 Hz report maximum and p95 slip by phase on all bodies. Keep existing 4 mm turn test. Classify every event over 10 mm against 0.25× playback before changing the solver.
+- [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.

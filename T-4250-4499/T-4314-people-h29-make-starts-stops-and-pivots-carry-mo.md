@@ -1,0 +1,39 @@
+---
+id: T-4314
+title: People H29 — Make starts, stops and pivots carry momentum
+state: open
+epic: RENDERING
+requested_by: owner
+seen: true
+effort: M
+legacy_id: null
+parent: null
+opened: 2026-12-15
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+## H29 · Make starts, stops and pivots carry momentum
+
+P1 · Animation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs](../PEOPLE-REALISM.md)
+
+**Prerequisites** — T-4312, T-4313. Check dependencies before taking integration work. Independent fixtures and evidence may proceed early.
+
+**Baseline** — Near gait passes the planted-foot unit checks. A separate 8 mm proximity window also counts movement at contact boundaries. Validate by phase. [Audit source](https://github.com/kevinrhaas/chicago/blob/8e370de44b51ba29fb023e813c80a7728e2da08c/chicago/4d/tools/human_walk_strip.html#L231-L275). Recheck current dev. Reuse [T-3904](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-3750-3999/T-3904-keep-planted-human-shoes-grounded-through-walkin.md).
+
+**Work** — Plan a stopping foot, braking distance and lead leg. Blend by velocity and stance across walk, jog, run and planted turns. Use pelvis and torso anticipation on short paths and reversals. 
+
+**Start in** [humans.js](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/renderers/web/js/humans.js).
+
+**Acceptance**
+
+- [ ] Replay 45, 90 and 180 degree turns, doorway stops, false starts and interrupted paths at three rates. No planted spin, double step, treadmill or single-frame pose jump. Endpoint within 5 cm.
+- [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
