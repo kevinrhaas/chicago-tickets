@@ -279,3 +279,4 @@ T-4274 — Check more 1871 and 1904 structures for July 1933 using the shared st
 T-4275 — Round the remaining naturally curved walks in the 1933 fair and keep the formal edges and entrances clear
 T-4285 — Fix the 1835 lot fence visibility check from the Randolph and Wells alley
 T-4286 — Give tree crowns, flower heads and the ground beneath them depth and seasonal detail in all six eras
+T-4332 — 1893 Grand Basin sculpture and Court roof profiles from period photographs
