@@ -1,7 +1,7 @@
 ---
 id: T-4228
 title: Check the 1893 and 1933 fair photographs against the built scenes and their sightlines
-state: open
+state: claimed
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-14
 closed: null
 pr: null
-claimed_by: null
+claimed_by: Chicago fairs 12/14/2026, 9:49:57 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-15T03:50:00.073Z
 decision: null
 decision_answer: null
+group: T-4228,T-4230,T-4231,T-4232,T-4233
 ---
 
 Check the 1893 and 1933 fair photographs against the built scenes and their sightlines.
