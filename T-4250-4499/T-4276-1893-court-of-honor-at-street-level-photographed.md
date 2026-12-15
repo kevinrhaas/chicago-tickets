@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 Court of Honor at street level, photographed entrance ornament and roof silhouettes.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Compare the Administration Building, Agriculture, Machinery Hall, Electricity and Manufactures against the original photographs. Improve visible entrance or roof details at each building, record how each choice relates to the images, and identify what remains uncertain on July 1. Keep existing sites, ground, doors and walking routes. Test Full and Light geometry and inspect the results in the app.
