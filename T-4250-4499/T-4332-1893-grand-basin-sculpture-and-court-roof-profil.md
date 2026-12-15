@@ -1,7 +1,7 @@
 ---
 id: T-4332
 title: 1893 Grand Basin sculpture and Court roof profiles from period photographs
-state: review
+state: done
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-15
 pr: 2975
 claimed_by: run 12/15/2026, 10:37:00 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-15T22:17:10Z
 claimed_run: null
 claimed_at: 2026-12-15T16:37:02.220Z
 decision: null
