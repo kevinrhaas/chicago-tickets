@@ -233,3 +233,4 @@ T-4230 — Give 1893 and 1933 fair windows, doors and architectural finishes dep
 T-4231 — Refine paving, edges and surface wear at the 1893 and 1933 fairs
 T-4232 — Keep the 1893 and 1933 ground and planting in place across viewpoint changes
 T-4233 — Check both fair environments against July 1 of 1893 and 1933
+T-4235 — 1893 banks and the Marine Café at the lagoon
