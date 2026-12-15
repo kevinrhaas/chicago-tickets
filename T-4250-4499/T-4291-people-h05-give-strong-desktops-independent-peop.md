@@ -1,7 +1,7 @@
 ---
 id: T-4291
 title: People H05 — Give strong desktops independent people settings
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/15/2026, 11:24:02 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: Mac settings restoration
-claimed_at: 2026-12-15T17:24:03.237Z
+claimed_run: null
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -39,3 +39,5 @@ P0 · Rendering · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
 
 **Released 2026-12-15** (claim of run 12/15/2026, 9:54:18 AM CT): Mac dev 6b51c2c1a9, all five local people patches, 25 focused suites passed. Forced strong desktop at three Prairie stops kept camera and roster, raised portrait limit 1 to 5 and restored 1 with no parked promotions. One small 27 by 88 pixel region differed after the first restoration. Touch emulation held people at Full and one page. Both unmodified dev and combined dropped two frames on plant-ground.js:184 after upload-release freed mutable geometry. A separate local DynamicDrawUsage probe reduced this to zero at all three stops. See People-Mac/ultra/stands.csv and diagnosis/README.md. Keep opt-in pending real phone, memory, image and timing review. No code shipped.
+
+**Released 2026-12-15** (claim of run 12/15/2026, 11:24:02 AM CT, by Mac settings restoration): The updated T-4291.patch (SHA-256 e03e56b3071cbad0fe54220702cc507bacb7acac7b1103ca3409f47cc6e1d546) tracks the Full LOD through the Ultra interval. Added a regression fixture for Christine Nelson at 28.55 m. Three Prairie desktop views and three touch-emulated views restore the exact Full PNG on the integrated Mac build. Portrait limits 1 to 5 to 1 on a forced strong desktop, 1 throughout on touch. With PR #2964, the frame-fault counters stayed at zero. Evidence in People-Dev. Remains opt-in work pending T-4287 and performance and real-device review. No T-4291 code pushed.
