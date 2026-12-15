@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 Grand Basin sculpture and Court roof profiles from period photographs.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Compare the Republic, the Columbian Fountain and the Lion Fountain with dated views. Refine visible details and make the comparison photographs available in Inspect. Offer walks where the reference admits a safe visitor position. Check the Administration dome and Manufactures roof against a second view and document any remaining differences. Keep the historic placements and test the models, cameras and walking routes in Full and Light.
