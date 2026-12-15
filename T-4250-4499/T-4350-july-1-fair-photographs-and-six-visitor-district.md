@@ -21,6 +21,6 @@ decision: null
 decision_answer: null
 ---
 
-July 1 fair photographs and six visitor districts in 1893 and 1933. Refine the Court of Honor, Wooded Island, both Midways, Hall of Science and Sky Ride surroundings and track the photographic evidence per site..
+July 1 fair photographs and six visitor districts in 1893 and 1933. Refine the Court of Honor, Wooded Island, both Midways, Hall of Science and Sky Ride surroundings and track the photographic evidence per site.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Improve evidence-based visitor views at the Court of Honor, Wooded Island and Midway Plaisance in 1893 and the Hall of Science, Midway and Sky Ride in 1933. Provide a reproducible register of photographic evidence and open work at every fair site. Verify walking clearances and both detail settings, document July 1 limits and keep people out of scope.
