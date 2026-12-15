@@ -19,6 +19,7 @@ claimed_run: null
 claimed_at: 2026-12-15T04:52:42.165Z
 decision: null
 decision_answer: null
+group: T-4266,T-4264,T-4265
 ---
 
 1893 remaining exhibits, source register and July opening evidence.

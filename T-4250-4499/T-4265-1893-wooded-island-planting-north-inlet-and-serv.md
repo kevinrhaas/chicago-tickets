@@ -1,7 +1,7 @@
 ---
 id: T-4265
 title: 1893 Wooded Island planting, north inlet and service districts
-state: open
+state: claimed
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-14
 closed: null
 pr: null
-claimed_by: null
+claimed_by: 1893 court and island 12/14/2026, 10:54:26 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-15T04:54:26.781Z
 decision: null
 decision_answer: null
+group: T-4266,T-4264,T-4265
 ---
 
 1893 Wooded Island planting, north inlet and service districts.
