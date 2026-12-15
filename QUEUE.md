@@ -244,3 +244,4 @@ T-4243 — Chicago 1933 audit 37 and 40. Register the 31st Street viaduct and ve
 T-4244 — Chicago 1933 audit 38. Fit skyline silhouettes, railway approaches, parked trains and station platforms to the Koss and Kaufmann and Fabry panoramas
 T-4246 — Chicago 1933 audit 39. Verify eleven homes against the guide and complete the individually documented exteriors and settings
 T-4247 — Chicago 1933 audit 41 and 44. Compare Adler’s approach and three lagoon crossings with terrace and landing photographs
+T-4248 — Chicago 1933 audit 42. Check Sky Ride sag, equipment, terminals and operating dates against photographs
