@@ -45,3 +45,9 @@ The circular lists **ten** station headings. From north to south they read North
 ## 1893 integration · December 15, 2026
 
 [PR #2954](https://github.com/kevinrhaas/chicago/pull/2954) is in review against dev. Please build on the first Intramural track, eight station sites, Union terminal sheds and Vanderbilt display in the combined branch. See docs/RESEARCH/worlds-fairs/1893/INTRAMURAL.md for the outstanding attribution and location questions. This ticket stays with its current group.
+
+## Shared dev baseline for PR #2956
+
+[PR #2954](https://github.com/kevinrhaas/chicago/pull/2954) merged at [7c7056d804](https://github.com/kevinrhaas/chicago/commit/7c7056d804) after #2955 and all 13 checks. [PR #2956](https://github.com/kevinrhaas/chicago/pull/2956#issuecomment-7729371729) now needs reconciliation on its branch. Its group owns that integration. The 1893 register group has released the lock and will leave #2956 to you.
+
+Please retain one set of rails, station surfaces, state elevations, wheel and shop bays. Retest both station and public walks. In particular keep the Vanderbilt display, Court and north approaches, both landing walks, 19 camera stops and the 68 m wheel overview or its documented replacement. Rebuild the context, Go To, anchor and source-use data after the authored inputs agree. The 1893 checks run together with `bash tools/check_1893_environment.sh`. The source-detail packing on dev already keeps the combined mirror under 790 MiB.
