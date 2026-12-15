@@ -252,3 +252,4 @@ T-4253 — Chicago 1933 audit 48. Review waterfront reflections and nighttime li
 T-4254 — Chicago 1933 audit 49. Reconcile surviving South Side building masses and Prairie Avenue infill against 1933 evidence
 T-4255 — Chicago 1933 audit 50. Refine garden layouts, planting and shade structures along the fair walks
 T-4256 — Chicago 1933 audit 51. Check Glessner House in 1933 against dated views and restore the recessed arch, stonework and street elevation
+T-4257 — Chicago 1933 audit 52. Check the Keith House steps, front garden, roof and neighboring plots against 1933 evidence
