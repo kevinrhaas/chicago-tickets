@@ -1,7 +1,7 @@
 ---
 id: T-4290
 title: People H04 — Separate touchdown and toe-off from planted slip
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/15/2026, 9:57:17 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-15T15:57:19.083Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -43,3 +43,5 @@ P0 · Animation QA · 4D Chicago people audit, 2026-12-15. [Programme and handof
 The Mac handoff contains a diagnostics-only candidate (Patches/T-4290.patch) and First-pass/T-4290/phase-summary.csv. At 30, 60 and 120 Hz on John and Mary, the largest loaded per-interval median shoe movement was 0.437 mm. Of 97 flagged segments, 70 were near-ground swing and 27 crossed phase boundaries. None was a steady loaded segment. The close gait solver is unchanged. Check the remaining 33 bodies and review flagged segments visually at quarter speed. No code PR yet.
 
 **Released 2026-12-15** (claim of Codex people audit — shoe diagnostics 12/15/2026, 9:52:59 AM CT): First pass delivered for the Mac handoff. See the findings above and use the supplied Chicago-4D-People bundle. Remaining checks need hardware, visual review or integration. No code changes have shipped.
+
+**Released 2026-12-15** (claim of run 12/15/2026, 9:57:17 AM CT): Mac diagnostics on dev 6b51c2c1a9 with the T-4290 patch. 35 bodies at 30, 60 and 120 simulated Hz produced 105 walks. Worst loaded per-sample travel was 0.604 mm rounded up. All 1,743 flagged segments were near-ground swing (1,264) or phase transitions (479). The gait suite passed. The local People-Mac motion/review.html and motion/phase-summary.csv cover all 210 foot traces. These are algorithmic labels. Quarter-speed visual adjudication and integration of the diagnostic fixture remain open. The gait solver is unchanged.
