@@ -23,4 +23,8 @@ decision_answer: null
 
 1893 Germany Pavilion on the lagoon, restore the tower, roofs and three entrances from plate 72.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Compare the national pavilion with Official Views plate 72, Flinn p. 136 and the July sketch. Check the tower and lantern, patterned roof, projecting windows and gable, both detail modes, wind and all three stairways up and down. Inspect the silhouette from the lake and the northeast-facing aerial view. Record the remaining uncertainties.
+
+[Plate 72, model views and camera](https://github.com/kevinrhaas/chicago-evidence/tree/main/evidence/1893-fair-2026-12-14/germany)

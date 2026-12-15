@@ -23,4 +23,8 @@ decision_answer: null
 
 1893 Water Gate: reconcile the banks, reconstruct both crossings, walk the promenade and restore the dedications.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Walk continuously from the Music Hall bank to the Casino bank and back. Check the crest, side rails, each apron, both dry landings and the water under the two spans in Full and Light. Verify the twelve inscriptions against Johnson and the views. Keep the inner doors closed and document inferred grades.
+
+[Period views and crossings](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/1893-fair-2026-12-14/1893-Water-Gate.pdf) · [Bank controls](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/1893-fair-2026-12-14/1893-Water-Gate-Banks.pdf)
