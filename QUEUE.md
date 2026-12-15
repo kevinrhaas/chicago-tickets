@@ -222,9 +222,6 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 #     waits: Paused 2026-12-14 on Kevin's word (credits nearly out). P1-P5 done in PR #2931 (draft into dev; the gate and the smoke have not run). P6 ball players not done: the work so far is saved as a patch (/mnt/project-files/1871-story-places-T-4175/p6-ball-players-wip.patch: uniforms from period papers, bat/ball motions, a looping stage), not wired into the game or tested. The story-doc stand-ins were not started. There are no before/after pictures yet.
 T-4271 — 1893 Prairie Avenue physical survivors and neighborhood stop
 T-4270 — Chicago 4D building phase and street reuse across eras for 1893
-T-4266 — 1893 remaining exhibits, source register and July opening evidence
-T-4265 — 1893 Wooded Island planting, north inlet and service districts
-T-4264 — 1893 Court sculpture, exhibition hall elevations and visible interiors
 T-4263 — 1893 57th Street corner shops, Woodlawn, hotels and west grounds
 T-4262 — 1893 downtown streets, Congress terminal and lakefront
 T-4261 — 1893 Midway concessions, compounds, Ferris Wheel and eastern and western gates
