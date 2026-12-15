@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 57th Street corner shops, Woodlawn, hotels and west grounds.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Check the nine shop bays and four returns against period plans, then examine houses, hotels, yards, trackside parcels, utilities, university buildings and show grounds against dated evidence. Test continuous sidewalks and avoid importing later development.

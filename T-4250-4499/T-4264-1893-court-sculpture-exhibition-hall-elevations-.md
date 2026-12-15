@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 Court sculpture, exhibition hall elevations and visible interiors.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Compare photographed Court approaches and sculpture, fountains and steps. Review each of the seventeen named halls and monuments, flags, exterior surfaces and visible interiors, roof spans and window openings with Full and Light geometry tests.

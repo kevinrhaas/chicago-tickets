@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 Wooded Island planting, north inlet and service districts.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Restore layered planting with explicit paths and edges, beach and lagoon transitions, dated inlet exhibits and life-saving facilities. Check shed construction, gates, service equipment, yards and wear. Verify vessel dates, planted areas, ground contact and circulation.

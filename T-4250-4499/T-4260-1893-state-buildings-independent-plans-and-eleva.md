@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 state buildings, independent plans and elevations.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Review all state buildings with period images and dimensions. Prioritize New York, Pennsylvania, Texas, Utah, Nebraska, Virginia, California, Indiana, Missouri, Florida, Connecticut, Idaho, Washington, Colorado and the Territorial Building. Resolve or record scale conflicts, preserve routes and compare Full and Light exterior views.

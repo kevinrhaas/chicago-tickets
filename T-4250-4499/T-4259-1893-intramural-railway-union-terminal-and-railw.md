@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 Intramural Railway, Union terminal and railway exhibits.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Trace the two loops and elevated double track. Account for all eleven stations. Resolve station placement, stairs and raised platforms, the Perron and Jackson Park connections, a four-car train and power facilities. Test track, column clearance and station access. Record any unlocated exhibits, including Vanderbilt.

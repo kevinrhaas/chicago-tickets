@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 Midway concessions, compounds, Ferris Wheel and eastern and western gates.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Audit each named concession, gates, courtyards, booths, rooflines, display windows, signs and banners against July sources. Recheck Woodlawn and subway circulation. Check machinery, loading, gates, supports and timing at the wheel and provide a second full-wheel view.

@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 remaining exhibits, source register and July opening evidence.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Track every unconfirmed attraction or auxiliary in the owner audit including Siam, north village, 56th Street, Midway rides and southern boundary. Separate mapped proposals, photographed appearances and dated operations. Preserve the intact Cold Storage Building.

@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 downtown streets, Congress terminal and lakefront.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Use the separate downtown scene. Build documented street walls, landmarks and department stores around State, Michigan, Wabash, Dearborn and Congress, Lake Park, cable cars, rail approaches, Chicago River crossings, wharves and vessels. Verify July 1, excluding later Loop work.
