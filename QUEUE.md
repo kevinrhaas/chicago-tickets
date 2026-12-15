@@ -282,3 +282,4 @@ T-4344 — 1893 Woodlawn directory checks, rear plots and the Marine Café water
 T-4345 — Break up the flat fans in distant elm and broadleaf crowns
 T-4346 — Keep walking in stride while crowds load on cold streets
 T-4347 — 1893 fair visitors and staff at admissions, concessions and public walks
+T-4349 — Scatter summer visitors and staff the counters and entrances of the 1933 fair
