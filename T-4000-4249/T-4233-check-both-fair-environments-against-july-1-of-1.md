@@ -1,7 +1,7 @@
 ---
 id: T-4233
 title: Check both fair environments against July 1 of 1893 and 1933
-state: claimed
+state: review
 epic: SOUTH_TIME
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-14
 closed: null
-pr: null
+pr: 2951
 claimed_by: Chicago fairs 12/14/2026, 9:49:57 PM CT
 blocked_on: null
 needs_bake: false
