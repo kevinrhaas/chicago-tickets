@@ -1,7 +1,7 @@
 ---
 id: T-4292
 title: People H06 — Keep multiple nearby faces sharp
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/15/2026, 9:54:21 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-15T15:54:22.729Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -37,3 +37,5 @@ P0 · Rendering · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 - [ ] Hold four identities from four pages at 1–5 m. After warmup all stay sharp through 20 nearest-person swaps with zero repeat uploads or blank frames. Test eviction, load failure, low-memory fallback and context restore.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+**Released 2026-12-15** (claim of run 12/15/2026, 9:54:21 AM CT): Apple M5 Max, Chromium 153, Metal on dev 6b51c2c1a9 with the local face patch. Four identities stayed sharp across 41 samples through 20 nearest-person swaps with zero blank bindings. Repeat uploads fell from 20 to zero. Four pages used 20,971,522 of 28,000,000 bytes. All four returned after context restoration and the fallback returned to one page. Evidence in People-Mac/faces/swaps.json and gallery.html. The images sample individual instants. Full-scene validation, review and integration remain open.
