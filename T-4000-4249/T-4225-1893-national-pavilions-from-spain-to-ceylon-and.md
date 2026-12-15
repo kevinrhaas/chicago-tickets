@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 national pavilions from Spain to Ceylon and the Americas, restore sixteen exteriors from dated views.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Use the Union News lots for the sixteen neighbors of Germany and the period photographs or illustrations that can be identified for each. Keep uncertain elevations and identifications explicit. Verify the new entrances in both directions, picking, district batching and Full and Light views. Include references and limitations in the handover.

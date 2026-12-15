@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 shaded walks and benches around the lagoon pavilions.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Connect the pavilion entrances to the lagoon walks without cutting through buildings or water. Provide period-informed lamp, shade and bench groups, keep approaches open and check the view back to Germany on foot and from above. Record where planting and furniture placement is inferred.
