@@ -223,5 +223,4 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 T-4272 — Extend the July 1933 South Side streetscape with street-level detail on Prairie and Calumet using the evidence for each frontage
 T-4274 — Check more 1871 and 1904 structures for July 1933 using the shared structure registry, Sanborn sheets and directories
 T-4275 — Round the remaining naturally curved walks in the 1933 fair and keep the formal edges and entrances clear
-T-4276 — 1893 Court of Honor at street level, photographed entrance ornament and roof silhouettes
 T-4285 — Fix the 1835 lot fence visibility check from the Randolph and Wells alley
