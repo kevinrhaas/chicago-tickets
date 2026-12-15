@@ -23,4 +23,4 @@ decision_answer: null
 
 1933 model homes at walking height: refine the exhibition entrances, glazing and visible interiors.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Deepen entrance and window detail on the 1933 model home group including the House of Tomorrow, Florida house and guide houses. Use contemporary evidence, mark reconstructed interior treatments, test both tiers and inspect at visitor height. Retain the dated site placement and public walks.

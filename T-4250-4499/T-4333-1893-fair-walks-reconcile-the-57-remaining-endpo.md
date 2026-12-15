@@ -23,4 +23,4 @@ decision_answer: null
 
 1893 fair walks: reconcile the 57 remaining endpoints with steps, doorways and pavilion walls.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Reconcile all 57 approach-only lines against collision footprints and landings. Preserve walls, paving continuity and the existing walking tolerances. Require every one of the 467 mapped 1893 walks in both directions in both detail tiers without a shortened retry. Record the limits of the entrance evidence.
