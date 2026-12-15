@@ -24,4 +24,6 @@ group: T-4283,T-4284
 
 Walk the full 1893 fair path register and repair the six water approaches at the Court, South Pond and La Rábida.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Exercise every registered 1893 fair line on foot, both ways in both detail tiers. Correct the waterfront approaches on the Electricity canal promenade, South Canal east landing, Implements and South Pond, Casino south terrace, North Canal east bank and La Rábida inlet bank. Demonstrate all six with the scene walker and retain a reproducible register of other centerline misses. Distinguish narrow or offset access and closed entrances from a blocked district.
