@@ -23,4 +23,6 @@ decision_answer: null
 
 Check both fair environments against July 1 of 1893 and 1933.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Owner’s cross-era photographic realism audit, item 58. People and the separate era-specific construction lists are outside this change.
+
+**Acceptance:** Check dated fair content against July 1 of the selected year. Protect intact Cold Storage in 1893, exclude 1934-only exhibits from 1933, and record limitations on dates and visual interpretations. Add repeatable checks for both years.

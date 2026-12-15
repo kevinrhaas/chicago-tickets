@@ -23,4 +23,6 @@ decision_answer: null
 
 Refine paving, edges and surface wear at the 1893 and 1933 fairs.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Owner’s cross-era photographic realism audit, item 56. People and the separate era-specific construction lists are outside this change.
+
+**Acceptance:** Give the 1893 and 1933 walks better edge contact, paving detail and restrained variation at visitor height without lifting the walking plane or adding obstacles. Check both years.

@@ -23,4 +23,6 @@ decision_answer: null
 
 Keep the 1893 and 1933 ground and planting in place across viewpoint changes.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Owner’s cross-era photographic realism audit, item 57. People and the separate era-specific construction lists are outside this change.
+
+**Acceptance:** Exercise repeat arrivals and changes of view in both fairs. Correct repeatable rendering or loading faults, check the ground and vegetation at visitor height and distinguish transient loading from permanent geometry errors.

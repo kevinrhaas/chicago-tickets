@@ -23,4 +23,6 @@ decision_answer: null
 
 Check the 1893 and 1933 fair photographs against the built scenes and their sightlines.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Owner’s cross-era photographic realism audit, item 54. People and the separate era-specific construction lists are outside this change.
+
+**Acceptance:** Inventory registered photographs in both fairs, check subject and sightline coverage, and identify obstructions or missing evidence for review. Keep the original observations and document how to compare multiple views without claiming unsupported measurements.
