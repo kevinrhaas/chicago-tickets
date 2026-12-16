@@ -23,4 +23,4 @@ decision_answer: null
 
 Grow three dimensional foliage from root to flower across six seasonal landscapes.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Improve the volume and branching of elms across detail levels, blend distant views, refine seasonal leaf lighting, sink root edges, break up repeated grass fans and refine cultivated blooms. Hold placement and historical calendars fixed. Compare all twelve months across six landscapes plus walking, mobile and weather views. Check geometry, light, shadow and frame budgets.
