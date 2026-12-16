@@ -23,4 +23,4 @@ decision_answer: null
 
 Make the fair downloads smaller without changing the scene.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Recover at least 6 MiB under the unchanged 790 MiB cap. Decode every published 1893 paving layer with the browser reader and compare the full record to source. Retain all visitor-facing assets and verify both fair packs and walks.
