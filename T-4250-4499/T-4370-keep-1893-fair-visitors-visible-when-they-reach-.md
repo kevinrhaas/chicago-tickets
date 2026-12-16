@@ -16,7 +16,7 @@ blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: People Linux cold arrivals
-claimed_at: 2026-12-16T04:51:15.337Z
+claimed_at: 2026-12-16T04:53:15.344Z
 decision: null
 decision_answer: null
 group: T-4359,T-4370
@@ -24,4 +24,14 @@ group: T-4359,T-4370
 
 Keep 1893 fair visitors visible when they reach open promenade ends.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+On a real 1893 promenade, keep the same visitor fully present through
+both ends of a walk, from a still and moving eye. No reset larger than
+one step. Preserve the 237 walks, accessible ground, hours and wardrobe.
+Keep the doorway fades on other routes. Verify turns and handoffs on Metal.
+
+The owner saw women appear in open space. A Linux simulation at 30 Hz
+reproduced a zero draw weight and a 23.34 m reset in both views on
+fair1893-walk-15-0. The same visitor on the trial return path stayed at
+full weight with a largest step of 4.06 cm. Visual confirmation remains.

@@ -16,7 +16,7 @@ blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: People Linux cold arrivals
-claimed_at: 2026-12-16T03:10:35.567Z
+claimed_at: 2026-12-16T04:53:15.345Z
 decision: null
 decision_answer: null
 group: T-4359,T-4370
@@ -44,3 +44,10 @@ reduced that to eight, worst 112 ms. The first full run found timing
 failures for interior windows and 1871 street population. Rechecking on
 dev 36a2da398c with its T-4360 street selection and T-4361 shoulder samples.
 These Linux CPU timings do not measure Metal frame presentation.
+
+## Combined check
+
+On 36a2da398c the six fresh runs had seven long page tasks, worst 131 ms,
+and 18 successful worker deliveries. Part 2 passed. Parts 1 and 3 had
+intermittent drape, lighting, doorway and street selection timing failures.
+The run continues with T-4370 on the same crowd code.
