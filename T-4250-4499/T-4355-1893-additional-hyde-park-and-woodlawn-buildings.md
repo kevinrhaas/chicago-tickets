@@ -1,7 +1,7 @@
 ---
 id: T-4355
 title: 1893 additional Hyde Park and Woodlawn buildings from the Sanborn survey
-state: claimed
+state: review
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-15
 closed: null
-pr: null
+pr: 2987
 claimed_by: run 12/15/2026, 6:14:12 PM CT
 blocked_on: null
 needs_bake: false
