@@ -282,3 +282,4 @@ T-4376 — 1893 individual 57th Street and Stony Island wooden storefronts and d
 T-4385 — 1893 Midway village fronts, garden and glass works
 T-4387 — Refine outer crowns, prairie and blossom silhouettes across six seasonal landscapes
 T-4388 — Carry 1871 photo details to river buildings, commercial streets, yards and public grounds
+T-4389 — Restore fair terrace access, night lighting, architectural ornament and gardens from historical views
