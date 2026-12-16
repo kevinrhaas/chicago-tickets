@@ -1,7 +1,7 @@
 ---
 id: T-4372
 title: Restore dev publishing after the fair merges by compacting parked horse contacts once
-state: claimed
+state: review
 epic: META
 requested_by: steward
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-16
 closed: null
-pr: null
+pr: 2998
 claimed_by: run 12/16/2026, 1:50:02 AM CT
 blocked_on: null
 needs_bake: false
