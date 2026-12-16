@@ -280,7 +280,6 @@ T-4373 — 1893 north lagoon architecture, rose beds and Court of Honor palms
 T-4374 — 1893 Indiana Avenue west blocks, Haven School and downtown directory frontages
 T-4375 — 1893 state and American pavilion architecture from period photographs
 T-4376 — 1893 individual 57th Street and Stony Island wooden storefronts and displays
-T-4377 — Make the fair downloads smaller without changing the scene
 T-4379 — Coordinate facial motion, arms, hands, steps and garment edges on passing walkers
 T-4380 — Bring photo-based shopfronts, homes and planting detail to more 1871 streets
 T-4381 — Grow three dimensional foliage from root to flower across six seasonal landscapes
