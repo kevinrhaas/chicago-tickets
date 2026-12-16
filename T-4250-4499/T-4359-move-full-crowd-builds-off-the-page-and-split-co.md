@@ -23,4 +23,13 @@ decision_answer: null
 
 Move Full crowd builds off the page and split cold pedestrian startup work.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Continue from #2978. Move Full shared geometry and animation texture builds
+into available clothing workers and keep a bounded fallback. Attribute the
+218 ms startup sample with matched cold browser probes. Separate model parse
+starts and person table work where they block the page. Compare callback
+maxima and time to the three ready bodies. Retain all person records, 105
+body digests, clothing, cancellation and walking continuity. Run the Linux
+gate and review the published scenes. Report remaining whole-page stalls.
+Keep T-4325 open for the sustained hardware budget and Mac review.
