@@ -23,4 +23,4 @@ decision_answer: null
 
 Keep the published seasonal flora build below 790 MiB by compacting street narration JSON.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** The published site fits below 790 MiB. The mirror check compares every street narration record and array with the original, rejects a changed line, and leaves all source files and the site limit unchanged.
