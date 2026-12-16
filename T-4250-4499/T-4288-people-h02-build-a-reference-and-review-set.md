@@ -55,3 +55,7 @@ H02 uses PR [#1754](https://github.com/kevinrhaas/chicago/pull/1754)’s matched
 Add licensed movement references, a voiced line and matched motion review. Recheck the agreed issues against current dev. The archived walk and talk views are single poses.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h02--t-4288) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+### Paired visual review · 16 December 2026
+
+The [matched role review](https://github.com/kevinrhaas/chicago-evidence/tree/8c70bab09c7ae38daa2b32065cc8fa6a31b85276/evidence/people-8c-2026-12-16/contact/review/roles.md) covers 18 observations across six actors with 27 pairs from 04a82cd103 and #3015 at 6327117122. John’s coat still bridges the stride. Mary’s bow appears detached. Charles Lee and Isabella lack matching full stride views in this set. The stage pairs do not replace the original three-distance series, licensed movement or independent human assessment.

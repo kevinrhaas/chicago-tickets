@@ -47,3 +47,7 @@ Dev [#2546](https://github.com/kevinrhaas/chicago/pull/2546), [#2993](https://gi
 Compare wrist twist, overhead reach, lift, kneel, sit and stride across builds and tiers. Check skin, glove and sleeve weights, joint volume, holes, spikes and clip binding in matched motion.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h20--t-4306) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+### Paired visual review · 16 December 2026
+
+In the [hand release pair](https://github.com/kevinrhaas/chicago-evidence/tree/8c70bab09c7ae38daa2b32065cc8fa6a31b85276/evidence/people-8c-2026-12-16/contact/review/roles.md#separate-check-for-johns-little-finger), the little finger on the viewer’s right hooks outward when the palm rotates past the hip. Frames 04 and 09 show it on both 04a82cd103 and 6327117122. Verify the skinned hand in the dressed browser model as well as the source rig. Keep H21’s glove and object pickup checks separate.

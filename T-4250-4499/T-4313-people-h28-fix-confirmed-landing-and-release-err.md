@@ -51,3 +51,7 @@ Use H04 reviewed events and H27 references. Measure per-stance drift at most 10 
 ### H04 handoff · 2026-12-16
 
 Start with [C1174 and the priority list](https://github.com/kevinrhaas/chicago-evidence/tree/1b50fc36b9cb861ee2a9e12b1bb872b1c6a8ba30/evidence/people-8c-2026-12-16/H04-Metal-QA) and [matched examples](https://github.com/kevinrhaas/chicago-evidence/tree/1b50fc36b9cb861ee2a9e12b1bb872b1c6a8ba30/evidence/people-8c-2026-12-16/T4393-Metal-comparison). The original right heel of potawatomi_man_1812 travelled 45.07 mm at frames 55–56 at 30 Hz. With the T-4393 candidate those samples sit 1.71 and 1.39 mm above the ground. It can still move within the 8 mm search band without being planted. The fitted left shoe can reach 2.53 mm below the plane. Check visible landing and toe-off against H27 footage. Report total stance drift and the penetration distribution separately. Preserve the tested loaded contact.
+
+### Paired visual review · 16 December 2026
+
+Two agents reviewed [eight clip pairs](https://github.com/kevinrhaas/chicago-evidence/tree/8c70bab09c7ae38daa2b32065cc8fa6a31b85276/evidence/people-8c-2026-12-16/contact) independently. Both saw better rear toe clearance in seven visible examples, clearest in C0805. Mary’s skirt hides both shoes in C1333. Neither review established sustained planted drift. Check the low passing swing and sharp toe hinge with a second angle and movement reference before changing stance. These are observations from the #3015 comparison, with human review outstanding.
