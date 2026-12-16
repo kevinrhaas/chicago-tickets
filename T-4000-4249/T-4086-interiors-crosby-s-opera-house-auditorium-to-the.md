@@ -1,7 +1,7 @@
 ---
 id: T-4086
 title: Interiors: Crosby's Opera House auditorium to the 1866 engraving
-state: claimed
+state: open
 epic: TOWN
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-07
 closed: null
 pr: null
-claimed_by: interiors-thread 12/15/2026, 6:32:13 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-16T00:32:15.167Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -31,3 +31,5 @@ The auditorium shell, tiers, boxes and seating built to Leslie's 10 Nov 1866 eng
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
 - The interior image gate at matches.
+
+**Released 2026-12-15** (claim of interiors-thread 12/15/2026, 6:32:13 PM CT): PR #2930 landed on dev at f4b8d0b0b4. The 40-room route is walkable. Keep the ticket open to match the tiers, boxes, curtains and stage to the 1866 engraving.
