@@ -23,4 +23,6 @@ decision_answer: null
 
 Keep a pedestrian’s expression, greeting, coat and steps continuous through a change of pose.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Follow a pedestrian changing pose and taking a step. Compare the face and breath through the change, wrist and finger motion into a greeting, the front of the shoulder where the sleeve bends and shoe contact in motion. Check the original and revised poses with matched views and targeted regressions. Preserve identities, visual detail and pedestrian counts. Run the full gate, published browser and 120 Hz Mac Metal checks before integration.
