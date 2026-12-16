@@ -23,4 +23,6 @@ decision_answer: null
 
 Verify reading age controls on the Glessner Inspect card before and after the alternate text loads.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Reproduce the card before and after loading the alternate text for 1904. Both states must keep the full Glessner order and all existing checks for the address, summary, sections, dots, meter and overflow. Accept a single valid reading-age selector immediately after the name. Reject unexpected elements, duplicate controls, invalid selections and wrong placement. Run the published mobile and desktop suite and the full regression gate before integration. No visitor interface changes.
