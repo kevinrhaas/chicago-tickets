@@ -1,7 +1,7 @@
 ---
 id: T-4394
 title: 1893 state houses and planting along the public walks
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-16
 closed: null
-pr: null
+pr: 3013
 claimed_by: run 12/16/2026, 11:39:31 AM CT
 blocked_on: null
 needs_bake: false
