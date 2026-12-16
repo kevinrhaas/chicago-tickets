@@ -16,7 +16,7 @@ blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: People Linux cold arrivals
-claimed_at: 2026-12-16T07:11:01.935Z
+claimed_at: 2026-12-16T09:37:54.102Z
 decision: null
 decision_answer: null
 group: T-4359,T-4370
@@ -53,3 +53,5 @@ intermittent drape, lighting, doorway and street selection timing failures.
 The run continues with T-4370 on the same crowd code.
 
 On dev 290db7f8a5, all 105 parent tier hashes and all 35 dressed bodies matched including heels and shoulders. Six fresh runs delivered 18 worker bodies. Worst task 144 ms, worst delivery 13.7 ms. All 240 synthetic crossings and both fair camera checks passed. Testing the complete tree c5bccf713dc7. Part 2 passed. Rechecking lighting and State Street timing with less CPU contention after part 4.
+
+Combined parts 2, 3 and 4 passed. State Street passed at 358.1 ms on rerun. Part 1 passed every check on Node 22 except the T-4072 lighting timing test. This also passed once in isolation on Node 24, but two reproduction tests require Node 22. Continuing on Node 22 and checking in Ubuntu CI.
