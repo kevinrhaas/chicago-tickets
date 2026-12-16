@@ -23,4 +23,8 @@ decision_answer: null
 
 Coordinate facial motion, arms, hands, steps and garment edges on passing walkers.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Follow a pedestrian from standing to walking. Compare their eyes during a glance or a nod, the way the hands sit at rest and behind the back, arm swing, the bend of the knee near foot contact and the lines where clothing meets the neck and wrists. Demonstrate improvements with matched views and focused tests on the existing bodies. Preserve identities, visual detail and crowd limits.
+
+Check continuity through changes of distance at 120 Hz on Mac Metal. Run the four Linux sections, preflight, published mobile and desktop browser tests, upload release and hosted checks before integrating. Keep limitations and larger outstanding costume, gesture and performance work explicit.
