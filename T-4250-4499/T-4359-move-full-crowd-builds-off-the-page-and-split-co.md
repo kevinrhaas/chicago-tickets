@@ -16,7 +16,7 @@ blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: People Linux cold arrivals
-claimed_at: 2026-12-16T04:53:15.345Z
+claimed_at: 2026-12-16T07:11:01.935Z
 decision: null
 decision_answer: null
 group: T-4359,T-4370
@@ -51,3 +51,5 @@ On 36a2da398c the six fresh runs had seven long page tasks, worst 131 ms,
 and 18 successful worker deliveries. Part 2 passed. Parts 1 and 3 had
 intermittent drape, lighting, doorway and street selection timing failures.
 The run continues with T-4370 on the same crowd code.
+
+On dev 290db7f8a5, all 105 parent tier hashes and all 35 dressed bodies matched including heels and shoulders. Six fresh runs delivered 18 worker bodies. Worst task 144 ms, worst delivery 13.7 ms. All 240 synthetic crossings and both fair camera checks passed. Testing the complete tree c5bccf713dc7. Part 2 passed. Rechecking lighting and State Street timing with less CPU contention after part 4.
