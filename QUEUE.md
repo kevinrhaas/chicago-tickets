@@ -286,3 +286,4 @@ T-4357 — Chicago 1933 — Reconstruct summer exhibition fronts, model homes an
 T-4365 — Bring crowds and natural pedestrian behavior to the 1933 fair
 T-4366 — Give tree crowns, roots, prairie and garden blooms seasonal depth across six eras
 T-4368 — Match 1893 Fisheries, Illinois and the Ho-o-den to period views
+T-4369 — Match 1933 Hall of Science, Horticulture and Chrysler Motors to period views
