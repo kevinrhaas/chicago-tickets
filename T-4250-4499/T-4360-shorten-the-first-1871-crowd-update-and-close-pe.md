@@ -24,4 +24,12 @@ group: T-4360,T-4361
 
 Shorten the first 1871 crowd update and close-person builds without losing detail.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Measure the cold 1871 Lake Street update on the same street data. Reduce
+the cost of choosing a crowd while preserving the ordered residents, paths
+and caps across viewpoints. Reduce close-person setup work. Compare blink
+geometry with the original across the human exports. Keep all assets,
+counts, detail settings and frame budgets. Run the regression gate, the
+published renderer and matched Metal checks. Track full-town frame rate
+and unrelated startup stalls separately under T-4287 and T-4325.

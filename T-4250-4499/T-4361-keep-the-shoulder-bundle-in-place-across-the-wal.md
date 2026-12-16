@@ -24,4 +24,11 @@ group: T-4360,T-4361
 
 Keep the shoulder bundle in place across the walker distance switch.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Compare bundle position across near and shared walkers on approach and
+retreat. Reduce the largest attachment jump below 5 cm on the controlled
+crossings and the paired Metal course. Require one visible walker and load
+per frame through turns, steps and card transitions. Preserve the existing
+body, gait and outfit checks. Avoid extra draws. Keep ground contact and
+the broader visual review open under T-4318.
