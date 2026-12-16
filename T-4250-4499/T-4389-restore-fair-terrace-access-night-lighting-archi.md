@@ -1,7 +1,7 @@
 ---
 id: T-4389
 title: Restore fair terrace access, night lighting, architectural ornament and gardens from historical views
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-16
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/16/2026, 9:27:59 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-16T15:28:00.934Z
 decision: null
 decision_answer: null
 ---
