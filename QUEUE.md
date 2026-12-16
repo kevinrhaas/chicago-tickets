@@ -278,6 +278,5 @@ T-4331 — People H46 — Roll out and certify all four scenes
 T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4088 — Interiors: Palmer, Sherman and Tremont House public rooms
 T-4389 — Restore fair terrace access, night lighting, architectural ornament and gardens from historical views
-T-4391 — Keep distant elm forks and broadleaf crowns connected through seasonal changes and camera turns
 T-4393 — Keep a pedestrian’s expression, greeting, coat and steps continuous through a change of pose
 T-4394 — 1893 state houses and planting along the public walks
