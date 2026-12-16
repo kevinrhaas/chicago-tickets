@@ -287,3 +287,4 @@ T-4353 — 1893 South Side blocks and downtown buildings from period atlas and d
 T-4354 — 1893 individual state and foreign pavilion elevations from historical views
 T-4355 — 1893 additional Hyde Park and Woodlawn buildings from the Sanborn survey
 T-4088 — Interiors: Palmer, Sherman and Tremont House public rooms
+T-4356 — Compare six more fair buildings with period views and refine Machinery Hall, the Golden Door, the Palace of Fine Arts, Adler Planetarium, Travel and Transport and General Motors for July 1 in 1893 and 1933
