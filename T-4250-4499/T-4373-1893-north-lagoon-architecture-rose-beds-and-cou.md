@@ -1,7 +1,7 @@
 ---
 id: T-4373
 title: 1893 north lagoon architecture, rose beds and Court of Honor palms
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-16
-closed: null
+closed: 2026-12-16
 pr: 3001
 claimed_by: run 12/16/2026, 6:30:48 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-16T13:08:25Z
 claimed_run: null
 claimed_at: 2026-12-16T12:30:49.659Z
 decision: null
