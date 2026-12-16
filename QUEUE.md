@@ -282,3 +282,4 @@ T-4376 — 1893 individual 57th Street and Stony Island wooden storefronts and d
 T-4379 — Coordinate facial motion, arms, hands, steps and garment edges on passing walkers
 T-4381 — Grow three dimensional foliage from root to flower across six seasonal landscapes
 T-4383 — 1893 south exhibits, Government Building and Wooded Island banks
+T-4384 — Match five exposition facades and their gardens to period views in 1893 and 1933
