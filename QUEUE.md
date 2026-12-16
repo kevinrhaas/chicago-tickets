@@ -189,7 +189,6 @@ T-4291 — People H05 — Give strong desktops independent people settings
 T-4292 — People H06 — Keep multiple nearby faces sharp
 T-4293 — People H07 — Prepare a person before the camera arrives
 T-4294 — People H08 — Prove a close-up head and outfit together
-T-4367 — Refine hands, seams, hair and movement during a close pedestrian encounter at 120 Hz
 # Measure cost, check provenance and build reference motions
 T-4325 — People H40 — Reduce animation stalls on busy streets
 T-4359 — Move Full crowd builds off the page and split cold pedestrian startup work
