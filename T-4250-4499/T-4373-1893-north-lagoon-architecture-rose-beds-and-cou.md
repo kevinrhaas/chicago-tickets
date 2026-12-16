@@ -23,4 +23,8 @@ decision_answer: null
 
 1893 north lagoon architecture, rose beds and Court of Honor palms.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+- Compare the Fisheries drum, Illinois entrance, Marine Café gallery and Hō-ō-den veranda with period views. Preserve access and record the evidence and uncertainties.
+- Use the garden and Court of Honor views to improve flowerbeds and tub palms at both detail levels. Preserve the seasonal response and keep the paths clear.
+- Check the buildings, walk the north grounds, island and Court of Honor routes, and inspect the changes on desktop and touch Light. Include reproducible camera positions in the handover and require the complete GitHub gate before merging to dev.
