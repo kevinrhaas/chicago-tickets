@@ -24,4 +24,14 @@ group: T-4360,T-4361,T-4363
 
 Remove the cold Metal stall when picking batched buildings on Prairie Avenue.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Repeat cold arrival and a turn towards Prairie Avenue in 1904 on the
+Mac at 120 Hz with the Full scene. Keep the same pick draws and their
+geometry, the visible buildings, the pedestrians and the readback. The
+repeated hundred-millisecond Metal waits at the batched ID draws must
+disappear. Report any remaining gaps in the whole scene separately.
+
+Verify synchronous taps and asynchronous answers against known hits. Check
+the ID bytes across byte boundaries and retain ordinary mesh vertex IDs.
+Keep the desktop and touch browser checks and the full regression gate.
