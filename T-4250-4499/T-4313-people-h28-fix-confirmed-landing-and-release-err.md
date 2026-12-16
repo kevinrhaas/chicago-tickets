@@ -47,3 +47,7 @@ H28 has partial coverage from PR [#3005](https://github.com/kevinrhaas/chicago/p
 Use H04 reviewed events and H27 references. Measure per-stance drift at most 10 mm, p95 penetration at most 5 mm and visible sweep during slow replay. Record false positives.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h28--t-4313) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+### H04 handoff · 2026-12-16
+
+Start with [C1174 and the priority list](https://github.com/kevinrhaas/chicago-evidence/tree/1b50fc36b9cb861ee2a9e12b1bb872b1c6a8ba30/evidence/people-8c-2026-12-16/H04-Metal-QA) and [matched examples](https://github.com/kevinrhaas/chicago-evidence/tree/1b50fc36b9cb861ee2a9e12b1bb872b1c6a8ba30/evidence/people-8c-2026-12-16/T4393-Metal-comparison). The original right heel of potawatomi_man_1812 travelled 45.07 mm at frames 55–56 at 30 Hz. With the T-4393 candidate those samples sit 1.71 and 1.39 mm above the ground. It can still move within the 8 mm search band without being planted. The fitted left shoe can reach 2.53 mm below the plane. Check visible landing and toe-off against H27 footage. Report total stance drift and the penetration distribution separately. Preserve the tested loaded contact.

@@ -35,8 +35,8 @@ P0 · Animation QA · 4D Chicago people audit, 2026-12-15. [Programme and handof
 
 **Acceptance**
 
-- [ ] At 30, 60 and 120 Hz report maximum and p95 slip by phase on all bodies. Keep existing 4 mm turn test. Classify every event over 10 mm against 0.25× playback before changing the solver.
-- [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+- [x] At 30, 60 and 120 Hz report maximum and p95 slip by phase on all bodies. Keep existing 4 mm turn test. Classify every event over 10 mm against 0.25× playback before changing the solver.
+- [x] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
 
 ## First pass · 2026-12-15 · dev 6b51c2c1a9
 
@@ -46,12 +46,10 @@ The Mac handoff contains a diagnostics-only candidate (Patches/T-4290.patch) and
 
 **Released 2026-12-15** (claim of run 12/15/2026, 9:57:17 AM CT): Mac diagnostics on dev 6b51c2c1a9 with the T-4290 patch. 35 bodies at 30, 60 and 120 simulated Hz produced 105 walks. Worst loaded per-sample travel was 0.604 mm rounded up. All 1,743 flagged segments were near-ground swing (1,264) or phase transitions (479). The gait suite passed. The local People-Mac motion/review.html and motion/phase-summary.csv cover all 210 foot traces. These are algorithmic labels. Quarter-speed visual adjudication and integration of the diagnostic fixture remain open. The gait solver is unchanged.
 
-## H04 review · 2026-12-16
+## H04 verification · 2026-12-16
 
-On the 152238c95 diagnostic branch, 105 CPU walks produced 1,866 candidate segments. Of these, 1,245 were low swing, 621 were transitions and none were steady load. The legacy 60 Hz window sums 70 mm for John and 64 mm for Mary. That window includes contact boundaries.
+[PR #3016](https://github.com/kevinrhaas/chicago/pull/3016) separates impact, steady load, push-off and near-ground swing. It keeps the 4 mm turn test. The old 60 Hz window reproduced John at 62 mm and Mary at 89 mm on 6b51c2c1a9. On 152238c95 the same sampler measured 70 and 64 mm. That is total proximity movement across phases.
 
-**Remaining work**
+[CPU summaries](https://github.com/kevinrhaas/chicago-evidence/tree/1b50fc36b9cb861ee2a9e12b1bb872b1c6a8ba30/evidence/people-8c-2026-12-16/H04) and [Metal replay evidence](https://github.com/kevinrhaas/chicago-evidence/tree/1b50fc36b9cb861ee2a9e12b1bb872b1c6a8ba30/evidence/people-8c-2026-12-16/H04-Metal-QA) give p95 and maximum movement by phase for both feet on 35 bodies at 30, 60 and 120 simulated Hz. The actual quarter-speed replay captured 22,155 consecutive frames. Comparing dressed shoe coordinates with the CPU intervals classified all 1,866 source flags, with 1,843 exact and 23 shifted at the 8 mm boundary. They comprised 1,245 swing, 432 landing and 189 release events. One additional dressed swing crossed the threshold. No steady-load event exceeded 10 mm.
 
-Verify the quarter-speed clips, classify every event over 10 mm and forward only confirmed faults to H28. Keep the 4 mm turn test. The diagnostic does not change the solver.
-
-[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h04--t-4290) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+These labels are automated classifications against playback. The visual_review column records a separate perceptual decision. T-4313 retains that work. The [second set of 105 replays](https://github.com/kevinrhaas/chicago-evidence/tree/1b50fc36b9cb861ee2a9e12b1bb872b1c6a8ba30/evidence/people-8c-2026-12-16/T4393-Metal-comparison) covers the changes in PR #3015. No solver change is part of #3016.
