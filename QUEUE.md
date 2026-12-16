@@ -276,3 +276,4 @@ T-4331 — People H46 — Roll out and certify all four scenes
 T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4088 — Interiors: Palmer, Sherman and Tremont House public rooms
 T-4373 — 1893 north lagoon architecture, rose beds and Court of Honor palms
+T-4374 — 1893 Indiana Avenue west blocks, Haven School and downtown directory frontages
