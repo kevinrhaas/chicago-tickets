@@ -51,3 +51,7 @@ Compare wrist twist, overhead reach, lift, kneel, sit and stride across builds a
 ### Paired visual review · 16 December 2026
 
 In the [hand release pair](https://github.com/kevinrhaas/chicago-evidence/tree/8c70bab09c7ae38daa2b32065cc8fa6a31b85276/evidence/people-8c-2026-12-16/contact/review/roles.md#separate-check-for-johns-little-finger), the little finger on the viewer’s right hooks outward when the palm rotates past the hip. Frames 04 and 09 show it on both 04a82cd103 and 6327117122. Verify the skinned hand in the dressed browser model as well as the source rig. Keep H21’s glove and object pickup checks separate.
+
+### Metal follow-up · 16 December 2026
+
+[Matched hands and skinned geometry](https://github.com/kevinrhaas/chicago-evidence/tree/2d1fa6b5f492eeae8b0bb144c551b022ac9ff894/evidence/people-8c-2026-12-16/T4396) reproduce the cause of the release problem in the dressed model. A secondary mesh shared the body material and changed both finger roots by 6.21 mm. [T-4396](T-4396-keep-little-fingers-attached-and-naturally-curve.md) owns this correction and the shorter-hand clasp regression. Continue the broader wrist, shoulder and loaded joint cases here.

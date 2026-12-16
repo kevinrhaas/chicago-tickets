@@ -94,3 +94,7 @@ H33 is partial after PRs [#2978](https://github.com/kevinrhaas/chicago/pull/2978
 Check both visible boundaries on current dev for outfit, silhouette, knot, carrying pose and real step continuity during reversal. T-4393 improves shared soles without proving card or fade appearance.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h33--t-4318) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+### Metal follow-up · 16 December 2026
+
+[PR #3015](https://github.com/kevinrhaas/chicago/pull/3015) passed [320 transitions and 48 exchanges](https://github.com/kevinrhaas/chicago-evidence/tree/2d1fa6b5f492eeae8b0bb144c551b022ac9ff894/evidence/people-8c-2026-12-16/contact#120-hz-and-cold-entry) on M5 Max Metal at 120 Hz. No missing or duplicate walkers, backwards steps or identity swaps in the probe. The revised course averaged 116.64 callbacks per second and paused once for 100 ms. Keep the outfit, carrying pose and visible fade checks open.

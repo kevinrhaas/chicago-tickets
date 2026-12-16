@@ -112,3 +112,7 @@ Reuse the sliced shared builds in [#2978](https://github.com/kevinrhaas/chicago/
 On one quiet reference run, attribute long frames to skeleton, variation, cloth, expression and preparation. Report CPU p95 and any people work over 50 ms after warmup with identical visible IDs. Send host detail timing to H07.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h40--t-4325) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+### Metal follow-up · 16 December 2026
+
+[24 matched cold starts](https://github.com/kevinrhaas/chicago-evidence/tree/2d1fa6b5f492eeae8b0bb144c551b022ac9ff894/evidence/people-8c-2026-12-16/contact/cold-starts.csv) with [method and limits](https://github.com/kevinrhaas/chicago-evidence/tree/2d1fa6b5f492eeae8b0bb144c551b022ac9ff894/evidence/people-8c-2026-12-16/contact#120-hz-and-cold-entry) compare 04a82cd103 with [#3015](https://github.com/kevinrhaas/chicago/pull/3015). Peak populations matched on all three routes. The worst frame interval on the fire route reached 243.3 ms. Median arrival of the closest detail on Lake took 5.28 s versus 5.12 s. Worker requests all completed. Next, separate initial preparation from simulation and rendering on these two routes. Cold submission times alone cannot attribute animation cost.
