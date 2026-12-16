@@ -290,3 +290,4 @@ T-4088 — Interiors: Palmer, Sherman and Tremont House public rooms
 T-4356 — Compare six more fair buildings with period views and refine Machinery Hall, the Golden Door, the Palace of Fine Arts, Adler Planetarium, Travel and Transport and General Motors for July 1 in 1893 and 1933
 T-4357 — Chicago 1933 — Reconstruct summer exhibition fronts, model homes and the Science Bridge terrace from period sources
 T-4358 — 1893 lagoon fronts at Horticulture, Mines, Woman’s Building and the Palace of Fine Arts
+T-4362 — 1893 Wooded Island willow banks and fairground trees and shrubs
