@@ -280,5 +280,4 @@ T-4374 — 1893 Indiana Avenue west blocks, Haven School and downtown directory 
 T-4375 — 1893 state and American pavilion architecture from period photographs
 T-4376 — 1893 individual 57th Street and Stony Island wooden storefronts and displays
 T-4379 — Coordinate facial motion, arms, hands, steps and garment edges on passing walkers
-T-4383 — 1893 south exhibits, Government Building and Wooded Island banks
 T-4384 — Match five exposition facades and their gardens to period views in 1893 and 1933
