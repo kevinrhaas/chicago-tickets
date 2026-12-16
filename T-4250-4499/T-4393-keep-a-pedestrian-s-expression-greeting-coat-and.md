@@ -1,7 +1,7 @@
 ---
 id: T-4393
 title: Keep a pedestrian’s expression, greeting, coat and steps continuous through a change of pose
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-16
 closed: null
-pr: null
+pr: 3015
 claimed_by: run 12/16/2026, 11:19:21 AM CT
 blocked_on: null
 needs_bake: false
