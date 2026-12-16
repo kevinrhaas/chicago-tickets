@@ -286,3 +286,4 @@ T-4352 — Extend natural pedestrian behavior to 1812, 1835 and 1904
 T-4353 — 1893 South Side blocks and downtown buildings from period atlas and directory records
 T-4354 — 1893 individual state and foreign pavilion elevations from historical views
 T-4355 — 1893 additional Hyde Park and Woodlawn buildings from the Sanborn survey
+T-4088 — Interiors: Palmer, Sherman and Tremont House public rooms
