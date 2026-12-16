@@ -85,3 +85,20 @@ For the parallel T-4359 worker checks, the T-4361 shared body also returns
 baked pose including rest. Carry it through the worker round trip. Dropping
 it silently restores the height estimate for a shoulder bundle. Run the
 loaded crossings with the worker result as well as the synchronous body.
+
+## Final published repeat, 15 December 2026
+
+[PR #2986](https://github.com/kevinrhaas/chicago/pull/2986) landed at
+30ef2f35e. Compare 56f240844 to 123139f71. Two Lake Street pairs kept
+1,560 outdoors. First list median fell from 76 to 31 ms. Shared waiting
+cleared in 1.34 to 1.26 s, but the nearest person reached requested detail
+in 2.55 to 2.76 s. Check that delay alongside worker startup. Six fire
+pairs kept 1,560 outdoors and took about 1.96 s to clear the shared queue
+on either build. Prairie peaked at 171 people on both.
+
+The final twelve traced Prairie launches did not repeat the earlier
+extreme baseline freezes. The median longest scheduling waits on Metal
+fell from 24.6 to 2.1 ms at arrival and 32.9 to 1.9 ms when turning.
+Median worst displayed gaps were tied at 91.7 and 116.7 ms respectively.
+Keep the scene-wide target open. See People-Continue/cold/quiet and
+People-Continue/final-picks locally.

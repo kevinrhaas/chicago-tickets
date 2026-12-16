@@ -67,3 +67,20 @@ stair surface on both builds. This terrain fixture has no explicit foot
 constraints. Check foot placement on production stairs, the bundle anchor
 and the doubled silhouette within a dithered fade. Local paired video,
 frames and data are in People-Next/metal.
+
+## Shoulder handoff and high-refresh repeat, 15 December 2026
+
+[PR #2986](https://github.com/kevinrhaas/chicago/pull/2986) merged T-4361
+at 30ef2f35e. The largest bundle movement relative to the walker fell from
+16.91 to 3.53 cm across matched 416-frame courses. Keep the shoulder samples
+with the shared body through any worker transfer. The distant arm still lacks
+a carrying pose. The lowest shoe vertex still reached 16.75 cm below the
+synthetic steps at frame 233. Check contact on actual steps and review the
+silhouette and knot through the fade.
+
+On 123139f71 with AC power the Metal control measured 120 Hz. All 320
+near and far transitions passed with one forward walker of the correct
+identity. Maximum visible stride error was 1.28%. The course averaged
+116.41 callbacks/s with a 99.9 ms gap at 26.7 m on the first approach.
+The 30-person test held 24 close slots through 48 priority exchanges.
+The matched viewer and measurements are local in People-Continue/metal.
