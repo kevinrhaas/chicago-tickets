@@ -1,7 +1,7 @@
 ---
 id: T-4381
 title: Grow three dimensional foliage from root to flower across six seasonal landscapes
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-16
 closed: null
-pr: null
+pr: 3003
 claimed_by: codex-flora-living 12/16/2026, 6:50:05 AM CT
 blocked_on: null
 needs_bake: false
