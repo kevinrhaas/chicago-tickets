@@ -284,3 +284,4 @@ T-4350 — July 1 fair photographs and six visitor districts in 1893 and 1933. R
 T-4351 — Ride the 1893 Ferris Wheel with a 50-cent ticket, boarding and a south exit
 T-4352 — Extend natural pedestrian behavior to 1812, 1835 and 1904
 T-4353 — 1893 South Side blocks and downtown buildings from period atlas and directory records
+T-4354 — 1893 individual state and foreign pavilion elevations from historical views
