@@ -4,7 +4,9 @@ Owner-requested audit, 15 December 2026. All 46 items have a single owner. The e
 
 ## Shared checks
 
-[16 December review and per-ticket evidence](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md). Of the 46 audit items, H03 shipped in [#2974](https://github.com/kevinrhaas/chicago/pull/2974). The remaining 45 have distinct outstanding checks. H23 stays on T-3553. Keep the filing order and prerequisites below. A candidate or a historical measurement does not close a release check.
+[16 December review and per-ticket evidence](https://github.com/kevinrhaas/chicago-evidence/tree/8c70bab09c7ae38daa2b32065cc8fa6a31b85276/evidence/people-8c-2026-12-16). Of 46 audit items, H03 shipped in [#2974](https://github.com/kevinrhaas/chicago/pull/2974) and H04 in [#3016](https://github.com/kevinrhaas/chicago/pull/3016). The remaining 44 have distinct outstanding checks. H23 stays on T-3553. Keep the filing order and prerequisites below.
+
+Use the [replay classifications](https://github.com/kevinrhaas/chicago-evidence/tree/1b50fc36b9cb861ee2a9e12b1bb872b1c6a8ba30/evidence/people-8c-2026-12-16/H04-Metal-QA) and [paired visual checks](https://github.com/kevinrhaas/chicago-evidence/tree/8c70bab09c7ae38daa2b32065cc8fa6a31b85276/evidence/people-8c-2026-12-16/contact) to select H28 landing cases for review with H27 references. A low swinging shoe can move in the 8 mm band before support begins. The stance and landing checks remain separate.
 
 | Record once | Reuse for | Separate decisions |
 |---|---|---|
@@ -22,8 +24,8 @@ Owner-requested audit, 15 December 2026. All 46 items have a single owner. The e
 ## Start in parallel
 
 - Mac or discrete GPU — T-4287. Record real frames with vsync and compare Full with the existing Ultra graphics path from T-4174.
-- Crowd animation — T-4289. Match world travel to the data in the walk texture, then verify contact and cadence.
-- Motion QA — T-4290. Separate touchdown and release from load on the close character before changing the gait.
+- Crowd animation — T-4289 complete. Reuse the measured stride and cadence.
+- Motion QA — T-4290 complete. T-4312 can use its phase traces in the movement reference library, subject to T-4288.
 - Art and research — T-4288. Assemble matched views and record rights, uncertainty and shot differences.
 
 The order below is the filing order within band 8C. Prerequisites are integration checks. Read each ticket before claiming. The board keeps the whole programme visible, so verify dependencies manually. Work on independent fixtures can overlap. Claim only the work being done. Keep separate worktrees for changes to the renderer and QA tools. Use the paired Prairie encounter as the approval point before expanding to the wider cast.
