@@ -1,7 +1,7 @@
 ---
 id: T-4375
 title: 1893 state and American pavilion architecture from period photographs
-state: claimed
+state: review
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-16
 closed: null
-pr: null
+pr: 3011
 claimed_by: run 12/16/2026, 9:33:28 AM CT
 blocked_on: null
 needs_bake: false
