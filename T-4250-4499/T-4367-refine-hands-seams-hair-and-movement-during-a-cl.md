@@ -23,4 +23,16 @@ decision_answer: null
 
 Refine hands, seams, hair and movement during a close pedestrian encounter at 120 Hz.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Review one close street encounter on the Mac at 120 Hz. Compare hands and
+finger placement, collar and seam edges, hanging clothes and hair at matched
+distances and poses. Improve the visible joins and poses while preserving
+identities and the authored details. Exercise the walk through changes of
+distance, check forward travel, measure frame gaps and address avoidable
+cost without reducing pedestrian counts or lowering quality.
+
+Keep targeted cases in regression tests. Verify the integrated result with
+all four Linux gate sections, preflight, published mobile and desktop smoke,
+upload release and hosted checks. Keep the broader art and performance
+tickets open wherever their acceptance needs further work.
