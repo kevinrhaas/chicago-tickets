@@ -24,3 +24,7 @@ decision_answer: null
 Refine outer crowns, prairie and blossom silhouettes across six seasonal landscapes.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+- Break up repeated sheet silhouettes at street and skyline distances and keep close leaves attached to their stems in motion.
+- Improve meadow cover and garden flower silhouettes within existing historic planting footprints and seasonal calendars.
+- Check fixed-camera comparisons across all six years and twelve months, including elm side views and reduced detail. Keep resource limits, repeatability and all required checks intact.
