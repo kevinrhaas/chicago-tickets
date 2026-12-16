@@ -283,6 +283,5 @@ T-4354 — 1893 individual state and foreign pavilion elevations from historical
 T-4355 — 1893 additional Hyde Park and Woodlawn buildings from the Sanborn survey
 T-4088 — Interiors: Palmer, Sherman and Tremont House public rooms
 T-4357 — Chicago 1933 — Reconstruct summer exhibition fronts, model homes and the Science Bridge terrace from period sources
-T-4362 — 1893 Wooded Island willow banks and fairground trees and shrubs
 T-4365 — Bring crowds and natural pedestrian behavior to the 1933 fair
 T-4366 — Give tree crowns, roots, prairie and garden blooms seasonal depth across six eras
