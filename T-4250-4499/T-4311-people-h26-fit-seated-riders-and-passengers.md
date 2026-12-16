@@ -42,6 +42,8 @@ P1 · Animation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 Dev [#2169](https://github.com/kevinrhaas/chicago/pull/2169) and [#2175](https://github.com/kevinrhaas/chicago/pull/2175) cover sidesaddle drape, tack, reach and riding. The pelvis matches the supplied moving target in all 1,504 sampled poses. The hands remain open. T-4393 leaves riding and cabins unchanged. T-4393 is a separate candidate at this review.
 
+The [coarse sidesaddle check](https://github.com/kevinrhaas/chicago-evidence/tree/17ca4d4d1f49ab3ee798f78014cf2cffb9adef96/evidence/people-8c-2026-12-16/grip) reproduces a separate issue on Mary Flynn's 1835 habit at LOD2. At 1.4 m/s the overhead test exposes 52 pixels of leg against the 10 pixel limit on the original and experimental grip. Keep this with H26. Retest the full coarse suite after fitting the habit. H21 owns the grip change.
+
 **Remaining work**
 
 Verify physical seat error within 15 mm and foot support through sit, board, ride and alight. Use H21 grips. Check astride clothing coverage, riding habit and Brougham corners from inside and outside.

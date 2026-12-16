@@ -42,6 +42,8 @@ P1 · Animation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 Dev [#2546](https://github.com/kevinrhaas/chicago/pull/2546) and [#3005](https://github.com/kevinrhaas/chicago/pull/3005) cover carrying and seated drivers. The separate rider solve leaves all 15 finger joints unchanged in 3,008 hand samples. T-4393 improves free gestures but leaves rider-pose.js unchanged. T-4393 is a separate candidate at this review.
 
+The [held grip](https://github.com/kevinrhaas/chicago-evidence/tree/17ca4d4d1f49ab3ee798f78014cf2cffb9adef96/evidence/people-8c-2026-12-16/grip) and [60 Hz release experiment](https://github.com/kevinrhaas/chicago-evidence/tree/17ca4d4d1f49ab3ee798f78014cf2cffb9adef96/evidence/people-8c-2026-12-16/grip-next) are independent CPU prototypes. The revised path cleared all 384 sampled rein crossings. During planned contact the p95 palm clearance was 3.80 mm at LOD1 and 3.63 mm at LOD2. The experimental glove fit removed the adjacent finger crossings on Charles Nelson but leaves folds within the glove. The reins were supported during pickup. Test unsupported leather, handoff, self-contact and the visual result before integration.
+
 **Remaining work**
 
 Add grip sockets, curl, thumb opposition and wrist limits for reins, tools and baskets. Check hoe orientation and hip rest. Measure pickup through release at 60 Hz, p95 palm error below 10 mm, no inversion, missed handoff or penetration.
