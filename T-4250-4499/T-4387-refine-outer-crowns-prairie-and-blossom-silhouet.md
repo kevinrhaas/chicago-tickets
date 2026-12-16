@@ -1,7 +1,7 @@
 ---
 id: T-4387
 title: Refine outer crowns, prairie and blossom silhouettes across six seasonal landscapes
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-16
 closed: null
-pr: null
+pr: 3012
 claimed_by: codex-flora-depth 12/16/2026, 9:23:45 AM CT
 blocked_on: null
 needs_bake: false
