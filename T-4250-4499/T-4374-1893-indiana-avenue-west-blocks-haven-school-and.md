@@ -1,7 +1,7 @@
 ---
 id: T-4374
 title: 1893 Indiana Avenue west blocks, Haven School and downtown directory frontages
-state: review
+state: done
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-16
-closed: null
+closed: 2026-12-16
 pr: 3011
 claimed_by: run 12/16/2026, 9:33:28 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-16T18:14:24Z
 claimed_run: null
 claimed_at: 2026-12-16T15:33:29.031Z
 decision: null
