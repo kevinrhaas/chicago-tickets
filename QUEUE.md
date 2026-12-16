@@ -191,8 +191,6 @@ T-4293 — People H07 — Prepare a person before the camera arrives
 T-4294 — People H08 — Prove a close-up head and outfit together
 # Measure cost, check provenance and build reference motions
 T-4325 — People H40 — Reduce animation stalls on busy streets
-T-4363 — Remove the cold Metal stall when picking batched buildings on Prairie Avenue
-T-4360 — Shorten the first 1871 crowd update and close-person builds without losing detail
 T-4359 — Move Full crowd builds off the page and split cold pedestrian startup work
 T-4326 — People H41 — Audit draw calls, mesh levels and memory
 T-4305 — People H19 — Audit likeness provenance before rollout
@@ -214,7 +212,6 @@ T-4313 — People H28 — Fix confirmed landing and release errors
 T-4314 — People H29 — Make starts, stops and pivots carry momentum
 # Handoffs, lighting, regression tests and the Prairie encounter
 T-4318 — People H33 — Keep gait and appearance through handoffs
-T-4361 — Keep the shoulder bundle in place across the walker distance switch
 T-4323 — People H38 — Connect people to pavement and interiors
 T-4329 — People H44 — Automate visual and motion regression checks
 T-4330 — People H45 — Prove one complete street encounter
