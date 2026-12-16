@@ -23,4 +23,4 @@ decision_answer: null
 
 Restore fair terrace access, night lighting, architectural ornament and gardens from historical views.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Compare both fairs with period views, correct Federal night lighting and investigate the General Exhibits terrace approaches. Improve the Woman’s Building, Mines, Horticulture, Hall of Religion and garden setting. Verify full and light modes, mapped walks and published camera views. Mark estimated features.
