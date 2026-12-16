@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 South Side blocks and downtown buildings from period atlas and directory records.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Reconstruct additional South Side and downtown buildings on period atlas controls. Document the sources and limits, verify road clearance, and check both render tiers.

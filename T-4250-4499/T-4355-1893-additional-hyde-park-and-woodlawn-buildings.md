@@ -5,7 +5,7 @@ state: open
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
-effort: M
+effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-15
@@ -23,4 +23,6 @@ decision_answer: null
 
 1893 additional Hyde Park and Woodlawn buildings from the Sanborn survey.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Read additional residential sites on both sides of the Midway where the 1893 grid and later Sanborn survey overlap. Check period address evidence, leave unsupported numbers out of labels, and keep entrances accessible.
