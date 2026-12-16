@@ -1,7 +1,7 @@
 ---
 id: T-4391
 title: Keep distant elm forks and broadleaf crowns connected through seasonal changes and camera turns
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-16
 closed: null
-pr: null
+pr: 3014
 claimed_by: codex-flora-grove 12/16/2026, 11:16:27 AM CT
 blocked_on: null
 needs_bake: false
