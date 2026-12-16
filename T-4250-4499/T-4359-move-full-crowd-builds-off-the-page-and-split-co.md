@@ -68,3 +68,13 @@ The combined run still contained a 144 ms page task. Use T-4325 for
 hardware profiling. Verify presentation on Metal before sign-off.
 
 Commit bd4b5a5c25135080553540559a3c39635a303dd8.
+
+## Post-merge comparison
+
+With Chromium on Linux, six fresh starts per build, then six in the
+reverse order, on bd4b5a5c25 against its parent 6297f9ed96. All 36
+candidate bodies arrived via workers. Worst shared build callback
+82.8 to 13.6 ms. Callbacks over 50 ms went from six to zero. Long page
+tasks went from nine to three, worst 82 to 55 ms. Median time to the
+third body went from 2.20 to 2.12 s. This loader probe has no street
+render. Earlier heavier runs still saw longer whole-page stalls.
