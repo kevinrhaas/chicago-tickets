@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-07
 closed: null
 pr: null
-claimed_by: interiors-thread 12/15/2026, 3:32:02 PM CT
+claimed_by: interiors-thread 12/15/2026, 6:32:13 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-15T21:32:03.448Z
+claimed_at: 2026-12-16T00:32:15.167Z
 decision: null
 decision_answer: null
 ---
