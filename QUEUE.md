@@ -279,7 +279,6 @@ T-4088 — Interiors: Palmer, Sherman and Tremont House public rooms
 T-4374 — 1893 Indiana Avenue west blocks, Haven School and downtown directory frontages
 T-4375 — 1893 state and American pavilion architecture from period photographs
 T-4376 — 1893 individual 57th Street and Stony Island wooden storefronts and displays
-T-4388 — Carry 1871 photo details to river buildings, commercial streets, yards and public grounds
 T-4389 — Restore fair terrace access, night lighting, architectural ornament and gardens from historical views
 T-4391 — Keep distant elm forks and broadleaf crowns connected through seasonal changes and camera turns
 T-4393 — Keep a pedestrian’s expression, greeting, coat and steps continuous through a change of pose
