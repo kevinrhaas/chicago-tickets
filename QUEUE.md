@@ -33,7 +33,6 @@ T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on th
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4390 — Animate 1933 fair ride attendants and lagoon crews at work
-T-4395 — Verify reading age controls on the Glessner Inspect card before and after the alternate text loads
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
@@ -275,6 +274,5 @@ T-4331 — People H46 — Roll out and certify all four scenes
 # BLOCKED-TECH T-4175 (opened 2026-12-12, META) — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes pl…
 #     waits: Paused 2026-12-14 on Kevin's word (credits nearly out). P1-P5 done in PR #2931 (draft into dev; the gate and the smoke have not run). P6 ball players not done: the work so far is saved as a patch (/mnt/project-files/1871-story-places-T-4175/p6-ball-players-wip.patch: uniforms from period papers, bat/ball motions, a looping stage), not wired into the game or tested. The story-doc stand-ins were not started. There are no before/after pictures yet.
 T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
-T-4088 — Interiors: Palmer, Sherman and Tremont House public rooms
 T-4396 — Keep little fingers attached and naturally curved as the hands part
 T-4394 — 1893 state houses and planting along the public walks
