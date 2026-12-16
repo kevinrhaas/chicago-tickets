@@ -70,3 +70,18 @@ On the 1871 Court House fire pan the Full profile includes the close-actor
 build queue in 1,303 of 8,405 samples. Investigate that queue alongside
 the town render before changing crowd size or quality. Local People-Next
 holds the paired cold entries, profiles and frame timings.
+
+## Mac follow-up in progress, 15 December 2026
+
+T-4363 traced repeated cold waits on Prairie to the batched building ID
+draw. Keeping its geometry and readback and passing the same ID as four
+bytes cut the median longest Metal wait from 608.5 to 2.0 ms on arrival
+and 348.2 to 1.8 ms on a turn in twelve interleaved tests. The submission
+gaps still reached 167 ms. T-4360 covers the first 1871 street list and
+eyelid fits. Keep the broader loading target open.
+
+For the parallel T-4359 worker checks, the T-4361 shared body also returns
+`shoulderFrames`, a nullable Float32Array with three coordinates for each
+baked pose including rest. Carry it through the worker round trip. Dropping
+it silently restores the height estimate for a shoulder bundle. Run the
+loaded crossings with the worker result as well as the synchronous body.
