@@ -276,8 +276,5 @@ T-4331 — People H46 — Roll out and certify all four scenes
 # BLOCKED-TECH T-4175 (opened 2026-12-12, META) — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes pl…
 #     waits: Paused 2026-12-14 on Kevin's word (credits nearly out). P1-P5 done in PR #2931 (draft into dev; the gate and the smoke have not run). P6 ball players not done: the work so far is saved as a patch (/mnt/project-files/1871-story-places-T-4175/p6-ball-players-wip.patch: uniforms from period papers, bat/ball motions, a looping stage), not wired into the game or tested. The story-doc stand-ins were not started. There are no before/after pictures yet.
 T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
-T-4353 — 1893 South Side blocks and downtown buildings from period atlas and directory records
-T-4354 — 1893 individual state and foreign pavilion elevations from historical views
-T-4355 — 1893 additional Hyde Park and Woodlawn buildings from the Sanborn survey
 T-4088 — Interiors: Palmer, Sherman and Tremont House public rooms
 T-4357 — Chicago 1933 — Reconstruct summer exhibition fronts, model homes and the Science Bridge terrace from period sources
