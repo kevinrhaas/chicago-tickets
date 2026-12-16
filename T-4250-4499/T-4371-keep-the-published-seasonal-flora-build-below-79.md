@@ -1,7 +1,7 @@
 ---
 id: T-4371
 title: Keep the published seasonal flora build below 790 MiB by compacting street narration JSON
-state: claimed
+state: review
 epic: META
 requested_by: steward
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-16
 closed: null
-pr: null
+pr: 2996
 claimed_by: codex-flora-seasons 12/16/2026, 12:16:02 AM CT
 blocked_on: null
 needs_bake: false
