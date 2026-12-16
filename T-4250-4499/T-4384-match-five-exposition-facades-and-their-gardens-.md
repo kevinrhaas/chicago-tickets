@@ -23,4 +23,4 @@ decision_answer: null
 
 Match five exposition facades and their gardens to period views in 1893 and 1933.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Match photographed exterior features on Manufactures, Electricity, the Woman’s Building, the Federal Building and General Exhibits. Improve planting at both fairs, distinguish reconstructed details, and verify published visitor views and circulation at both detail levels.
