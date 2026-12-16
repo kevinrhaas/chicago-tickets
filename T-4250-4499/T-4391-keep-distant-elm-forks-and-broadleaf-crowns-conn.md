@@ -24,3 +24,7 @@ decision_answer: null
 Keep distant elm forks and broadleaf crowns connected through seasonal changes and camera turns.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+- Reduce isolated or flat-looking clumps on the distant elm in side views. Carry the same crown through spring and autumn, keeping stable leaf positions and credible bare wood.
+- Review broadleaf trees and street silhouettes around the tree from multiple directions. Maintain performance limits, seasonal identity and planting records.
+- Check all six eras through the year and compare projected, seasonal and moving samples on both detail settings. Require the complete GitHub gate before merging into dev.
