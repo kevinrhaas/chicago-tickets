@@ -213,6 +213,7 @@ T-4313 — People H28 — Fix confirmed landing and release errors
 T-4314 — People H29 — Make starts, stops and pivots carry momentum
 # Handoffs, lighting, regression tests and the Prairie encounter
 T-4318 — People H33 — Keep gait and appearance through handoffs
+T-4361 — Keep the shoulder bundle in place across the walker distance switch
 T-4323 — People H38 — Connect people to pavement and interiors
 T-4329 — People H44 — Automate visual and motion regression checks
 T-4330 — People H45 — Prove one complete street encounter
