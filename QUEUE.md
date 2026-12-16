@@ -285,3 +285,4 @@ T-4088 — Interiors: Palmer, Sherman and Tremont House public rooms
 T-4357 — Chicago 1933 — Reconstruct summer exhibition fronts, model homes and the Science Bridge terrace from period sources
 T-4365 — Bring crowds and natural pedestrian behavior to the 1933 fair
 T-4366 — Give tree crowns, roots, prairie and garden blooms seasonal depth across six eras
+T-4368 — Match 1893 Fisheries, Illinois and the Ho-o-den to period views
