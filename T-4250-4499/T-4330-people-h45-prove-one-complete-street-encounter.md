@@ -37,3 +37,13 @@ P1 · Production · 4D Chicago people audit, 2026-12-15. [Programme and handoffs
 
 - [ ] Record uncut 60 s before/after footage, native stills, blind votes and timing logs. Pass the visual and performance criteria in the audit before mass production. Record failed shots by ticket.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H45 review · 2026-12-16
+
+Dev [#2999](https://github.com/kevinrhaas/chicago/pull/2999) measured loader callbacks. [#2993](https://github.com/kevinrhaas/chicago/pull/2993) and [#3005](https://github.com/kevinrhaas/chicago/pull/3005) cover selected walking shots. T-4393 adds matched greeting and jacket views. These are pieces of the encounter. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+Record uncut 60 s before and after on Prairie Avenue with John, Mary, another face page, conversation, task and departure. Require fixed settings, native stills, H01 timing, no warm people stall over 50 ms, at least 8 of 10 blind votes and zero critical contact, identity or continuity faults.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h45--t-4330) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

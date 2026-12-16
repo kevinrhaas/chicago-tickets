@@ -37,3 +37,13 @@ P1 · Look development · 4D Chicago people audit, 2026-12-15. [Programme and ha
 
 - [ ] Paired light sweep in overcast, backlight and warm lamplight shows no hard jaw boundary, wax sheen or fixed shadow. Approve several complexions and ages with cost measured against 05.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H11 review · 2026-12-16
+
+H11 inherits procedural pores, scatter, sheen and roughness from PR [#1748](https://github.com/kevinrhaas/chicago/pull/1748). PR [#2495](https://github.com/kevinrhaas/chicago/pull/2495) softened mottling and joined facial and neck tone. Deployment tests check exposed skin gains.
+
+**Remaining work**
+
+After H09 and H10, calibrate albedo, micro-normal, thickness, diffusion and ear transmission. Compare face, neck, hands and ears in overcast, backlight and lamplight across ages and complexions. Check jaw seams, wax sheen, fixed shadows and H05 cost.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h11--t-4297) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

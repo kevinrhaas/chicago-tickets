@@ -41,3 +41,13 @@ P0 · Rendering · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 **Released 2026-12-15** (claim of run 12/15/2026, 9:54:18 AM CT): Mac dev 6b51c2c1a9, all five local people patches, 25 focused suites passed. Forced strong desktop at three Prairie stops kept camera and roster, raised portrait limit 1 to 5 and restored 1 with no parked promotions. One small 27 by 88 pixel region differed after the first restoration. Touch emulation held people at Full and one page. Both unmodified dev and combined dropped two frames on plant-ground.js:184 after upload-release freed mutable geometry. A separate local DynamicDrawUsage probe reduced this to zero at all three stops. See People-Mac/ultra/stands.csv and diagnosis/README.md. Keep opt-in pending real phone, memory, image and timing review. No code shipped.
 
 **Released 2026-12-15** (claim of run 12/15/2026, 11:24:02 AM CT, by Mac settings restoration): The updated T-4291.patch (SHA-256 e03e56b3071cbad0fe54220702cc507bacb7acac7b1103ca3409f47cc6e1d546) tracks the Full LOD through the Ultra interval. Added a regression fixture for Christine Nelson at 28.55 m. Three Prairie desktop views and three touch-emulated views restore the exact Full PNG on the integrated Mac build. Portrait limits 1 to 5 to 1 on a forced strong desktop, 1 throughout on touch. With PR #2964, the frame-fault counters stayed at zero. Evidence in People-Dev. Remains opt-in work pending T-4287 and performance and real-device review. No T-4291 code pushed.
+
+## H05 review · 2026-12-16
+
+The local restoration patch tracked the level Full would have selected. Six prior desktop and touch comparisons restored the exact Full image. Dev still exposes the graphics switch without the independent people budget.
+
+**Remaining work**
+
+Rebase the restoration fix after the H01 baseline. Test live toggles, memory release and lower-tier defaults on real devices, then expose active budgets for H06 and H07.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h05--t-4291) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

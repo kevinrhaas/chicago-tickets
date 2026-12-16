@@ -102,3 +102,13 @@ fell from 24.6 to 2.1 ms at arrival and 32.9 to 1.9 ms when turning.
 Median worst displayed gaps were tied at 91.7 and 116.7 ms respectively.
 Keep the scene-wide target open. See People-Continue/cold/quiet and
 People-Continue/final-picks locally.
+
+## H40 review · 2026-12-16
+
+Reuse the sliced shared builds in [#2978](https://github.com/kevinrhaas/chicago/pull/2978), the arrival changes in [#2986](https://github.com/kevinrhaas/chicago/pull/2986) and the Full preparation worker in [#2999](https://github.com/kevinrhaas/chicago/pull/2999). [#3005](https://github.com/kevinrhaas/chicago/pull/3005) preserved peak counts on Lake, fire and Prairie. Its longest cold frames were 155, 211 and 172 ms respectively.
+
+**Remaining work**
+
+On one quiet reference run, attribute long frames to skeleton, variation, cloth, expression and preparation. Report CPU p95 and any people work over 50 ms after warmup with identical visible IDs. Send host detail timing to H07.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h40--t-4325) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

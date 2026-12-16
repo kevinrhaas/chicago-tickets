@@ -37,3 +37,13 @@ P1 · Animation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 - [ ] No visible sweep at landing in slow replay. Loaded sole drift at most 10 mm per stance and p95 penetration at most 5 mm on flat ground. Document any false positives from the old proximity metric.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H28 review · 2026-12-16
+
+H28 has partial coverage from PR [#3005](https://github.com/kevinrhaas/chicago/pull/3005). On T-4393 the worst LOD0 shoe depth falls from 5.4 to 0.3 mm at 120 Hz, and 30 Hz peak shoe rotation falls from 20.39° to 14.62°. These are separate CPU probes. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+Use H04 reviewed events and H27 references. Measure per-stance drift at most 10 mm, p95 penetration at most 5 mm and visible sweep during slow replay. Record false positives.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h28--t-4313) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

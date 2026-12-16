@@ -37,3 +37,13 @@ P1 · Population · 4D Chicago people audit, 2026-12-15. [Programme and handoffs
 
 - [ ] Across ten seeded routes per era show zero identical full combinations within 15 m where alternatives exist. Report unavoidable repeats. Reload, distance changes and other outfits preserve identity and age.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H18 review · 2026-12-16
+
+H18 has deterministic identities from PRs [#2355](https://github.com/kevinrhaas/chicago/pull/2355) and [#2371](https://github.com/kevinrhaas/chicago/pull/2371). The rollout fixture still assigns 50 faces to 1,046 generic people. Of 14,317 pairs of 1871 home marks within 15 m, 514 shared a face and body asset. These are static locations, with no proof of simultaneous identical outfits or gait.
+
+**Remaining work**
+
+After H02, sample ten seeded routes per era. Count complete face, build, wardrobe and gait matches within 15 m. Eliminate avoidable repeats with compatible licensed options and report exceptions. Check identity and age across reloads, distances and outfits.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h18--t-4304) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

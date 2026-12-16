@@ -2,6 +2,23 @@
 
 Owner-requested audit, 15 December 2026. All 46 items have a single owner. The existing T-3553 owns H23. Its final section assigns overlapping subproblems once, and preserves unrelated work. The other 45 tickets cover distinct gaps. Closed work remains a baseline. See [the live queue](QUEUE.md) for current order and the individual files for claims and results.
 
+## Shared checks
+
+[16 December review and per-ticket evidence](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md). Of the 46 audit items, H03 shipped in [#2974](https://github.com/kevinrhaas/chicago/pull/2974). The remaining 45 have distinct outstanding checks. H23 stays on T-3553. Keep the filing order and prerequisites below. A candidate or a historical measurement does not close a release check.
+
+| Record once | Reuse for | Separate decisions |
+|---|---|---|
+| H01 matched Full and Ultra routes | H05, H40, H41, H42 | Toggle restoration, CPU attribution, memory plateau and adaptive pacing each need their own result. |
+| H02 six-role gallery and motion references | H08, H09, H12, H13, H23 | Use the same cameras. Keep licensed movement and period evidence separate from rendering checks. |
+| H04 phase traces and quarter-speed review | H28, H33, H44 | H28 takes confirmed defects only. H33 also needs visible handoff footage. H44 retains regression cases. |
+| H06 portrait swaps | H10, H18, H19 | Count page uploads once. Record resolution, street repetition and source status separately. |
+| H07 host approach | H36, H40, H45 | Record first visible detail, speech onset, occlusion and CPU work on the same clock. |
+| H16 hair and hat shots | H17, H39 | Check the groom, density transitions, then edge stability on the same turn. |
+| H21 hand contact | H26, H32 | Supply grip points to riders and tasks. Keep seated clearance and task timing with their owners. |
+| H23 period plates and six-role review | H22, H24, H25, H26 | Use the existing T-3553 split. Trim, material response, moving cloth and seating remain independent checks. |
+| H45 Prairie encounter | H38, H44, H46 | Reuse lighting and motion captures. H46 owns final four-scene certification. |
+
+
 ## Start in parallel
 
 - Mac or discrete GPU — T-4287. Record real frames with vsync and compare Full with the existing Ultra graphics path from T-4174.

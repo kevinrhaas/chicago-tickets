@@ -37,3 +37,13 @@ P1 · Character art · 4D Chicago people audit, 2026-12-15. [Programme and hando
 
 - [ ] At 1 m and 3 m across nine gaze targets, no iris clipping or light leaks. Lids close completely. Catchlights track moving light and neither pupil disappears in normal shade.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H12 review · 2026-12-16
+
+H12 inherits corneal shading and pupil work from PRs [#1763](https://github.com/kevinrhaas/chicago/pull/1763) and [#2453](https://github.com/kevinrhaas/chicago/pull/2453) and moving iris targets from [#3005](https://github.com/kevinrhaas/chicago/pull/3005). On merged code across 35 bodies, four detail levels and nine directions, peak gaze error was 0.85° at 1 m and 0.83° at 3 m. All 1,108 blinks per distance reached full weight.
+
+**Remaining work**
+
+After H09, verify physical lid contact, tear line, iris depth, clipping, leaks, shaded pupils and moving-light catchlights at both distances. Include spectacles, lashes and hats. Blink weights alone cannot prove visual closure.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h12--t-4298) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

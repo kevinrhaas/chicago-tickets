@@ -37,3 +37,13 @@ P1 · Technical art · 4D Chicago people audit, 2026-12-15. [Programme and hando
 
 - [ ] Compare 30/60/120 Hz turns and gusts. No root drift over 2 mm, hat breakthrough, one-frame density swap or motion explosion after pause. Retain tied-hair restraint.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H17 review · 2026-12-16
+
+H17 builds on PRs [#2371](https://github.com/kevinrhaas/chicago/pull/2371), [#2546](https://github.com/kevinrhaas/chicago/pull/2546) and [#2993](https://github.com/kevinrhaas/chicago/pull/2993). At 30, 60 and 120 Hz, synthetic turns and gusts stayed within 2 mm tied and 5.94 mm loose. In a 17-head Full transfer the outgoing layer switched off and reset about 1.97 mm of tip offset in one frame each time. In an isolated CPU prototype, the largest commanded density change at 120 Hz fell from 100 to 6.25 percentage points. The incoming layer took 233–258 ms to reach full density. Pixel coverage still needs a GPU test.
+
+**Remaining work**
+
+Coordinate with H16 and H05 before integration. Scale by projected size, smooth budget transfers, and verify measured root drift within 2 mm, hat, ear and collar clearance, pause recovery and tied restraint on actual heads. Tip offset is distinct from root drift.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h17--t-4303) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

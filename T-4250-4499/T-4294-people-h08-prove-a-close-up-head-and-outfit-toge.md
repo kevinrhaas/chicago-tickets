@@ -37,3 +37,13 @@ P0 · Character art · 4D Chicago people audit, 2026-12-15. [Programme and hando
 
 - [ ] Blind review at 1.5 and 3 m in sun and shade prefers the candidate in at least 8/10 comparisons. No collar holes, separate jaw line, floating hair or lost identity. Attach a turntable and talking shot.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H08 review · 2026-12-16
+
+H08 can reuse skin and eyelid work from PR [#2495](https://github.com/kevinrhaas/chicago/pull/2495), John’s coat and Mary’s apron from [#2993](https://github.com/kevinrhaas/chicago/pull/2993) and neckline work from [#3005](https://github.com/kevinrhaas/chicago/pull/3005). The 286 paired Metal frames in [#2993](https://github.com/kevinrhaas/chicago/pull/2993) cover six people. T-4393 adds Frances’s sleeve and expression motion. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+After H02, build a switchable John and Mary pair in Blender and the web scene. Record talking and turntable views at 1.5 and 3 m in sun and shade. Check sockets, hair attachment, jaw, collars and identity. Blind preference must reach 8 of 10.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h08--t-4294) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

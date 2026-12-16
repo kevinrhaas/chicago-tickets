@@ -39,3 +39,13 @@ P0 · Streaming · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
 
 **Released 2026-12-15** (claim of run 12/15/2026, 9:54:27 AM CT): Apple M5 Max, Chromium 153, Metal, dev 6b51c2c1a9 with the local host guard and fixture. Two continuous 139 s Prairie walks at Full 2560x1440. First lap reached all ready at 1.303 s, 98.66% requested detail inside 20 m, p95 queue 1. Warm lap reached 99.70%, p95 queue 0, zero stand-in seconds inside 10 m. No page errors. People-Mac/readiness/report.json and checks/test_jaunt_hosts.log. Focused host test passed. Actual speech timing across tours, the timeout path in-world, predictive prefetch and integration remain open.
+
+## H07 review · 2026-12-16
+
+The earlier local Prairie fixture reached 99.70% requested detail inside 20 m and zero warm stand-in seconds inside 10 m. [#2986](https://github.com/kevinrhaas/chicago/pull/2986) and [#2999](https://github.com/kevinrhaas/chicago/pull/2999) shipped preparation changes. The prototype result predates both.
+
+**Remaining work**
+
+Repeat the route on the shipped worker path, including real speech start and timeout. Measure queue depth, cold readiness, camera prediction and stale cancellation. H36 owns door occlusion.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h07--t-4293) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

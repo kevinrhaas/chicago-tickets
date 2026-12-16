@@ -37,3 +37,13 @@ P1 · Look development · 4D Chicago people audit, 2026-12-15. [Programme and ha
 
 - [ ] Under the same moving light two reviewers can distinguish at least four of five swatches. Black lapels remain legible, brass stays metal and no weave flicker appears during a slow pan.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H24 review · 2026-12-16
+
+Dev [#1733](https://github.com/kevinrhaas/chicago/pull/1733) and [#2378](https://github.com/kevinrhaas/chicago/pull/2378) supply weave, sheen and hat finishes in fabric.js, including distance filtering. test_fabric.mjs passes shader integration. T-4393 leaves materials unchanged. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+Use identical moving light on wool, cotton, silk, felt and leather. Two reviewers must each distinguish at least four. Verify dark lapels, brass and slow-pan flicker.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h24--t-4309) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

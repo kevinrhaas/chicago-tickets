@@ -483,3 +483,13 @@ Keep past work and all existing acceptance here. Use the following results once 
 - T-4317 · Own the activity spans and basket lifecycle from T-3553 P5/P6. Reuse hand sockets.
 - T-4310 · Own the dynamic cloth component of T-3553 P6, including the coachman’s underarm in motion.
 - T-4331 · Compile release evidence from the owners of individual changes. Reuse the 1280×800 and 390×780 in-scene pairs for T-3553. The original four audit routes are the approval set. Check shared-renderer compatibility on newer scenes where applicable.
+
+## H23 review · 2026-12-16
+
+Dev [#1979](https://github.com/kevinrhaas/chicago/pull/1979), [#2133](https://github.com/kevinrhaas/chicago/pull/2133), [#2165](https://github.com/kevinrhaas/chicago/pull/2165) and [#2171](https://github.com/kevinrhaas/chicago/pull/2171) cover drape, seat ease and six-role reviews at 3 and 10 m. T-4393 targets one jacket and greeting motion. Some raw garment intersections at rest and the hip remain. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+Retain H23 and P10. Review front, side, back and seated views with dated plates, including Potawatomi borders, bending uniform trim, 1835 dresses and uncertain sleeves. Verify cut, layers and clearance. Link H46 scene pairs and phone budgets.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h23--t-3553) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

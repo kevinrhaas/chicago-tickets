@@ -37,3 +37,13 @@ P1 · QA · 4D Chicago people audit, 2026-12-15. [Programme and handoffs](../PEO
 
 - [ ] Inject one synthetic defect of each class in fixtures and detect all of them. Three clean repeats agree. Ratchet confirmed errors in CI and retain human review for perceptual changes.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H44 review · 2026-12-16
+
+Dev [#2974](https://github.com/kevinrhaas/chicago/pull/2974), [#2993](https://github.com/kevinrhaas/chicago/pull/2993) and [#3005](https://github.com/kevinrhaas/chicago/pull/3005) supply motion checks. qa_people_motion_t3553.mjs reports jumps, pops and overlaps. T-4393 catches John’s old wrist jump on the first frame but covers only selected faults. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+Inject phase slip, contact, pose jumps, page churn, visible substitutions and timing defects. Detect all, save each failing frame and neighbours, verify three agreeing clean repeats and enforce confirmed errors in CI. Keep art review separate.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h44--t-4329) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

@@ -37,3 +37,13 @@ P1 · Rigging · 4D Chicago people audit, 2026-12-15. [Programme and handoffs](.
 
 - [ ] Run neutral, greeting, smile, concentration and surprise while speaking and blinking on six heads. Neutral returns exactly, no clipping or detached teeth. Preserve four-head Full fallback.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H14 review · 2026-12-16
+
+H14 inherits six face fields, neutral restoration, blink and voice handling, and the four-head Full cap from PR [#2546](https://github.com/kevinrhaas/chicago/pull/2546). T-4393 staggers upper and lower face timing and smooths two fitted smiles. It uses the same six fields. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+After H09, add independent lips, asymmetric brows, cheek and lid corrections. Test six speaking and blinking heads in neutral, greeting, smile, concentration and surprise. Verify exact reset, tooth attachment, clearance and four-head fallback.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h14--t-4300) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

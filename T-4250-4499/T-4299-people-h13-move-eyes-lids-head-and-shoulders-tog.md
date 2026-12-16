@@ -37,3 +37,13 @@ P1 · Animation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 - [ ] Two-person dialogue, passing visitor and stationary group show matched eyelines within 3 degrees on holds. No synchronized blink, oscillating target or eye snap during 30 s review.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H13 review · 2026-12-16
+
+H13 has convergence and timed gaze from PRs [#2453](https://github.com/kevinrhaas/chicago/pull/2453) and [#3005](https://github.com/kevinrhaas/chicago/pull/3005). The latter reduced the worst 0.8 m nod error from 13.2° to 0.85°. Separately, T-4393 reduced walking nod error from 2.27° to 0.85° and eliminated held-frame shoulder jumps. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+After H12, test target priority by activity and speaker during two-person dialogue, a passing visitor and a stationary group for 30 s. Require holds within 3° and review synchronized blinks, eye snaps, oscillation and excessive visitor tracking.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h13--t-4299) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

@@ -37,3 +37,13 @@ P1 · Costume · 4D Chicago people audit, 2026-12-15. [Programme and handoffs](.
 
 - [ ] John, Mary, Patrick and three other roles at 1.5/3/10 m pass a turn, deep breath and reach. No floating edges, sharp shoulder cuts or exposed gaps. Include period comparison.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H22 review · 2026-12-16
+
+Dev [#2165](https://github.com/kevinrhaas/chicago/pull/2165), [#2171](https://github.com/kevinrhaas/chicago/pull/2171), [#2993](https://github.com/kevinrhaas/chicago/pull/2993) and [#3005](https://github.com/kevinrhaas/chicago/pull/3005) improve collars, cuffs and seams. CPU tests pass 84 faired edges and 272 sleeve hems. T-4393 separately reduces Frances’s sharp sleeve folds from 184 to 60 and 72 at the two nearest levels. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+Review John, Mary, Patrick and three additional roles at 1.5, 3 and 10 m through turns, deep breaths and reaches. Verify neckwear, stripe direction and apron attachment against dated plates. Check for floating trim, gaps or sharp cuts.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h22--t-4308) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

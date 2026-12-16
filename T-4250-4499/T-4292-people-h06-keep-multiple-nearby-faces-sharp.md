@@ -39,3 +39,13 @@ P0 · Rendering · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
 
 **Released 2026-12-15** (claim of run 12/15/2026, 9:54:21 AM CT): Apple M5 Max, Chromium 153, Metal on dev 6b51c2c1a9 with the local face patch. Four identities stayed sharp across 41 samples through 20 nearest-person swaps with zero blank bindings. Repeat uploads fell from 20 to zero. Four pages used 20,971,522 of 28,000,000 bytes. All four returned after context restoration and the fallback returned to one page. Evidence in People-Mac/faces/swaps.json and gallery.html. The images sample individual instants. Full-scene validation, review and integration remain open.
+
+## H06 review · 2026-12-16
+
+The earlier four-page prototype avoided repeat uploads across 20 nearest-person swaps. Merged photo-face-pages.js still sets residentPages to 1 and pageBytes to 5,600,000.
+
+**Remaining work**
+
+Integrate behind the independent H05 budget. Repeat the four-person scene, speaker priority, eviction, failure and context restoration checks. Keep one page on limited devices.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h06--t-4292) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

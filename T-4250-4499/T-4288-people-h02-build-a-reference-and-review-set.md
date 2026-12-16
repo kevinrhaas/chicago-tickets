@@ -45,3 +45,13 @@ Reference-review.md and reference-capture.mjs in the Mac handoff cover six role 
 **Released 2026-12-15** (claim of Codex people audit — shot matrix 12/15/2026, 9:53:12 AM CT): First pass delivered for the Mac handoff. See the findings above and use the supplied Chicago-4D-People bundle. Remaining checks need hardware, visual review or integration. No code changes have shipped.
 
 **Released 2026-12-15** (claim of run 12/15/2026, 10:00:22 AM CT): Mac review on dev 6b51c2c1a9. All 108 staged stills across six roles, six views and three distances were rendered on Apple Metal with a detailed face page resident and verified image hashes. Four 1871 State Street frames, no page errors. Two independent agent reviews agreed on John’s coat bridging the stride, Frances’s hat trim, Mary’s apron ties, Patrick’s vest seams, Charles’s shirt pattern and Isabella’s hairline. See the local People-Mac gallery and Visual-review.md. Keep open for licensed movement references, matched candidate captures and human blind review.
+
+## H02 review · 2026-12-16
+
+H02 uses PR [#1754](https://github.com/kevinrhaas/chicago/pull/1754)’s matched stage. Verified all 108 Metal PNG hashes at 6b51c2c1a9 across six roles, six views and three distances. People-Mac/Reference-review.md grades the references. Visual-review.md records two agent reviews and State Street at 5, 15 and 30 s.
+
+**Remaining work**
+
+Add licensed movement references, a voiced line and matched motion review. Recheck the agreed issues against current dev. The archived walk and talk views are single poses.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h02--t-4288) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

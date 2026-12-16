@@ -37,3 +37,13 @@ P1 · Animation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 - [ ] From passenger and exterior views hips stay within 15 mm of seat under normal movement, reins stay gripped, clothing covers legs as intended and corners do not reveal exterior holes.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H26 review · 2026-12-16
+
+Dev [#2169](https://github.com/kevinrhaas/chicago/pull/2169) and [#2175](https://github.com/kevinrhaas/chicago/pull/2175) cover sidesaddle drape, tack, reach and riding. The pelvis matches the supplied moving target in all 1,504 sampled poses. The hands remain open. T-4393 leaves riding and cabins unchanged. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+Verify physical seat error within 15 mm and foot support through sit, board, ride and alight. Use H21 grips. Check astride clothing coverage, riding habit and Brougham corners from inside and outside.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h26--t-4311) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

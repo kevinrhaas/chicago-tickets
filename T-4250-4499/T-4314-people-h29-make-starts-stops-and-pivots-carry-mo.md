@@ -37,3 +37,13 @@ P1 · Animation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 - [ ] Replay 45, 90 and 180 degree turns, doorway stops, false starts and interrupted paths at three rates. No planted spin, double step, treadmill or single-frame pose jump. Endpoint within 5 cm.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H29 review · 2026-12-16
+
+H29 is partial. PR [#3005](https://github.com/kevinrhaas/chicago/pull/3005) added stop continuity checks. T-4393 reduces maximum stop pelvis change from 1.61 to 1.31 mm but median knee motion rises slightly. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+Replay 45°, 90° and 180° turns, door stops, false starts and interrupted paths at all three rates. Check planted spins, double steps, single-frame jumps and endpoint error under 5 cm.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h29--t-4314) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

@@ -84,3 +84,13 @@ identity. Maximum visible stride error was 1.28%. The course averaged
 116.41 callbacks/s with a 99.9 ms gap at 26.7 m on the first approach.
 The 30-person test held 24 close slots through 48 priority exchanges.
 The matched viewer and measurements are local in People-Continue/metal.
+
+## H33 review · 2026-12-16
+
+H33 is partial after PRs [#2978](https://github.com/kevinrhaas/chicago/pull/2978) and [#2986](https://github.com/kevinrhaas/chicago/pull/2986). Six CPU cases each crossed the near boundary 20 times each way. No missing, reversed or doubled frames. Maximum drawn-phase error was 1.144% and root error below 0.001 mm. Prior Metal evidence records 320 transitions.
+
+**Remaining work**
+
+Check both visible boundaries on current dev for outfit, silhouette, knot, carrying pose and real step continuity during reversal. T-4393 improves shared soles without proving card or fade appearance.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h33--t-4318) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

@@ -37,3 +37,13 @@ P1 · Animation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 - [ ] Approved clips and procedural comparison exist for six body or activity profiles. Identify motions where the existing solver wins. Foot markers align within one 60 Hz frame and looping poses pass continuity checks.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H27 review · 2026-12-16
+
+H27 remains open. Of 35 non-fixture LOD0 bodies in assets/humans/web, 32 embed only idle and walk. Three add seated driving. Normative gait curves in data/humans/gait are useful comparison material.
+
+**Remaining work**
+
+Capture or license the six reference profiles, document rights, root motion and contacts, then compare the solver and verify one-frame marker alignment at 60 Hz and seamless loops.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h27--t-4312) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

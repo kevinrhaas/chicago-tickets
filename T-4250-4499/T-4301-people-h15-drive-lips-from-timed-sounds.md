@@ -37,3 +37,13 @@ P1 · Audio animation · 4D Chicago people audit, 2026-12-15. [Programme and han
 
 - [ ] Three voiced tour stops cover lip closure, vowels, pauses, interrupt, seek and language change. Median closure error under 50 ms and p95 under 90 ms against reviewed audio. No silent mouthing.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H15 review · 2026-12-16
+
+H15 has PR [#1975](https://github.com/kevinrhaas/chicago/pull/1975)’s talk and gesture foundation. jaunt-hosts.js and human-mouth.js still drive the jaw from voice level or an automatic beat. T-4393 adds no timed phonemes. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+After H14, review timing on three voiced stops, blend sounds into lip, jaw, tooth and tongue poses, and preserve unaligned audio fallback. Test closure, vowels, pauses, interrupt, seek, language changes and silence. Require closure median below 50 ms and p95 below 90 ms.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h15--t-4301) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

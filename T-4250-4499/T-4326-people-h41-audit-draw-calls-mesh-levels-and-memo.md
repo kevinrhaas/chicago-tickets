@@ -37,3 +37,13 @@ P1 · Performance · 4D Chicago people audit, 2026-12-15. [Programme and handoff
 
 - [ ] Regeneration report covers all 140 non-fixture files. Each coarser level costs less or has a measured exception. A ten-loop route plateaus within 5% after warmup and duplicate uploads are counted.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H41 review · 2026-12-16
+
+The export inventory covers all 140 non-fixture GLBs. Only the driver and Bardwell grow from LOD2 to LOD3, by 1,287 and 1,170 triangles. Both retain LOD0 shirts and trousers through human_garment_retention.py. Both still use nine primitives and nine materials. Skinned vertex counts also rise, even as file sizes fall.
+
+**Remaining work**
+
+Preserve the garment fit. Measure GPU time and upload reuse before changing the retained pieces. Run ten loops, count duplicate uploads and verify that memory plateaus within 5%.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h41--t-4326) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

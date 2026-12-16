@@ -37,3 +37,13 @@ P1 · Simulation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs
 
 - [ ] Twenty entry/exit cycles at plain and opening doors. No figure disappears while unobscured, arrives late, walks through a closed door or appears twice. Test blocked entrances.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H36 review · 2026-12-16
+
+H36 is partial. The kerb and routing suites exercise doors and cold arrivals. No current occlusion study covers the requested matrix.
+
+**Remaining work**
+
+Record 20 entry and exit cycles at plain, opening and blocked doors. Check identity continuity, approach, handle, leaf, threshold occlusion and cast preload at slow arrivals.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h36--t-4321) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

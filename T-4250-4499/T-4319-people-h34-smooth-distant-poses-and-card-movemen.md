@@ -37,3 +37,13 @@ P1 · Rendering · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 - [ ] A 4K lateral pan and follow pass has no obvious freeze, heading flip, half-cycle strobe or missing prop. Log projected height and cost at 30/50/70/110 m and confirm fallback budgets.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H34 review · 2026-12-16
+
+H34 is partial. PR [#2974](https://github.com/kevinrhaas/chicago/pull/2974) provides eight interpolated shared walk samples. renderers/web/js/crowd.js still bakes idle and two walking poses for cards.
+
+**Remaining work**
+
+Run matched 4K lateral pan and follow shots with projected heights and costs at 30, 50, 70 and 110 m. Check freeze, heading changes, props, stop, run and seated silhouettes, including fallback budgets.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h34--t-4319) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

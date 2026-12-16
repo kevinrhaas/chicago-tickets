@@ -37,3 +37,13 @@ P1 · Animation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 - [ ] Record routes in both directions. No airborne runner or sudden 23 cm drop. Loaded shoe gaps and penetrations below 10 mm p95 on supported surfaces. Preserve the far crowd at plank edges.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H30 review · 2026-12-16
+
+H30 is partial. PR [#2993](https://github.com/kevinrhaas/chicago/pull/2993) samples stepped support and the gait suite covers a moving deck. T-4393 improves flat shoe height only. It still permits a brief 11.82 mm gap on an interpolated child walk. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+Trace heel and toe on real treads, slopes, planks and decks both ways. Check Pullman’s 23 cm drop, the 1812 runner destination and far edge visibility. Report p95 gaps and penetration below 10 mm.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h30--t-4315) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

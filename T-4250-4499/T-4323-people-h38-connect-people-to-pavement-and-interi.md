@@ -37,3 +37,13 @@ P1 · Rendering · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 - [ ] A continuous route from sun through shade into lamp light preserves eyes, skin hue, dark folds and a grounded shoe. No detached shadow, lit underside or abrupt shadow cutoff in matched views.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H38 review · 2026-12-16
+
+Dev [#2726](https://github.com/kevinrhaas/chicago/pull/2726) and [#2928](https://github.com/kevinrhaas/chicago/pull/2928) add figure lighting and correct night glow. test_figure_light.mjs passes 4,112 checks. T-4393 adjusts shoe motion without changing lighting. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+Capture one matched sun to shade to lamp route including window and fire exposure. Check eye and skin colour, dark folds, shoe contact shadows, hat occlusion, indirect light and actor to crowd transitions.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h38--t-4323) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

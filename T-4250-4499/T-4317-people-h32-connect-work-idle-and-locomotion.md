@@ -37,3 +37,13 @@ P1 · Animation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 - [ ] Every flagged span has a supported task or documented rest. No instant reset, sliding kneel, duplicated basket or tool persisting after release. Repeat interruption mid-action ten times.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H32 review · 2026-12-16
+
+H32 is partial. The current task fixture recognizes 343 of 349 work spans across 43 kinds. PR [#2986](https://github.com/kevinrhaas/chicago/pull/2986) preserves the shoulder bundle anchor in handoffs.
+
+**Remaining work**
+
+Reconcile all six unassigned spans against the five originally flagged. Document rests or add tasks. Repeat ten interruptions with support, basket, tool release and single attachment checks.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h32--t-4317) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

@@ -37,3 +37,13 @@ P1 · Technical art · 4D Chicago people audit, 2026-12-15. [Programme and hando
 
 - [ ] At 1.5 m, eligible heads meet one usable source texel per output face pixel across central features. Document exceptions and compare under reversed light. No baked eye glints, repeated eyebrows or atlas bleed.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H10 review · 2026-12-16
+
+H10 inherits PRs [#2355](https://github.com/kevinrhaas/chicago/pull/2355) and [#2371](https://github.com/kevinrhaas/chicago/pull/2371). All three runtime catalogues still use 256 px tiles with 8 px padding. photo-face-pages.js admits one nearby 1024 px page within 6 m. The Mac settings experiment was separate.
+
+**Remaining work**
+
+After H06 and H08, qualify licensed originals, isolate hair and brows, and measure usable source texels per output pixel at 1.5 m. Require at least 1 across central features or document exceptions. Reverse light and inspect mips, bleed, repeated brows and baked glints.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h10--t-4296) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

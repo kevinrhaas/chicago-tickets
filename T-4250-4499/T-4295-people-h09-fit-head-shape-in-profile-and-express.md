@@ -37,3 +37,13 @@ P1 · Character art · 4D Chicago people audit, 2026-12-15. [Programme and hando
 
 - [ ] Front and both profiles hold eye, nose, mouth and chin landmarks within 3% of head width where documented. Record uncertainty for missing views. No seam in blink, smile or jaw-open poses.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H09 review · 2026-12-16
+
+H09 has six-view intake and fitted blinks from PR [#2478](https://github.com/kevinrhaas/chicago/pull/2478), eyelid smoothing from [#2495](https://github.com/kevinrhaas/chicago/pull/2495) and 29 protected portrait references. Runtime variation preserves individual fits across detail levels.
+
+**Remaining work**
+
+After H08, measure eyes, nose, mouth and chin in front and both profiles against documented views within 3% of head width. Flag missing views. Review ear and cheek volume, asymmetry and seams during blink, smile and jaw opening.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h09--t-4295) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

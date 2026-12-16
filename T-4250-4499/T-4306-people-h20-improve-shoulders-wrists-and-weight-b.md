@@ -37,3 +37,13 @@ P1 · Rigging · 4D Chicago people audit, 2026-12-15. [Programme and handoffs](.
 
 - [ ] Compare wrist twist, reach overhead, lifting, kneel, sit and stride extremes across builds. No collapsed joint, shoulder spike or skin hole in all reference poses. Existing clips and lower levels still bind.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H20 review · 2026-12-16
+
+Dev [#2546](https://github.com/kevinrhaas/chicago/pull/2546), [#2993](https://github.com/kevinrhaas/chicago/pull/2993) and [#3005](https://github.com/kevinrhaas/chicago/pull/3005) improve hands, wrist alignment, knee motion and sleeve fit. All 140 non-fixture bodies across four levels retain 56 joints. T-4393 separately eases greeting twist and Frances’s shoulders. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+Compare wrist twist, overhead reach, lift, kneel, sit and stride across builds and tiers. Check skin, glove and sleeve weights, joint volume, holes, spikes and clip binding in matched motion.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h20--t-4306) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

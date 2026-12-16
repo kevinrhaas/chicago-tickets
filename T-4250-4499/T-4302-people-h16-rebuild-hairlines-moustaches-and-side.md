@@ -37,3 +37,13 @@ P1 · Groom art · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 - [ ] John’s moustache follows the upper lip and the 1812 hairline has no hard cap edge in backlight. No scalp gaps at 360 degrees, lip penetration or crawling edge in a 10 s pan.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H16 review · 2026-12-16
+
+H16 already has strand cards, facial roots, scalp coverage and tapered temples from PRs [#1763](https://github.com/kevinrhaas/chicago/pull/1763), [#2495](https://github.com/kevinrhaas/chicago/pull/2495), [#2546](https://github.com/kevinrhaas/chicago/pull/2546) and [#2993](https://github.com/kevinrhaas/chicago/pull/2993). All 104 moustache roots in the static test matched within 4.1 mm.
+
+**Remaining work**
+
+After H08, verify John’s upper lip in speech and the 1812 hairline under backlight. Check fibre highlights and density around a full rotation. Inspect scalp gaps, penetration and edge crawl in a 10 s pan.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h16--t-4302) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

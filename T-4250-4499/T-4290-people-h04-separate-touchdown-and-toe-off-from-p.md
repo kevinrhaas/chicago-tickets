@@ -45,3 +45,13 @@ The Mac handoff contains a diagnostics-only candidate (Patches/T-4290.patch) and
 **Released 2026-12-15** (claim of Codex people audit — shoe diagnostics 12/15/2026, 9:52:59 AM CT): First pass delivered for the Mac handoff. See the findings above and use the supplied Chicago-4D-People bundle. Remaining checks need hardware, visual review or integration. No code changes have shipped.
 
 **Released 2026-12-15** (claim of run 12/15/2026, 9:57:17 AM CT): Mac diagnostics on dev 6b51c2c1a9 with the T-4290 patch. 35 bodies at 30, 60 and 120 simulated Hz produced 105 walks. Worst loaded per-sample travel was 0.604 mm rounded up. All 1,743 flagged segments were near-ground swing (1,264) or phase transitions (479). The gait suite passed. The local People-Mac motion/review.html and motion/phase-summary.csv cover all 210 foot traces. These are algorithmic labels. Quarter-speed visual adjudication and integration of the diagnostic fixture remain open. The gait solver is unchanged.
+
+## H04 review · 2026-12-16
+
+On the 152238c95 diagnostic branch, 105 CPU walks produced 1,866 candidate segments. Of these, 1,245 were low swing, 621 were transitions and none were steady load. The legacy 60 Hz window sums 70 mm for John and 64 mm for Mary. That window includes contact boundaries.
+
+**Remaining work**
+
+Verify the quarter-speed clips, classify every event over 10 mm and forward only confirmed faults to H28. Keep the 4 mm turn test. The diagnostic does not change the solver.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h04--t-4290) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

@@ -37,3 +37,13 @@ P2 · Look development · 4D Chicago people audit, 2026-12-15. [Programme and ha
 
 - [ ] Show one worker and one passerby through dry, wet and recovery states at 3 and 10 m. No wetness indoors without cause, repeated stain pattern, popping or lost material distinction.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H43 review · 2026-12-16
+
+H43 can reuse PR [#2466](https://github.com/kevinrhaas/chicago/pull/2466)’s seasonal clothing and fabric.js weave, sheen and static wear. T-4393 changes sleeve shape only. No linked exposure and drying sequence was found. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+After H24 and H38, model deterministic dampness, dust, mud and wear by material, weather and job. Film a worker and passerby dry, wet and recovering at 3 and 10 m. Check indoor causes, repeated stains, popping and material differences.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h43--t-4328) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

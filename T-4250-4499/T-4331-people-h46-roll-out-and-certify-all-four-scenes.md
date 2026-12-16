@@ -37,3 +37,13 @@ P2 · Release QA · 4D Chicago people audit, 2026-12-15. [Programme and handoffs
 
 - [ ] Every body and level covered by automated checks, each role sampled in motion and each era signed off on target hardware. Include 1280×800 and 390×780 scene pairs. No dropped people or new rights gaps. Publish exceptions and rollback settings.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H46 review · 2026-12-16
+
+Dev [#2974](https://github.com/kevinrhaas/chicago/pull/2974), [#2993](https://github.com/kevinrhaas/chicago/pull/2993) and [#3005](https://github.com/kevinrhaas/chicago/pull/3005) provide reusable checks. The export audit found 35 bodies at four levels. T-4393 adds focused comparisons without four-era certification. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+After H45, verify every body and level and sample every role in motion. Sign off 1812, 1835, 1871 and 1904 on target hardware with 1280×800 and 390×780 pairs. Check weaker devices, counts, rights and newer shared scenes. Publish exceptions and rollback settings.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h46--t-4331) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)

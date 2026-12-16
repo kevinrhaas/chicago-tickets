@@ -37,3 +37,13 @@ P1 · Animation · 4D Chicago people audit, 2026-12-15. [Programme and handoffs]
 
 - [ ] Check grip from acquisition to release at 60 Hz. p95 palm-to-handle error under 10 mm, no inverted palm, missed handoff, open rein hand or visible knuckle penetration.
 - [ ] Attach reproducible evidence with build, route or fixture, settings, results and limitations. For visual changes include matched before and after views in motion. Keep lower tiers and existing identities intact.
+
+## H21 review · 2026-12-16
+
+Dev [#2546](https://github.com/kevinrhaas/chicago/pull/2546) and [#3005](https://github.com/kevinrhaas/chicago/pull/3005) cover carrying and seated drivers. The separate rider solve leaves all 15 finger joints unchanged in 3,008 hand samples. T-4393 improves free gestures but leaves rider-pose.js unchanged. T-4393 is a separate candidate at this review.
+
+**Remaining work**
+
+Add grip sockets, curl, thumb opposition and wrist limits for reins, tools and baskets. Check hoe orientation and hip rest. Measure pickup through release at 60 Hz, p95 palm error below 10 mm, no inversion, missed handoff or penetration.
+
+[Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h21--t-4307) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
