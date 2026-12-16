@@ -278,9 +278,6 @@ T-4331 — People H46 — Roll out and certify all four scenes
 #     waits: Paused 2026-12-14 on Kevin's word (credits nearly out). P1-P5 done in PR #2931 (draft into dev; the gate and the smoke have not run). P6 ball players not done: the work so far is saved as a patch (/mnt/project-files/1871-story-places-T-4175/p6-ball-players-wip.patch: uniforms from period papers, bat/ball motions, a looping stage), not wired into the game or tested. The story-doc stand-ins were not started. There are no before/after pictures yet.
 T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4338 — Ride the 1933 Greyhound buses, lagoon craft, electric rail, Sky Ride and Midway attractions using the shared boarding controls
-T-4342 — 1893 cross-year structure evidence and Prairie Avenue lots, yards and entrances
-T-4343 — 1893 downtown commercial street fronts and transportation approaches
-T-4344 — 1893 Woodlawn directory checks, rear plots and the Marine Café waterfront
 T-4345 — Break up the flat fans in distant elm and broadleaf crowns
 T-4349 — Scatter summer visitors and staff the counters and entrances of the 1933 fair
 T-4350 — July 1 fair photographs and six visitor districts in 1893 and 1933. Refine the Court of Honor, Wooded Island, both Midways, Hall of Science and Sky Ride surroundings and track the photographic evidence per site.
