@@ -23,4 +23,8 @@ decision_answer: null
 
 Give tree crowns, roots, prairie and garden blooms seasonal depth across six eras.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+- Use the same limb structure and local exposure for seasonal leaf changes, improve distant and winter silhouettes and keep colour, depth and shadows aligned in wind.
+- Ground close trees, vary prairie growth and improve flower and shrub structure through opening, senescence and the off season. Preserve placement, historical extents and date controls.
+- Check twelve months in 1812, 1835, 1871, 1893, 1904 and 1933. Compare matched close and distant views, exercise mobile and desktop, record performance and declare visual liberties.
