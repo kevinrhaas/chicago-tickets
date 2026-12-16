@@ -1,7 +1,7 @@
 ---
 id: T-4358
 title: 1893 lagoon fronts at Horticulture, Mines, Woman’s Building and the Palace of Fine Arts
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-15
 closed: null
-pr: null
+pr: 2984
 claimed_by: run 12/15/2026, 6:23:27 PM CT
 blocked_on: null
 needs_bake: false
