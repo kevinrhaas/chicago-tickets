@@ -1,7 +1,7 @@
 ---
 id: T-4382
 title: Refine 1933 Sky Ride and fair vehicles at passenger height using period views
-state: open
+state: claimed
 epic: META
 requested_by: steward
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-16
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/16/2026, 7:00:33 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-16T13:00:34.910Z
 decision: null
 decision_answer: null
 ---
