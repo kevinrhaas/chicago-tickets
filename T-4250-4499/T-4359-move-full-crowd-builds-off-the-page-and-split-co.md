@@ -19,6 +19,7 @@ claimed_run: People Linux cold arrivals
 claimed_at: 2026-12-16T03:10:35.567Z
 decision: null
 decision_answer: null
+group: T-4359,T-4370
 ---
 
 Move Full crowd builds off the page and split cold pedestrian startup work.
