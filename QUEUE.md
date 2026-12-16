@@ -283,3 +283,4 @@ T-4385 — 1893 Midway village fronts, garden and glass works
 T-4388 — Carry 1871 photo details to river buildings, commercial streets, yards and public grounds
 T-4389 — Restore fair terrace access, night lighting, architectural ornament and gardens from historical views
 T-4391 — Keep distant elm forks and broadleaf crowns connected through seasonal changes and camera turns
+T-4393 — Keep a pedestrian’s expression, greeting, coat and steps continuous through a change of pose
