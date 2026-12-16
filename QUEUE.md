@@ -281,7 +281,6 @@ T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4338 — Ride the 1933 Greyhound buses, lagoon craft, electric rail, Sky Ride and Midway attractions using the shared boarding controls
 T-4349 — Scatter summer visitors and staff the counters and entrances of the 1933 fair
 T-4350 — July 1 fair photographs and six visitor districts in 1893 and 1933. Refine the Court of Honor, Wooded Island, both Midways, Hall of Science and Sky Ride surroundings and track the photographic evidence per site.
-T-4351 — Ride the 1893 Ferris Wheel with a 50-cent ticket, boarding and a south exit
 T-4353 — 1893 South Side blocks and downtown buildings from period atlas and directory records
 T-4354 — 1893 individual state and foreign pavilion elevations from historical views
 T-4355 — 1893 additional Hyde Park and Woodlawn buildings from the Sanborn survey
