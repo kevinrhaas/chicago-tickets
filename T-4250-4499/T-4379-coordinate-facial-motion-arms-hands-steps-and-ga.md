@@ -1,7 +1,7 @@
 ---
 id: T-4379
 title: Coordinate facial motion, arms, hands, steps and garment edges on passing walkers
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-16
-closed: null
+closed: 2026-12-16
 pr: 3005
 claimed_by: run 12/16/2026, 6:34:50 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-16T15:00:58Z
 claimed_run: People walking follow-up
 claimed_at: 2026-12-16T12:34:53.011Z
 decision: null
