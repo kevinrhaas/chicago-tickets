@@ -1,7 +1,7 @@
 ---
 id: T-4370
 title: Keep 1893 fair visitors visible when they reach open promenade ends
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-15
 closed: null
-pr: null
+pr: 2999
 claimed_by: run 12/15/2026, 10:51:11 PM CT
 blocked_on: null
 needs_bake: false
