@@ -1,7 +1,7 @@
 ---
 id: T-4088
 title: Interiors: Palmer, Sherman and Tremont House public rooms
-state: claimed
+state: review
 epic: TOWN
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 2992
 claimed_by: interiors-thread 12/15/2026, 9:14:32 PM CT
 blocked_on: null
 needs_bake: false
