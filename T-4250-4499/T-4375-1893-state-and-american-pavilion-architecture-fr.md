@@ -24,4 +24,6 @@ group: T-4374,T-4375,T-4376
 
 1893 state and American pavilion architecture from period photographs.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Compare California, Indiana, Virginia, Brazil, Guatemala and Venezuela against period views. Refine the individual elevations and test the geometry at both detail levels. Document any conflicts between photographs, plans and published dimensions.

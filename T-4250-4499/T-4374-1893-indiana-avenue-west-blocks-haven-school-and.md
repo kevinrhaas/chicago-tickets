@@ -24,4 +24,6 @@ group: T-4374,T-4375,T-4376
 
 1893 Indiana Avenue west blocks, Haven School and downtown directory frontages.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Use the period atlas and directories to extend west Indiana Avenue and identify more downtown fronts. Reconstruct the 1885 Haven School from the Board of Education records. Keep its predecessor separate in the registry and verify both levels of detail, walking clearance and date limits.

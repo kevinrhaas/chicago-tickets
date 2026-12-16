@@ -24,4 +24,6 @@ group: T-4374,T-4375,T-4376
 
 1893 individual 57th Street and Stony Island wooden storefronts and displays.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Retain the nine north-facing bays, four returning bays, setbacks and walkable corner. Refine the woodwork, entrances and displays for the individual trades. Distinguish later photographic evidence from the July 1893 reconstruction and check both detail levels.
