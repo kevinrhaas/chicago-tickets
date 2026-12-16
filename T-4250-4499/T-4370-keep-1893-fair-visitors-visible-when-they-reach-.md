@@ -35,3 +35,14 @@ The owner saw women appear in open space. A Linux simulation at 30 Hz
 reproduced a zero draw weight and a 23.34 m reset in both views on
 fair1893-walk-15-0. The same visitor on the trial return path stayed at
 full weight with a largest step of 4.06 cm. Visual confirmation remains.
+
+## Merged to dev in #2999
+
+The combined crowd regression checked both camera paths on the day-dress
+visitor near the South Canal. The minimum simulated weight stayed at 1,
+and each step remained within 4.06 cm at 30 Hz. The regression checked
+the return paths of all 237 visitors. The full local and hosted gates
+passed. Review both ends of fair1893-walk-15-0 on Metal, especially
+close handoffs and foot contact during the turn, alongside T-4318.
+
+Commit bd4b5a5c25135080553540559a3c39635a303dd8.

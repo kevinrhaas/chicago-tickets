@@ -55,3 +55,16 @@ The run continues with T-4370 on the same crowd code.
 On dev 290db7f8a5, all 105 parent tier hashes and all 35 dressed bodies matched including heels and shoulders. Six fresh runs delivered 18 worker bodies. Worst task 144 ms, worst delivery 13.7 ms. All 240 synthetic crossings and both fair camera checks passed. Testing the complete tree c5bccf713dc7. Part 2 passed. Rechecking lighting and State Street timing with less CPU contention after part 4.
 
 Combined parts 2, 3 and 4 passed. State Street passed at 358.1 ms on rerun. Part 1 passed every check on Node 22 except the T-4072 lighting timing test. This also passed once in isolation on Node 24, but two reproduction tests require Node 22. Continuing on Node 22 and checking in Ubuntu CI.
+
+## Merged to dev in #2999
+
+The final four-part Linux run passed on Node 22. The hosted branch
+and PR gates passed all eight parts, 32-bit room, portable humans,
+moving-frame rerun and upload checks. The published smoke covered both
+viewports with zero page errors. Mobile part 9 had one inherited shadow
+sensitivity failure. The original and proposed pedestrian code both
+measured 2 against a threshold of 4. No test limit was changed.
+The combined run still contained a 144 ms page task. Use T-4325 for
+hardware profiling. Verify presentation on Metal before sign-off.
+
+Commit bd4b5a5c25135080553540559a3c39635a303dd8.
