@@ -191,6 +191,7 @@ T-4293 — People H07 — Prepare a person before the camera arrives
 T-4294 — People H08 — Prove a close-up head and outfit together
 # Measure cost, check provenance and build reference motions
 T-4325 — People H40 — Reduce animation stalls on busy streets
+T-4363 — Remove the cold Metal stall when picking batched buildings on Prairie Avenue
 T-4360 — Shorten the first 1871 crowd update and close-person builds without losing detail
 T-4359 — Move Full crowd builds off the page and split cold pedestrian startup work
 T-4326 — People H41 — Audit draw calls, mesh levels and memory
