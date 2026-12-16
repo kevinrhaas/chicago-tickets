@@ -284,6 +284,5 @@ T-4355 — 1893 additional Hyde Park and Woodlawn buildings from the Sanborn sur
 T-4088 — Interiors: Palmer, Sherman and Tremont House public rooms
 T-4357 — Chicago 1933 — Reconstruct summer exhibition fronts, model homes and the Science Bridge terrace from period sources
 T-4362 — 1893 Wooded Island willow banks and fairground trees and shrubs
-T-4364 — Compare six unlinked exhibition sites with period views and refine the Canada Pavilion, Cold Storage House, Forestry Building, States Building, Glass Block Building and Wings of a Century in the two July fairs
 T-4365 — Bring crowds and natural pedestrian behavior to the 1933 fair
 T-4366 — Give tree crowns, roots, prairie and garden blooms seasonal depth across six eras
