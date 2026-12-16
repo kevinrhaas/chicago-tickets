@@ -286,3 +286,4 @@ T-4358 — 1893 lagoon fronts at Horticulture, Mines, Woman’s Building and the
 T-4362 — 1893 Wooded Island willow banks and fairground trees and shrubs
 T-4364 — Compare six unlinked exhibition sites with period views and refine the Canada Pavilion, Cold Storage House, Forestry Building, States Building, Glass Block Building and Wings of a Century in the two July fairs
 T-4365 — Bring crowds and natural pedestrian behavior to the 1933 fair
+T-4366 — Give tree crowns, roots, prairie and garden blooms seasonal depth across six eras
