@@ -280,3 +280,4 @@ T-4374 — 1893 Indiana Avenue west blocks, Haven School and downtown directory 
 T-4375 — 1893 state and American pavilion architecture from period photographs
 T-4376 — 1893 individual 57th Street and Stony Island wooden storefronts and displays
 T-4385 — 1893 Midway village fronts, garden and glass works
+T-4387 — Refine outer crowns, prairie and blossom silhouettes across six seasonal landscapes
