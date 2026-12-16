@@ -191,8 +191,6 @@ T-4293 — People H07 — Prepare a person before the camera arrives
 T-4294 — People H08 — Prove a close-up head and outfit together
 # Measure cost, check provenance and build reference motions
 T-4325 — People H40 — Reduce animation stalls on busy streets
-T-4359 — Move Full crowd builds off the page and split cold pedestrian startup work
-T-4370 — Keep 1893 fair visitors visible when they reach open promenade ends
 T-4326 — People H41 — Audit draw calls, mesh levels and memory
 T-4305 — People H19 — Audit likeness provenance before rollout
 T-4312 — People H27 — Build a reference motion library
