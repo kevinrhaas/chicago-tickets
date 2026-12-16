@@ -282,6 +282,3 @@ T-4354 — 1893 individual state and foreign pavilion elevations from historical
 T-4355 — 1893 additional Hyde Park and Woodlawn buildings from the Sanborn survey
 T-4088 — Interiors: Palmer, Sherman and Tremont House public rooms
 T-4357 — Chicago 1933 — Reconstruct summer exhibition fronts, model homes and the Science Bridge terrace from period sources
-T-4366 — Give tree crowns, roots, prairie and garden blooms seasonal depth across six eras
-T-4368 — Match 1893 Fisheries, Illinois and the Ho-o-den to period views
-T-4369 — Match 1933 Hall of Science, Horticulture and Chrysler Motors to period views
