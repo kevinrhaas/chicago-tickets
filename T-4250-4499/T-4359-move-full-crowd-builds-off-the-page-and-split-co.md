@@ -16,7 +16,7 @@ blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: People Linux cold arrivals
-claimed_at: 2026-12-16T00:24:18.211Z
+claimed_at: 2026-12-16T03:10:35.567Z
 decision: null
 decision_answer: null
 ---
@@ -33,3 +33,13 @@ maxima and time to the three ready bodies. Retain all person records, 105
 body digests, clothing, cancellation and walking continuity. Run the Linux
 gate and review the published scenes. Report remaining whole-page stalls.
 Keep T-4325 open for the sustained hardware budget and Mac review.
+
+## Active comparison
+
+The Linux run remains active through the four gate parts. Six Chromium
+trials of the worker-only version had 20 long tasks, the worst 218 ms.
+Reading the appearance table off the page and separating model starts
+reduced that to eight, worst 112 ms. The first full run found timing
+failures for interior windows and 1871 street population. Rechecking on
+dev 36a2da398c with its T-4360 street selection and T-4361 shoulder samples.
+These Linux CPU timings do not measure Metal frame presentation.
