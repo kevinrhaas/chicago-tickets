@@ -282,3 +282,4 @@ T-4376 — 1893 individual 57th Street and Stony Island wooden storefronts and d
 T-4389 — Restore fair terrace access, night lighting, architectural ornament and gardens from historical views
 T-4391 — Keep distant elm forks and broadleaf crowns connected through seasonal changes and camera turns
 T-4393 — Keep a pedestrian’s expression, greeting, coat and steps continuous through a change of pose
+T-4394 — 1893 state houses and planting along the public walks
