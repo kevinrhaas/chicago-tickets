@@ -1,7 +1,7 @@
 ---
 id: T-4388
 title: Carry 1871 photo details to river buildings, commercial streets, yards and public grounds
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-16
 closed: null
-pr: null
+pr: 3010
 claimed_by: run 12/16/2026, 9:25:01 AM CT
 blocked_on: null
 needs_bake: false
