@@ -497,3 +497,16 @@ Retain H23 and P10. Review front, side, back and seated views with dated plates,
 ### Paired visual review · 16 December 2026
 
 The [six-role review](https://github.com/kevinrhaas/chicago-evidence/tree/8c70bab09c7ae38daa2b32065cc8fa6a31b85276/evidence/people-8c-2026-12-16/contact/review/roles.md) includes close views of lapels, hat edges and sleeves. Recheck John’s coat spanning his legs, Mary’s apron bow and shoulder, and the patch below Charles Lee’s waistband. Frames at the closer camera do not establish fixes for Patrick’s scarf or the original 3 m and 10 m views. Use these cases for moving garment and trim checks with the same identities.
+
+## P11 completion note (2026-12-18, PR 3036)
+
+Built: tools/lay_1871_animals.py lays 16,903 animals (cows at their sheds with the O'Learys' five first, pigs in pens, hens at coops, dogs and cats in yards and on walks); renderers/web/js/town-animals-1871.js draws them as shaped, instanced bodies with a vertex-shader rig (grazing, rooting, pecking, tails, lying, sitting), near/far dither crossfade. Light worst case 23.9k triangles. Noted: O'Leary cows at night are in the closed barn (no interior), so none show at the fire stop; most hens keep near their coops (only 3 runs in the lots data).
+
+| | Before | After |
+|---|---|---|
+| O'Leary yard | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-3553-P11/before_oleary-yard.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-3553-P11/after_oleary-yard.jpg) |
+| West block yards | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-3553-P11/before_west-block-yards.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-3553-P11/after_west-block-yards.jpg) |
+| West block sheds | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-3553-P11/before_west-block-sheds.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-3553-P11/after_west-block-sheds.jpg) |
+| Phone, O'Leary yard | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-3553-P11/before_oleary-yard-phone.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-3553-P11/after_oleary-yard-phone.jpg) |
+| Phone, west block | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-3553-P11/before_west-block-yards-phone.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-3553-P11/after_west-block-yards-phone.jpg) |
+

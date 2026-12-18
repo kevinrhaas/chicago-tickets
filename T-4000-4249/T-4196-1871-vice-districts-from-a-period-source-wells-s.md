@@ -42,3 +42,8 @@ Kevin asked for brothels, treated historically. The app is rated M; keep it fact
 Build from pictures where they exist (Andreas engravings, CHM, Newberry, bird's-eye views, and for buildings still standing, today's photographs). Where none is found, build at the reconstructed tier with a liberty, or write why it stays as is. Re-check each item on today's dev before starting. Rooms inside other buildings get a sign and a building card on the right front, not a new building. Mind the phone Light triangle line downtown (chicago-1871-building-types-4007 note: little headroom).
 
 **Acceptance:** every item done on dev and visible, with before and after pictures rendered in the PR body and in this ticket's completion note; or, where one truly cannot be done (no source), this ticket says why, item by item. One review round, then ship: anything still left is listed here, not filed as a new ticket (owner, 2026-11-15).
+
+## Completion note (2026-12-18)
+
+Searched in PR 3036 (docs/RESEARCH/vice-1871-4196/README.md); nothing drawn. Conley's Patch and Wells Street are placed only as areas or streets (Andreas pp. 719-720, Colbert); no period hit for Lou Harper's, the Hairtrigger Block or Cap Hyman; Carrie Watson's at 441 S. Clark is sourced (Tribune 22 Jan 1871 p. 4, Edwards 1871) but the town's card layer does not reach that front. The Sands (razed 1857) added to exclusions. No pictures: nothing changed on screen.
+
