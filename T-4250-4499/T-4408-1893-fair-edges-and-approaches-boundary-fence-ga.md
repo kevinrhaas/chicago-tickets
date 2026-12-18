@@ -23,4 +23,11 @@ decision_answer: null
 
 1893 fair edges and approaches: boundary fence, gates and the streets outside.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Kevin 2026-12-18 14:21Z (thread "Assess what 1893 is still missing"): "Also the edges and approaches of the fair need work I was walking around the north side of it and it's just open grass which seems odd, same as around the midway etc". His standing focus (13:12Z): the fairgrounds and the surrounding area first, downtown last.
+
+**Acceptance**
+
+- The grounds' boundary as built: the fence round Jackson Park and the Midway, the entrance gates and turnstiles with their ticket booths (Higinbotham's report, the official guide, the Union News sheet, Official Views), drawn where the sources place them.
+- Outside the fence, the approaches as they stood in the 1893 season: the north side along 56th/57th Streets and Hyde Park, Stony Island Avenue's hotels, restaurants and stands, and both sides of the Midway (Woodlawn and the University side), with the streets, walks and buildings the period maps and directories show. Where only the kind of building is known, it is recorded as a liberty.
+- No visitor walks out of the fair onto bare grass where there were streets, lots or buildings. A gate step lists open grass within 150 m outside the fence that no source accounts for.
+- Desktop and phone pictures before and after.
