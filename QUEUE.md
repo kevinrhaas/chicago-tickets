@@ -92,11 +92,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # Owner, 2026-12-12 (same thread): leftovers from past work, worked in parallel, one thread per ticket: T-4161, T-4162 and T-4165 (all years), T-4166..T-4172 (1871). People leftovers went into T-3553.
 T-4183 — 1871 drawn to the traced 1868-9 Sanborn sheets: footprints, empty lots, storeys, brick or frame and street numbers
 T-4422 — 1871 Sanborn: fit the blocks the town draw could not line up (1,595 outlines, sheet 14 first)
-T-4192 — 1871 downtown buildings from Andreas engravings and the Lind Block fire survivor: Hooley's Opera House, Republic Life, banks, Insurance Building, library and hall rooms
-T-4193 — 1871 institutions, seminaries, convents and schools still missing: Home for the Friendless, Chicago Theological and Baptist seminaries, Dearborn Seminary, two convents, academies, Reform School
-T-4194 — 1871 markets, parks and places to play: West Market Hall and the Haymarket, Couch tomb, Catholic cemetery, Lincoln Park swans, picnic groves, skating parks
-T-4195 — 1871 notable houses: Clarke House, Bellinger cottage, McCormick and McCagg residences, W. B. Ogden's house
-T-4196 — 1871 vice districts from a period source: Wells Street, Conley's Patch, Lou Harper's, Carrie Watson's, the Randolph Street gambling row
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
 

@@ -1,7 +1,7 @@
 ---
 id: T-4193
 title: 1871 institutions, seminaries, convents and schools still missing: Home for the Friendless, Chicago Theological and Baptist seminaries, Dearborn Seminary, two convents, academies, Reform School
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-13
-closed: null
+closed: 2026-12-18
 pr: 3036
 claimed_by: claude 12/18/2026, 6:49:42 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-18T23:12:54Z
 claimed_run: https://claude.ai/code/session_01YWBQdZxwUVqjzumnfr7ER3
 claimed_at: 2026-12-18T12:49:43.192Z
 decision: null
