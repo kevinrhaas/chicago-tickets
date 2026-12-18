@@ -287,3 +287,4 @@ T-4414 — 1893 rail runs with riders and drivers: Intramural, Alley L, Terminal
 T-4175 — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
 T-4092 — Interiors: St Michael's and Second Presbyterian naves
+T-4418 — 1933 fair surroundings, part 2: Central Station and the Roosevelt Road viaduct, the 12th and 23rd Street footbridges, the Grant Park backdrop north of Roosevelt and the Oakwood approach
