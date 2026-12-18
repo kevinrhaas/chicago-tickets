@@ -1,7 +1,7 @@
 ---
 id: T-4090
 title: Interiors: Court House courtroom and Chamber of Commerce exchange hall
-state: claimed
+state: review
 epic: TOWN
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 3033
 claimed_by: interiors-thread 12/18/2026, 6:41:30 AM CT
 blocked_on: null
 needs_bake: false
