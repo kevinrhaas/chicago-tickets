@@ -30,3 +30,35 @@ Kevin 2026-12-18 (thread "Propose five treks each for 1893 and 1933"): "So yes d
 - Florida Show (lincoln_drive_booths, Leif Eriksen Drive): the bleachers behind the thatched front from Sanborn April 1933 S3 (x 5047-5135, y 6231-6268), a pit, spectators seated, and an alligator wrestler with alligators on the people rigs / animal models (never boxes), from NBY 417576 and any further dated photograph. What can't be sourced is a recorded liberty.
 - Chrysler Motors' outdoor test track beside the showroom from the Sanborn plan and photographs, with period cars running laps, wheels turning, no pop-in; board as a passenger (and drive, per the 2026-12-18 board-and-drive rule) where the sources support rides.
 - Gate checks for walk boundaries and phone memory; desktop and phone pictures.
+
+## Completion (PR #3034, 2026-12-18)
+
+Chrysler demonstration track (`chrysler-track-1933.js`): quarter-mile oval with the hump from Sanborn sheet 4, Plymouths running laps, board at the pit, ride with the driver or hold forward to take the wheel (checked in the browser: driven at 49 mph, handed back on letting go). Florida Show (`florida-arena-1933.js`): U of bleachers round the alligator tank (Sanborn sheet 3, Guide pp. 123, 185). Liberties L-1933-chrysler-track-4411, L-1933-florida-arena-4411. Leftovers: no drivers drawn; the car's cabin is plain inside.
+
+### Before and after (desktop)
+
+![desktop-before-chrysler-above](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/desktop-before-chrysler-above.jpg)
+
+![after-03-field-from-above](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/after-03-field-from-above.jpg)
+
+![desktop-before-chrysler-terrace](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/desktop-before-chrysler-terrace.jpg)
+
+![after-01-field-from-terrace](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/after-01-field-from-terrace.jpg)
+
+![desktop-before-florida-above](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/desktop-before-florida-above.jpg)
+
+![desktop-after-florida-above](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/desktop-after-florida-above.jpg)
+
+![desktop-before-florida-front](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/desktop-before-florida-front.jpg)
+
+![desktop-after-florida-front](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/desktop-after-florida-front.jpg)
+
+![after-02-hump](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/after-02-hump.jpg)
+
+![after-04-aboard](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/after-04-aboard.jpg)
+
+![after-06-driving](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/after-06-driving.jpg)
+
+![after-07-florida-tank](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/after-07-florida-tank.jpg)
+
+![after-08-florida-from-the-stands](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/after-08-florida-from-the-stands.jpg)

@@ -32,3 +32,25 @@ Kevin 2026-12-18 (thread "Propose five treks each for 1893 and 1933"): "So yes d
 - The trek `board` goal works on the 1933 fair rides used (Sky Ride, island auto-liner).
 - Moments without a cited source become plain goals (the 1933 motto unless a source is found). Game items (receipts, tickets) recorded in LIBERTIES.md.
 - tools/test_treks.mjs covers 1933; each trek played through in cloud; desktop and phone (390x780) pictures in the PR and on the ticket.
+
+## Completion (PR #3034, 2026-12-18)
+
+Six 1933 treks in `data/treks/1933.json`, Treks offered on Home beside Free roam (1871, 1893, 1933). Every trek walked in the browser with three stars and no page errors; `test_treks.mjs` 1032 checks. Wheels of a Century now offers a lap of the Chrysler test track (T-4411); Believe It or Not ends at the Florida Show's stands and tank.
+
+### Before and after (desktop, phone)
+
+![desktop-before-home](https://github.com/kevinrhaas/chicago-evidence/raw/752923196587d5c8d87f35cf6d0bee07811d3290/evidence/T-4409/desktop-before-home.jpg)
+
+![desktop-01-home](https://github.com/kevinrhaas/chicago-evidence/raw/752923196587d5c8d87f35cf6d0bee07811d3290/evidence/T-4409/desktop-01-home.jpg)
+
+![desktop-02-home-treks](https://github.com/kevinrhaas/chicago-evidence/raw/752923196587d5c8d87f35cf6d0bee07811d3290/evidence/T-4409/desktop-02-home-treks.jpg)
+
+![desktop-rocket-car-3-sky-ride](https://github.com/kevinrhaas/chicago-evidence/raw/752923196587d5c8d87f35cf6d0bee07811d3290/evidence/T-4409/desktop-rocket-car-3-sky-ride.jpg)
+
+![believe-it-or-not-stop-3](https://github.com/kevinrhaas/chicago-evidence/raw/e7d6414c0238ceebdacf686e7b6d4178eef8f96a/evidence/T-4409/believe-it-or-not-stop-3.jpg)
+
+![phone-01-home](https://github.com/kevinrhaas/chicago-evidence/raw/752923196587d5c8d87f35cf6d0bee07811d3290/evidence/T-4409/phone-01-home.jpg)
+
+![phone-02-home-treks](https://github.com/kevinrhaas/chicago-evidence/raw/752923196587d5c8d87f35cf6d0bee07811d3290/evidence/T-4409/phone-02-home-treks.jpg)
+
+![phone-fort-to-future-2-wigwam](https://github.com/kevinrhaas/chicago-evidence/raw/752923196587d5c8d87f35cf6d0bee07811d3290/evidence/T-4409/phone-fort-to-future-2-wigwam.jpg)

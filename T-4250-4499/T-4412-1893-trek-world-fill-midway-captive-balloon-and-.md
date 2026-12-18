@@ -30,3 +30,39 @@ Kevin 2026-12-18 (thread "Propose five treks each for 1893 and 1933"): "So yes d
 - The Midway's captive balloon (Flinn pp. 23-24: two dollars, a rise of 1,500 feet) at its plan site with its winch house and tether, rising and descending on the fair day's clock; ride it as a passenger if sources support the basket.
 - The Ice Railway (and Sliding Railway) on the Midway from the Union News plan and photographs.
 - Both join the Wonders of the Midway trek as goals once built. Liberties recorded; desktop and phone pictures.
+
+## Completion (PR #3034, 2026-12-18)
+
+Midway rides (`midway-rides-1893.js`): the Ice Railway behind St. Peter's model (Wade's Handbook G-6), two four-sled trains on a cable-hauled loop, board at the platform, ride or take the brake; the captive balloon west of the Chinese Village (F-4), up to 1,500 ft and back, ride with the aeronaut or work the winch. Gate step `test_midway_rides_1893.mjs`. Liberty L-1893-midway-rides-4412. Leftovers: no brakemen or aeronaut drawn; a glossy patch at the ramp foot predates this.
+
+### Before and after (desktop)
+
+![desktop-before-ice-from-midway](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-before-ice-from-midway.jpg)
+
+![desktop-after-ice-from-midway](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-after-ice-from-midway.jpg)
+
+![desktop-before-ice-entrance](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-before-ice-entrance.jpg)
+
+![desktop-after-ice-entrance](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-after-ice-entrance.jpg)
+
+![desktop-before-ice-above](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-before-ice-above.jpg)
+
+![desktop-after-ice-above](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-after-ice-above.jpg)
+
+![desktop-before-balloon-from-midway](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-before-balloon-from-midway.jpg)
+
+![desktop-after-balloon-from-midway](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-after-balloon-from-midway.jpg)
+
+![desktop-before-balloon-above](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-before-balloon-above.jpg)
+
+![desktop-after-balloon-above](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-after-balloon-above.jpg)
+
+![desktop-after-ride-ice-aboard](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-after-ride-ice-aboard.jpg)
+
+![desktop-after-ride-ice-climb](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-after-ride-ice-climb.jpg)
+
+![desktop-after-ride-ice-descent](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-after-ride-ice-descent.jpg)
+
+![desktop-after-ride-balloon-aboard](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-after-ride-balloon-aboard.jpg)
+
+![desktop-after-ride-balloon-up](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-after-ride-balloon-up.jpg)
