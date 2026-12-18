@@ -40,6 +40,7 @@ T-4402 — 1933 finish the raw fair buildings: rear and side walls, roofs, lette
 T-4403 — 1933 fill the fairgrounds: concessions, booths, beds, benches and signboards on the open lawns, a tighter Midway street and July-Saturday crowd density
 T-4404 — 1933 city traffic and people: cars, trucks and Surface Lines streetcars on the South Side streets and Leif Eriksen Drive, and neighbourhood people
 T-4405 — 1933 opens at a great fair entrance by default
+T-4409 — 1933 fair treks: six treks and Treks offered beside Free roam
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
