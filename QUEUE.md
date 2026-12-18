@@ -291,4 +291,5 @@ T-4407 — 1893 Intramural trains run between stations with riders
 T-4410 — 1893 fair treks: five treks from the Midway gate
 T-4412 — 1893 trek world fill: Midway captive balloon and Ice Railway
 T-4408 — 1893 fair edges and approaches: boundary fence, gates and the streets outside
+T-4414 — 1893 rail runs with riders and drivers: Intramural, Alley L, Terminal trains, cable cars, Moving Sidewalk
 T-4093 — Interiors: the Pumping Station engine room, a grain elevator's workings and the O'Leary cottage and barn
