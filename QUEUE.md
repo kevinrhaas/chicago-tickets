@@ -276,4 +276,4 @@ T-4331 — People H46 — Roll out and certify all four scenes
 T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4090 — Interiors: Court House courtroom and Chamber of Commerce exchange hall
 T-4397 — 1893 two Irish villages named apart and Hart's village brought up to Lady Aberdeen's detail
-T-4398 — 1893 fair day: open on July 8 at Terminal Station facing the Court of Honor, and let the visitor pick any day of the fair
+T-4398 — 1893 fair day: open on July 8 and let the visitor pick any day of the fair
