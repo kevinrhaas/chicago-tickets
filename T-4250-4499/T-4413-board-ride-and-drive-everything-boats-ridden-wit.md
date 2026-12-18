@@ -31,3 +31,17 @@ Owner, 2026-12-18 (thread "Assess what 1933 is still missing"): *"Make sure you 
 - 1933 land vehicles: what is ridden (buses, transfer buses, trains, roller chairs, rickshaws) can be driven where a driver's place exists; the new South Side streetcars and cars can be boarded and ridden, and driven. The Sky Ride stays ride-only (no driver's controls in its cars).
 - Other years: boats with a helm (1812/1835 vessels, 1871 fleet, 1893 fair boats) also offer riding with their captain aboard where a crew is aboard.
 - Board and leave use the board-way walk (no jump cut); phone (390x780) controls work; zero pageerrors.
+
+## Completion (PR #3043)
+
+Boats: 1933 launches and gondola at the helm; 1893 fair boats helm and ride with pilot; 1835 schooners and the 1871 fleet ridden with their crew. Land: buses, trains, roller chairs, rickshaws driven; streetcars and cars boarded, ridden and driven. Sky Ride and Midway rides stay ride-only.
+
+Before | after (left | right where paired):
+
+![bus](https://github.com/kevinrhaas/chicago-evidence/blob/f817e2408f9aaf9eaaee4b462024b3031ae031e1/evidence/T-4413/bus.png?raw=true)
+
+![landphone](https://github.com/kevinrhaas/chicago-evidence/blob/f817e2408f9aaf9eaaee4b462024b3031ae031e1/evidence/T-4413/landphone.png?raw=true)
+
+![helm](https://github.com/kevinrhaas/chicago-evidence/blob/f817e2408f9aaf9eaaee4b462024b3031ae031e1/evidence/T-4413/helm.png?raw=true)
+
+![boats1893](https://github.com/kevinrhaas/chicago-evidence/blob/f817e2408f9aaf9eaaee4b462024b3031ae031e1/evidence/T-4413/boats1893.png?raw=true)
