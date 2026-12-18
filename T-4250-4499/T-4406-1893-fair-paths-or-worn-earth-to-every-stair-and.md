@@ -1,7 +1,7 @@
 ---
 id: T-4406
 title: 1893 fair: walks that join up, crossings, and stairs and doors that meet a path
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-18
 closed: null
-pr: null
+pr: 3031
 claimed_by: run 12/18/2026, 8:24:14 AM CT
 blocked_on: null
 needs_bake: false
