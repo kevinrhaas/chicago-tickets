@@ -1,7 +1,7 @@
 ---
 id: T-4183
 title: 1871 drawn to the traced 1868-9 Sanborn sheets: footprints, empty lots, storeys, brick or frame and street numbers
-state: claimed
+state: review
 epic: TOWN
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-13
 closed: null
-pr: null
+pr: 3046
 claimed_by: run 12/18/2026, 6:33:51 AM CT
 blocked_on: null
 needs_bake: false
@@ -52,3 +52,44 @@ Extend T-4113's `lay_sanborn` in `generators/city_1871_emit.py` from storeys and
 - One review round, then ship; leftovers listed here, not filed (owner, 2026-11-15).
 
 **Released 2026-12-14** (claim of run 12/14/2026, 12:05:43 AM CT): Paused on the owner's word (2026-12-14, credits nearly out) before any code changed; nothing pushed. Where it stands: all 12,549 outlines of T-4182 are on dev (tracings.json, 12,340 placed). On the traced ground the town draws 4,007 buildings; 4,444 traced outlines meet no town building (2,949 of them under 40 m2, sheds and privies the lots layer already draws generically; 1,495 at 40 m2 or more, half beyond their sheet's controls); 88 town buildings have no outline within 4 m; 1,209 outlines lie 30%+ on a drawn street (registration error and Mitchell 1870 street lines), so each block's outlines must first be shifted onto its own block between its streets and walks. Town buildings over street/walk/crossing surfaces in that window today: 0 (the baseline for the new gate check). Plan: (1) tools/check_1871_buildings_off_ways.py, gate count at dev's; (2) per-block shift (<=12 m) of outlines onto free ground, clipped to the block; (3) lay_sanborn reads tracings.json not readings.json, sets b.sanborn to the outline id, storeys and brick or frame by the T-4113 form search; (4) redraw matched buildings beyond 2 m, add unmatched outlines of 40 m2+ with a kit by construction, storeys and size, empty lots only in well-fitted blocks; never touch ids pinned by tools/tests (grep context1871_ in tools/) or street-walls named rows; (5) interiors/lib/sanborn.mjs sanbornIndex keyed on b.sanborn over tracings (test_interiors_sanborn_lift.mjs asserts b.sanborn == readings id today); (6) regen chain as T-4117's memory note lists; watch 1871 memory gates, since adds raise instance counts. Do not read sidecars/landmarks in the emitter: that couples every landmark PR to the emit --check.
+
+## Completion (2026-12-18)
+
+PR #3046. The 1871 town is drawn to the traced 1868-9 Sanborn sheets: **1,655 town buildings redrawn to their outlines** (1,375 take the sheet's storeys, 114 its brick or frame), **1,547 added** from outlines the town lacked, **461 lots cleared** that the sheet draws empty (60,018 buildings, dev 58,932). No street was moved; nothing stands on a carriageway, walk, alley, track, bridge approach or quay access that dev does not already have (new gate step `check_1871_buildings_off_ways.py`). Every outline's outcome: `data/traces/sanborn_1868_9/drawn_1871.json`.
+
+- Names: 20 buildings carry a name printed on the sheet; against Edwards 1871, 2 agree nearby, 12 match a firm Edwards lists elsewhere (shown as printed, marked unconfirmed, nothing overwritten), 6 are not in Edwards.
+- Interiors census: 4,681 drawn to an outline; 3,152 interiors now inferred (315 before); reconstructed: 1,288 no storeys legible, 179 use not planned, 50 half storey, 10 no construction, 2 taller than any form.
+- 1871 city smoke, dev vs this: same reds on phone (whole-city over budget, r2.dev refused); desktop 8 reds to 5; whole-city triangles +0.3%, phone heap 335 to 344 MB. 32-bit check and the Python 3.11 reproducibility check pass.
+- Flagged in the PR: `check_city_1871.py` holds sheet-drawn buildings to the walk edge (as attached rows), dog-leg stairs carry `climbs`, hung pieces stop short of a door casing.
+
+**Before / after in the app (dev left, this PR right), desktop and phone, with plan views:**
+
+Downtown
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/64aec82b3c332f9784f7d0fe898f68e854a0ec34/evidence/T-4183/downtown-desk.png?raw=true" width="640">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/64aec82b3c332f9784f7d0fe898f68e854a0ec34/evidence/T-4183/downtown-phone.png?raw=true" width="320"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/64aec82b3c332f9784f7d0fe898f68e854a0ec34/evidence/T-4183/downtown-plan.png?raw=true" width="640">
+
+River
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/64aec82b3c332f9784f7d0fe898f68e854a0ec34/evidence/T-4183/river-desk.png?raw=true" width="640">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/64aec82b3c332f9784f7d0fe898f68e854a0ec34/evidence/T-4183/river-phone.png?raw=true" width="320"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/64aec82b3c332f9784f7d0fe898f68e854a0ec34/evidence/T-4183/river-plan.png?raw=true" width="640">
+
+North Division
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/64aec82b3c332f9784f7d0fe898f68e854a0ec34/evidence/T-4183/north-desk.png?raw=true" width="640">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/64aec82b3c332f9784f7d0fe898f68e854a0ec34/evidence/T-4183/north-phone.png?raw=true" width="320"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/64aec82b3c332f9784f7d0fe898f68e854a0ec34/evidence/T-4183/north-plan.png?raw=true" width="640">
+
+West Division
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/64aec82b3c332f9784f7d0fe898f68e854a0ec34/evidence/T-4183/west-desk.png?raw=true" width="640">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/64aec82b3c332f9784f7d0fe898f68e854a0ec34/evidence/T-4183/west-phone.png?raw=true" width="320"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/64aec82b3c332f9784f7d0fe898f68e854a0ec34/evidence/T-4183/west-plan.png?raw=true" width="640">
+
+Strips (State Street south)
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/64aec82b3c332f9784f7d0fe898f68e854a0ec34/evidence/T-4183/strips-desk.png?raw=true" width="640">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/64aec82b3c332f9784f7d0fe898f68e854a0ec34/evidence/T-4183/strips-phone.png?raw=true" width="320"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/64aec82b3c332f9784f7d0fe898f68e854a0ec34/evidence/T-4183/strips-plan.png?raw=true" width="640">
+
+**Leftovers (listed, not filed):**
+- 4,885 outbuildings under 40 m² left to the lots layer.
+- 1,595 outlines in blocks whose streets and outlines disagree more than a shift explains (most on sheet 14, then 9, 5, 18, 17): storeys and construction only.
+- River band and 13 river lots by the tracks not redrawn; no street moved anywhere.
+- Street numbers on the sheets not read; feet heights unused.
+- Outlines over 24×40 m kept as drawn (164) or not added (75).
+- Buildings named by id elsewhere keep their footprint and form.
+- 74 buildings T-4113 had lifted from a sheet reading return to their generated form (their outline now belongs to a neighbour).
+- 2 half-storey frame shops still have a stranded roof room (within the ratchet).
