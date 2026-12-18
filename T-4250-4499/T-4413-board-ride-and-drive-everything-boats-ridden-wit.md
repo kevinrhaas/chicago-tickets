@@ -1,7 +1,7 @@
 ---
 id: T-4413
 title: Board, ride and drive everything: boats ridden with their captain or taken at the helm, and every ridden vehicle drivable
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: true
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-18
 closed: null
 pr: null
-claimed_by: null
+claimed_by: thread 6meak1 12/18/2026, 10:41:42 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-18T16:41:43.363Z
 decision: null
 decision_answer: null
+group: T-4413,T-4405
 ---
 
 Board, ride and drive everything: boats ridden with their captain or taken at the helm, and every ridden vehicle drivable.
