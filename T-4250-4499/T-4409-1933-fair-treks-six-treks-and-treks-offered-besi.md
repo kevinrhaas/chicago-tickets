@@ -1,7 +1,7 @@
 ---
 id: T-4409
 title: 1933 fair treks: six treks and Treks offered beside Free roam
-state: open
+state: claimed
 epic: TOWN
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-18
 closed: null
 pr: null
-claimed_by: null
+claimed_by: thread 9ddi1r 12/18/2026, 9:03:08 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-18T15:03:09.701Z
 decision: null
 decision_answer: null
 ---
