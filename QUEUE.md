@@ -288,4 +288,5 @@ T-4398 — 1893 fair day: open on July 8 and let the visitor pick any day of the
 T-4406 — 1893 fair: paths or worn earth to every stair and door that meets lawn
 T-4407 — 1893 Intramural trains run between stations with riders
 T-4410 — 1893 fair treks: five treks from the Midway gate
+T-4412 — 1893 trek world fill: Midway captive balloon and Ice Railway
 T-4408 — 1893 fair edges and approaches: boundary fence, gates and the streets outside
