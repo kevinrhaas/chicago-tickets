@@ -30,3 +30,6 @@ Kevin 2026-12-18 (thread "Assess what 1893 is still missing", screenshot of an I
 - Every Intramural station stair, building door and exterior stair at the 1893 fair that ends on lawn gets a sourced or reconstructed approach: the fair's paving where plates show it, otherwise a worn earth or gravel path to the nearest walk.
 - A gate step lists any stair foot or door still on grass.
 - Desktop and phone pictures before and after; liberties recorded.
+
+**Added 2026-12-18 13:30Z.** Kevin, with a screenshot looking S 176° from beside a white building on the south lagoon, toward the curved Intramural line: "Odd sidewalk". The picture shows a short, curbed walk stub lying alone on the lawn and ending in grass, and a curbed strip along the lagoon edge that has no join to the walks beside it.
+- Every 1893 walk segment that dead-ends on lawn or stands alone is either joined to the walk network, as the fair's plan shows, or removed. A gate step lists any walk end that does not meet a walk, a door, a stair or a landing.
