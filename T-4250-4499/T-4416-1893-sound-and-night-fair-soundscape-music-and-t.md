@@ -23,4 +23,12 @@ decision_answer: null
 
 1893 sound and night: fair soundscape, music, and the electric illumination after dark.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Kevin 2026-12-18 17:00Z (thread "Assess what 1893 is still missing"), picking groups from the assessment (https://claude.ai/artifact/3omrQmjGwrDK6FaD2MQ43t): "work on all these", then "you can start some of that in parallel". His standing focus: the fairgrounds and the surrounding area first, downtown last. His rule for every year: "everything you could board or drive you should be able to do both", and where there is a crew, ride with the crew or take the controls (T-3557 machinery: transport-interactions.js, transit-ride.js, boat-pilot.js; launch pattern in launch-circuit-1893.js, T-4407).
+
+His words: "No sound and no night lighting for 1893 at all."
+
+**Acceptance**
+
+- An 1893 fair soundscape by place: crowd murmur, footsteps on paving, launches' hum, Midway music and calls, band concerts at the stands the guide names, with licences recorded (audio host policy).
+- After dark, the illumination as documented: outline lamps on the Court of Honor, searchlights, the electric fountains and the lit Basin, on the nights the sources give; the time picker reaches evening.
+- Gate checks for both, and desktop and phone night pictures before and after.
