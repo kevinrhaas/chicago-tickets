@@ -34,7 +34,7 @@ Kevin 2026-12-18 (thread "Propose five treks each for 1893 and 1933"): "So yes d
 
 ## Completion (PR #3034, 2026-12-18)
 
-Chrysler demonstration track (`chrysler-track-1933.js`): quarter-mile oval with the hump from Sanborn sheet 4, Plymouths running laps, board at the pit, ride with the driver or hold forward to take the wheel (checked in the browser: driven at 49 mph, handed back on letting go). Florida Show (`florida-arena-1933.js`): U of bleachers round the alligator tank (Sanborn sheet 3, Guide pp. 123, 185). Liberties L-1933-chrysler-track-4411, L-1933-florida-arena-4411. Leftovers: no drivers drawn; the car's cabin is plain inside.
+Chrysler demonstration track (`chrysler-track-1933.js`): quarter-mile oval with the hump from Sanborn sheet 4, Plymouths running laps, board at the pit, ride with the driver, or Take the wheel and Hand it back (checked in the browser after merging dev: driving at 49 mph, braked to a stand, handed back). Florida Show (`florida-arena-1933.js`): U of bleachers round the alligator tank (Sanborn sheet 3, Guide pp. 123, 185). Liberties L-1933-chrysler-track-4411, L-1933-florida-arena-4411. Leftovers: no drivers drawn; the car's cabin is plain inside.
 
 ### Before and after (desktop)
 
@@ -58,7 +58,7 @@ Chrysler demonstration track (`chrysler-track-1933.js`): quarter-mile oval with 
 
 ![after-04-aboard](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/after-04-aboard.jpg)
 
-![after-06-driving](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/after-06-driving.jpg)
+![after-06-driving](https://github.com/kevinrhaas/chicago-evidence/raw/d77a23d10ee0e48accf7ed2222016f5bebb0c165/evidence/T-4411/after-06-taking-the-wheel.jpg)
 
 ![after-07-florida-tank](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/after-07-florida-tank.jpg)
 
