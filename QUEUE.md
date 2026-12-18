@@ -284,7 +284,6 @@ T-4331 — People H46 — Roll out and certify all four scenes
 #     waits: Paused 2026-12-14 on Kevin's word (credits nearly out). P1-P5 done in PR #2931 (draft into dev; the gate and the smoke have not run). P6 ball players not done: the work so far is saved as a patch (/mnt/project-files/1871-story-places-T-4175/p6-ball-players-wip.patch: uniforms from period papers, bat/ball motions, a looping stage), not wired into the game or tested. The story-doc stand-ins were not started. There are no before/after pictures yet.
 T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4090 — Interiors: Court House courtroom and Chamber of Commerce exchange hall
-T-4397 — 1893 two Irish villages named apart and Hart's village brought up to Lady Aberdeen's detail
 T-4398 — 1893 fair day: open on July 8 and let the visitor pick any day of the fair
 T-4406 — 1893 fair: paths or worn earth to every stair and door that meets lawn
 T-4407 — 1893 Intramural trains run between stations with riders
