@@ -1,7 +1,7 @@
 ---
 id: T-4405
 title: 1933 opens at a great fair entrance by default
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-18
-closed: null
+closed: 2026-12-18
 pr: 3043
 claimed_by: thread 6meak1 12/18/2026, 10:41:42 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-18T20:42:13Z
 claimed_run: null
 claimed_at: 2026-12-18T16:41:43.364Z
 decision: null

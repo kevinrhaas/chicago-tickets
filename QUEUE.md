@@ -33,14 +33,6 @@ T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on th
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4390 — Animate 1933 fair ride attendants and lagoon crews at work
-T-4399 — 1933 fair edges and approaches: 16th-18th parking fields, the west fence and gates, service yards, Central Station and the Roosevelt viaduct, the IC fair platforms and footbridges, yard buildings and parked trains, the Oakwood approach and the Grant Park backdrop
-T-4400 — 1933 South Side as a built city: fill the half-empty blocks from Sanborn and 1938 aerials, period house and flat kits, shops on the walk, alleys, yards, porches, parkway trees, and the East 35th Street gap
-T-4401 — 1933 South Side landmarks from photographs: Coliseum, Lakeside Press Calumet plant, Michael Reese Hospital, Quinn Chapel, Olivet Baptist, Eighth Regiment Armory, Binga Bank, Overton Hygienic Building, Chicago Bee Building, Victory Monument
-T-4402 — 1933 finish the raw fair buildings: rear and side walls, roofs, lettering and Joseph Urban's colour scheme on every exposition building
-T-4403 — 1933 fill the fairgrounds: concessions, booths, beds, benches and signboards on the open lawns, a tighter Midway street and July-Saturday crowd density
-T-4404 — 1933 city traffic and people: cars, trucks and Surface Lines streetcars on the South Side streets and Leif Eriksen Drive, and neighbourhood people
-T-4405 — 1933 opens at a great fair entrance by default
-T-4413 — Board, ride and drive everything: boats ridden with their captain or taken at the helm, and every ridden vehicle drivable
 T-4409 — 1933 fair treks: six treks and Treks offered beside Free roam
 T-4411 — 1933 trek world fill: Florida Show bleachers with alligator wrestling, Chrysler test track with cars running
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
