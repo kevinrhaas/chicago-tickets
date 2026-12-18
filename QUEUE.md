@@ -91,6 +91,7 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
 # Owner, 2026-12-12 (same thread): leftovers from past work, worked in parallel, one thread per ticket: T-4161, T-4162 and T-4165 (all years), T-4166..T-4172 (1871). People leftovers went into T-3553.
 T-4183 — 1871 drawn to the traced 1868-9 Sanborn sheets: footprints, empty lots, storeys, brick or frame and street numbers
+T-4422 — 1871 Sanborn: fit the blocks the town draw could not line up (1,595 outlines, sheet 14 first)
 T-4192 — 1871 downtown buildings from Andreas engravings and the Lind Block fire survivor: Hooley's Opera House, Republic Life, banks, Insurance Building, library and hall rooms
 T-4193 — 1871 institutions, seminaries, convents and schools still missing: Home for the Friendless, Chicago Theological and Baptist seminaries, Dearborn Seminary, two convents, academies, Reform School
 T-4194 — 1871 markets, parks and places to play: West Market Hall and the Haymarket, Couch tomb, Catholic cemetery, Lincoln Park swans, picnic groves, skating parks
