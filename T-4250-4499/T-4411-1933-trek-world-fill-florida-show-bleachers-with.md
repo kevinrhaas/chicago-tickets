@@ -1,7 +1,7 @@
 ---
 id: T-4411
 title: 1933 trek world fill: Florida Show bleachers with alligator wrestling, Chrysler test track with cars running
-state: open
+state: claimed
 epic: TOWN
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-18
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/18/2026, 3:28:57 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-18T21:28:58.572Z
 decision: null
 decision_answer: null
 ---
