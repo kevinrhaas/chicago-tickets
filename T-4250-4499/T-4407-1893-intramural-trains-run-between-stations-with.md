@@ -45,3 +45,5 @@ Kevin 2026-12-18 (thread "Assess what 1893 is still missing", screenshot of an I
 **Added 2026-12-18 14:15Z.** Kevin: "Or just ride if there is a captain also". Where a craft had a crew (gondolier, launch pilot, motorman, engineer, the Viking's crew), the visitor can choose to ride as a passenger while the crew runs it on its route, or take the controls. Hand back returns it to the crew.
 
 **Added 2026-12-18 14:15Z.** Kevin: "And the steamship?" The whaleback Christopher Columbus at the landing pier is included: board by her gangways, walk her promenade, ride with her crew on the downtown run or take the wheel in the pilot house, within the lake water that is drawn.
+
+**Added 2026-12-18 15:03Z.** Kevin: "Yes make sure we have and add drive and ride the electric launches". The electric launches come first in this ticket: board at a landing, ride with the pilot on the lagoon circuit, or take the wheel.
