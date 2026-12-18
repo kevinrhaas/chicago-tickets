@@ -1,6 +1,6 @@
 ---
 id: T-4407
-title: 1893 Intramural trains and the Moving Sidewalk run, and visitors can ride them
+title: 1893: everything that carried people moves, and visitors can board it and drive it
 state: open
 epic: META
 requested_by: owner
@@ -36,3 +36,8 @@ Kevin 2026-12-18 (thread "Assess what 1893 is still missing", screenshot of an I
 - The landing pier's Moving Sidewalk runs on the fair day: the outer strip at 3 mph, the seated inner strip at 6 mph (Flinn pp. 171-172), with riders aboard. Higinbotham pp. 93 and 313 says it was out of service until July and gives no day, so the date it starts running is recorded as a liberty or taken from a dated source if one turns up.
 - A visitor can board from the platform, step across to the fast strip, sit on its benches, ride the loop and step off. The five-cent fare goes in Pack.
 - On days before it ran, it stands still as it does today.
+
+**Added 2026-12-18 14:13Z.** Kevin: "And also it seemed you could not board and drive the boats everything you could board or drive you should be able to do both".
+- Rule for 1893, the same as T-3557 (2026-11-14, L-board-drive-3557): every craft or vehicle a visitor can board can also be driven, and every one that can be driven can be boarded. Today's 1893 boats (the two gondolas, the two electric launches) rock in place and offer neither.
+- Covers: the gondolas (pole them) and electric launches on the lagoons, the Intramural trains (board, and take the controller), the IC express trains at the Terminal (board, and drive along the yard track), the Viking (board, and take the steering oar), the Moving Sidewalk (ride; it has no driver). Each drives only in water or on track it is drawn on, using the existing transport-interactions / transit-ride machinery (Climb up / Take the controls / Hand back / Get down).
+- If this is too big for one run, split by kind (boats, then trains) under this ticket, not new tickets.
