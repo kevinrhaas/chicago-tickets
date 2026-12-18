@@ -34,3 +34,72 @@ His words: "Nothing moves. Terminal Station has 35 tracks and no trains. The All
 - Cable cars on Cottage Grove and the other approach lines run where the 1893 scene draws them.
 - The Moving Sidewalk on the long pier moves and can be ridden (ride only: no controls existed).
 - Each with a gate test (service runs, riders board and alight, nothing passes through another) and desktop and phone before/after pictures.
+
+
+## Result (PR #3041, 2026-12-18)
+
+What runs now:
+- **Intramural Railway**: 8 trains round the loop stopping at every station, riders on the benches and a motorman in each cab. You can board anywhere, ride, take the controls and hand them back.
+- **Alley L**: a train on each Annex track runs in, stands and backs out, with riders at the open windows. You can ride or drive it.
+- **Terminal Station**: 8 IC trains come and go, coach sets stand at the platforms, passengers wait. You can ride or drive. They show on days from 3 July by the fair calendar, so they need PR #3031.
+- **Moving Sidewalk**: the benches run the pier loop with riders. You can ride it, stepping off anywhere.
+- **Cable cars**: the 1893 fair scene draws none (no Cottage Grove line), so these are the downtown scene's State Street and Wabash Avenue trains. They run with a gripman and riders, and you can ride or drive.
+
+Gate step tools/test_fair_rail_runs_1893.mjs checks that each service runs, that the visitor boards, rides, drives and hands back, and that no train passes through another. Liberty L-1893-rail-runs-4414.
+
+Before (left) and after (right), desktop then phone:
+
+**Intramural: riding a seat**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/intra-seat-d.png?raw=true" width="960" alt="Intramural: riding a seat, desktop">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/intra-seat-m.png?raw=true" width="480" alt="Intramural: riding a seat, phone">
+
+**Intramural: a train on the loop**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/intra-run-d.png?raw=true" width="960" alt="Intramural: a train on the loop, desktop">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/intra-run-m.png?raw=true" width="480" alt="Intramural: a train on the loop, phone">
+
+**Alley L at the fair terminal**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/alley-d.png?raw=true" width="960" alt="Alley L at the fair terminal, desktop">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/alley-m.png?raw=true" width="480" alt="Alley L at the fair terminal, phone">
+
+**Moving Sidewalk running with riders**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/walkway-d.png?raw=true" width="960" alt="Moving Sidewalk running with riders, desktop">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/walkway-m.png?raw=true" width="480" alt="Moving Sidewalk running with riders, phone">
+
+**Moving Sidewalk: riding a bench**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/walkway-seat-d.png?raw=true" width="960" alt="Moving Sidewalk: riding a bench, desktop">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/walkway-seat-m.png?raw=true" width="480" alt="Moving Sidewalk: riding a bench, phone">
+
+**Terminal Station: IC trains at the platforms**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/terminal-d.png?raw=true" width="960" alt="Terminal Station: IC trains at the platforms, desktop">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/terminal-m.png?raw=true" width="480" alt="Terminal Station: IC trains at the platforms, phone">
+
+**Riding an IC train out of the Terminal**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/ic-ride-d.png?raw=true" width="960" alt="Riding an IC train out of the Terminal, desktop">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/ic-ride-m.png?raw=true" width="480" alt="Riding an IC train out of the Terminal, phone">
+
+**Downtown: on a State Street grip car**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/cable-seat-d.png?raw=true" width="960" alt="Downtown: on a State Street grip car, desktop">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/cable-seat-m.png?raw=true" width="480" alt="Downtown: on a State Street grip car, phone">
+
+**Downtown: a State Street cable train**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/cable-run-d.png?raw=true" width="960" alt="Downtown: a State Street cable train, desktop">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/cable-run-m.png?raw=true" width="480" alt="Downtown: a State Street cable train, phone">
+
