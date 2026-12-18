@@ -35,6 +35,7 @@ T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on th
 T-4390 — Animate 1933 fair ride attendants and lagoon crews at work
 T-4399 — 1933 fair edges and approaches: 16th-18th parking fields, the west fence and gates, service yards, Central Station and the Roosevelt viaduct, the IC fair platforms and footbridges, yard buildings and parked trains, the Oakwood approach and the Grant Park backdrop
 T-4400 — 1933 South Side as a built city: fill the half-empty blocks from Sanborn and 1938 aerials, period house and flat kits, shops on the walk, alleys, yards, porches, parkway trees, and the East 35th Street gap
+T-4401 — 1933 South Side landmarks from photographs: Coliseum, Lakeside Press Calumet plant, Michael Reese Hospital, Quinn Chapel, Olivet Baptist, Eighth Regiment Armory, Binga Bank, Overton Hygienic Building, Chicago Bee Building, Victory Monument
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
