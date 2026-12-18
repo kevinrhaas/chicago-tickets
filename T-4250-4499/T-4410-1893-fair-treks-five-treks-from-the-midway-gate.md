@@ -1,7 +1,7 @@
 ---
 id: T-4410
 title: 1893 fair treks: five treks from the Midway gate
-state: claimed
+state: review
 epic: TOWN
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-18
 closed: null
-pr: null
+pr: 3034
 claimed_by: thread 9ddi1r 12/18/2026, 11:23:00 AM CT
 blocked_on: null
 needs_bake: false
