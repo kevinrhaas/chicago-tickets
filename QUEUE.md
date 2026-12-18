@@ -288,3 +288,4 @@ T-4175 — 1871 places the story campaigns need: Pinkerton's agency office, Unio
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
 T-4092 — Interiors: St Michael's and Second Presbyterian naves
 T-4418 — 1933 fair surroundings, part 2: Central Station and the Roosevelt Road viaduct, the 12th and 23rd Street footbridges, the Grant Park backdrop north of Roosevelt and the Oakwood approach
+T-4419 — 1933 fairgrounds, part 2: the Midway as a street of show fronts, the Pabst Casino and Hollywood on Northerly Island, the Cactus Pergola, visitors resting on the picnic lawns
