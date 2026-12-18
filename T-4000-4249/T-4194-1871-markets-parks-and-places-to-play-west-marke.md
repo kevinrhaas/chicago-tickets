@@ -1,7 +1,7 @@
 ---
 id: T-4194
 title: 1871 markets, parks and places to play: West Market Hall and the Haymarket, Couch tomb, Catholic cemetery, Lincoln Park swans, picnic groves, skating parks
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-13
 closed: null
-pr: null
+pr: 3036
 claimed_by: claude 12/18/2026, 6:49:42 AM CT
 blocked_on: null
 needs_bake: false

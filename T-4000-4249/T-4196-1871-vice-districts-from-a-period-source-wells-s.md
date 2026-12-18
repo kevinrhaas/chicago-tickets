@@ -1,7 +1,7 @@
 ---
 id: T-4196
 title: 1871 vice districts from a period source: Wells Street, Conley's Patch, Lou Harper's, Carrie Watson's, the Randolph Street gambling row
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-13
 closed: null
-pr: null
+pr: 3036
 claimed_by: claude 12/18/2026, 6:49:42 AM CT
 blocked_on: null
 needs_bake: false

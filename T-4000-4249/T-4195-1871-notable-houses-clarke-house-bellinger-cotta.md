@@ -1,7 +1,7 @@
 ---
 id: T-4195
 title: 1871 notable houses: Clarke House, Bellinger cottage, McCormick and McCagg residences, W. B. Ogden's house
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-13
 closed: null
-pr: null
+pr: 3036
 claimed_by: claude 12/18/2026, 6:49:42 AM CT
 blocked_on: null
 needs_bake: false
