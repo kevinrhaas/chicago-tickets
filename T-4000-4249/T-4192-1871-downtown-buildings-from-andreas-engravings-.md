@@ -1,7 +1,7 @@
 ---
 id: T-4192
 title: 1871 downtown buildings from Andreas engravings and the Lind Block fire survivor: Hooley's Opera House, Republic Life, banks, Insurance Building, library and hall rooms
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-13
 closed: null
 pr: null
-claimed_by: null
+claimed_by: claude 12/18/2026, 6:49:42 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
-claimed_run: null
-claimed_at: null
+claimed_run: https://claude.ai/code/session_01YWBQdZxwUVqjzumnfr7ER3
+claimed_at: 2026-12-18T12:49:43.134Z
 decision: null
 decision_answer: null
+group: T-4192,T-4193,T-4194,T-4195,T-4196
 ---
 
 1871 downtown buildings from Andreas engravings and the Lind Block fire survivor: Hooley's Opera House, Republic Life, banks, Insurance Building, library and hall rooms.
