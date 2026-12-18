@@ -1,7 +1,7 @@
 ---
 id: T-4398
 title: 1893 fair day: open on July 8 at Terminal Station facing the Court of Honor, and let the visitor pick any day of the fair
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-18
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/18/2026, 6:59:56 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-18T12:59:57.650Z
 decision: null
 decision_answer: null
 ---
