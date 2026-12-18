@@ -1,7 +1,7 @@
 ---
 id: T-4397
 title: 1893 two Irish villages named apart and Hart's village brought up to Lady Aberdeen's detail
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-18
 closed: null
-pr: null
+pr: 3032
 claimed_by: run 12/18/2026, 7:04:48 AM CT
 blocked_on: null
 needs_bake: false
