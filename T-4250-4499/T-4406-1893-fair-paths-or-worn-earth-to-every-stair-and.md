@@ -40,3 +40,5 @@ Kevin 2026-12-18 (thread "Assess what 1893 is still missing", screenshot of an I
 **Added 2026-12-18 13:36Z.** Kevin, with a screenshot looking S 188° across open lawn toward an Intramural station, with the South Pond on the left: "Again lots of open space here and an odd sidewalk running parallel but ending".
 - That walk stub joins the network or is removed, as above.
 - Compare the open lawn south of the Basin buildings with the official plan and the Official Views. Anything that stood or was planted there and is missing gets drawn, with sources. Planting from the views, otherwise a recorded liberty.
+
+**Found 2026-12-18 (T-4406 work).** The Union News sheet (union_news_jackson_park_1893) draws a short bridge over the neck between the South Inlet and the South Pond, from Agriculture's north-east corner (beside station "a") to the La Rábida / Krupp strip. The model has no crossing there (router: 691 m round). The same sheet labels the "Charging Station for Launches" on the pond's west bank and the whaling bark "Progress" moored in the South Pond.
