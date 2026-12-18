@@ -292,6 +292,5 @@ T-4417 — 1893 ground: walk paving as built, planted lagoon banks, a full Woode
 T-4416 — 1893 sound and night: fair soundscape, music, and the electric illumination after dark
 T-4415 — 1893 fair crowd sized to the day: visitors at every court, Columbian Guards, rolling chairs, 1893 dress
 T-4414 — 1893 rail runs with riders and drivers: Intramural, Alley L, Terminal trains, cable cars, Moving Sidewalk
-T-4093 — Interiors: the Pumping Station engine room, a grain elevator's workings and the O'Leary cottage and barn
 T-4175 — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
