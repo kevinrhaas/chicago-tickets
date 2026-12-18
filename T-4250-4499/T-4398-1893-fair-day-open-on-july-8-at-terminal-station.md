@@ -23,7 +23,6 @@ decision_answer: null
 
 1893 fair day: open on July 8 at Terminal Station facing the Court of Honor, and let the visitor pick any day of the fair.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
 
 Kevin 2026-12-18 (thread "Assess what 1893 is still missing"): "Can you default to a day with everything active and cold storage exists and all exists and also let visitor change day?" and "And open at a great fair entrance by default".
 
