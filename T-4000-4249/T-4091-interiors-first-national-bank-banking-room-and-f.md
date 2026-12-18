@@ -1,7 +1,7 @@
 ---
 id: T-4091
 title: Interiors: First National Bank banking room and Field and Leiter sales floors
-state: claimed
+state: review
 epic: TOWN
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 3044
 claimed_by: run 12/18/2026, 11:57:07 AM CT
 blocked_on: null
 needs_bake: false
@@ -31,3 +31,19 @@ Both from their text and pictorial sources.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
 - Critic pass; each room graded.
+
+## Completion note (2026-12-18, PR #3044)
+
+Both buildings are walkable from the street in 1871. First National Bank: up 13 steps to the cut-off corner door at State and Washington into the banking room on the whole first story, with its marble floor, the iron-and-marble counter with its screen and wickets, tellers' and bookkeepers' desks, the vault with the great safe, and the president's and cashier's rooms (Chicago Tribune, 18 August 1868); 4 rooms. Field, Leiter & Co.: in by the middle door of the State Street or Washington Street front to the first floor's walnut counters and low shelving between iron columns, the carpeted cloak room behind its walnut railing, the elevator engines and cage at the rear, and up the stair to the second floor's dress-goods tables and the wholesale, department heads' and private offices (Tribune, 13 October 1868; Evening Post, 17 August 1868); 9 rooms. Liberty: L-1871-bank-field-leiter-interiors-4091.
+
+**Critic pass, each room graded:** an independent reviewer scored all 18 phone views on eight axes: bank 4.33, store 5.34, overall 5.01 of 10 (best: the cloak room's gate and the second floor, 6.25; lowest: the vault and the two offices, 3.5). Scores: chicago-evidence evidence/T-4091/critic-scores-round1.json. One review round fixed the bank's navy marble and blue counter and the white goods upstairs; the critic's remaining points (a safe with no door, ball-shaped gas pendants, bare ceilings, sparse offices) are listed as leftovers in the PR.
+
+| Before: doors shut | After |
+| --- | --- |
+| ![Bank before](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4091/before-bank-street.png) | ![Bank after: the counter](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4091/after-bank-counter.png) |
+| ![Field, Leiter before](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4091/before-fl-street.png) | ![Field, Leiter after: door open](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4091/after-fl-door.png) |
+
+![Tellers' desks](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4091/after-bank-tellers.png)
+![Sales floor aisle](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4091/after-fl-aisle.png)
+![Cloak room gate](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4091/after-fl-cloak_gate.png)
+![Second floor](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4091/after-fl-upstairs.png)
