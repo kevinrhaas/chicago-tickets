@@ -31,3 +31,5 @@ Kevin 2026-12-18 14:21Z (thread "Assess what 1893 is still missing"): "Also the 
 - Outside the fence, the approaches as they stood in the 1893 season: the north side along 56th/57th Streets and Hyde Park, Stony Island Avenue's hotels, restaurants and stands, and both sides of the Midway (Woodlawn and the University side), with the streets, walks and buildings the period maps and directories show. Where only the kind of building is known, it is recorded as a liberty.
 - No visitor walks out of the fair onto bare grass where there were streets, lots or buildings. A gate step lists open grass within 150 m outside the fence that no source accounts for.
 - Desktop and phone pictures before and after.
+
+**Moved here from T-4406 (2026-12-18).** Kevin's "Again lots of open space here" (S 188° toward an Intramural station south of the Basin): compare the open lawn south of the Basin buildings with the official plan and Official Views, and draw what stood or was planted there.
