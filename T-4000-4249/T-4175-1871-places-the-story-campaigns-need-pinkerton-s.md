@@ -39,3 +39,27 @@ Filed on the owner's word, 2026-12-12 (thread "Develop five 1871 trek story conc
 Build from pictures where they exist (Andreas, CHM, Newberry, bird's-eye views). Where none is found, build at the reconstructed tier with a liberty, or write why it stays as is. Re-check each item on today's dev before starting.
 
 **Acceptance:** every item above is done on dev and visible, with before and after pictures rendered in the PR body and in this ticket's completion note; or, where one truly cannot be done (no source found), this ticket says why, item by item. One review round, then ship: anything still left is listed here, not filed as a new ticket (owner, 2026-11-15).
+
+## Completion — P6 ball players (2026-12-18, PR #3039)
+
+On the White Stockings' sixteen home game days, from 14:30, both nines walk out from the gate and play. The pitching is underhand from the box, with no mound. There is a striker with a bat, fielding, throws, catches, runners, an umpire who calls, and spectators who cheer the hits, with the innings looping. Everyone is on the people rigs. The club uniforms come from the 1870-71 papers. The liberty is L-1871-ball-players-4175.
+
+Before (dev) and after, 29 Sep 1871 vs Boston, 15:30:
+
+![before](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-kxa6a4/evidence/T-4175-p6/pitch-desktop-before.jpg)
+![after](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-kxa6a4/evidence/T-4175-p6/pitch-desktop-after.jpg)
+![the swing](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-kxa6a4/evidence/T-4175-p6/swing-desktop-after.jpg)
+![walking in](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-kxa6a4/evidence/T-4175-p6/walk-in-desktop-after.jpg)
+
+Phone, before and after:
+
+<img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-kxa6a4/evidence/T-4175-p6/pitch-mobile-before.jpg" width="240"> <img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-kxa6a4/evidence/T-4175-p6/pitch-mobile-after.jpg" width="240">
+
+Leftovers (no tickets):
+- The players are unnamed.
+- No lettering on the shirts.
+- No sounds.
+- The waiting side stands by its bench.
+- The crowd-layer spectators stay still; eight staged ones cheer.
+
+The story-doc stand-ins from the thread were not part of this.
