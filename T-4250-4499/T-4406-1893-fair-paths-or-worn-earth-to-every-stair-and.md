@@ -1,6 +1,6 @@
 ---
 id: T-4406
-title: 1893 fair: paths or worn earth to every stair and door that meets lawn
+title: 1893 fair: walks that join up, crossings, and stairs and doors that meet a path
 state: open
 epic: META
 requested_by: owner
@@ -33,3 +33,10 @@ Kevin 2026-12-18 (thread "Assess what 1893 is still missing", screenshot of an I
 
 **Added 2026-12-18 13:30Z.** Kevin, with a screenshot looking S 176° from beside a white building on the south lagoon, toward the curved Intramural line: "Odd sidewalk". The picture shows a short, curbed walk stub lying alone on the lawn and ending in grass, and a curbed strip along the lagoon edge that has no join to the walks beside it.
 - Every 1893 walk segment that dead-ends on lawn or stands alone is either joined to the walk network, as the fair's plan shows, or removed. A gate step lists any walk end that does not meet a walk, a door, a stair or a landing.
+
+**Added 2026-12-18 13:31Z.** Kevin, about the walk beside the South Pond (the first screenshot above): "there should be a crossing of the water there a bridge or something check that because you get stuck up there and can't get to the other side". Router probe on the T-4398 branch: from the Agriculture shore walk (5240, -12130) to La Rábida (5348, -12040), the walk is 691 m against 141 m straight; to the Intramural loop (5440, -12230) it is 510 m against 224 m. Krupp's lot (5372, -12130) reads blocked.
+- Check the Union News sheet, Drawing 489 and the official plan for a South Pond crossing (bridge or ferry). Build any crossing the sources show. If none is shown, the walks lead round the pond plainly and no raised walk strands the visitor.
+
+**Added 2026-12-18 13:36Z.** Kevin, with a screenshot looking S 188° across open lawn toward an Intramural station, with the South Pond on the left: "Again lots of open space here and an odd sidewalk running parallel but ending".
+- That walk stub joins the network or is removed, as above.
+- Compare the open lawn south of the Basin buildings with the official plan and the Official Views. Anything that stood or was planted there and is missing gets drawn, with sources. Planting from the views, otherwise a recorded liberty.
