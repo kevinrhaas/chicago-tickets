@@ -1,7 +1,7 @@
 ---
 id: T-4398
 title: 1893 fair day: open on July 8 and let the visitor pick any day of the fair
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-18
 closed: null
-pr: null
+pr: 3031
 claimed_by: run 12/18/2026, 6:59:56 AM CT
 blocked_on: null
 needs_bake: false
