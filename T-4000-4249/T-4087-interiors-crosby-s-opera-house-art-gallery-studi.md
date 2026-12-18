@@ -1,7 +1,7 @@
 ---
 id: T-4087
 title: Interiors: Crosby's Opera House art gallery, studios and offices
-state: blocked-owner
+state: open
 epic: TOWN
 requested_by: owner
 seen: true
@@ -12,7 +12,7 @@ opened: 2026-12-07
 closed: null
 pr: null
 claimed_by: null
-blocked_on: the owner lifting the interiors hold on dev (owner, 2026-12-07, "I don't want you to merge anything to dev yet"); worked from the interiors thread as draft PRs into dev, never by the loop
+blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
