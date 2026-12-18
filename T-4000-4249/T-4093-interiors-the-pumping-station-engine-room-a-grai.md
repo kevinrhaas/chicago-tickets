@@ -1,7 +1,7 @@
 ---
 id: T-4093
 title: Interiors: the Pumping Station engine room, a grain elevator's workings and the O'Leary cottage and barn
-state: claimed
+state: review
 epic: TOWN
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 3035
 claimed_by: run 12/18/2026, 9:22:28 AM CT
 blocked_on: null
 needs_bake: false
