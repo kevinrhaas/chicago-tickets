@@ -31,3 +31,19 @@ Both rooms from their text and pictorial sources.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
 - Critic pass; each room graded.
+
+## Completion note (2026-12-18, PR #3033)
+
+Both buildings are walkable from the street in 1871. Court House: up the south (Washington) or north (Randolph) portico to the principal hall, up the broad stair to the Circuit Court under its 40-foot dome of 78 panels on eight iron columns (Tribune, 25 Jan 1853); 30 rooms over three floors. Chamber of Commerce: through the three doors onto the sunk vestibule, up its steps and an iron stairway to the Board of Trade's frescoed hall (143 by 87 by 45 ft, Andreas) and its south gallery; 21 rooms. Liberty: L-1871-court-chamber-interiors-4090.
+
+**Critic pass, each room graded:** an independent reviewer scored all 51 phone views on eight axes: Court House 4.53, Chamber 4.41, overall 4.48 of 10 (best: Circuit Court 5.62). Scores: chicago-evidence evidence/T-4090/scores.phone.json. Jury rooms furnished after the review; leftovers listed in the PR.
+
+| Before: doors shut | After |
+| --- | --- |
+| ![Court House before](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4090/court/shut_street.png) | ![Court House after](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4090/court/street_open.png) |
+| ![Chamber before](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4090/chamber/shut_street.png) | ![Chamber after](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4090/chamber/street_open.png) |
+
+![Circuit Court](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4090/court/court_south.png)
+![Dome](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4090/court/dome.png)
+![Exchange hall](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4090/chamber/exchange_n.png)
+![From the gallery](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4090/chamber/gallery_v.png)
