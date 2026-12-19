@@ -24,3 +24,11 @@ decision_answer: null
 1933 pictures, part 3: camera solves for the Coliseum and the Pabst Casino front, Michael Reese Hospital and the Binga Bank from deeper research.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+## Owner ask
+
+Kevin, 2026-12-19 02:35Z, after round 2 (PR 3048): "Keep going". The focus stays on the fairgrounds and the area around them (2026-12-18: "I want the focus to be the fair grounds and surrounding area"). Built from round 2's leftovers, listed in PR 3048.
+
+## Acceptance
+
+What the title names is visible in the 1933 scene on desktop and at 390x780, with before and after pictures; anything without evidence is built at the reconstructed tier and recorded in docs/LIBERTIES.md, or listed as not built with the reason.
