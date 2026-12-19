@@ -1,7 +1,7 @@
 ---
 id: T-4423
 title: 1933 fairgrounds, part 3: the rest of the Midway (Heydey, Barrels, Scenic Railway, Egyptian Temple, empty plot), the Boy Scouts camp, Pabst stage and boardwalk, Hollywood's three studios
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-18
 closed: null
-pr: null
+pr: 3056
 claimed_by: run 12/18/2026, 8:39:09 PM CT
 blocked_on: null
 needs_bake: false

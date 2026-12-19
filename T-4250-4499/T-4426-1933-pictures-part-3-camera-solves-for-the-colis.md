@@ -1,7 +1,7 @@
 ---
 id: T-4426
 title: 1933 pictures, part 3: camera solves for the Coliseum and the Pabst Casino front, Michael Reese Hospital and the Binga Bank from deeper research
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-18
 closed: null
-pr: null
+pr: 3056
 claimed_by: run 12/18/2026, 8:39:09 PM CT
 blocked_on: null
 needs_bake: false
