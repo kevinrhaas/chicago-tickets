@@ -33,3 +33,23 @@ Kevin 2026-12-19 02:49Z (thread "Add 1893 sound and night lights"), on the lefto
 - Fireworks over the lake front on the nights the sources name, at their hour, with licensed recordings of the bursts.
 - The Ferris Wheel's lamps lit after dark as described, from the date the sources give.
 - Gate checks, and desktop and phone night pictures before and after.
+
+## Completion (PR #3053)
+
+Each band plays its own printed programme of 4 July 1893, in order (ten more public-domain National Jukebox recordings, twelve with the Sousa marches). Fireworks burst from a platform in the lake east of Manufactures on 8 June, 4 July, 9 October and Tuesdays and Saturdays from July, each burst on a report in the CC0 recording heard with it, the sound late by distance. The Ferris Wheel's 1,540 lamps (Barrett pp. 19-21) light from 21 June, turning with the wheel. Recordings hosted and verified (run 50439325020). Leftovers: the set pieces (fire portraits, devices, fire buoys) are not drawn; programmes for days other than 4 July.
+
+Before | after:
+
+![fireworks from the shore](https://github.com/kevinrhaas/chicago-evidence/blob/f502e1d2be0e7421a238a232cc8f09e3622b33ab/evidence/T-4428/fireworks-shore.jpg?raw=true)
+
+![fireworks from the Basin](https://github.com/kevinrhaas/chicago-evidence/blob/f502e1d2be0e7421a238a232cc8f09e3622b33ab/evidence/T-4428/fireworks-basin.jpg?raw=true)
+
+![Ferris lamps from the south](https://github.com/kevinrhaas/chicago-evidence/blob/f502e1d2be0e7421a238a232cc8f09e3622b33ab/evidence/T-4428/ferris-night.jpg?raw=true)
+
+![Ferris lamps along the Midway](https://github.com/kevinrhaas/chicago-evidence/blob/f502e1d2be0e7421a238a232cc8f09e3622b33ab/evidence/T-4428/ferris-midway.jpg?raw=true)
+
+Phone:
+
+![fireworks on a phone](https://github.com/kevinrhaas/chicago-evidence/blob/f502e1d2be0e7421a238a232cc8f09e3622b33ab/evidence/T-4428/fireworks-shore-mobile.jpg?raw=true)
+
+![Ferris lamps on a phone](https://github.com/kevinrhaas/chicago-evidence/blob/f502e1d2be0e7421a238a232cc8f09e3622b33ab/evidence/T-4428/ferris-night-mobile.jpg?raw=true)
