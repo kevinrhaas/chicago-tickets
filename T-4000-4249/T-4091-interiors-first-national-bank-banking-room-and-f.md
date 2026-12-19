@@ -1,7 +1,7 @@
 ---
 id: T-4091
 title: Interiors: First National Bank banking room and Field and Leiter sales floors
-state: review
+state: open
 epic: TOWN
 requested_by: owner
 seen: true
@@ -10,13 +10,13 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: 3044
-claimed_by: run 12/18/2026, 11:57:07 AM CT
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-18T17:57:08.076Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -47,3 +47,5 @@ Both buildings are walkable from the street in 1871. First National Bank: up 13 
 ![Sales floor aisle](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4091/after-fl-aisle.png)
 ![Cloak room gate](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4091/after-fl-cloak_gate.png)
 ![Second floor](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4091/after-fl-upstairs.png)
+
+**Reopened 2026-12-18:** PR #3044 was closed without merging.
