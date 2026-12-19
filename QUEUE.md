@@ -90,7 +90,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     agents, worked in parallel: streets and names, surfaces and walks, dense downtown, the fire, the landmarks, people and
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
 # Owner, 2026-12-12 (same thread): leftovers from past work, worked in parallel, one thread per ticket: T-4161, T-4162 and T-4165 (all years), T-4166..T-4172 (1871). People leftovers went into T-3553.
-T-4183 — 1871 drawn to the traced 1868-9 Sanborn sheets: footprints, empty lots, storeys, brick or frame and street numbers
 T-4422 — 1871 Sanborn: fit the blocks the town draw could not line up (1,595 outlines, sheet 14 first)
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
@@ -276,7 +275,6 @@ T-4407 — 1893 Intramural trains run between stations with riders
 T-4410 — 1893 fair treks: five treks from the Midway gate
 T-4412 — 1893 trek world fill: Midway captive balloon and Ice Railway
 T-4408 — 1893 fair edges and approaches: boundary fence, gates and the streets outside
-T-4429 — 1893 ground part 2: Wooded Island reads as a wood from above, island banks massed
 T-4416 — 1893 sound and night: fair soundscape, music, and the electric illumination after dark
 T-4428 — 1893 night round two: band programmes, fireworks nights, Ferris Wheel lamps
 T-4427 — 1893 missing fair attractions: model Eiffel Tower, Siam, Australian hut, Ferris engine house, Rolling Chair office, Buffalo Bill's arena
