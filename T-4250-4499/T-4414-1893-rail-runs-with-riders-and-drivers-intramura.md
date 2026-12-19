@@ -1,7 +1,7 @@
 ---
 id: T-4414
 title: 1893 rail runs with riders and drivers: Intramural, Alley L, Terminal trains, cable cars, Moving Sidewalk
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-18
-closed: null
+closed: 2026-12-18
 pr: 3041
 claimed_by: run 12/18/2026, 11:06:50 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-19T01:31:11Z
 claimed_run: null
 claimed_at: 2026-12-18T17:06:51.690Z
 decision: null
