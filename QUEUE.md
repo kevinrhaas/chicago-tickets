@@ -272,7 +272,6 @@ T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4407 — 1893 Intramural trains run between stations with riders
 T-4410 — 1893 fair treks: five treks from the Midway gate
 T-4412 — 1893 trek world fill: Midway captive balloon and Ice Railway
-T-4416 — 1893 sound and night: fair soundscape, music, and the electric illumination after dark
 T-4428 — 1893 night round two: band programmes, fireworks nights, Ferris Wheel lamps
 T-4427 — 1893 missing fair attractions: model Eiffel Tower, Siam, Australian hut, Ferris engine house, Rolling Chair office, Buffalo Bill's arena
 T-4431 — 1893 round three: fireworks set pieces, more band programmes, Siam carving, chair stations, Wild West crowd
