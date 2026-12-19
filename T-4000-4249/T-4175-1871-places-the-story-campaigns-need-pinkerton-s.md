@@ -1,7 +1,7 @@
 ---
 id: T-4175
 title: 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society
-state: done
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-12
 closed: 2026-12-19
-pr: 3039
+pr: 3066
 claimed_by: run 12/18/2026, 11:30:31 AM CT
 blocked_on: null
 needs_bake: false
@@ -94,3 +94,40 @@ Leftovers (no tickets):
 - No score is kept or shown.
 - No sound of the ball on the ground.
 - Cleveland's shield behind its monogram is not drawn.
+
+## Completion — P8 ball game, round three (2026-12-19, PR #3066)
+
+Kevin, 2026-12-19: "Keep going", on the four leftovers of round two. All four are done:
+
+- The scoreboard keeps that day's real score, inning by inning through the afternoon, from Retrosheet's 1871 line scores.
+- A striker flings his bat down when he runs, and the next man in picks it up. Men on the bench keep their bats on the ground beside them.
+- You hear the ball bounce on the turf, and a bat when it's dropped. Two new CC0 recordings, both hosted.
+- Cleveland's "FC" sits inside a plain shield, which is reconstructed.
+
+The scoreboard, before and after (29 Sep 1871, 16:00):
+
+![before](https://github.com/kevinrhaas/chicago-evidence/raw/72fcb9ac639a1130d9c910670cfd1f9cb6448761/evidence/T-4175-p8/board-desktop-before.jpg)
+![after](https://github.com/kevinrhaas/chicago-evidence/raw/72fcb9ac639a1130d9c910670cfd1f9cb6448761/evidence/T-4175-p8/board-desktop-after.jpg)
+
+On a phone:
+
+![after](https://github.com/kevinrhaas/chicago-evidence/raw/72fcb9ac639a1130d9c910670cfd1f9cb6448761/evidence/T-4175-p8/board-mobile-after.jpg)
+
+The bats by the plate, before and after:
+
+![before](https://github.com/kevinrhaas/chicago-evidence/raw/72fcb9ac639a1130d9c910670cfd1f9cb6448761/evidence/T-4175-p8/bats-desktop-before.jpg)
+![after](https://github.com/kevinrhaas/chicago-evidence/raw/72fcb9ac639a1130d9c910670cfd1f9cb6448761/evidence/T-4175-p8/bats-desktop-after.jpg)
+
+The bench, before and after:
+
+![before](https://github.com/kevinrhaas/chicago-evidence/raw/72fcb9ac639a1130d9c910670cfd1f9cb6448761/evidence/T-4175-p8/bench-bats-desktop-before.jpg)
+![after](https://github.com/kevinrhaas/chicago-evidence/raw/72fcb9ac639a1130d9c910670cfd1f9cb6448761/evidence/T-4175-p8/bench-bats-desktop-after.jpg)
+
+Cleveland, before and after (8 May 1871):
+
+![before](https://github.com/kevinrhaas/chicago-evidence/raw/72fcb9ac639a1130d9c910670cfd1f9cb6448761/evidence/T-4175-p8/shield-desktop-before.jpg)
+![after](https://github.com/kevinrhaas/chicago-evidence/raw/72fcb9ac639a1130d9c910670cfd1f9cb6448761/evidence/T-4175-p8/shield-desktop-after.jpg)
+
+Leftovers (no tickets):
+- No crowd sound between plays.
+- The board has no column for the total runs.
