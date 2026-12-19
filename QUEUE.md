@@ -286,3 +286,4 @@ T-4430 — 1893 fair crowd leftovers: visitors' person cards, 1893 sleeves and s
 T-4438 — WebGPU look test on the Glessner block: SSGI, TRAA and sky beside Full and Ultra
 T-4440 — Walk into the 1904 Prairie Avenue houses (rooms planned, furniture collection inside)
 T-4441 — 1893 round four: the fair's trains heard, Wooded Island globes, the Illinois's searchlights, lit halls, a shaded fire portrait
+T-4443 — 1893 ground part 4: street trees along the Woodlawn and Hyde Park house fronts
