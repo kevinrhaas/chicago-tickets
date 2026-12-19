@@ -78,3 +78,18 @@ Driving, before and after:
 ![before](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/after-06-driving.jpg)
 
 ![after](https://github.com/kevinrhaas/chicago-evidence/raw/86d19dd5c6843d3f8d30a6b761e2cf0cd23d6415/evidence/T-4411/crew-cabin-driving.jpg)
+
+### Hands on the wheel, and the wheel turns (Kevin, 2026-12-19: "Keep going")
+The driver's hands close round the rim at ten and two, and the steering wheel turns about its column through the curves (up to 60°, in 30° steps), the driver posed holding it at each step. The wheel was raised and tilted square to its column so it clears his knees. Gate step tools/test_chrysler_driver_grip.mjs.
+
+Before (hands resting over the rim):
+
+![before](https://github.com/kevinrhaas/chicago-evidence/raw/86d19dd5c6843d3f8d30a6b761e2cf0cd23d6415/evidence/T-4411/crew-driver-at-the-wheel.jpg)
+
+After, straight and in the turn:
+
+![after straight](https://github.com/kevinrhaas/chicago-evidence/raw/5b1f076411de78a8e2510550f850e123e75bf7a9/evidence/T-4411/grip-driver-straight.jpg)
+
+![after turning](https://github.com/kevinrhaas/chicago-evidence/raw/5b1f076411de78a8e2510550f850e123e75bf7a9/evidence/T-4411/grip-driver-turning.jpg)
+
+![close](https://github.com/kevinrhaas/chicago-evidence/raw/5b1f076411de78a8e2510550f850e123e75bf7a9/evidence/T-4411/grip-close-straight-and-turned.jpg)
