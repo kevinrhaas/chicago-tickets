@@ -1,7 +1,7 @@
 ---
 id: T-4087
 title: Interiors: Crosby's Opera House art gallery, studios and offices
-state: claimed
+state: review
 epic: TOWN
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 3049
 claimed_by: run 12/18/2026, 4:56:28 PM CT
 blocked_on: null
 needs_bake: false
