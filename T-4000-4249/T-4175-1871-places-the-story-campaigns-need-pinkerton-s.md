@@ -1,7 +1,7 @@
 ---
 id: T-4175
 title: 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society
-state: done
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-12
 closed: 2026-12-19
-pr: 3066
+pr: 3077
 claimed_by: run 12/18/2026, 11:30:31 AM CT
 blocked_on: null
 needs_bake: false
@@ -131,3 +131,22 @@ Cleveland, before and after (8 May 1871):
 Leftovers (no tickets):
 - No crowd sound between plays.
 - The board has no column for the total runs.
+
+## Completion — P9 ball game, round four (2026-12-19, PR #3077)
+
+Kevin, 2026-12-19: "Keep going", on round three's two leftovers. Both are done:
+
+- Between the plays you hear the stands talking across the field. The sound fades as you walk away from the grounds.
+- The scoreboard has a tenth frame headed R, showing the total runs so far. It is reconstructed, like the rest of the board.
+
+The scoreboard, before and after (29 Sep 1871, 16:00):
+
+![before](https://github.com/kevinrhaas/chicago-evidence/raw/d280ee1d309bc777f528873d28e5c80c464b2bb9/evidence/T-4175-p9/board-desktop-before.jpg)
+![after](https://github.com/kevinrhaas/chicago-evidence/raw/d280ee1d309bc777f528873d28e5c80c464b2bb9/evidence/T-4175-p9/board-desktop-after.jpg)
+
+On a phone, before and after:
+
+![before](https://github.com/kevinrhaas/chicago-evidence/raw/d280ee1d309bc777f528873d28e5c80c464b2bb9/evidence/T-4175-p9/board-mobile-before.jpg)
+![after](https://github.com/kevinrhaas/chicago-evidence/raw/d280ee1d309bc777f528873d28e5c80c464b2bb9/evidence/T-4175-p9/board-mobile-after.jpg)
+
+Leftover (no ticket): the plays and their order come from the script, not from a box score.
