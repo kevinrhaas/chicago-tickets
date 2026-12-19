@@ -119,3 +119,23 @@ Stepping off, stepping on:
 Phone, before / after / stepping off:
 
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/2fb79f557baca5180af4e588d26dd650cd5cd15a/evidence/T-4414/riders/pbm.png?raw=true" width="240" alt="phone before"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/2fb79f557baca5180af4e588d26dd650cd5cd15a/evidence/T-4414/riders/pam.png?raw=true" width="240" alt="phone after"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/2fb79f557baca5180af4e588d26dd650cd5cd15a/evidence/T-4414/riders/offm.png?raw=true" width="240" alt="phone off">
+
+## Riders at the other lines, and riders come and go (PR #3057, 2026-12-19)
+
+Kevin, 2026-12-19, "Keep going" (twice). Alley L riders use the coach end doors at the Annex terminal, Illinois Central passengers the end platforms and steps at the Terminal Station, cable car riders the knee space and running board on the curb side. Riders who get off now walk away: down 19 of the 22 Intramural station stairs, to the Alley L concourse and the IC perron, and across to the sidewalk at 21 of 32 cable corners; visitors come up the same ways to ride. Nobody joins or leaves while the end of that walk is in view. Liberties L-1893-termini-riders-4414, L-1893-riders-come-and-go-4414.
+
+Before / after, visitors come up the 62nd Street stairs:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/097a74079dbdd47fd867a2607775a895573ff3e0/evidence/T-4414/comego/sub.jpg?raw=true" width="480" alt="before"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/097a74079dbdd47fd867a2607775a895573ff3e0/evidence/T-4414/comego/sua.jpg?raw=true" width="480" alt="after"> 
+
+Before / after, cable car riders cross to the sidewalk:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/097a74079dbdd47fd867a2607775a895573ff3e0/evidence/T-4414/comego/cfb.jpg?raw=true" width="480" alt="before"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/097a74079dbdd47fd867a2607775a895573ff3e0/evidence/T-4414/comego/cfa.jpg?raw=true" width="480" alt="after"> 
+
+Before / after, Alley L riders step out at the Annex terminal:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/60ce2d5a6a69313d7fff598a6f40e9328f882fbe/evidence/T-4414/termini/afb.png?raw=true" width="480" alt="before"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/60ce2d5a6a69313d7fff598a6f40e9328f882fbe/evidence/T-4414/termini/afa.png?raw=true" width="480" alt="after"> 
+
+Phone, before / after, riders come down the Midway stairs:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/097a74079dbdd47fd867a2607775a895573ff3e0/evidence/T-4414/comego/sdbm.jpg?raw=true" width="240" alt="phone before"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/097a74079dbdd47fd867a2607775a895573ff3e0/evidence/T-4414/comego/sdam.jpg?raw=true" width="240" alt="phone after"> 
