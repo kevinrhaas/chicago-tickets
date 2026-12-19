@@ -282,6 +282,7 @@ T-4091 — Interiors: First National Bank banking room and Field and Leiter sale
 T-4092 — Interiors: St Michael's and Second Presbyterian naves
 T-4426 — 1933 pictures, part 3: camera solves for the Coliseum and the Pabst Casino front, Michael Reese Hospital and the Binga Bank from deeper research
 T-4434 — 1933 round 4 leftovers: the Oakwood approach, Hollywood's Brown Derby and beach, the building on the Scenic Railway lot, boatmen's oar and wheel motion, 1893 boatmen's hands
+T-4435 — 1933 fair life: people at entrances, Midway and bridges, phone crowds, walks to doors, lawns, Enchanted Island, Scout camp
 T-4425 — 1933 fair life, part 3: boatmen work the wheel and oar, seated visitors at a distance, streetcars clear of each other at terminals and corners
 T-4424 — 1933 fair surroundings, part 3: Central Station tracks, platforms and umbrella canopies, Grant Park paths, drives and lamps, walks over the Inner Drive, the Oakwood approach
 T-4423 — 1933 fairgrounds, part 3: the rest of the Midway (Heydey, Barrels, Scenic Railway, Egyptian Temple, empty plot), the Boy Scouts camp, Pabst stage and boardwalk, Hollywood's three studios
