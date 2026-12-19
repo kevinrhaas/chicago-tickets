@@ -1,7 +1,7 @@
 ---
 id: T-4430
 title: 1893 fair crowd leftovers: visitors' person cards, 1893 sleeves and skirts, the phone Basin view, the crowd from the air, the pushing view, rolling chairs in other years
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-19
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/19/2026, 6:51:25 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-19T12:51:26.004Z
 decision: null
 decision_answer: null
 ---
