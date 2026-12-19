@@ -1,7 +1,7 @@
 ---
 id: T-4428
 title: 1893 night round two: band programmes, fireworks nights, Ferris Wheel lamps
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-18
 closed: null
-pr: null
+pr: 3053
 claimed_by: run 12/18/2026, 8:51:12 PM CT
 blocked_on: null
 needs_bake: false
@@ -19,6 +19,7 @@ claimed_run: null
 claimed_at: 2026-12-19T02:51:13.035Z
 decision: null
 decision_answer: null
+group: T-4427,T-4428
 ---
 
 1893 night round two: band programmes, fireworks nights, Ferris Wheel lamps.
