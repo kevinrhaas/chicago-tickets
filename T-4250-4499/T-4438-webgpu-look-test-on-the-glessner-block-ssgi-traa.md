@@ -21,6 +21,15 @@ decision: null
 decision_answer: null
 ---
 
-WebGPU look test on the Glessner block: SSGI, TRAA and sky beside Full and Ultra.
+Kevin, 2026-12-19 (project thread "Assess WebGPU first with WebGL fallback"): asked whether
+WebGPU first with a WebGL fallback would make things look more awesome; on the assessment
+(WebGPU alone draws the same pixels; the gain is three's TSL effects; the main app has ~250
+onBeforeCompile patches to rewrite), he picked "Look test on one 1904 block" before deciding
+anything bigger.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** renderers/web-hd/look.html draws the H0 Glessner block on WebGPURenderer
+with screen-space GI + AO (SSGINode), TRAA and a physical sky, effects off/on by `?fx=`;
+tools/hd_look_shots.mjs shoots it at desktop and phone from three stands that
+tools/ultra_shots.mjs also shoots in the main app at Full and Ultra; side-by-sides go to the
+owner, evidence to chicago-evidence; the WebGL2 fallback boots the same page with effects.
+Nothing in renderers/web changes. The decision on a bigger step stays the owner's.
