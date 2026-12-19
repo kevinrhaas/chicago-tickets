@@ -287,3 +287,4 @@ T-4424 — 1933 fair surroundings, part 3: Central Station tracks, platforms and
 T-4423 — 1933 fairgrounds, part 3: the rest of the Midway (Heydey, Barrels, Scenic Railway, Egyptian Temple, empty plot), the Boy Scouts camp, Pabst stage and boardwalk, Hollywood's three studios
 T-4087 — Interiors: Crosby's Opera House art gallery, studios and offices
 T-4089 — Interiors: walkable hotel guest floors
+T-4430 — 1893 fair crowd leftovers: visitors' person cards, 1893 sleeves and skirts, the phone Basin view, the crowd from the air, the pushing view, rolling chairs in other years
