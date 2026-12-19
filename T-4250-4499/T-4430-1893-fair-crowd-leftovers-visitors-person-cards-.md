@@ -1,7 +1,7 @@
 ---
 id: T-4430
 title: 1893 fair crowd leftovers: visitors' person cards, 1893 sleeves and skirts, the phone Basin view, the crowd from the air, the pushing view, rolling chairs in other years
-state: done
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-19
 closed: 2026-12-19
-pr: 3065
+pr: 3078
 claimed_by: run 12/19/2026, 6:51:25 AM CT
 blocked_on: null
 needs_bake: false
@@ -79,3 +79,23 @@ Attendant's card (new; desktop, phone)
 <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/r5.jpg" width="180"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/r6.jpg" width="180"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/r7.jpg" width="400">
 
 Leftovers: none from the list. 1933 pushers' dress has no source naming it (reconstructed).
+
+## Round 2 (PR #3078, 2026-12-19)
+
+Kevin "Keep going": [PR #3078](https://github.com/kevinrhaas/chicago/pull/3078) into dev.
+- Visitors inside the five 1893 exhibition halls' door views (Manufactures, Electricity, Fine Arts, Machinery, the Golden Door). They stand at the exhibits and come and go through the far openings, as many as the day's crowd indoors at the hour. They change only out of sight (liberty L-1893-hall-visitors-4430).
+- The 1933 chair crews are now cited to the 1934 Official Guide p. 11 (Daggett Roller Chair Co., "experienced guide") and the Tribune of 19 Apr 1933 ("college students"). Their dress is still unsourced.
+
+Gate: only the known shallow-clone reds; a ray check keeps every place and way clear of the exhibits.
+
+Before → after, 8 July 1893, 10:30 am: Manufactures, Golden Door, Machinery, Electricity (desktop, then phone)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/9b57360cf7b729e38edd11a398e970aa4e49c718/evidence/T-4430/halls/h1b.jpg" width="400"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/9b57360cf7b729e38edd11a398e970aa4e49c718/evidence/T-4430/halls/h1a.jpg" width="400">
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/9b57360cf7b729e38edd11a398e970aa4e49c718/evidence/T-4430/halls/h2b.jpg" width="180"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/9b57360cf7b729e38edd11a398e970aa4e49c718/evidence/T-4430/halls/h2a.jpg" width="180">
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/9b57360cf7b729e38edd11a398e970aa4e49c718/evidence/T-4430/halls/h3b.jpg" width="400"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/9b57360cf7b729e38edd11a398e970aa4e49c718/evidence/T-4430/halls/h3a.jpg" width="400">
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/9b57360cf7b729e38edd11a398e970aa4e49c718/evidence/T-4430/halls/h4b.jpg" width="180"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/9b57360cf7b729e38edd11a398e970aa4e49c718/evidence/T-4430/halls/h4a.jpg" width="180">
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/9b57360cf7b729e38edd11a398e970aa4e49c718/evidence/T-4430/halls/h5b.jpg" width="400"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/9b57360cf7b729e38edd11a398e970aa4e49c718/evidence/T-4430/halls/h5a.jpg" width="400">
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/9b57360cf7b729e38edd11a398e970aa4e49c718/evidence/T-4430/halls/h7b.jpg" width="400"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/9b57360cf7b729e38edd11a398e970aa4e49c718/evidence/T-4430/halls/h7a.jpg" width="400">
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/9b57360cf7b729e38edd11a398e970aa4e49c718/evidence/T-4430/halls/h8b.jpg" width="180"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/9b57360cf7b729e38edd11a398e970aa4e49c718/evidence/T-4430/halls/h8a.jpg" width="180">
+
+Leftovers: the Fine Arts view is screened by the stair statue from straight on; hall visitors open no card.
