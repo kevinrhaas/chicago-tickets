@@ -278,6 +278,7 @@ T-4092 — Interiors: St Michael's and Second Presbyterian naves
 T-4434 — 1933 round 4 leftovers: the Oakwood approach, Hollywood's Brown Derby and beach, the building on the Scenic Railway lot, boatmen's oar and wheel motion, 1893 boatmen's hands
 T-4435 — 1933 fair life: people at entrances, Midway and bridges, phone crowds, walks to doors, lawns, Enchanted Island, Scout camp
 T-4437 — 1933 approaches and South Side: Victory Monument and Binga finishes, busier streets, yards, porch posts, Bronzeville lots
+T-4442 — 1933 round 5 leftovers: arrivals at the 23rd St gate, door walks still missing, Hollywood's shops, phone crowds in the first seconds
 T-4436 — 1933 fair hardware: Midway show backs, more boats, parked cars, period doors, 23rd St gate, rail yards, bridge finishes
 T-4087 — Interiors: Crosby's Opera House art gallery, studios and offices
 T-4089 — Interiors: walkable hotel guest floors
