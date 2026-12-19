@@ -23,7 +23,6 @@ decision_answer: null
 
 1893 night round two: band programmes, fireworks nights, Ferris Wheel lamps.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
 
 Kevin 2026-12-19 02:49Z (thread "Add 1893 sound and night lights"), on the leftovers of T-4416: "also fix • The band always plays the same two marches. • No fireworks yet (the fair had them on set nights). • The Ferris Wheel's own lamps aren't lit yet".
 

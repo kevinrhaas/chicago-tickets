@@ -23,7 +23,6 @@ decision_answer: null
 
 1893 missing fair attractions: model Eiffel Tower, Siam, Australian hut, Ferris engine house, Rolling Chair office, Buffalo Bill's arena.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
 
 Kevin 2026-12-19 02:49Z (thread "Add 1893 sound and night lights"), answering the offer of group F from the 1893 assessment (https://claude.ai/artifact/3omrQmjGwrDK6FaD2MQ43t): "Yes do F". The captive balloon and the Ice Railway are already built in the fair treks work (PR 3034), so they are not part of this ticket.
 
