@@ -139,3 +139,19 @@ Before / after, Alley L riders step out at the Annex terminal:
 Phone, before / after, riders come down the Midway stairs:
 
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/097a74079dbdd47fd867a2607775a895573ff3e0/evidence/T-4414/comego/sdbm.jpg?raw=true" width="240" alt="phone before"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/097a74079dbdd47fd867a2607775a895573ff3e0/evidence/T-4414/comego/sdam.jpg?raw=true" width="240" alt="phone after"> 
+
+## Every stop has riders coming and going (PR #3062, 2026-12-19)
+
+Kevin, 2026-12-19, "Keep going". All 22 Intramural stops now have a way down: the walk to Chicago Junction's stair no longer zig-zags through those waiting, and Administration's far platform goes over the footbridge to the perron's stair. Cable car walks are drawn on Wabash north of Randolph, Michigan and State below Van Buren, so 28 of 32 corners have a way to the sidewalk; the 4 on cross streets (no walks drawn) keep their riders waiting in the street.
+
+Before / after, the State cars' corner on Wabash north of Randolph:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/603227563b00e94603f26a30b02223c0b06192b7/evidence/T-4414/ways/wcb.jpg?raw=true" width="480" alt="before"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/603227563b00e94603f26a30b02223c0b06192b7/evidence/T-4414/ways/wca.jpg?raw=true" width="480" alt="after"> 
+
+Before / after, Wabash Avenue's west side north of Randolph:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/603227563b00e94603f26a30b02223c0b06192b7/evidence/T-4414/ways/wnb.jpg?raw=true" width="480" alt="before"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/603227563b00e94603f26a30b02223c0b06192b7/evidence/T-4414/ways/wna.jpg?raw=true" width="480" alt="after"> 
+
+Phone, before / after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/603227563b00e94603f26a30b02223c0b06192b7/evidence/T-4414/ways/wcbm.jpg?raw=true" width="240" alt="phone before"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/603227563b00e94603f26a30b02223c0b06192b7/evidence/T-4414/ways/wcam.jpg?raw=true" width="240" alt="phone after"> 
