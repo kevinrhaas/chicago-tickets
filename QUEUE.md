@@ -284,10 +284,6 @@ T-4415 — 1893 fair crowd sized to the day: visitors at every court, Columbian 
 T-4175 — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
 T-4092 — Interiors: St Michael's and Second Presbyterian naves
-T-4418 — 1933 fair surroundings, part 2: Central Station and the Roosevelt Road viaduct, the 12th and 23rd Street footbridges, the Grant Park backdrop north of Roosevelt and the Oakwood approach
-T-4419 — 1933 fairgrounds, part 2: the Midway as a street of show fronts, the Pabst Casino and Hollywood on Northerly Island, the Cactus Pergola, visitors resting on the picnic lawns
-T-4420 — 1933 fair buildings, part 2: Travel and Transport and General Motors colours, lettering on the main fronts, rear faces still raw, boatmen and pilots aboard the 1933 and 1893 boats
-T-4421 — 1933 South Side, part 2: the Coliseum, Binga Bank, Michael Reese Hospital, Giles Avenue at the armory, lawns before the Michigan lofts, motor coaches and cars turning corners
 T-4426 — 1933 pictures, part 3: camera solves for the Coliseum and the Pabst Casino front, Michael Reese Hospital and the Binga Bank from deeper research
 T-4425 — 1933 fair life, part 3: boatmen work the wheel and oar, seated visitors at a distance, streetcars clear of each other at terminals and corners
 T-4424 — 1933 fair surroundings, part 3: Central Station tracks, platforms and umbrella canopies, Grant Park paths, drives and lamps, walks over the Inner Drive, the Oakwood approach

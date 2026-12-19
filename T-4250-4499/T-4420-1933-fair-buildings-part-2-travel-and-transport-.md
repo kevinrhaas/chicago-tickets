@@ -1,7 +1,7 @@
 ---
 id: T-4420
 title: 1933 fair buildings, part 2: Travel and Transport and General Motors colours, lettering on the main fronts, rear faces still raw, boatmen and pilots aboard the 1933 and 1893 boats
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-18
-closed: null
+closed: 2026-12-18
 pr: 3048
 claimed_by: thread 6meak1 12/18/2026, 3:47:45 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-19T05:48:46Z
 claimed_run: null
 claimed_at: 2026-12-18T21:47:46.368Z
 decision: null
