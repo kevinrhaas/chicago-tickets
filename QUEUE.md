@@ -278,6 +278,7 @@ T-4408 — 1893 fair edges and approaches: boundary fence, gates and the streets
 T-4416 — 1893 sound and night: fair soundscape, music, and the electric illumination after dark
 T-4428 — 1893 night round two: band programmes, fireworks nights, Ferris Wheel lamps
 T-4427 — 1893 missing fair attractions: model Eiffel Tower, Siam, Australian hut, Ferris engine house, Rolling Chair office, Buffalo Bill's arena
+T-4431 — 1893 round three: fireworks set pieces, more band programmes, Siam carving, chair stations, Wild West crowd
 T-4175 — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
 T-4092 — Interiors: St Michael's and Second Presbyterian naves
