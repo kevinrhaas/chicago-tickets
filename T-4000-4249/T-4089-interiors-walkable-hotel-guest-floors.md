@@ -68,3 +68,15 @@ There was no re-grade. The leftovers are listed in the PR:
 | Phone: Sherman chamber | Phone: Tremont chamber |
 | --- | --- |
 | ![Sherman chamber, phone](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4089/after-phone/sh-chamber.png) | ![Tremont chamber, phone](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4089/after-phone/tr-chamber.png) |
+
+**Kevin's leftovers round (2026-12-19), PR 3050:** four of the five leftovers are fixed. Every hotel's chamber doors carry a black plate with gilt numbers, over the door where the corridor is tall enough (Sherman) and beside it where it is not (Tremont), and each chamber's door stands open, folded against the wall. Chamber windows have crimson drapes over the blinds, with a valance. Chamber and corridor gas is lit by day, as a hotel kept it. Chambers have a carved walnut bedstead with a tall headboard and crest. The corridor runner is still not drawn.
+
+| Sherman corridor: numbered doors | Tremont corridor: numbers beside the doors |
+| --- | --- |
+| ![Sherman numbered doors](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4089/leftovers/sh-doors.png) | ![Tremont numbered doors](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4089/leftovers/tr-doors.png) |
+| ![Sherman chamber: drapes, lit globe](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4089/leftovers/sh-chamber.png) | ![Tremont chamber: drapes, lit globe](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4089/leftovers/tr-chamber.png) |
+| ![Sherman chamber: carved bedstead](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4089/leftovers/sh-chamber_back.png) | ![Tremont chamber: carved bedstead](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4089/leftovers/tr-chamber_back.png) |
+
+| Phone: Sherman chamber | Phone: Tremont corridor |
+| --- | --- |
+| ![Sherman chamber, phone](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4089/leftovers-phone/sh-chamber.png) | ![Tremont corridor, phone](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4089/leftovers-phone/tr-corridor.png) |
