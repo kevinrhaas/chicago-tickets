@@ -274,15 +274,7 @@ T-4412 — 1893 trek world fill: Midway captive balloon and Ice Railway
 T-4433 — 1893 peoples' villages and the whaler: the ethnological grounds on South Pond, the Esquimaux village, the whaling bark Progress
 T-4439 — 1893 Battleship Illinois, the Columbus caravels and the Children's Building
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
-T-4092 — Interiors: St Michael's and Second Presbyterian naves
-T-4434 — 1933 round 4 leftovers: the Oakwood approach, Hollywood's Brown Derby and beach, the building on the Scenic Railway lot, boatmen's oar and wheel motion, 1893 boatmen's hands
-T-4435 — 1933 fair life: people at entrances, Midway and bridges, phone crowds, walks to doors, lawns, Enchanted Island, Scout camp
-T-4437 — 1933 approaches and South Side: Victory Monument and Binga finishes, busier streets, yards, porch posts, Bronzeville lots
 T-4442 — 1933 round 5 leftovers: arrivals at the 23rd St gate, door walks still missing, Hollywood's shops, phone crowds in the first seconds
-T-4436 — 1933 fair hardware: Midway show backs, more boats, parked cars, period doors, 23rd St gate, rail yards, bridge finishes
-T-4087 — Interiors: Crosby's Opera House art gallery, studios and offices
-T-4089 — Interiors: walkable hotel guest floors
-T-4430 — 1893 fair crowd leftovers: visitors' person cards, 1893 sleeves and skirts, the phone Basin view, the crowd from the air, the pushing view, rolling chairs in other years
 T-4438 — WebGPU look test on the Glessner block: SSGI, TRAA and sky beside Full and Ultra
 T-4440 — Walk into the 1904 Prairie Avenue houses (rooms planned, furniture collection inside)
 T-4441 — 1893 round four: the fair's trains heard, Wooded Island globes, the Illinois's searchlights, lit halls, a shaded fire portrait

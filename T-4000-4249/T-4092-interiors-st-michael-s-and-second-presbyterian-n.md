@@ -1,7 +1,7 @@
 ---
 id: T-4092
 title: Interiors: St Michael's and Second Presbyterian naves
-state: review
+state: done
 epic: TOWN
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-07
-closed: null
+closed: 2026-12-19
 pr: 3047
 claimed_by: run 12/18/2026, 2:32:42 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-19T18:38:38Z
 claimed_run: null
 claimed_at: 2026-12-18T20:32:43.505Z
 decision: null

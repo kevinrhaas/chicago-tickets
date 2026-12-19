@@ -1,7 +1,7 @@
 ---
 id: T-4175
 title: 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -14,7 +14,7 @@ pr: 3066
 claimed_by: run 12/18/2026, 11:30:31 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-19T15:50:46Z
+closed_at: 2026-12-19T18:38:38Z
 claimed_run: null
 claimed_at: 2026-12-18T17:30:32.589Z
 decision: null

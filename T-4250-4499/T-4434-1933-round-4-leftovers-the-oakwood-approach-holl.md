@@ -1,7 +1,7 @@
 ---
 id: T-4434
 title: 1933 round 4 leftovers: the Oakwood approach, Hollywood's Brown Derby and beach, the building on the Scenic Railway lot, boatmen's oar and wheel motion, 1893 boatmen's hands
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-19
-closed: null
+closed: 2026-12-19
 pr: 3067
 claimed_by: run 12/19/2026, 7:04:30 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-19T18:38:38Z
 claimed_run: null
 claimed_at: 2026-12-19T13:04:31.303Z
 decision: null

@@ -1,7 +1,7 @@
 ---
 id: T-4089
 title: Interiors: walkable hotel guest floors
-state: review
+state: done
 epic: TOWN
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-07
-closed: null
+closed: 2026-12-19
 pr: 3050
 claimed_by: run 12/18/2026, 7:13:36 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-19T18:38:38Z
 claimed_run: null
 claimed_at: 2026-12-19T01:13:37.000Z
 decision: null

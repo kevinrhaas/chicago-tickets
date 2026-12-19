@@ -1,7 +1,7 @@
 ---
 id: T-4436
 title: 1933 fair hardware: Midway show backs, more boats, parked cars, period doors, 23rd St gate, rail yards, bridge finishes
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-19
-closed: null
+closed: 2026-12-19
 pr: 3067
 claimed_by: run 12/19/2026, 8:19:06 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-19T18:38:38Z
 claimed_run: null
 claimed_at: 2026-12-19T14:19:07.088Z
 decision: null
