@@ -272,6 +272,7 @@ T-4407 — 1893 Intramural trains run between stations with riders
 T-4410 — 1893 fair treks: five treks from the Midway gate
 T-4412 — 1893 trek world fill: Midway captive balloon and Ice Railway
 T-4433 — 1893 peoples' villages and the whaler: the ethnological grounds on South Pond, the Esquimaux village, the whaling bark Progress
+T-4439 — 1893 Battleship Illinois, the Columbus caravels and the Children's Building
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
 T-4092 — Interiors: St Michael's and Second Presbyterian naves
 T-4434 — 1933 round 4 leftovers: the Oakwood approach, Hollywood's Brown Derby and beach, the building on the Scenic Railway lot, boatmen's oar and wheel motion, 1893 boatmen's hands
