@@ -1,7 +1,7 @@
 ---
 id: T-4421
 title: 1933 South Side, part 2: the Coliseum, Binga Bank, Michael Reese Hospital, Giles Avenue at the armory, lawns before the Michigan lofts, motor coaches and cars turning corners
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-18
 closed: null
-pr: null
+pr: 3048
 claimed_by: thread 6meak1 12/18/2026, 3:47:45 PM CT
 blocked_on: null
 needs_bake: false

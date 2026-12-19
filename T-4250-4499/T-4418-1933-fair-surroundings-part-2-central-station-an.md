@@ -1,7 +1,7 @@
 ---
 id: T-4418
 title: 1933 fair surroundings, part 2: Central Station and the Roosevelt Road viaduct, the 12th and 23rd Street footbridges, the Grant Park backdrop north of Roosevelt and the Oakwood approach
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-18
 closed: null
-pr: null
+pr: 3048
 claimed_by: thread 6meak1 12/18/2026, 3:47:45 PM CT
 blocked_on: null
 needs_bake: false
