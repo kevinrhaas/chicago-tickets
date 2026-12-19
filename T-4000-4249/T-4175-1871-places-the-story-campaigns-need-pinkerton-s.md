@@ -63,3 +63,34 @@ Leftovers (no tickets):
 - The crowd-layer spectators stay still; eight staged ones cheer.
 
 The story-doc stand-ins from the thread were not part of this.
+
+## Completion — P7 ball game, round two (2026-12-19, PR #3039)
+
+Kevin, 2026-12-18 asked for five things: "the players are unnamed • the uniforms have no lettering • there are no game sounds • the waiting side stands still • the spectators don't react yet". All five are done:
+
+- Every player and the umpire is named, with position and batting place, from that day's box score (Retrosheet 1871 game logs).
+- The clubs' breast lettering is drawn: Boston's red "Boston" in German text, the Mutuals' M, Kekionga's K, Rockford's F.C., Cleveland's FC, and the spring White Stockings' C.
+- You hear the bat, the catches, the umpire's "You're out" and the cheer, later the farther you stand. The four recordings are CC0 and hosted.
+- The waiting side sits on its bench, talks, and rises to cheer, and the next striker swings on deck.
+- The stand claps and cheers, and the far crowd rises on its toes at a hit.
+
+Names, before and after:
+
+![before](https://github.com/kevinrhaas/chicago-evidence/blob/2a70ab580214e27b220637479644644cca141ea7/evidence/T-4175-p7/cards-desktop-before.jpg?raw=true)
+![after](https://github.com/kevinrhaas/chicago-evidence/blob/2a70ab580214e27b220637479644644cca141ea7/evidence/T-4175-p7/cards-desktop-after.jpg?raw=true)
+
+Lettering, before and after:
+
+![before](https://github.com/kevinrhaas/chicago-evidence/blob/2a70ab580214e27b220637479644644cca141ea7/evidence/T-4175-p7/letters-desktop-before.jpg?raw=true)
+![after](https://github.com/kevinrhaas/chicago-evidence/blob/2a70ab580214e27b220637479644644cca141ea7/evidence/T-4175-p7/letters-desktop-after.jpg?raw=true)
+
+The bench, before and after:
+
+![before](https://github.com/kevinrhaas/chicago-evidence/blob/2a70ab580214e27b220637479644644cca141ea7/evidence/T-4175-p7/bench-desktop-before.jpg?raw=true)
+![after](https://github.com/kevinrhaas/chicago-evidence/blob/2a70ab580214e27b220637479644644cca141ea7/evidence/T-4175-p7/bench-desktop-after.jpg?raw=true)
+
+Leftovers (no tickets):
+- A runner's bat is not left on the ground.
+- No score is kept or shown.
+- No sound of the ball on the ground.
+- Cleveland's shield behind its monogram is not drawn.
