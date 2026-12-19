@@ -33,3 +33,14 @@ Kevin, 2026-12-19 02:35Z, after round 2 (PR 3048): "Keep going". The focus stays
 ## Acceptance
 
 What the title names is visible in the 1933 scene on desktop and at 390x780, with before and after pictures; anything without evidence is built at the reconstructed tier and recorded in docs/LIBERTIES.md, or listed as not built with the reason.
+
+## Completion (PR #3056)
+
+Launch pilots' hands now stay on the wheel as it turns, and the gondolier works his oar. Seated visitors show from across the lawns. Streetcars run on signal blocks with no overlaps. A car the visitor drives can no longer freeze a junction, and a test checks this. Before and after:
+
+![boatmen](https://github.com/kevinrhaas/chicago-evidence/blob/11c36e9f026dddcb15da1f6dd8d99a6217c9d62c/evidence/T-4425/boatmen.png?raw=true)
+
+![seated](https://github.com/kevinrhaas/chicago-evidence/blob/11c36e9f026dddcb15da1f6dd8d99a6217c9d62c/evidence/T-4425/seated.png?raw=true)
+
+![phone](https://github.com/kevinrhaas/chicago-evidence/blob/11c36e9f026dddcb15da1f6dd8d99a6217c9d62c/evidence/T-4425/phone.png?raw=true)
+

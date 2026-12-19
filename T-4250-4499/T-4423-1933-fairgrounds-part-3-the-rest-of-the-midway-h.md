@@ -33,3 +33,14 @@ Kevin, 2026-12-19 02:35Z, after round 2 (PR 3048): "Keep going". The focus stays
 ## Acceptance
 
 What the title names is visible in the 1933 scene on desktop and at 390x780, with before and after pictures; anything without evidence is built at the reconstructed tier and recorded in docs/LIBERTIES.md, or listed as not built with the reason.
+
+## Completion (PR #3056)
+
+Built: the Hey Dey (cars circle), the Rapids (its barrel rolls), the Seminole archery course and high-dive ladder, the Egyptian Temple, Hollywood as the View Book's three studios, the Pabst Casino's revolving stage and lagoon boardwalk, and the Boy Scouts' camp. The Scenic Railway was researched and not built: only the April plan labels it, no 1933 ride list names it, and a postcard shows a building there. The finding is in MIDWAY.md. Before and after:
+
+![midway](https://github.com/kevinrhaas/chicago-evidence/blob/11c36e9f026dddcb15da1f6dd8d99a6217c9d62c/evidence/T-4423/midway.png?raw=true)
+
+![island](https://github.com/kevinrhaas/chicago-evidence/blob/11c36e9f026dddcb15da1f6dd8d99a6217c9d62c/evidence/T-4423/island.png?raw=true)
+
+![phone](https://github.com/kevinrhaas/chicago-evidence/blob/11c36e9f026dddcb15da1f6dd8d99a6217c9d62c/evidence/T-4423/phone.png?raw=true)
+
