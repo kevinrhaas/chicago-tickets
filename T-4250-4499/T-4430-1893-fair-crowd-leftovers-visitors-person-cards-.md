@@ -1,7 +1,7 @@
 ---
 id: T-4430
 title: 1893 fair crowd leftovers: visitors' person cards, 1893 sleeves and skirts, the phone Basin view, the crowd from the air, the pushing view, rolling chairs in other years
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-19
 closed: null
-pr: null
+pr: 3065
 claimed_by: run 12/19/2026, 6:51:25 AM CT
 blocked_on: null
 needs_bake: false
@@ -36,3 +36,46 @@ Kevin 2026-12-19 12:49Z (thread "Fill the 1893 fair with crowds"), picking every
 - Pushing a chair, the view pitches down enough to show the chair.
 - Rolling chairs (ride or push) in the other years that had them, from sources.
 - Desktop and phone pictures before and after.
+
+## Completion (PR #3065, 2026-12-19)
+
+All six done in [PR #3065](https://github.com/kevinrhaas/chicago/pull/3065) into dev:
+- Cards: visitors, Columbian Guards, chair attendants and riders open a card for the fair and its day (Higinbotham's Report, Flinn's Guide, the Official Directory).
+- Women's sleeves puff at the shoulder and skirts flare into a bell, on the rigs.
+- Basin bridge decks are crowd paving: people on the bridge on phones too.
+- A far layer draws the rest of the day's crowd from the air, handing over to the walking crowd as it nears.
+- Taking a chair to push tilts the view down to the chair.
+- 1933 roller chairs have their student pusher, rickshaws their runner (reconstructed dress, L-1933-roller-crew-4430).
+
+Gate: only the known shallow-clone history reds. Smoke stages 1 and 14 pass on phone and desktop.
+
+Before → after: from the air (desktop, phone)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/a1.jpg" width="400"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/a2.jpg" width="400">
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/a3.jpg" width="180"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/a4.jpg" width="180">
+
+Basin bridge (phone, desktop)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/b1.jpg" width="180"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/b2.jpg" width="180"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/b3.jpg" width="300"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/b4.jpg" width="300">
+
+Pushing a chair (desktop, phone)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/p1.jpg" width="400"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/p2.jpg" width="400">
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/p3.jpg" width="180"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/p4.jpg" width="180">
+
+Sleeves and skirts (desktop, phone)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/s1.jpg" width="400"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/s2.jpg" width="400">
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/s3.jpg" width="180"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/s4.jpg" width="180">
+
+Attendant's card (new; desktop, phone)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/c1.jpg" width="400"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/c2.jpg" width="180">
+
+1933 roller chair and rickshaw, then riding
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/r1.jpg" width="400"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/r2.jpg" width="400">
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/r3.jpg" width="400"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/r4.jpg" width="400">
+<img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/r5.jpg" width="180"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/r6.jpg" width="180"> <img src="https://github.com/kevinrhaas/chicago-evidence/raw/f8278db9c7de73bb46377475185db851fbc7103b/evidence/T-4430/r7.jpg" width="400">
+
+Leftovers: none from the list. 1933 pushers' dress has no source naming it (reconstructed).
