@@ -286,5 +286,6 @@ T-4418 — 1933 fair surroundings, part 2: Central Station and the Roosevelt Roa
 T-4419 — 1933 fairgrounds, part 2: the Midway as a street of show fronts, the Pabst Casino and Hollywood on Northerly Island, the Cactus Pergola, visitors resting on the picnic lawns
 T-4420 — 1933 fair buildings, part 2: Travel and Transport and General Motors colours, lettering on the main fronts, rear faces still raw, boatmen and pilots aboard the 1933 and 1893 boats
 T-4421 — 1933 South Side, part 2: the Coliseum, Binga Bank, Michael Reese Hospital, Giles Avenue at the armory, lawns before the Michigan lofts, motor coaches and cars turning corners
+T-4423 — 1933 fairgrounds, part 3: the rest of the Midway (Heydey, Barrels, Scenic Railway, Egyptian Temple, empty plot), the Boy Scouts camp, Pabst stage and boardwalk, Hollywood's three studios
 T-4087 — Interiors: Crosby's Opera House art gallery, studios and offices
 T-4089 — Interiors: walkable hotel guest floors
