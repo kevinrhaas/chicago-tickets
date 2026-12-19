@@ -90,7 +90,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     agents, worked in parallel: streets and names, surfaces and walks, dense downtown, the fire, the landmarks, people and
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
 # Owner, 2026-12-12 (same thread): leftovers from past work, worked in parallel, one thread per ticket: T-4161, T-4162 and T-4165 (all years), T-4166..T-4172 (1871). People leftovers went into T-3553.
-T-4422 — 1871 Sanborn: fit the blocks the town draw could not line up (1,595 outlines, sheet 14 first)
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
 
@@ -272,22 +271,13 @@ T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4407 — 1893 Intramural trains run between stations with riders
 T-4410 — 1893 fair treks: five treks from the Midway gate
 T-4412 — 1893 trek world fill: Midway captive balloon and Ice Railway
-T-4428 — 1893 night round two: band programmes, fireworks nights, Ferris Wheel lamps
-T-4427 — 1893 missing fair attractions: model Eiffel Tower, Siam, Australian hut, Ferris engine house, Rolling Chair office, Buffalo Bill's arena
-T-4431 — 1893 round three: fireworks set pieces, more band programmes, Siam carving, chair stations, Wild West crowd
 T-4433 — 1893 peoples' villages and the whaler: the ethnological grounds on South Pond, the Esquimaux village, the whaling bark Progress
-T-4175 — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
 T-4092 — Interiors: St Michael's and Second Presbyterian naves
-T-4426 — 1933 pictures, part 3: camera solves for the Coliseum and the Pabst Casino front, Michael Reese Hospital and the Binga Bank from deeper research
 T-4434 — 1933 round 4 leftovers: the Oakwood approach, Hollywood's Brown Derby and beach, the building on the Scenic Railway lot, boatmen's oar and wheel motion, 1893 boatmen's hands
 T-4435 — 1933 fair life: people at entrances, Midway and bridges, phone crowds, walks to doors, lawns, Enchanted Island, Scout camp
 T-4437 — 1933 approaches and South Side: Victory Monument and Binga finishes, busier streets, yards, porch posts, Bronzeville lots
 T-4436 — 1933 fair hardware: Midway show backs, more boats, parked cars, period doors, 23rd St gate, rail yards, bridge finishes
-T-4425 — 1933 fair life, part 3: boatmen work the wheel and oar, seated visitors at a distance, streetcars clear of each other at terminals and corners
-T-4424 — 1933 fair surroundings, part 3: Central Station tracks, platforms and umbrella canopies, Grant Park paths, drives and lamps, walks over the Inner Drive, the Oakwood approach
-T-4423 — 1933 fairgrounds, part 3: the rest of the Midway (Heydey, Barrels, Scenic Railway, Egyptian Temple, empty plot), the Boy Scouts camp, Pabst stage and boardwalk, Hollywood's three studios
 T-4087 — Interiors: Crosby's Opera House art gallery, studios and offices
 T-4089 — Interiors: walkable hotel guest floors
 T-4430 — 1893 fair crowd leftovers: visitors' person cards, 1893 sleeves and skirts, the phone Basin view, the crowd from the air, the pushing view, rolling chairs in other years
-T-4432 — 1893 ground part 3: full-grown park trees on the state-building grounds and North Pond

@@ -1,7 +1,7 @@
 ---
 id: T-4432
 title: 1893 ground part 3: full-grown park trees on the state-building grounds and North Pond
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-19
-closed: null
+closed: 2026-12-19
 pr: 3063
 claimed_by: run 12/19/2026, 6:59:52 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-19T15:50:45Z
 claimed_run: null
 claimed_at: 2026-12-19T12:59:53.606Z
 decision: null
