@@ -24,3 +24,11 @@ decision_answer: null
 1933 round 4 leftovers: the Oakwood approach, Hollywood's Brown Derby and beach, the building on the Scenic Railway lot, boatmen's oar and wheel motion, 1893 boatmen's hands.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+## Owner ask
+
+Kevin, 2026-12-19 13:02Z, after round 3 (PR 3056): "Keep going". The focus stays on the fairgrounds and the area around them. These are round 3's listed leftovers.
+
+## Acceptance
+
+Each item is visible in the 1933 (or 1893, for the boatmen) scene on desktop and at 390x780, with before and after pictures, or is listed as not built with the reason; reconstructions are recorded in docs/LIBERTIES.md.
