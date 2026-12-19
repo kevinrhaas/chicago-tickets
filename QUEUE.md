@@ -277,7 +277,6 @@ T-4091 — Interiors: First National Bank banking room and Field and Leiter sale
 T-4442 — 1933 round 5 leftovers: arrivals at the 23rd St gate, door walks still missing, Hollywood's shops, phone crowds in the first seconds
 T-4444 — 1933 fair at night: Sky Ride lights, lit Midway, floodlight wash, dusk lamps, Pabst, glass, people under lamps
 T-4445 — 1933 doors and day leftovers: fair doors, push-outs, Go to views, Hall of Science west face, Midway north lawn
-T-4438 — WebGPU look test on the Glessner block: SSGI, TRAA and sky beside Full and Ultra
 T-4440 — Walk into the 1904 Prairie Avenue houses (rooms planned, furniture collection inside)
 T-4441 — 1893 round four: the fair's trains heard, Wooded Island globes, the Illinois's searchlights, lit halls, a shaded fire portrait
 T-4443 — 1893 ground part 4: street trees along the Woodlawn and Hyde Park house fronts

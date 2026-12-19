@@ -1,7 +1,7 @@
 ---
 id: T-4438
 title: WebGPU look test on the Glessner block: SSGI, TRAA and sky beside Full and Ultra
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-19
-closed: null
+closed: 2026-12-19
 pr: 3069
 claimed_by: run 12/19/2026, 10:34:48 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-19T21:33:54Z
 claimed_run: null
 claimed_at: 2026-12-19T16:34:49.442Z
 decision: null
