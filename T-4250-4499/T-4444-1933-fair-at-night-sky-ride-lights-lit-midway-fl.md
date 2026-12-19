@@ -1,7 +1,7 @@
 ---
 id: T-4444
 title: 1933 fair at night: Sky Ride lights, lit Midway, floodlight wash, dusk lamps, Pabst, glass, people under lamps
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-19
-closed: null
+closed: 2026-12-19
 pr: 3079
 claimed_by: run 12/19/2026, 1:35:14 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-19T22:30:32Z
 claimed_run: null
 claimed_at: 2026-12-19T19:35:15.487Z
 decision: null
