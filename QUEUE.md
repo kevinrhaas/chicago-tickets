@@ -289,3 +289,4 @@ T-4423 — 1933 fairgrounds, part 3: the rest of the Midway (Heydey, Barrels, Sc
 T-4087 — Interiors: Crosby's Opera House art gallery, studios and offices
 T-4089 — Interiors: walkable hotel guest floors
 T-4430 — 1893 fair crowd leftovers: visitors' person cards, 1893 sleeves and skirts, the phone Basin view, the crowd from the air, the pushing view, rolling chairs in other years
+T-4432 — 1893 ground part 3: full-grown park trees on the state-building grounds and North Pond
