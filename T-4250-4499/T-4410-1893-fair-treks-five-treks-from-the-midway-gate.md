@@ -43,3 +43,34 @@ Four 1893 treks in `data/treks/1893.json` from the Midway gate at Stony Island: 
 ![desktop-up-the-ferris-wheel-3-cairo](https://github.com/kevinrhaas/chicago-evidence/raw/752923196587d5c8d87f35cf6d0bee07811d3290/evidence/T-4410/desktop-up-the-ferris-wheel-3-cairo.jpg)
 
 ![desktop-up-the-ferris-wheel-4-wheel](https://github.com/kevinrhaas/chicago-evidence/raw/752923196587d5c8d87f35cf6d0bee07811d3290/evidence/T-4410/desktop-up-the-ferris-wheel-4-wheel.jpg)
+
+## The fifth trek: The Court of Honor (PR #3034, 2026-12-19)
+
+Kevin's "Keep going" (2026-12-19). The Court of Honor trek, held back until the Intramural carried riders, is now built and on Home's Treks list.
+
+- From the Midway gate, climb to the Intramural's Midway station and board a southbound train (new board goal `intramural`, read in main.js from the ride's own word "Intramural train").
+- Get off at Administration and look up at the gilded dome; MacMonnies' Columbia Fountain (choice: wait for the night fountains, or walk on); the Statue of the Republic; the Peristyle's arch with the Columbus Quadriga.
+- Facts from Flinn's Official Guide pp. 21, 37-44 and 171 (ten-cent fare, the dome, the fountains, the Republic, the Peristyle). Marked medium, 8 minutes: the ride with its wait is about four minutes.
+- Checked: test_treks (1104 checks), the trek QA on desktop and phone (all five goals, Trek complete, no page errors), gate 4 parts green.
+
+### Before: four treks on Home
+
+![before: four 1893 treks](https://github.com/kevinrhaas/chicago-evidence/raw/752923196587d5c8d87f35cf6d0bee07811d3290/evidence/T-4410/desktop-02-home-treks.jpg)
+
+### After: five, the Court of Honor last
+
+![after: five 1893 treks](https://github.com/kevinrhaas/chicago-evidence/raw/a2a8387c4af60890424e14fbfae0a30e53ae21a2/evidence/T-4410/coh/coh-home-list.jpg)
+
+![at the Midway gate, the Intramural beside you](https://github.com/kevinrhaas/chicago-evidence/raw/a2a8387c4af60890424e14fbfae0a30e53ae21a2/evidence/T-4410/coh/coh-gate.jpg)
+
+![aboard a southbound Intramural train](https://github.com/kevinrhaas/chicago-evidence/raw/a2a8387c4af60890424e14fbfae0a30e53ae21a2/evidence/T-4410/coh/coh-aboard.jpg)
+
+![the Administration Building](https://github.com/kevinrhaas/chicago-evidence/raw/a2a8387c4af60890424e14fbfae0a30e53ae21a2/evidence/T-4410/coh/coh-dome.jpg)
+
+![the Columbia Fountain, and the choice](https://github.com/kevinrhaas/chicago-evidence/raw/a2a8387c4af60890424e14fbfae0a30e53ae21a2/evidence/T-4410/coh/coh-fountain.jpg)
+
+![the Statue of the Republic](https://github.com/kevinrhaas/chicago-evidence/raw/a2a8387c4af60890424e14fbfae0a30e53ae21a2/evidence/T-4410/coh/coh-republic.jpg)
+
+![Trek complete at the Peristyle](https://github.com/kevinrhaas/chicago-evidence/raw/a2a8387c4af60890424e14fbfae0a30e53ae21a2/evidence/T-4410/coh/coh-complete.jpg)
+
+![phone: aboard the Intramural](https://github.com/kevinrhaas/chicago-evidence/raw/a2a8387c4af60890424e14fbfae0a30e53ae21a2/evidence/T-4410/coh/coh-phone-aboard.jpg)
