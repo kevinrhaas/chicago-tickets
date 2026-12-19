@@ -1,7 +1,7 @@
 ---
 id: T-4424
 title: 1933 fair surroundings, part 3: Central Station tracks, platforms and umbrella canopies, Grant Park paths, drives and lamps, walks over the Inner Drive, the Oakwood approach
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-18
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/18/2026, 8:39:09 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-19T02:39:10.335Z
 decision: null
 decision_answer: null
+group: T-4423,T-4424,T-4425,T-4426
 ---
 
 1933 fair surroundings, part 3: Central Station tracks, platforms and umbrella canopies, Grant Park paths, drives and lamps, walks over the Inner Drive, the Oakwood approach.
