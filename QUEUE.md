@@ -283,3 +283,4 @@ T-4087 — Interiors: Crosby's Opera House art gallery, studios and offices
 T-4089 — Interiors: walkable hotel guest floors
 T-4430 — 1893 fair crowd leftovers: visitors' person cards, 1893 sleeves and skirts, the phone Basin view, the crowd from the air, the pushing view, rolling chairs in other years
 T-4438 — WebGPU look test on the Glessner block: SSGI, TRAA and sky beside Full and Ultra
+T-4440 — Walk into the 1904 Prairie Avenue houses (rooms planned, furniture collection inside)
