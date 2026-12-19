@@ -1,7 +1,7 @@
 ---
 id: T-4415
 title: 1893 fair crowd sized to the day: visitors at every court, Columbian Guards, rolling chairs, 1893 dress
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-18
 closed: null
-pr: null
+pr: 3052
 claimed_by: run 12/18/2026, 11:06:49 AM CT
 blocked_on: null
 needs_bake: false
