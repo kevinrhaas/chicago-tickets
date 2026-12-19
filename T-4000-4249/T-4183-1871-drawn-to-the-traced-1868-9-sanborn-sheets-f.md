@@ -1,7 +1,7 @@
 ---
 id: T-4183
 title: 1871 drawn to the traced 1868-9 Sanborn sheets: footprints, empty lots, storeys, brick or frame and street numbers
-state: review
+state: done
 epic: TOWN
 requested_by: owner
 seen: false
@@ -14,7 +14,7 @@ pr: 3058
 claimed_by: run 12/18/2026, 6:33:51 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-19T11:39:15Z
+closed_at: 2026-12-19T11:39:13Z
 claimed_run: null
 claimed_at: 2026-12-18T12:33:52.635Z
 decision: null
