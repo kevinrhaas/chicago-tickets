@@ -1,7 +1,7 @@
 ---
 id: T-4431
 title: 1893 round three: fireworks set pieces, more band programmes, Siam carving, chair stations, Wild West crowd
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-19
 closed: null
-pr: null
+pr: 3053
 claimed_by: run 12/19/2026, 6:59:12 AM CT
 blocked_on: null
 needs_bake: false
