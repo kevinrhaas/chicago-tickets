@@ -1,7 +1,7 @@
 ---
 id: T-4437
 title: 1933 approaches and South Side: Victory Monument and Binga finishes, busier streets, yards, porch posts, Bronzeville lots
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-19
 closed: null
-pr: null
+pr: 3067
 claimed_by: run 12/19/2026, 8:19:37 AM CT
 blocked_on: null
 needs_bake: false
