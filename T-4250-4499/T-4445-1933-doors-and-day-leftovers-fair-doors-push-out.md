@@ -1,7 +1,7 @@
 ---
 id: T-4445
 title: 1933 doors and day leftovers: fair doors, push-outs, Go to views, Hall of Science west face, Midway north lawn
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-19
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/19/2026, 1:35:47 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-19T19:35:47.959Z
 decision: null
 decision_answer: null
 ---
