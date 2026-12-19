@@ -269,12 +269,9 @@ T-4331 — People H46 — Roll out and certify all four scenes
 # BLOCKED-TECH T-3958 (opened 2026-11-30, PIPELINE) — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded besi…
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
-T-4398 — 1893 fair day: open on July 8 and let the visitor pick any day of the fair
-T-4406 — 1893 fair: paths or worn earth to every stair and door that meets lawn
 T-4407 — 1893 Intramural trains run between stations with riders
 T-4410 — 1893 fair treks: five treks from the Midway gate
 T-4412 — 1893 trek world fill: Midway captive balloon and Ice Railway
-T-4408 — 1893 fair edges and approaches: boundary fence, gates and the streets outside
 T-4416 — 1893 sound and night: fair soundscape, music, and the electric illumination after dark
 T-4428 — 1893 night round two: band programmes, fireworks nights, Ferris Wheel lamps
 T-4427 — 1893 missing fair attractions: model Eiffel Tower, Siam, Australian hut, Ferris engine house, Rolling Chair office, Buffalo Bill's arena
