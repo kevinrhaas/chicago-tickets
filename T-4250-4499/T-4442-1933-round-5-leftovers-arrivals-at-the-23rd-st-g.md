@@ -24,3 +24,11 @@ decision_answer: null
 1933 round 5 leftovers: arrivals at the 23rd St gate, door walks still missing, Hollywood's shops, phone crowds in the first seconds.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+## Owner ask
+
+Kevin, 2026-12-19 18:13Z: "Keep going" on 1933, focus on the fairgrounds and surroundings. These are round 4's listed leftovers (PR 3067).
+
+## Acceptance
+
+Each item visible on desktop and at 390x780 with before and after pictures, or listed as not done with the reason; reconstructions recorded in docs/LIBERTIES.md; no new image files or source records.
