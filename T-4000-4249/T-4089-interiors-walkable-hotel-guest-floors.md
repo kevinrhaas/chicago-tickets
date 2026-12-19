@@ -80,3 +80,9 @@ There was no re-grade. The leftovers are listed in the PR:
 | Phone: Sherman chamber | Phone: Tremont corridor |
 | --- | --- |
 | ![Sherman chamber, phone](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4089/leftovers-phone/sh-chamber.png) | ![Tremont corridor, phone](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4089/leftovers-phone/tr-corridor.png) |
+
+**Corridor runner (Kevin 2026-12-19, "Keep going"), PR 3050:** the last leftover is done. Every guest corridor now has a 0.9 m runner of the chambers' carpet down the middle. Where one corridor turns off another, the runner turns with it.
+
+| Sherman corridor | Tremont corridor | Phone: Sherman, round the corner |
+| --- | --- | --- |
+| ![Sherman runner](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4089/runner/sh-runner_doors.png) | ![Tremont runner](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4089/runner/tr-runner_doors.png) | ![Sherman runner, phone](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4089/runner-phone/sh-runner_turn.png) |
