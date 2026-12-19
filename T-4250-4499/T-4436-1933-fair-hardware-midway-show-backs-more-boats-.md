@@ -32,3 +32,32 @@ Kevin, 2026-12-19 13:02Z: "Keep going" on 1933, with the focus on the fairground
 ## Acceptance
 
 Each item is fixed on desktop and at 390x780 with before and after pictures, or is listed as not done with the reason. No new image files; reconstructions are recorded in docs/LIBERTIES.md.
+
+## Completion note (2026-12-19, PR #3067)
+
+Built: early-1930s parked sedans in 16 paints, dressed Midway show backs, painted wood doors on minor buildings, a 23rd St gate opening with turnstiles and a forecourt, 16 more standing coach cuts in the yards, a third lagoon excursion launch, the 18th St footbridge slab and beams, and cement on the viaducts. Not done: arrivals at the gate (no walker layer covers that ground), the water striping (likely SwiftShader only), lake craft (none sourced), and train frequency. The blue strip is the parapet's shadow, not a material.
+
+Before on the left, after on the right:
+
+![c1](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4436/c1.png?raw=true)
+
+![k1](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4436/k1.png?raw=true)
+
+![d1](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4436/d1.png?raw=true)
+
+![g1](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4436/g1.png?raw=true)
+
+![g2](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4436/g2.png?raw=true)
+
+![b1](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4436/b1.png?raw=true)
+
+![y1](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4436/y1.png?raw=true)
+
+![v1](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4436/v1.png?raw=true)
+
+![l1](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4436/l1.png?raw=true)
+
+![p1](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4436/p1.png?raw=true)
+
+![p2](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4436/p2.png?raw=true)
+

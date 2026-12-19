@@ -32,3 +32,30 @@ Kevin, 2026-12-19 13:02Z: "Keep going" on 1933, with the focus on the fairground
 ## Acceptance
 
 Each item is fixed on desktop and at 390x780 with before and after pictures, or is listed as not done with the reason. No new image files; reconstructions are recorded in docs/LIBERTIES.md.
+
+## Completion note (2026-12-19, PR #3067)
+
+Built: 8 new crowd zones at the North Entrance, the Avenue of Flags, the Field Museum walk, the 23rd St gate court and the Midway (306 to 428 circuits, plus 85 onlookers); phones no longer drop people whose outfit hasn't loaded (they borrow a loaded outfit); Enchanted Island play pieces and children; scouts in their camp; people on the bridges and the deck seam fixed; walks to lawn doors; furnished Midway end lawns; crisp flag hems. Not done: the south field (Sanborn shows only dashed allotments, all already built), and door walks at Pabst, the radio booths and the T&T east lawn (no walk within reach).
+
+Before on the left, after on the right:
+
+![n1](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4435/n1.png?raw=true)
+
+![n2](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4435/n2.png?raw=true)
+
+![n3](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4435/n3.png?raw=true)
+
+![m1](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4435/m1.png?raw=true)
+
+![m2](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4435/m2.png?raw=true)
+
+![e1](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4435/e1.png?raw=true)
+
+![c1](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4435/c1.png?raw=true)
+
+![b1](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4435/b1.png?raw=true)
+
+![p1](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4435/p1.png?raw=true)
+
+![p2](https://github.com/kevinrhaas/chicago-evidence/blob/e458e9edde4f4917878bdf28452fd0025288ec50/evidence/T-4435/p2.png?raw=true)
+
