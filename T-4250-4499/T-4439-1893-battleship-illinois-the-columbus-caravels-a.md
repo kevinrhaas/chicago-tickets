@@ -1,7 +1,7 @@
 ---
 id: T-4439
 title: 1893 Battleship Illinois, the Columbus caravels and the Children's Building
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-19
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/19/2026, 11:08:39 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-19T17:08:39.979Z
 decision: null
 decision_answer: null
 ---
