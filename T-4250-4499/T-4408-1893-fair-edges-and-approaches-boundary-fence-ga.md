@@ -1,7 +1,7 @@
 ---
 id: T-4408
 title: 1893 fair edges and approaches: boundary fence, gates and the streets outside
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-18
 closed: null
-pr: null
+pr: 3031
 claimed_by: run 12/18/2026, 8:36:53 PM CT
 blocked_on: null
 needs_bake: false
