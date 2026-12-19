@@ -63,3 +63,18 @@ Chrysler demonstration track (`chrysler-track-1933.js`): quarter-mile oval with 
 ![after-07-florida-tank](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/after-07-florida-tank.jpg)
 
 ![after-08-florida-from-the-stands](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/after-08-florida-from-the-stands.jpg)
+
+### People aboard and the cabin (Kevin, 2026-12-18: "No drivers ... drawn in the vehicles. The car is plain inside.")
+Each test car has a driver at the wheel, drawn on the people rigs (never boxes); he moves to the other front seat while the visitor has the wheel. The Plymouth is open inside: floor, trimmed doors, pillars, dash with two dials, the wheel on its column over the driver's lap, two mohair benches, headliner, glass.
+
+From the passenger seat, before and after:
+
+![before](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/after-04-aboard.jpg)
+
+![after](https://github.com/kevinrhaas/chicago-evidence/raw/86d19dd5c6843d3f8d30a6b761e2cf0cd23d6415/evidence/T-4411/crew-driver-at-the-wheel.jpg)
+
+Driving, before and after:
+
+![before](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4411/after-06-driving.jpg)
+
+![after](https://github.com/kevinrhaas/chicago-evidence/raw/86d19dd5c6843d3f8d30a6b761e2cf0cd23d6415/evidence/T-4411/crew-cabin-driving.jpg)

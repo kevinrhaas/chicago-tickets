@@ -67,3 +67,18 @@ Midway rides (`midway-rides-1893.js`): the Ice Railway behind St. Peter's model 
 ![desktop-after-ride-balloon-aboard](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-after-ride-balloon-aboard.jpg)
 
 ![desktop-after-ride-balloon-up](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-after-ride-balloon-up.jpg)
+
+### People aboard and the ramp (Kevin, 2026-12-18: "No ... brakemen or aeronaut are drawn"; "A shiny patch at the foot of the Ice Railway ramp")
+A brakeman rides each train's last sled and riders fill about half the benches; the aeronaut and four passengers stand in the balloon car, all on the people rigs. The shiny strip was not in the world: the picture's eye stood exactly on a row of ground corners, which the cloud's software renderer draws wrongly; half a metre off, the grass is whole, and the shot stands there now.
+
+The gate, before and after:
+
+![before](https://github.com/kevinrhaas/chicago-evidence/raw/cabe11c943a753cd93ead7ec59986f27f16f828a/evidence/T-4412/desktop-after-ice-entrance.jpg)
+
+![after](https://github.com/kevinrhaas/chicago-evidence/raw/86d19dd5c6843d3f8d30a6b761e2cf0cd23d6415/evidence/T-4412/crew-ice-entrance.jpg)
+
+Riders on the trestle, and the balloon car:
+
+![after](https://github.com/kevinrhaas/chicago-evidence/raw/86d19dd5c6843d3f8d30a6b761e2cf0cd23d6415/evidence/T-4412/crew-ice-platform.jpg)
+
+![after](https://github.com/kevinrhaas/chicago-evidence/raw/86d19dd5c6843d3f8d30a6b761e2cf0cd23d6415/evidence/T-4412/crew-balloon-car.jpg)
