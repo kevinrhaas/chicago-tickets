@@ -46,3 +46,23 @@ come and go by their own doors).
   those rooms when that branch has landed; procedural pieces otherwise.
 - Gate green; 1904 memory/32-bit checks unchanged or within ceilings; mobile 390x780 opens a house.
 - Completion note with before (street door) and after (rooms) pictures inline.
+
+**Completion (PR #3076, into dev):** all 66 of 66 Prairie Avenue houses with plans open at their own
+front door on Interact and are walked inside, rooms furnished from rooms-1904. None had to stay shut.
+GLB pieces draw once branch 5qn9pr lands; procedural pieces until then. Gate green apart from the
+known shallow-clone reds; 32-bit room 1904 PASS at 2,721 MB (ceiling 2,950); phone 390x780 opens Kimball House.
+
+Before (1801 Prairie, door open onto a black void), desktop and phone:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a860538406b2399ca8726cbe9ac980971aa062ea/evidence/T-4440/b1.png?raw=true" width=480> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/a860538406b2399ca8726cbe9ac980971aa062ea/evidence/T-4440/b2.png?raw=true" width=220>
+
+After, the same door, then parlor, library, dining room, sitting room, kitchen; phone parlor and dining room:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a860538406b2399ca8726cbe9ac980971aa062ea/evidence/T-4440/a1.png?raw=true" width=480> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/a860538406b2399ca8726cbe9ac980971aa062ea/evidence/T-4440/p1.png?raw=true" width=220>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a860538406b2399ca8726cbe9ac980971aa062ea/evidence/T-4440/a2.png?raw=true" width=400> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/a860538406b2399ca8726cbe9ac980971aa062ea/evidence/T-4440/a3.png?raw=true" width=400>
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a860538406b2399ca8726cbe9ac980971aa062ea/evidence/T-4440/a4.png?raw=true" width=400> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/a860538406b2399ca8726cbe9ac980971aa062ea/evidence/T-4440/a5.png?raw=true" width=400>
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a860538406b2399ca8726cbe9ac980971aa062ea/evidence/T-4440/a6.png?raw=true" width=400> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/a860538406b2399ca8726cbe9ac980971aa062ea/evidence/T-4440/p2.png?raw=true" width=200> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/a860538406b2399ca8726cbe9ac980971aa062ea/evidence/T-4440/p3.png?raw=true" width=200>
+
+Leftovers (no tickets): coach houses not entered; household not drawn indoors (people vanish just
+inside the door); Glessner stays authored.
