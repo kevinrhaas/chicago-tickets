@@ -278,6 +278,7 @@ T-4412 — 1893 trek world fill: Midway captive balloon and Ice Railway
 T-4408 — 1893 fair edges and approaches: boundary fence, gates and the streets outside
 T-4417 — 1893 ground: walk paving as built, planted lagoon banks, a full Wooded Island, Woodlawn lots
 T-4416 — 1893 sound and night: fair soundscape, music, and the electric illumination after dark
+T-4427 — 1893 missing fair attractions: model Eiffel Tower, Siam, Australian hut, Ferris engine house, Rolling Chair office, Buffalo Bill's arena
 T-4415 — 1893 fair crowd sized to the day: visitors at every court, Columbian Guards, rolling chairs, 1893 dress
 T-4175 — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
