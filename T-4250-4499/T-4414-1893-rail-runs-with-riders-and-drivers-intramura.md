@@ -155,3 +155,15 @@ Before / after, Wabash Avenue's west side north of Randolph:
 Phone, before / after:
 
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/603227563b00e94603f26a30b02223c0b06192b7/evidence/T-4414/ways/wcbm.jpg?raw=true" width="240" alt="phone before"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/603227563b00e94603f26a30b02223c0b06192b7/evidence/T-4414/ways/wcam.jpg?raw=true" width="240" alt="phone after"> 
+
+## Sidewalks on the cable cars' cross streets (PR #3068, 2026-12-19)
+
+Kevin, 2026-12-19, "Keep going". The Madison, Randolph and Lake Street legs the cable cars turn along get sidewalks up to the building fronts, stopping where the north-south walks take the corner. All 32 cable corners now have riders stepping to and from the sidewalk.
+
+Before / after, State cars at Madison:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2a6f2ee9d5befa413e8cd0c1f6e7e3c2b1d2fde4/evidence/T-4414/cross/mdb.jpg?raw=true" width="480" alt="before"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/2a6f2ee9d5befa413e8cd0c1f6e7e3c2b1d2fde4/evidence/T-4414/cross/mda.jpg?raw=true" width="480" alt="after"> 
+
+Phone, before / after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2a6f2ee9d5befa413e8cd0c1f6e7e3c2b1d2fde4/evidence/T-4414/cross/mdbm.jpg?raw=true" width="240" alt="phone before"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/2a6f2ee9d5befa413e8cd0c1f6e7e3c2b1d2fde4/evidence/T-4414/cross/mdam.jpg?raw=true" width="240" alt="phone after"> 
