@@ -286,6 +286,7 @@ T-4418 — 1933 fair surroundings, part 2: Central Station and the Roosevelt Roa
 T-4419 — 1933 fairgrounds, part 2: the Midway as a street of show fronts, the Pabst Casino and Hollywood on Northerly Island, the Cactus Pergola, visitors resting on the picnic lawns
 T-4420 — 1933 fair buildings, part 2: Travel and Transport and General Motors colours, lettering on the main fronts, rear faces still raw, boatmen and pilots aboard the 1933 and 1893 boats
 T-4421 — 1933 South Side, part 2: the Coliseum, Binga Bank, Michael Reese Hospital, Giles Avenue at the armory, lawns before the Michigan lofts, motor coaches and cars turning corners
+T-4426 — 1933 pictures, part 3: camera solves for the Coliseum and the Pabst Casino front, Michael Reese Hospital and the Binga Bank from deeper research
 T-4425 — 1933 fair life, part 3: boatmen work the wheel and oar, seated visitors at a distance, streetcars clear of each other at terminals and corners
 T-4424 — 1933 fair surroundings, part 3: Central Station tracks, platforms and umbrella canopies, Grant Park paths, drives and lamps, walks over the Inner Drive, the Oakwood approach
 T-4423 — 1933 fairgrounds, part 3: the rest of the Midway (Heydey, Barrels, Scenic Railway, Egyptian Temple, empty plot), the Boy Scouts camp, Pabst stage and boardwalk, Hollywood's three studios
