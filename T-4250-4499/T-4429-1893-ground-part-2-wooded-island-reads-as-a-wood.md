@@ -1,7 +1,7 @@
 ---
 id: T-4429
 title: 1893 ground part 2: Wooded Island reads as a wood from above, island banks massed
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-18
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/18/2026, 10:01:37 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-19T04:01:38.710Z
 decision: null
 decision_answer: null
 ---
