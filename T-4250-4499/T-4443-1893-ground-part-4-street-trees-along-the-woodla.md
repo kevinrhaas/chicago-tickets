@@ -1,7 +1,7 @@
 ---
 id: T-4443
 title: 1893 ground part 4: street trees along the Woodlawn and Hyde Park house fronts
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: true
@@ -11,16 +11,18 @@ parent: null
 opened: 2026-12-19
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/19/2026, 12:19:07 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-19T18:19:08.111Z
 decision: null
 decision_answer: null
 ---
 
-1893 ground part 4: street trees along the Woodlawn and Hyde Park house fronts.
+Kevin, 2026-12-19, after T-4432: "Keep going".
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+From the fair's aerial views the Woodlawn and Hyde Park streets beyond the fence read as houses on open grass with a few small yard trees. Official Views plate 4 (looking northwest from the Liberal Arts roof) shows the houses beyond the fair under a continuous canopy, and plate 98 (east from the Ferris Wheel) shows trees along the Woodlawn streets beside the Illinois Central.
+
+**Acceptance:** every house front with a front yard of 2.2 m or more gets a street tree just inside its front fence at the lot line, so the trees run as rows along the walks; taller trees north of the Midway (older Hyde Park), younger ones in Woodlawn. No tree on a walk, a lane, a lot's house or another tree's trunk; fences cut round them. Before and after pictures from the air and on foot, desktop and phone.
