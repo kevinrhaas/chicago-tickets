@@ -32,27 +32,3 @@ Kevin, 2026-12-19 13:02Z, after round 3 (PR 3056): "Keep going". The focus stays
 ## Acceptance
 
 Each item is visible in the 1933 (or 1893, for the boatmen) scene on desktop and at 390x780, with before and after pictures, or is listed as not built with the reason; reconstructions are recorded in docs/LIBERTIES.md.
-
-## Owner ask
-
-Kevin, 2026-12-19 13:02Z: "Keep going" on 1933, with the focus on the fairgrounds and the area around them. This group comes from the round-4 audit walk (/mnt/project-files/1933-round4/audit/FINDINGS.md, items 1, 2, 3, 6, 8, 10, 11, 12, 23).
-
-## Acceptance
-
-Each item is fixed on desktop and at 390x780 with before and after pictures, or is listed as not done with the reason. No new image files; reconstructions are recorded in docs/LIBERTIES.md.
-
-## Owner ask
-
-Kevin, 2026-12-19 13:02Z: "Keep going" on 1933, with the focus on the fairgrounds and the area around them. This group comes from the round-4 audit walk (/mnt/project-files/1933-round4/audit/FINDINGS.md, items 4, 5, 7, 9, 13, 14, 15, 16, 17).
-
-## Acceptance
-
-Each item is fixed on desktop and at 390x780 with before and after pictures, or is listed as not done with the reason. No new image files; reconstructions are recorded in docs/LIBERTIES.md.
-
-## Owner ask
-
-Kevin, 2026-12-19 13:02Z: "Keep going" on 1933, with the focus on the fairgrounds and the area around them. This group comes from the round-4 audit walk (/mnt/project-files/1933-round4/audit/FINDINGS.md, items 18-22, 24).
-
-## Acceptance
-
-Each item is fixed on desktop and at 390x780 with before and after pictures, or is listed as not done with the reason. No new image files; reconstructions are recorded in docs/LIBERTIES.md.
