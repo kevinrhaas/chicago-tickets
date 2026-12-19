@@ -1,7 +1,7 @@
 ---
 id: T-4435
 title: 1933 fair life: people at entrances, Midway and bridges, phone crowds, walks to doors, lawns, Enchanted Island, Scout camp
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-19
 closed: null
-pr: null
+pr: 3067
 claimed_by: run 12/19/2026, 8:18:28 AM CT
 blocked_on: null
 needs_bake: false
