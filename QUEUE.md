@@ -280,7 +280,6 @@ T-4429 — 1893 ground part 2: Wooded Island reads as a wood from above, island 
 T-4416 — 1893 sound and night: fair soundscape, music, and the electric illumination after dark
 T-4428 — 1893 night round two: band programmes, fireworks nights, Ferris Wheel lamps
 T-4427 — 1893 missing fair attractions: model Eiffel Tower, Siam, Australian hut, Ferris engine house, Rolling Chair office, Buffalo Bill's arena
-T-4415 — 1893 fair crowd sized to the day: visitors at every court, Columbian Guards, rolling chairs, 1893 dress
 T-4175 — 1871 places the story campaigns need: Pinkerton's agency office, Union Rolling Mill, abstract offices, Lull & Holmes planing mill, Relief and Aid Society
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
 T-4092 — Interiors: St Michael's and Second Presbyterian naves
