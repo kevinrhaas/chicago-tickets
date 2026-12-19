@@ -103,3 +103,19 @@ Before (left) and after (right), desktop then phone:
 
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/75f29d3b6ba17130ceadcf71a1485db7b1a1af80/evidence/T-4414/cable-run-m.png?raw=true" width="480" alt="Downtown: a State Street cable train, phone">
 
+
+## Riders step off and on (PR #3051, 2026-12-19)
+
+Kevin, 2026-12-18, "Go for it". At every Intramural stop the platform-side gates slide open, riders rise and step out nearest-gate first, those waiting step in, and the train waits till all are aboard. Nobody is made or taken away: those who get off wait on the platform for a later train. The platform's track-edge rail is opened. Liberty L-1893-intramural-riders-4414. Not done: the Alley L, IC and cable-car termini (riders come from and go into the fair crowd, T-4415).
+
+Before / after (Midway platform):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2fb79f557baca5180af4e588d26dd650cd5cd15a/evidence/T-4414/riders/pb.png?raw=true" width="480" alt="before"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/2fb79f557baca5180af4e588d26dd650cd5cd15a/evidence/T-4414/riders/pa.png?raw=true" width="480" alt="after">
+
+Stepping off, stepping on:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2fb79f557baca5180af4e588d26dd650cd5cd15a/evidence/T-4414/riders/off.png?raw=true" width="480" alt="stepping off"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/2fb79f557baca5180af4e588d26dd650cd5cd15a/evidence/T-4414/riders/on.png?raw=true" width="480" alt="stepping on">
+
+Phone, before / after / stepping off:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2fb79f557baca5180af4e588d26dd650cd5cd15a/evidence/T-4414/riders/pbm.png?raw=true" width="240" alt="phone before"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/2fb79f557baca5180af4e588d26dd650cd5cd15a/evidence/T-4414/riders/pam.png?raw=true" width="240" alt="phone after"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/2fb79f557baca5180af4e588d26dd650cd5cd15a/evidence/T-4414/riders/offm.png?raw=true" width="240" alt="phone off">
