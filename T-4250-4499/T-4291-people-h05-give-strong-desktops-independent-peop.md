@@ -52,3 +52,9 @@ The local restoration patch tracked the level Full would have selected. Six prio
 Rebase the restoration fix after the H01 baseline. Test live toggles, memory release and lower-tier defaults on real devices, then expose active budgets for H06 and H07.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h05--t-4291) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H05 progress · 2026-12-20
+
+PR [#3101](https://github.com/kevinrhaas/chicago/pull/3101) merged into dev (b2277a3b). With Ultra on a strong, non-touch computer, people are drawn by `PEOPLE_ULTRA` (LOD bands 18/45/90 m, shadows and every-frame pose to 45 m, more groomed heads). Who is drawn and where is unchanged. Phones, touch devices, headsets, Balanced/Light and XR never opt in and report why. Turning Ultra off restores Full exactly and frees the Ultra-only levels at once. The active budget is exposed as `humanPeopleBudget(tier)`, `layer.peopleBudget` and `__chicago4d.peopleBudget`. Gated by `tools/test_people_ultra_budget.mjs` (off-Ultra frames match a Full-only twin over 5,000+ frames).
+
+Acceptance stays open: A/B on a real strong desktop at identical camera, roster and time; measured memory plateau after switching back; matched before/after views in motion. The PEOPLE_ULTRA numbers are a first setting, not a calibration. Claim released.
