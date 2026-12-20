@@ -1,7 +1,7 @@
 ---
 id: T-4446
 title: 1933 showroom cars: real 3D cars inside the GM and Chrysler showrooms behind glass, not flat cutouts
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-19
-closed: null
+closed: 2026-12-20
 pr: 3081
 claimed_by: run 12/19/2026, 6:07:44 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-20T08:12:17Z
 claimed_run: null
 claimed_at: 2026-12-20T00:07:45.698Z
 decision: null
