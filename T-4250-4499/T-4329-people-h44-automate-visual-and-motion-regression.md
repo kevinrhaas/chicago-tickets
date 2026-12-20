@@ -1,7 +1,7 @@
 ---
 id: T-4329
 title: People H44 — Automate visual and motion regression checks
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/19/2026, 7:51:42 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T01:51:43.396Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -58,3 +58,5 @@ Inject phase slip, contact, pose jumps, page churn, visible substitutions and ti
 - `qa_people_motion_t3553.mjs` now records a classifier trace for each browser run.
 
 **Still open:** a real browser run of the classes with evidence attached. Shoe slip is measured only on CPU walks. Contact covers bodies only, not props. Matched before and after views in motion and the evidence write-up are not done. The ratchet gates counts, not frames. Integration depends on T-4294.
+
+**Released 2026-12-20** (claim of run 12/19/2026, 7:51:42 PM CT): Classifier, fixtures and CPU ratchet merged in PR #3088; a browser run with evidence remains
