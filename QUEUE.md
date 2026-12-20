@@ -281,3 +281,4 @@ T-4463 — Open both 1893 west subway approaches through the Midway fence
 T-4464 — Restore the 1893 Vienna Café and Kilauea frontage below the Ferris Wheel
 T-4465 — Reconstruct the 1893 Lowney chocolate pavilion at the Peristyle
 T-4466 — Rebuild the 1893 Choral Hall lagoon portico and stairways
+T-4467 — Restore the 1893 Merchant Tailors portico and private landing
