@@ -1,7 +1,7 @@
 ---
 id: T-4312
 title: People H27 — Build a reference motion library
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 7:08:28 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T13:08:29.091Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4291,T-4293,T-4305,T-4312,T-4455,T-4456
 ---
 
 ## H27 · Build a reference motion library
@@ -54,3 +53,5 @@ Capture or license the six reference profiles, document rights, root motion and 
 - PR #3099 merged into dev (b826629c): motion library manifest and schema under data/humans/motion_library/, `tools/motion_library.py --check` and `tools/motion_reference_compare.mjs --check`, both gated. Seeded with the five embedded project clips (idle, idle_natural_v1, walk, sit_drive, sit_drive_look_v2; CC0-1.0 as their exports declare). Six candidate sources listed by name only; nothing fetched or licensed.
 - Solver vs embedded walk (Otis, Frances): knee curve 10–11° from the normative curve vs 22–23°; contact markers within 1 frame vs 3. Solver markers are within one 60 Hz frame on straight walks and the run. Otis's 90°/s turn is 3 frames off at toe-off; Frances's run jumps 22.5° in one frame at the loop seam.
 - Still open: approved clips for all six profiles (capture or licensing is the owner's decision), comparisons for loaded walk, pivot, reach and sit/stand, and before/after views in motion. Acceptance not met; claim released.
+
+**Released 2026-12-20** (claim of run 12/20/2026, 7:08:28 AM CT): Scaffolding merged in #3099; approved clips need the owner's capture or licensing decision
