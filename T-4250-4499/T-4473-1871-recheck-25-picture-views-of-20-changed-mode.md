@@ -1,7 +1,7 @@
 ---
 id: T-4473
 title: 1871: Recheck 25 picture views of 20 changed models
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-20
 closed: null
 pr: null
-claimed_by: 1871 photographic review 12/20/2026, 7:43:55 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T13:43:58.432Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4473,T-4474
 ---
 
 Owner request, whole-city 1871 photographic review, 20 December 2026. “Go ahead and file and work these, start with 6 tickets in parallel”. Review baseline [235fd0edcb](https://github.com/kevinrhaas/chicago/tree/235fd0edcb/chicago/4d).
@@ -53,3 +52,5 @@ Record the comparison and what remains uncertain. Keep the October 8 scene date 
 - `tremont_house_1871`
 - `tribune_building_1871`
 - `washington_block_west_of_wabash_1871`
+
+**Released 2026-12-20** (claim of 1871 photographic review 12/20/2026, 7:43:55 AM CT): Local review on 8f99c5355f covered 25 refreshed and eight new views. 49 open entries remain in 31 views, so these need image work. A further 46 views need rerendering after upstream model changes. See the owner’s first-six review and patch. Project check 1/4 timed out before publish.
