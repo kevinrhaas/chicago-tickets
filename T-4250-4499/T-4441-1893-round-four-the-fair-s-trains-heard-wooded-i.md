@@ -39,7 +39,28 @@ Kevin 2026-12-19 18:10Z (thread "Add 1893 sound and night lights"): "Keep going"
 
 The fair's trains are heard while they move, from the train itself: the Intramural, the Alley L's steam, the IC suburban trains and the cable cars, all on hosted recordings (run 50522884586). The Wooded Island has 101 lamp posts with coloured globes along its main paths (Barrett pp. 7-8). The battleship Illinois herself is drawn by T-4439 (PR 3064); her two searchlights (Barrett p. 455) and ten Ardois lanterns are hung on that ship's frame (illinois-lights-1893.js). The halls' lamps glow inside their windows and glass roofs, brighter where Barrett (pp. 36-39) gives more light per square foot. The Washington fire portrait is shaded with spaced amber lances under its bright outline. Liberties: L-1893-trains-heard-4441, L-1893-island-lamps-4441, L-1893-battleship-illinois-4441, L-1893-hall-lamps-4441, L-1893-fire-portrait-shaded-4441. Gate: all four parts pass, apart from T-1790, T-2804 and T-2331, which only fail in the container.
 
-Leftovers: the Moving Sidewalk's sound (no CC0, public-domain or licensed recording found; never synthesized), about 350 lamps inside the Illinois, the Ardois signal messages, and the 29 island lamps that are not on posts.
+Kevin 2026-12-20 02:33Z asked for the four leftovers too, now in the same PR: the Moving Sidewalk hums while its belt runs (a CC0 moving-walkway recording, jasonlee3071, hosted in run 50571879911; Barrett p. 94); the Illinois's inside lamps glow at her 50 side scuttles (350 lamps, p. 456); her Ardois lanterns spell ILLINOIS, UNITED STATES NAVY and WELCOME in the Army and Navy code, red 1 and white 2 read downward (Barrett p. 455; Signal Corps, Visual Signaling, 1910); and the other 29 island lamps stand on the lesser paths, 130 in all (p. 8). Still reconstructed: which messages were sent, the scuttle lamps standing for the 350, and a modern walkway's sound.
+
+**The Illinois from the port side, her scuttles lit (before above, after below)**
+
+![The Illinois from the port side](https://github.com/kevinrhaas/chicago-evidence/blob/b8ebd7dcb3156f8fccb7517010660340c647ff8b/evidence/T-4441/illinois3-port-desktop.jpg?raw=true)
+
+![The Illinois from the port side on a phone](https://github.com/kevinrhaas/chicago-evidence/blob/b8ebd7dcb3156f8fccb7517010660340c647ff8b/evidence/T-4441/illinois3-port-mobile.jpg?raw=true)
+
+**Her mast and scuttles closer**
+
+![Her mast and scuttles](https://github.com/kevinrhaas/chicago-evidence/blob/b8ebd7dcb3156f8fccb7517010660340c647ff8b/evidence/T-4441/illinois3-mast-desktop.jpg?raw=true)
+
+**The Ardois lanterns: before, all burning steady; after, one red lamp at the top spelling the I of ILLINOIS**
+
+![The Ardois lanterns](https://github.com/kevinrhaas/chicago-evidence/blob/b8ebd7dcb3156f8fccb7517010660340c647ff8b/evidence/T-4441/illinois3-lanterns-zoom.jpg?raw=true)
+
+**Wooded Island: the lesser paths' lamps beside the main paths'**
+
+![Wooded Island lesser paths](https://github.com/kevinrhaas/chicago-evidence/blob/b8ebd7dcb3156f8fccb7517010660340c647ff8b/evidence/T-4441/island3-night-desktop.jpg?raw=true)
+
+![Wooded Island lesser paths on a phone](https://github.com/kevinrhaas/chicago-evidence/blob/b8ebd7dcb3156f8fccb7517010660340c647ff8b/evidence/T-4441/island3-night-mobile.jpg?raw=true)
+
 
 Before above, after below (desktop); phone before | after:
 
