@@ -292,6 +292,7 @@ T-4407 — 1893: everything that carried people moves, and visitors can board it
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
 T-4462 — Unify the 1933 Florida Show tank and grandstands and clear the huts from the seating
+T-4497 — Reconstruct the 1933 Infant Incubators exhibit at Twenty-third Street Plaza from the owner's photograph
 T-4490 — 1871: Keep interior lighting within the phone frame budget
 T-4491 — 1893 Midway walkways at Cottage Grove, the viaduct and the two south gates
 T-4492 — 1893 Stony Island, North entrance and northern pier gate walks
