@@ -1,7 +1,7 @@
 ---
 id: T-4463
 title: Open both 1893 west subway approaches through the Midway fence
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-20
 closed: null
-pr: null
+pr: 3105
 claimed_by: codex-1893-subway 12/20/2026, 7:28:46 AM CT
 blocked_on: null
 needs_bake: false
