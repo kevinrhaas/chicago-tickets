@@ -1,7 +1,7 @@
 ---
 id: T-4305
 title: People H19 — Audit likeness provenance before rollout
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 7:08:28 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T13:08:29.091Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4291,T-4305,T-4455,T-4456
 ---
 
 ## H19 · Audit likeness provenance before rollout
@@ -58,3 +57,5 @@ PR [#3098](https://github.com/kevinrhaas/chicago/pull/3098) merged into dev (3c0
 - `clearance_granted` stays false. Period and community review per upgrade is human work.
 
 Acceptance stays open: the gate covers metadata only, and the evidence report is not yet stored in chicago-evidence. Claim released.
+
+**Released 2026-12-20** (claim of run 12/20/2026, 7:08:28 AM CT): H19 provenance gate merged in #3098; rights confirmations, H02 ages and community review remain human work
