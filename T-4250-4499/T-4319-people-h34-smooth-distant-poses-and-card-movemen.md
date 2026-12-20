@@ -57,3 +57,8 @@ Run matched 4K lateral pan and follow shots with projected heights and costs at 
 **Still open:** the 4K lateral pan and follow on real hardware, with before and after footage, to judge freeze, heading flips, strobe and props. The shader has only been compiled by CI's browser smokes. Seated far people are still standing bodies sunk into their seats. Loads are drawn only to 260 m. Prerequisite T-4291 was not rechecked.
 
 **Released 2026-12-20** (claim of run 12/19/2026, 7:51:50 PM CT): Card poses merged in PR #3089; the 4K pan and follow on real hardware and seated far poses remain
+
+## Run cycle trimmed at Full · 2026-12-20
+- On Kevin's decision (Dec 20, "Trim it"), Full no longer bakes the far-people run phases (`CARD_RUN.full = 0`); a far runner reads the walk's eight phases at a quicker rate.
+- 1871 desktop card atlas at Full: +8.13 MiB (12.19 vs 4.06 MiB) instead of +13.54 MiB. Light and Balanced unchanged, so phones are unaffected.
+- PR #3096 into dev.
