@@ -1,7 +1,7 @@
 ---
 id: T-4440
 title: Walk into the 1904 Prairie Avenue houses (rooms planned, furniture collection inside)
-state: review
+state: done
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-19
-closed: null
+closed: 2026-12-19
 pr: 3076
 claimed_by: run 12/19/2026, 12:03:59 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-20T00:43:59Z
 claimed_run: null
 claimed_at: 2026-12-19T18:04:00.054Z
 decision: null

@@ -1,7 +1,7 @@
 ---
 id: T-4412
 title: 1893 trek world fill: Midway captive balloon and Ice Railway
-state: review
+state: done
 epic: TOWN
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-18
-closed: null
+closed: 2026-12-19
 pr: 3034
 claimed_by: run 12/18/2026, 3:29:01 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-20T00:43:59Z
 claimed_run: null
 claimed_at: 2026-12-18T21:29:01.775Z
 decision: null

@@ -1,7 +1,7 @@
 ---
 id: T-4439
 title: 1893 Battleship Illinois and the Columbus caravels
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-19
-closed: null
+closed: 2026-12-19
 pr: 3064
 claimed_by: run 12/19/2026, 11:08:39 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-20T00:43:59Z
 claimed_run: null
 claimed_at: 2026-12-19T17:08:39.979Z
 decision: null

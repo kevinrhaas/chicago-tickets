@@ -33,8 +33,6 @@ T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on th
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4390 — Animate 1933 fair ride attendants and lagoon crews at work
-T-4409 — 1933 fair treks: six treks and Treks offered beside Free roam
-T-4411 — 1933 trek world fill: Florida Show bleachers with alligator wrestling, Chrysler test track with cars running
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
@@ -269,12 +267,6 @@ T-4331 — People H46 — Roll out and certify all four scenes
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4407 — 1893 Intramural trains run between stations with riders
-T-4410 — 1893 fair treks: five treks from the Midway gate
-T-4412 — 1893 trek world fill: Midway captive balloon and Ice Railway
-T-4433 — 1893 peoples' villages and the whaler: the ethnological grounds on South Pond, the Esquimaux village, the whaling bark Progress
-T-4439 — 1893 Battleship Illinois, the Columbus caravels and the Children's Building
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
-T-4440 — Walk into the 1904 Prairie Avenue houses (rooms planned, furniture collection inside)
 T-4441 — 1893 round four: the fair's trains heard, Wooded Island globes, the Illinois's searchlights, lit halls, a shaded fire portrait
-T-4443 — 1893 ground part 4: street trees along the Woodlawn and Hyde Park house fronts
 T-4446 — 1933 showroom cars: real 3D cars inside the GM and Chrysler showrooms behind glass, not flat cutouts
