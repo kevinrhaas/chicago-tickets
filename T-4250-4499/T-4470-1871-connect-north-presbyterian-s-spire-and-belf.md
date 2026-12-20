@@ -1,0 +1,37 @@
+---
+id: T-4470
+title: 1871: Connect North Presbyterian’s spire and belfry at Cass and Indiana
+state: open
+epic: RENDERING
+requested_by: owner
+seen: false
+effort: M
+legacy_id: null
+parent: null
+opened: 2026-12-20
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+Owner request, whole-city 1871 photographic review, 20 December 2026. “Go ahead and file and work these, start with 6 tickets in parallel”. Review baseline [235fd0edcb](https://github.com/kevinrhaas/chicago/tree/235fd0edcb/chicago/4d).
+
+Cass and Indiana. The belfry ends at 31.148 m. The spire starts at 31.624 m, leaving 0.476 m open.
+
+**Acceptance**
+
+Join the octagonal spire to the belfry. Retain the documented 194 ft height despite the shorter printed silhouette. No light through the joint from either street. Use Jevne & Almini, p. 88, and its text.
+
+Record the comparison and what remains uncertain. Keep the October 8 scene date and distinguish reconstruction from contemporary evidence. For a visible change supply the same view before and after on desktop and phone.
+
+Verify Full and Light against the source and rerun the solved camera.
+
+## Image gate
+- `north_presbyterian_church_1871`

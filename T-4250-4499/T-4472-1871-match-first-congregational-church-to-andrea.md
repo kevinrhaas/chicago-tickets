@@ -1,0 +1,37 @@
+---
+id: T-4472
+title: 1871: Match First Congregational Church to Andreas p. 762
+state: open
+epic: RENDERING
+requested_by: owner
+seen: false
+effort: M
+legacy_id: null
+parent: null
+opened: 2026-12-20
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+Owner request, whole-city 1871 photographic review, 20 December 2026. “Go ahead and file and work these, start with 6 tickets in parallel”. Review baseline [235fd0edcb](https://github.com/kevinrhaas/chicago/tree/235fd0edcb/chicago/4d).
+
+West Washington and Ann. The Andreas engraving on p. 762 shows four groups of details still open.
+
+**Acceptance**
+
+Add three dormers per side and the rear dormer, three gabled porches on paired columns, tracery and the star light, plus wider west lancets and basement windows. Check all four against the same street-corner camera. Preserve the uncertainty of the engraving’s scale.
+
+Record the comparison and what remains uncertain. Keep the October 8 scene date and distinguish reconstruction from contemporary evidence. For a visible change supply the same view before and after on desktop and phone.
+
+Verify Full and Light against the source and rerun the solved camera.
+
+## Image gate
+- `first_congregational_church_1871`
