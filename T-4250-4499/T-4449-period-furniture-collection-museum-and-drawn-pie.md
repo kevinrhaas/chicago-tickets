@@ -30,7 +30,7 @@ Kevin, 2026-12-20: "Merge to dev".
 
 **Scope.**
 - 125 generated pieces in `interiors/furniture/generated` and `interiors/furniture/models.json`
-  (`glb`: file, source, credit, size, turn, regions): 1871, 18 from public-domain museum photographs
+  (`glb`: file, source, credit, size, turn, regions): 1871, 22 from public-domain museum photographs
   (Art Institute, Met, Smithsonian) and 49 from AI-drawn references; 1904, 8 museum pieces and 46 drawn.
 - Drawn only on computers (not a phone or the Light tier); the procedural model stays as the fallback.
 - The GLBs (about 65 MB) are fetched from the media host the audio uses (R2, content-addressed
