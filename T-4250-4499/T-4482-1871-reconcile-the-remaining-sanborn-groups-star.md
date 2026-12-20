@@ -1,7 +1,7 @@
 ---
 id: T-4482
 title: 1871: Reconcile the remaining Sanborn groups, starting with sheets 9, 3 and 24
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-20
 closed: null
 pr: null
-claimed_by: null
+claimed_by: 1871 city comparison T-4482 12/20/2026, 5:29:17 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-20T23:29:19.229Z
 decision: null
 decision_answer: null
 ---
