@@ -167,3 +167,26 @@ Before / after, State cars at Madison:
 Phone, before / after:
 
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/2a6f2ee9d5befa413e8cd0c1f6e7e3c2b1d2fde4/evidence/T-4414/cross/mdbm.jpg?raw=true" width="240" alt="phone before"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/2a6f2ee9d5befa413e8cd0c1f6e7e3c2b1d2fde4/evidence/T-4414/cross/mdam.jpg?raw=true" width="240" alt="phone after"> 
+
+### Part 7: Cottage Grove cable cars (PR 3080), 2026-12-20
+
+This covers the acceptance item "cable cars on Cottage Grove ... where the 1893 scene draws them". The scene draws Cottage Grove Avenue from 56th to 67th Street along the Midway's west end, and it was bare.
+
+- Two cable tracks now run the length of the drawn avenue.
+- Four green trains (a grip car and two trailers) run each way. They call at every cross street and at the Midway's Cottage Grove entrance, 20 stops in all.
+- Northbound riders at the Midway walk round the ticket booths and in at the gate, and people come out to ride.
+- You can board, ride, or take the grip and hand it back.
+
+Source: the 1893 Rand McNally guide, pp. 44–45, 238 and 306. Liberty L-1893-cottage-grove-cable-4414.
+
+Before and after, the Midway's Cottage Grove entrance from the air:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/claude/project-thread-g18ls8/evidence/T-4414/cottage/air-before.jpg?raw=true" width="640"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/claude/project-thread-g18ls8/evidence/T-4414/cottage/air-after.jpg?raw=true" width="640">
+
+Before and after, Cottage Grove at 62nd Street:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/claude/project-thread-g18ls8/evidence/T-4414/cottage/street-before.jpg?raw=true" width="640"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/claude/project-thread-g18ls8/evidence/T-4414/cottage/street-after.jpg?raw=true" width="640">
+
+A train at the Midway entrance, riding, and holding the grip:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/claude/project-thread-g18ls8/evidence/T-4414/cottage/midway-gate.jpg?raw=true" width="640"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/claude/project-thread-g18ls8/evidence/T-4414/cottage/ride.jpg?raw=true" width="640"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/claude/project-thread-g18ls8/evidence/T-4414/cottage/grip.jpg?raw=true" width="640">
