@@ -279,3 +279,4 @@ T-4458 — Repair the 1933 Western Midway landing at stair 19 on the 23rd Street
 T-4457 — Reconnect the 1933 Roosevelt viaduct sidewalks to the museum and stadium walks
 T-4463 — Open both 1893 west subway approaches through the Midway fence
 T-4464 — Restore the 1893 Vienna Café and Kilauea frontage below the Ferris Wheel
+T-4465 — Reconstruct the 1893 Lowney chocolate pavilion at the Peristyle
