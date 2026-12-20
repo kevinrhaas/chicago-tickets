@@ -1,7 +1,7 @@
 ---
 id: T-4292
 title: People H06 — Keep multiple nearby faces sharp
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/19/2026, 7:51:39 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T01:51:40.118Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -59,3 +59,5 @@ Integrate behind the independent H05 budget. Repeat the four-person scene, speak
 - `human-skin.js` is unchanged, so the three review libraries stay valid. The hooks live in `photo-face-pages.js`, which exports `setPhotoFaceCapacity()` and `watchPhotoContext()`. `api.photoFaces()` reports the stats for device evidence.
 
 **Still open:** speaker priority is in the cache's API but not wired. Passing the talking flag in `human-skin.js`'s `watchPhotoPage` means rebuilding all three review libraries with their generator. Real-hardware evidence on dev: the four-person scene on a strong desktop with matched views in motion, an upload count across 20 swaps from `api.photoFaces()`, GPU memory with the extra ~17 MB of pages, and a phone shown to stay on one page. Integration with T-4291's people budget. Blending mip changes during a page swap.
+
+**Released 2026-12-20** (claim of run 12/19/2026, 7:51:39 PM CT): Four-page face cache merged in PR #3086; speaker wiring and real-hardware evidence remain
