@@ -50,3 +50,9 @@ The earlier local Prairie fixture reached 99.70% requested detail inside 20 m an
 Repeat the route on the shipped worker path, including real speech start and timeout. Measure queue depth, cold readiness, camera prediction and stale cancellation. H36 owns door occlusion.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h07--t-4293) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H07 progress · 2026-12-20
+
+- PR #3104 merged into dev (cf735b8e): new `js/human-approach.js` ranks the people build queue by the camera's predicted path (in view first, closest approach within 2.5 s, tour hosts brought forward). On Full and Balanced the next nearer level of an approached person is prepared ahead (at most three, only while the queue is quiet); stale queued builds are dropped and stale running ones give up their turn. Light prepares nothing extra.
+- Node model, cold lap at 60 Hz: requested detail inside 20 m 98.83% → 99.69%, stand-in inside 10 m 0 s, queue p95 1. At 3× build cost 94.38% → 97.30%. Gated: `test_people_approach.mjs --quick`, `test_human_approach.mjs`.
+- Still open: tours don't yet feed `setRoute`/`setHosts` (real speech timing); Mac and weak-PC reruns of `measure_people_ready.mjs`; matched before/after views in motion; memory held by prepared levels on Full and Balanced (unmeasured against the 1,275 MB shared ceiling); door occlusion (H36). Acceptance not met; claim released.
