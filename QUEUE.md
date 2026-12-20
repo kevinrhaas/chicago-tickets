@@ -292,9 +292,4 @@ T-4091 — Interiors: First National Bank banking room and Field and Leiter sale
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
 T-4497 — Reconstruct the 1933 Infant Incubators exhibit at Twenty-third Street Plaza from the owner's photograph
 T-4490 — 1871: Keep interior lighting within the phone frame budget
-T-4491 — 1893 Midway walkways at Cottage Grove, the viaduct and the two south gates
-T-4492 — 1893 Stony Island, North entrance and northern pier gate walks
-T-4493 — 1893 Intramural 62nd Street second platform and service approaches
-T-4494 — 1893 South Inlet bank walks at Implements and La Rábida
-T-4495 — 1893 five constrained walks past the Casino, Krupp and northern exhibits
 T-4496 — 1893 Wooded Island sightlines at Hō-ō-den and Horticulture

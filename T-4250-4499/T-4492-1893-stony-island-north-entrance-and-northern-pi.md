@@ -1,7 +1,7 @@
 ---
 id: T-4492
 title: 1893 Stony Island, North entrance and northern pier gate walks
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-20
-closed: null
+closed: 2026-12-20
 pr: 3111
 claimed_by: codex-1893-walks 12/20/2026, 2:54:34 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-20T23:53:25Z
 claimed_run: null
 claimed_at: 2026-12-20T20:54:35.401Z
 decision: null
