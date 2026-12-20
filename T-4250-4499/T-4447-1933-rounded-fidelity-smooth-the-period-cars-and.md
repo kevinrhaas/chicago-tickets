@@ -1,7 +1,7 @@
 ---
 id: T-4447
 title: 1933 rounded fidelity: smooth the period cars and every faceted thing that should be round
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-19
-closed: null
+closed: 2026-12-20
 pr: 3093
 claimed_by: run 12/19/2026, 7:15:28 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-20T10:23:27Z
 claimed_run: null
 claimed_at: 2026-12-20T01:15:29.291Z
 decision: null

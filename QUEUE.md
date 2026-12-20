@@ -271,6 +271,4 @@ T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4407 — 1893: everything that carried people moves, and visitors can board it and drive it
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
 T-4441 — 1893 round four: the fair's trains heard, Wooded Island globes, the Illinois's searchlights, lit halls, a shaded fire portrait
-T-4447 — 1933 rounded fidelity: smooth the period cars and every faceted thing that should be round
-T-4451 — 1933 textures: every solid surface carries a real material texture, no flat colour
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
