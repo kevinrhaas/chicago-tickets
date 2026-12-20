@@ -33,5 +33,11 @@ They are held in `tools/people_motion_baseline.json`, so the gate stops them gro
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
 
-- [ ] `node tools/qa_people_motion_cpu.mjs --check` finds 0 pose errors on these walks at 30 and 120 Hz, and `tools/people_motion_baseline.json` is lowered to match.
-- [ ] The cause of each snap is named. Other figures' walks and `test_human_stalls.mjs`'s per-frame digest change only where the fix explains it.
+- [x] `node tools/qa_people_motion_cpu.mjs --check` finds 0 pose errors on these walks at 30 and 120 Hz, and `tools/people_motion_baseline.json` is lowered to match.
+- [x] The cause of each snap is named. Other figures' walks and `test_human_stalls.mjs`'s per-frame digest change only where the fix explains it.
+
+## Done · 2026-12-20
+
+- PR #3103 merged into dev (115cb3ff). Causes: the skirt solver's hard hem/waist hand-off (now a shared band), the push carrying the wrist past the arm's reach (now swings at the shoulder), a leg sample's first push at full depth (now at most 8× its movement), and a push direction that followed only the deepest probe (now depth²-weighted).
+- `qa_people_motion_cpu.mjs --check` finds 0 pose errors on all eight walks at 30 and 120 Hz; baseline lowered (glessner@120 4→0, private@120 1→0). Re-run after merging current dev (with #3104): still 0, test_human_stalls passes.
+- Not part of this ticket's acceptance, noted for the people review: nobody has watched the coats and hands at quarter speed in the browser or on a 120 Hz device; the private's coat tails still open 6.2 cm in one frame on his start; the cloth's 30 Hz panel steps are unchanged.
