@@ -271,6 +271,7 @@ T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4407 — 1893: everything that carried people moves, and visitors can board it and drive it
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
+T-4461 — Place eleven 1933 exhibition walk endpoints outside the viewing clearance
 T-4460 — Refit the 1933 Oriental Village promenade bend on walk 242
 T-4459 — Clear the 1933 Midway washrooms passage beside the scenic railway
 T-4458 — Repair the 1933 Western Midway landing at stair 19 on the 23rd Street steel walk
