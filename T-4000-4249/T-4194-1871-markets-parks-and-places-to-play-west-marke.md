@@ -56,3 +56,56 @@ Built in PR 3036 (docs/RESEARCH/markets-parks-1871-4194): West Market Hall in Ra
 | Skating hall | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4194/before_washington_skating_park_hall.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4194/after_washington_skating_park_hall.jpg) |
 | Dry dock | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4194/before_doolittle_dry_dock.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4194/after_doolittle_dry_dock.jpg) |
 | Ship yard | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4194/before_miller_bros_ship_yard.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4194/after_miller_bros_ship_yard.jpg) |
+
+## Follow-up 2026-12-20 (PR 3059)
+
+Kevin picked five leftovers on 2026-12-19 and then said "Keep going". Built in PR 3059 (merged to dev as 30a3a09b8):
+
+- **Hay loads and hay scales at the Haymarket.** 13 parked farm wagons on Randolph carry hay loads. The city weigher's platform and scale house (`haymarket_hay_scales_1871`) come from the Common Council Proceedings, 24 Aug 1868, pp. 182-183 ("city weigher's scales ... near Union street"). They stand off the drawn street and rails.
+- **COUCH on the Couch tomb.** A lettered board on the attic's north face, from Burley's photographs. When the lettering was cut is not known (L-1871-couch-lettering-4194).
+- **Catholic Cemetery.** 255 mounds and 226 markers: wood crosses, stone crosses and monuments, from Pinkerton 1878 and Hidden Truths. Round 3 added the graveled walks, a ten-foot thoroughfare (Pinkerton p. 84) and 14 arborvitae in 7 family lots (pp. 80, 85) (L-1871-catholic-cemetery-finish-4194). The vault and the Dearborn Street gateway are not drawn: only Hidden Truths places them, and nothing shows what they looked like.
+- **Washington Skating Park ice ground: researched, not drawn.** There is no notice of the park after Feb 1867, so it is recorded as an exclusion with the three Tribune sources.
+- Still open: whether the Haymarket stood "in the middle of the street" (Hidden Truths p. 9 vs p. 12). The chicago.gov PDF could not be fetched from the cloud.
+
+### Haymarket hay loads and scales
+| | Before | After |
+|---|---|---|
+| Wagon close | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/hw1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/hw2.png?raw=true" alt="after" width="400"> |
+| Wagons | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/hr1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/hr2.png?raw=true" alt="after" width="400"> |
+| Scales | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/hs1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/hs2.png?raw=true" alt="after" width="400"> |
+| Scales, phone | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/hp1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/hp2.png?raw=true" alt="after" width="400"> |
+
+### COUCH lettering
+| | Before | After |
+|---|---|---|
+| Front | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/cf1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/cf2.png?raw=true" alt="after" width="400"> |
+| Front, phone | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/cp1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/cp2.png?raw=true" alt="after" width="400"> |
+| Rear | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/cr1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/cr2.png?raw=true" alt="after" width="400"> |
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/cz.png?raw=true" alt="attic zoom" width="400">
+
+### Catholic Cemetery graves
+| | Before | After |
+|---|---|---|
+| Low | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/gl1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/gl2.png?raw=true" alt="after" width="400"> |
+| Graves | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/gg1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/gg2.png?raw=true" alt="after" width="400"> |
+| Cemetery | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/gc1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/gc2.png?raw=true" alt="after" width="400"> |
+| Low, phone | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/gp1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4194/gp2.png?raw=true" alt="after" width="400"> |
+
+### Catholic Cemetery walks and arborvitae
+| | Before | After |
+|---|---|---|
+| Low | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4194/cl1.png?raw=true" alt="x" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4194/cl2.png?raw=true" alt="x" width="400"> |
+| Graves | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4194/cg1.png?raw=true" alt="x" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4194/cg2.png?raw=true" alt="x" width="400"> |
+| Low, phone | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4194/cm1.png?raw=true" alt="x" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4194/cm2.png?raw=true" alt="x" width="400"> |
+
+Round 4, same PR:
+
+- **Ogden's Grove.** A fenced grove at Clybourn and Willow with its hall and saloon. Edwards 1871 lists "Ogden's Grove Hall and saloon, 415 and 417 Clybourn av." The hall's form is reconstructed (L-1871-ogdens-grove-4194). Wright's Grove lies past the scene edge.
+
+### Ogden's Grove
+| | Before | After |
+|---|---|---|
+| Grove and hall | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4194/og1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4194/og2.png?raw=true" alt="after" width="400"> |
+| From Clybourn | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4194/os1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4194/os2.png?raw=true" alt="after" width="400"> |
+| Phone | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4194/om1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4194/om2.png?raw=true" alt="after" width="400"> |
+

@@ -59,3 +59,44 @@ Built in PR 3036 (docs/RESEARCH/institutions-1871-4193): Home for the Friendless
 | St. Bridget's | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4193/before_st_bridgets.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4193/after_st_bridgets.jpg) |
 | Good Shepherd | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4193/before_house_of_the_good_shepherd.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4193/after_house_of_the_good_shepherd.jpg) |
 | Phone, Grace Church | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4193/before_grace_episcopal_phone.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4193/after_grace_episcopal_phone.jpg) |
+
+## Follow-up 2026-12-20 (PR 3059)
+
+Round 3 after Kevin's "Keep going", merged to dev in PR 3059 (30a3a09b8):
+
+- **Upstairs rooms on the building cards.** A reviewed `ROOMS` list in `tools/build_1871_occupancy.py`, each line read on Edwards' 1871 page images. 30 of 45 are placed: Bryant & Stratton, Dyhrenfurth's, the Law Department, the College of Pharmacy, Bennett College, the Brainard Free Dispensary, the Chicago Library Association, four baths, the banks and trust companies, the clearing house and the telegraph offices. Each card gets a "rooms and offices" row. The 15 not placed each carry a reason (L-1871-rooms-4193).
+- **Three academies built** from the page images (Edwards p. 48): the Prairie Avenue Seminary (821 Prairie), the Christian Brothers' academy (99 Van Buren, at Fourth Avenue) and the Academy of the Holy Name (295-297 Huron, a separate building per Andreas p. 404). Dearborn Seminary's number reads 985 (L-1871-academies-4193).
+
+### Rooms on the cards
+| | Before | After |
+|---|---|---|
+| Brainard Dispensary | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4193/ra1.png?raw=true" alt="x" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4193/ra2.png?raw=true" alt="x" width="400"> |
+| Commercial College | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4193/rb1.png?raw=true" alt="x" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4193/rb2.png?raw=true" alt="x" width="400"> |
+| Bennett College | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4193/rc1.png?raw=true" alt="x" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4193/rc2.png?raw=true" alt="x" width="400"> |
+| Dispensary, phone | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4193/rp1.png?raw=true" alt="x" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4193/rp2.png?raw=true" alt="x" width="400"> |
+
+### Academies
+| | Before | After |
+|---|---|---|
+| Christian Brothers | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4193/ac1.png?raw=true" alt="x" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4193/ac2.png?raw=true" alt="x" width="400"> |
+| Prairie Ave Seminary | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4193/ap1.png?raw=true" alt="x" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4193/ap2.png?raw=true" alt="x" width="400"> |
+| Holy Name | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4193/ah1.png?raw=true" alt="x" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4193/ah2.png?raw=true" alt="x" width="400"> |
+| Christian Brothers, phone | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4193/am1.png?raw=true" alt="x" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4193/am2.png?raw=true" alt="x" width="400"> |
+
+Round 4, same PR:
+
+- **Church of the Messiah.** Rebuilt from two John Carbutt stereographs (Getty, public domain), with the photo match reading `matches`. It moved to Wabash Avenue at Hubbard Court, where Andreas and Edwards put it, and survives the fire. SS. Peter and Paul, Sinai, the Immaculate Conception and the convents stay massings because no 1871 picture of them was found (L-1871-churches-pictures-4193-r4).
+
+### Church of the Messiah
+| | Before | After |
+|---|---|---|
+| Front | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4193/mf1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4193/mf2.png?raw=true" alt="after" width="400"> |
+| Wabash Avenue | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4193/mw1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4193/mw2.png?raw=true" alt="after" width="400"> |
+| Old spot, North Side | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4193/mo1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4193/mo2.png?raw=true" alt="after" width="400"> |
+| Phone | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4193/mm1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4193/mm2.png?raw=true" alt="after" width="400"> |
+
+Carbutt's stereograph (public domain, Getty) and the match:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4193/mp.png?raw=true" alt="period" width="400">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4193/ms.png?raw=true" alt="match" width="400">
+

@@ -60,3 +60,32 @@ Built in PR 3036 (docs/RESEARCH/downtown-1871-4192): Lind Block (fire survivor, 
 | Republic Life | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4192/before_republic-life.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4192/after_republic-life.jpg) |
 | LaSalle named blocks | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4192/before_lasalle-blocks.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4192/after_lasalle-blocks.jpg) |
 | Phone, Lind Block | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4192/before_lind-block-mobile.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4192/after_lind-block-mobile.jpg) |
+
+## Follow-up 2026-12-20 (PR 3059)
+
+Round 3 after Kevin's "Keep going", merged to dev in PR 3059 (30a3a09b8):
+
+- **City-record halls lettered.** The Masonic Temple (85-87 Dearborn), Wheeler's, McKee's, Bowen's, McCormick's and the Shepard Building are lettered on new lettering-only faces, where a corner or a "between" places them. Blake's, Scammon's and Tyler's are in the data with no front to letter. Light Guard Hall, Walker's Block and the others are listed with the reason each was left out (L-1871-block-names-4192-r3).
+- The banks, trust companies and telegraph offices upstairs are named on their buildings' cards (see T-4193).
+
+### Halls
+| | Before | After |
+|---|---|---|
+| Masonic Temple | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4192/hm1.png?raw=true" alt="x" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4192/hm2.png?raw=true" alt="x" width="400"> |
+| Randolph east of Wabash | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4192/hr1.png?raw=true" alt="x" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4192/hr2.png?raw=true" alt="x" width="400"> |
+| Wheeler's | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4192/hw1.png?raw=true" alt="x" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4192/hw2.png?raw=true" alt="x" width="400"> |
+| Masonic Temple, phone | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4192/hp1.png?raw=true" alt="x" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b5cad90b794afd23d72701cdd2c37f8e40fc8e45/evidence/T-4192/hp2.png?raw=true" alt="x" width="400"> |
+
+Round 4, same PR:
+
+- **Newspaper offices and small hotels.** A second reviewed list, read line by line on Edwards' 1871 page images (pp. 1030-1031 and 1053-1054), puts 43 newspaper offices and four hotels on their buildings' cards. That includes seven dailies: the Evening Journal, Evening Mail, Evening Post, Union, Republican, Journal of Commerce and Die Freie Presse. The 95 lines not placed each carry a reason (L-1871-offices-4192-r4).
+- Rooms whose address reaches only a structure drawn in place of a generated building are now listed as not placed, with that structure named. That moved 11 of round 3's rooms.
+
+### Newspaper offices and hotels on the cards
+| | Before | After |
+|---|---|---|
+| 106 Madison: Evening Mail, Evening Post, Union | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4192/pp1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4192/pp2.png?raw=true" alt="after" width="400"> |
+| Schall's House, Randolph | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4192/ph1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4192/ph2.png?raw=true" alt="after" width="400"> |
+| Shepard Building | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4192/ps1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4192/ps2.png?raw=true" alt="after" width="400"> |
+| Phone | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4192/pm1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4192/pm2.png?raw=true" alt="after" width="400"> |
+

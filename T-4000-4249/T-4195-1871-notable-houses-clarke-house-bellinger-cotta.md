@@ -51,3 +51,7 @@ Built in PR 3036 (docs/RESEARCH/houses-1871-4195): Clarke House from HABS IL-135
 | McCagg | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4195/before_mccagg.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4195/after_mccagg.jpg) |
 | W. B. Ogden | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4195/before_wb-ogden.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4195/after_wb-ogden.jpg) |
 | Phone, Clarke House | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4195/before_clarke_phone.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-4195/after_clarke_phone.jpg) |
+
+## Follow-up 2026-12-20 (PR 3059)
+
+McCormick's residence was searched again in round 4. Andreas p. 747 shows it was Cyrus H. McCormick's, but no period source gives its street, so it stays in exclusions with the search recorded in docs/RESEARCH/houses-1871-4195. Nothing changed on screen, so there are no pictures.

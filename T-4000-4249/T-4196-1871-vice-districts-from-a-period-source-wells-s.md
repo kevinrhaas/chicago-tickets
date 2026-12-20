@@ -47,3 +47,27 @@ Build from pictures where they exist (Andreas engravings, CHM, Newberry, bird's-
 
 Searched in PR 3036 (docs/RESEARCH/vice-1871-4196/README.md); nothing drawn. Conley's Patch and Wells Street are placed only as areas or streets (Andreas pp. 719-720, Colbert); no period hit for Lou Harper's, the Hairtrigger Block or Cap Hyman; Carrie Watson's at 441 S. Clark is sourced (Tribune 22 Jan 1871 p. 4, Edwards 1871) but the town's card layer does not reach that front. The Sands (razed 1857) added to exclusions. No pictures: nothing changed on screen.
 
+
+## Follow-up 2026-12-20 (PR 3059)
+
+**441 South Clark** now has a factual named front (merged to dev in PR 3059 as 30a3a09b8). The reviewed directory listing puts C. V. Watson's boarding house on the east side of Clark between Polk and Taylor, and the card says so. The later-years row cites Stead 1894 p. 444 and Asbury 1940. No residents are placed there (L-1871-vice-4196). The card is factual and has nothing explicit in it.
+
+### 441 South Clark
+| | Before | After |
+|---|---|---|
+| Front | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4196/kf1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4196/kf2.png?raw=true" alt="after" width="400"> |
+| Card | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4196/kc1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4196/kc2.png?raw=true" alt="after" width="400"> |
+| Card rows | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4196/kr1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4196/kr2.png?raw=true" alt="after" width="400"> |
+| Card, phone | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4196/kp1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/846ba90d6ee438e5b035b4e0e0aa9073f2a3724c/evidence/T-4196/kp2.png?raw=true" alt="after" width="400"> |
+
+Round 4, same PR:
+
+- **Conley's Patch.** Andreas and Colbert & Chamberlin describe low wooden buildings from Monroe to south of Adams, Market to Wells, so the 94 brick commercial kit buildings there are now frame. The card text stays factual (L-1871-conleys-patch-4196).
+
+### Conley's Patch
+| | Before | After |
+|---|---|---|
+| From above | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4196/cp1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4196/cp2.png?raw=true" alt="after" width="400"> |
+| Street | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4196/cs1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4196/cs2.png?raw=true" alt="after" width="400"> |
+| Phone | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4196/cq1.png?raw=true" alt="before" width="400"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/94631c7185ba65fdd783d9607f0115555851614c/evidence/T-4196/cq2.png?raw=true" alt="after" width="400"> |
+
