@@ -23,4 +23,6 @@ decision_answer: null
 
 Unify the 1933 Florida Show tank and grandstands and clear the huts from the seating.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** The Florida Show has one walkable U, one active tank and one set of animals. Keep the hut footprints and palm trunks off the tiers, keep the separate high dive, and verify the ground plan at Full and Light. Walk up and down the nine rows and check both views across the tank.
+
+Evidence and scope in T-4454. The scene date is July 1, 1933.

@@ -23,4 +23,6 @@ decision_answer: null
 
 Reconnect the 1933 Roosevelt viaduct sidewalks to the museum and stadium walks.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Connect the museum and Inner Drive stadium walks through the Roosevelt viaduct fill. Verify both approaches and the sidewalk joins without opening a hole in the fill. Follow the survey line and any baked bends on foot in both directions at Full and Light. Keep normal body, terrain, stair and façade constraints. Preserve the route names and the earlier audit IDs.
+
+Evidence and scope in T-4454. The scene date is July 1, 1933.
