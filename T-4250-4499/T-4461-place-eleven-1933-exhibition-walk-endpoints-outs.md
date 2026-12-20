@@ -1,7 +1,7 @@
 ---
 id: T-4461
 title: Place eleven 1933 exhibition walk endpoints outside the viewing clearance
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-20
-closed: null
+closed: 2026-12-20
 pr: 3107
 claimed_by: run 12/20/2026, 1:18:25 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-20T22:09:19Z
 claimed_run: null
 claimed_at: 2026-12-20T19:18:26.759Z
 decision: null

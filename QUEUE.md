@@ -292,11 +292,6 @@ T-4407 — 1893: everything that carried people moves, and visitors can board it
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
 T-4462 — Unify the 1933 Florida Show tank and grandstands and clear the huts from the seating
-T-4461 — Place eleven 1933 exhibition walk endpoints outside the viewing clearance
-T-4460 — Refit the 1933 Oriental Village promenade bend on walk 242
-T-4459 — Clear the 1933 Midway washrooms passage beside the scenic railway
-T-4458 — Repair the 1933 Western Midway landing at stair 19 on the 23rd Street steel walk
-T-4457 — Reconnect the 1933 Roosevelt viaduct sidewalks to the museum and stadium walks
 T-4490 — 1871: Keep interior lighting within the phone frame budget
 T-4491 — 1893 Midway walkways at Cottage Grove, the viaduct and the two south gates
 T-4492 — 1893 Stony Island, North entrance and northern pier gate walks

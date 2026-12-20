@@ -1,7 +1,7 @@
 ---
 id: T-4457
 title: Reconnect the 1933 Roosevelt viaduct sidewalks to the museum and stadium walks
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-20
-closed: null
+closed: 2026-12-20
 pr: 3107
 claimed_by: run 12/20/2026, 1:18:25 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-20T22:09:19Z
 claimed_run: null
 claimed_at: 2026-12-20T19:18:26.757Z
 decision: null
