@@ -1,7 +1,7 @@
 ---
 id: T-4304
 title: People H18 — Reduce repeated faces within a street
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/19/2026, 7:51:46 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T01:51:47.242Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -57,3 +57,5 @@ After H02, sample ten seeded routes per era. Count complete face, build, wardrob
 - Identity, age, sex and height hold across reloads, distances and second outfits (`tools/test_street_faces.mjs`). The historical portrait library was rebuilt, because it pins `human-variation.js`; its textures are byte-identical.
 
 **Still open:** matched before and after views in motion, with browser or hardware evidence (T-4288's review set). Faces still repeat where a reference pool runs out; widening across pools is a depiction decision. Boot bytes with the 11.6 KB table were not re-measured. Any later change to `human-variation.js`, `human-skin.js`, `human-looks.js` or `human-hair-styles.js` needs `historical_photo_faces.py --all` and `photo_face_runtime.mjs` rerun.
+
+**Released 2026-12-20** (claim of run 12/19/2026, 7:51:46 PM CT): Street face table merged in PR #3087; views in motion and hardware evidence remain
