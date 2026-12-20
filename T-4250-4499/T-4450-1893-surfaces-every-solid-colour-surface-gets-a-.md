@@ -23,7 +23,6 @@ decision_answer: null
 
 1893 surfaces: every solid-colour surface gets a material (wood, brick, stone, iron, paint, shingle).
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
 
 Kevin, 2026-12-20 (thread "Make 1893 surfaces look real"): "Do a sweep of the textures in 1893 anything that is solid color those things don't seem very real". And (1933 thread, same day): "It would seem to me that any solid surface would have a texture".
 
