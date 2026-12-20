@@ -21,6 +21,10 @@ decision: null
 decision_answer: null
 ---
 
-1871: Keep interior lighting within the phone frame budget.
+Owner request, 20 December 2026. “failing test is the 1871 lighting benchmark, is this being fixed? If not please do”
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Pass the existing T-4072 tests in tools/test_interiors_light.mjs. Keep the 35 buildings, fourfold CPU throttle, 1 ms slice, 300-frame phone limit, 120-frame page limit and 3.05 ms limit on a frame of lighting work. Preserve the existing lighting, memory and critic-anchor checks. Check the packed textures against the general irradiance calculation.
+
+On dev at 8f99c5355f, the benchmark reached 331 phone frames and 30.03 ms for the page measurement on this shared machine. Record both numbers separately on retest.
