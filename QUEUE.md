@@ -299,8 +299,3 @@ T-4459 — Clear the 1933 Midway washrooms passage beside the scenic railway
 T-4458 — Repair the 1933 Western Midway landing at stair 19 on the 23rd Street steel walk
 T-4457 — Reconnect the 1933 Roosevelt viaduct sidewalks to the museum and stadium walks
 T-4463 — Open both 1893 west subway approaches through the Midway fence
-T-4464 — Restore the 1893 Vienna Café and Kilauea frontage below the Ferris Wheel
-T-4465 — Reconstruct the 1893 Lowney chocolate pavilion at the Peristyle
-T-4466 — Rebuild the 1893 Choral Hall lagoon portico and stairways
-T-4467 — Restore the 1893 Merchant Tailors portico and private landing
-T-4468 — Give the 1893 Horticultural Building glass dome visible depth
