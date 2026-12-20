@@ -23,4 +23,10 @@ decision_answer: null
 
 Building a figure must not change its shared GLTF source.
 
+Found while working T-4325 (People H40, PR #3091). Two runs of `tools/test_human_stalls.mjs` on the same parsed GLTFs diverge from frame 1, while runs on fresh parses are deterministic. So building a figure writes into pieces of the shared GLTF it was cloned from, and the next figure built from that source starts from a changed copy. Find which build step writes to the source (`humans.js` build phases: clone, variation, looks, measure, hair, dress, finish) and make it work on the clone.
+
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+- [ ] Building any number of figures from one parsed GLTF leaves that GLTF's bytes, bone transforms and morph weights unchanged, checked by a gate test.
+- [ ] Two runs of the busy-street test on the same parsed GLTFs give the same per-frame digest as two runs on fresh parses.
+- [ ] Figures already on dev look the same: visible IDs, poses and morphs match dev's per-frame digest, or each difference is explained.
