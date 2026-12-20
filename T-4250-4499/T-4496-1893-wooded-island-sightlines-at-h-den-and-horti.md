@@ -1,7 +1,7 @@
 ---
 id: T-4496
 title: 1893 Wooded Island sightlines at Hō-ō-den and Horticulture
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-20
 closed: null
-pr: null
+pr: 3112
 claimed_by: codex-1893-island 12/20/2026, 2:54:37 PM CT
 blocked_on: null
 needs_bake: false
