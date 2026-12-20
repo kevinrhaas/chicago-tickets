@@ -36,3 +36,23 @@ The four lamps (gasolier, hanging lamp, bracket lamp, lantern) are drawn by the 
 - Each of the seven appears in some 1871 houses and not in every room (probe of 41 houses).
 - Seats face the room (test_interiors_models), interiors tests green, walk and clearances held.
 - Gate green; phone keeps the procedural models.
+
+**Completion note (2026-12-20, PR #3094).** Seven pieces placed: loveseat, parlour organ, footstool (parlour),
+high chair (dining room), cradle (chamber), coffee mill (kitchen table or counter), washboard (wash room).
+Furnishing groups now carry a per-house `chance`, so not every parlour gets an organ. Counts in 41 probed
+houses: coffee mill 35, footstool 26, washboard 19, cradle 16, high chair 9, organ 6, loveseat 5. Before and after:
+
+![parlour](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4453/parlor-ba.jpg?raw=true)
+
+![cradle](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4453/cradle-ba.jpg?raw=true)
+
+![organ](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4453/organ.jpg?raw=true)
+
+![high chair](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4453/highchair.jpg?raw=true)
+
+![coffee mill](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4453/mill.jpg?raw=true)
+
+![washboard](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4453/washboard.jpg?raw=true)
+
+Leftover: the four lamps from that set (gasolier, hanging lamp, bracket lamp, lantern) were not placed,
+because the lighting code (lamp-draw.mjs) draws the lamps.
