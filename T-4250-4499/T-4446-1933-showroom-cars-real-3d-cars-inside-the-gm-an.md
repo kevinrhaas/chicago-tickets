@@ -32,3 +32,25 @@ Kevin, 2026-12-20 00:05Z, with a screenshot of the General Motors Buick showroom
 ## Acceptance
 
 The showroom cars are 3D period cars standing inside, seen through the glass by day and at night, on desktop and at 390x780, with before and after pictures. No new image files.
+
+## Completion (PR 3081)
+
+The flat painted cars are gone. Each General Motors showroom bay is now a lit room 7.2 m deep behind clear glass, and the Cadillac–La Salle, Chevrolet, Oldsmobile and Buick bays each show two 3D period sedans on round stands. Chrysler's round showroom and its terrace bays have 3D cars inside as well. At night the rooms glow under their ceiling lights, and the blue striped pane pattern is gone. On Light this costs one extra draw call and about 8.5k triangles. Liberty: L-1933-motor-showrooms-4446.
+
+**BUICK window at 390×780, night (Kevin's view): before | after**
+
+![before](https://github.com/kevinrhaas/chicago-evidence/blob/524efa2224a5a838a069c70c8b714c9b13c14703/evidence/T-4446/b-bk-n.jpg?raw=true) ![after](https://github.com/kevinrhaas/chicago-evidence/blob/524efa2224a5a838a069c70c8b714c9b13c14703/evidence/T-4446/a-bk-n.jpg?raw=true)
+
+**Same view by day: before | after**
+
+![before](https://github.com/kevinrhaas/chicago-evidence/blob/524efa2224a5a838a069c70c8b714c9b13c14703/evidence/T-4446/b-bk-d.jpg?raw=true) ![after](https://github.com/kevinrhaas/chicago-evidence/blob/524efa2224a5a838a069c70c8b714c9b13c14703/evidence/T-4446/a-bk-d.jpg?raw=true)
+
+**General Motors front at night: before, then after**
+
+![before](https://github.com/kevinrhaas/chicago-evidence/blob/524efa2224a5a838a069c70c8b714c9b13c14703/evidence/T-4446/b-gm-n.jpg?raw=true)
+![after](https://github.com/kevinrhaas/chicago-evidence/blob/524efa2224a5a838a069c70c8b714c9b13c14703/evidence/T-4446/a-gm-n.jpg?raw=true)
+
+**Chrysler round showroom at night: before, then after**
+
+![before](https://github.com/kevinrhaas/chicago-evidence/blob/524efa2224a5a838a069c70c8b714c9b13c14703/evidence/T-4446/b-ch-rg-n.jpg?raw=true)
+![after](https://github.com/kevinrhaas/chicago-evidence/blob/524efa2224a5a838a069c70c8b714c9b13c14703/evidence/T-4446/a-ch-rg-n.jpg?raw=true)
