@@ -1,7 +1,7 @@
 ---
 id: T-4462
 title: Unify the 1933 Florida Show tank and grandstands and clear the huts from the seating
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-20
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/20/2026, 7:25:01 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-20T13:25:02.575Z
 decision: null
 decision_answer: null
 ---
