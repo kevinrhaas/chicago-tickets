@@ -1,7 +1,7 @@
 ---
 id: T-4497
 title: Reconstruct the 1933 Infant Incubators exhibit at Twenty-third Street Plaza from the owner's photograph
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-20
 closed: null
-pr: null
+pr: 3110
 claimed_by: run 12/20/2026, 4:18:36 PM CT
 blocked_on: null
 needs_bake: false
