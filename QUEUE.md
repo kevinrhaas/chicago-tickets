@@ -297,4 +297,3 @@ T-4460 — Refit the 1933 Oriental Village promenade bend on walk 242
 T-4459 — Clear the 1933 Midway washrooms passage beside the scenic railway
 T-4458 — Repair the 1933 Western Midway landing at stair 19 on the 23rd Street steel walk
 T-4457 — Reconnect the 1933 Roosevelt viaduct sidewalks to the museum and stadium walks
-T-4463 — Open both 1893 west subway approaches through the Midway fence
