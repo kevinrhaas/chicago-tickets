@@ -47,3 +47,12 @@ The export inventory covers all 140 non-fixture GLBs. Only the driver and Bardwe
 Preserve the garment fit. Measure GPU time and upload reuse before changing the retained pieces. Run ten loops, count duplicate uploads and verify that memory plateaus within 5%.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h41--t-4326) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H41 progress · 2026-12-20
+
+[PR #3090](https://github.com/kevinrhaas/chicago/pull/3090) merged into dev. It adds the measurement half; nothing in the figures changed yet.
+
+- `tools/human_lod_cost_report.mjs --check` costs all 140 non-fixture GLBs and is in the gate. Every coarser level costs less, except the driver and Bardwell LOD3. Those two are measured exceptions in `data/humans/lod-cost-exceptions.json`.
+- `tools/human_upload_ledger.mjs` runs ten laps past all 35 figures with a modelled GPU. Memory levels off within 0.00% after the warm-up lap, and no picture is held twice. 2,768 identical geometry buffers (15.07 MiB) are held twice, and 81.12 MiB is uploaded again each lap after PARK_S.
+
+**Still open:** share identical immutable geometry in `createHumanAssets` (index, uv, skinIndex, skinWeight). Decide whether the re-upload churn is acceptable on phones. Lower the driver and Bardwell LOD3 garments through a new admitted retention recipe that keeps the fit. Measure GPU time per level in a real browser. The ledger does not run the cloth, variation, hair or hat passes.
