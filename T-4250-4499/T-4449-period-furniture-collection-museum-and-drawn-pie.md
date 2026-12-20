@@ -1,7 +1,7 @@
 ---
 id: T-4449
 title: Period-furniture collection: museum and drawn pieces made 3D for the 1871 and 1904 rooms
-state: review
+state: done
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-19
-closed: null
+closed: 2026-12-19
 pr: 3085
 claimed_by: run 12/19/2026, 7:34:18 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-20T04:33:09Z
 claimed_run: null
 claimed_at: 2026-12-20T01:34:19.750Z
 decision: null
