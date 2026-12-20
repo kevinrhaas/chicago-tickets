@@ -1,7 +1,7 @@
 ---
 id: T-4459
 title: Clear the 1933 Midway washrooms passage beside the scenic railway
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-20
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/20/2026, 7:24:56 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-20T13:24:58.082Z
 decision: null
 decision_answer: null
+group: T-4457,T-4458,T-4459,T-4460,T-4461
 ---
 
 Clear the 1933 Midway washrooms passage beside the scenic railway.
