@@ -300,3 +300,4 @@ T-4457 — Reconnect the 1933 Roosevelt viaduct sidewalks to the museum and stad
 T-4490 — 1871: Keep interior lighting within the phone frame budget
 T-4491 — 1893 Midway walkways at Cottage Grove, the viaduct and the two south gates
 T-4492 — 1893 Stony Island, North entrance and northern pier gate walks
+T-4493 — 1893 Intramural 62nd Street second platform and service approaches
