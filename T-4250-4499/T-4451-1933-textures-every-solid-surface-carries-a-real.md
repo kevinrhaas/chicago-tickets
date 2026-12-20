@@ -1,7 +1,7 @@
 ---
 id: T-4451
 title: 1933 textures: every solid surface carries a real material texture, no flat colour
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-19
 closed: null
-pr: null
+pr: 3093
 claimed_by: run 12/19/2026, 8:51:09 PM CT
 blocked_on: null
 needs_bake: false
