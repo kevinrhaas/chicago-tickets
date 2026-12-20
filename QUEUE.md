@@ -273,6 +273,4 @@ T-4091 — Interiors: First National Bank banking room and Field and Leiter sale
 T-4441 — 1893 round four: the fair's trains heard, Wooded Island globes, the Illinois's searchlights, lit halls, a shaded fire portrait
 T-4447 — 1933 rounded fidelity: smooth the period cars and every faceted thing that should be round
 T-4451 — 1933 textures: every solid surface carries a real material texture, no flat colour
-T-4450 — 1893 surfaces: every solid-colour surface gets a material (wood, brick, stone, iron, paint, shingle)
-T-4452 — 1893 round shapes: anything meant to be round that reads faceted or blocky is smoothed
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
