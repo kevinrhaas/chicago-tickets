@@ -1,7 +1,7 @@
 ---
 id: T-4291
 title: People H05 — Give strong desktops independent people settings
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 7:08:28 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T13:08:29.089Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4291,T-4455,T-4456
 ---
 
 ## H05 · Give strong desktops independent people settings
@@ -58,3 +57,5 @@ Rebase the restoration fix after the H01 baseline. Test live toggles, memory rel
 PR [#3101](https://github.com/kevinrhaas/chicago/pull/3101) merged into dev (b2277a3b). With Ultra on a strong, non-touch computer, people are drawn by `PEOPLE_ULTRA` (LOD bands 18/45/90 m, shadows and every-frame pose to 45 m, more groomed heads). Who is drawn and where is unchanged. Phones, touch devices, headsets, Balanced/Light and XR never opt in and report why. Turning Ultra off restores Full exactly and frees the Ultra-only levels at once. The active budget is exposed as `humanPeopleBudget(tier)`, `layer.peopleBudget` and `__chicago4d.peopleBudget`. Gated by `tools/test_people_ultra_budget.mjs` (off-Ultra frames match a Full-only twin over 5,000+ frames).
 
 Acceptance stays open: A/B on a real strong desktop at identical camera, roster and time; measured memory plateau after switching back; matched before/after views in motion. The PEOPLE_ULTRA numbers are a first setting, not a calibration. Claim released.
+
+**Released 2026-12-20** (claim of run 12/20/2026, 7:08:28 AM CT): H05 Ultra people budget merged in #3101; hardware A/B, memory plateau and visual evidence remain
