@@ -270,3 +270,4 @@ T-4407 — 1893 Intramural trains run between stations with riders
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
 T-4441 — 1893 round four: the fair's trains heard, Wooded Island globes, the Illinois's searchlights, lit halls, a shaded fire portrait
 T-4446 — 1933 showroom cars: real 3D cars inside the GM and Chrysler showrooms behind glass, not flat cutouts
+T-4447 — 1933 rounded fidelity: smooth the period cars and every faceted thing that should be round
