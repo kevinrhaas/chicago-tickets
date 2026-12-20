@@ -37,11 +37,17 @@ Kevin 2026-12-19 18:10Z (thread "Add 1893 sound and night lights"): "Keep going"
 
 ## Completion (PR #3071)
 
-The fair's trains are heard while they move, from the train itself: the Intramural, the Alley L's steam, the IC suburban trains and the cable cars, all on hosted recordings (run 50522884586). The Wooded Island has 101 lamp posts with coloured globes along its main paths (Barrett pp. 7-8). The battleship Illinois herself is drawn by T-4439 (PR 3064); her two searchlights (Barrett p. 455) and ten Ardois lanterns are hung on that ship's frame (illinois-lights-1893.js), wired in once 3064 lands, when her night pictures are retaken. The halls' lamps glow inside their windows and glass roofs, brighter where Barrett (pp. 36-39) gives more light per square foot. The Washington fire portrait is shaded with spaced amber lances under its bright outline. Liberties: L-1893-trains-heard-4441, L-1893-island-lamps-4441, L-1893-battleship-illinois-4441, L-1893-hall-lamps-4441, L-1893-fire-portrait-shaded-4441. Gate: all four parts pass, apart from T-1790, T-2804 and T-2331, which only fail in the container.
+The fair's trains are heard while they move, from the train itself: the Intramural, the Alley L's steam, the IC suburban trains and the cable cars, all on hosted recordings (run 50522884586). The Wooded Island has 101 lamp posts with coloured globes along its main paths (Barrett pp. 7-8). The battleship Illinois herself is drawn by T-4439 (PR 3064); her two searchlights (Barrett p. 455) and ten Ardois lanterns are hung on that ship's frame (illinois-lights-1893.js). The halls' lamps glow inside their windows and glass roofs, brighter where Barrett (pp. 36-39) gives more light per square foot. The Washington fire portrait is shaded with spaced amber lances under its bright outline. Liberties: L-1893-trains-heard-4441, L-1893-island-lamps-4441, L-1893-battleship-illinois-4441, L-1893-hall-lamps-4441, L-1893-fire-portrait-shaded-4441. Gate: all four parts pass, apart from T-1790, T-2804 and T-2331, which only fail in the container.
 
 Leftovers: the Moving Sidewalk's sound (no CC0, public-domain or licensed recording found; never synthesized), about 350 lamps inside the Illinois, the Ardois signal messages, and the 29 island lamps that are not on posts.
 
 Before above, after below (desktop); phone before | after:
+
+**The Illinois at night from the shore, her two searchlights sweeping**
+
+![The Illinois at night](https://github.com/kevinrhaas/chicago-evidence/blob/d9280d1be76b2c70724ef4d66c43232e3fa5924e/evidence/T-4441/illinois2-night-desktop.jpg?raw=true)
+
+![The Illinois at night on a phone](https://github.com/kevinrhaas/chicago-evidence/blob/d9280d1be76b2c70724ef4d66c43232e3fa5924e/evidence/T-4441/illinois2-night-mobile.jpg?raw=true)
 
 
 
