@@ -47,3 +47,20 @@ Kevin, 2026-12-20: "Merge to dev".
   production and dev origins.
 - AI-drawn pieces are recorded as reconstructed (docs/LIBERTIES.md), never as evidence.
 - Gate green; phone (390x780) unchanged (procedural furniture).
+
+**Completion note (2026-12-20, PR #3085).** 125 pieces wired (1871: 22 museum, 49 drawn; 1904: 8 museum,
+46 drawn), hosted on the media host as `media/<sha256>.glb` (run 50565773186 read all 125 back), soft
+beds. Kimball house, 1801 Prairie Avenue, 1904, on a computer; left today's procedural furniture, right the collection:
+
+![parlor](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4449/parlor.jpg?raw=true)
+
+![library](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4449/library.jpg?raw=true)
+
+![dining](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4449/dining.jpg?raw=true)
+
+Soft beds, before and after:
+
+![beds](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4449/beds.jpg?raw=true)
+
+Leftovers: the drawn 1904 sideboard is far smaller than its slot; umbrella stand, washstand, water closet,
+wine bin and spittoon keep their procedural models.
