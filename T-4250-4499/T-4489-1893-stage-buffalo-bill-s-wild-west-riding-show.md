@@ -1,7 +1,7 @@
 ---
 id: T-4489
 title: 1893: Stage Buffalo Bill’s Wild West riding show at 62nd and 63rd Streets
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-20
 closed: null
 pr: null
-claimed_by: Wild West performance 12/20/2026, 7:44:05 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T13:44:08.347Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -26,3 +26,5 @@ Owner request, 20 December 2026. “While working these can you make the buffalo
 **Acceptance**
 
 Use the existing 1893 Wild West arena outside the exposition and its audience hours. Stage a visible moving equestrian performance with a clear opening, changing formations and a finish. Leave the arena quiet outside show hours. Check the view from the stands at Full and Light, season boundaries, pause and distance culling. Cite the Tribune and identify reconstructed action and timing explicitly. No invented biography or claim that an exact programme was performed on July 1.
+
+**Released 2026-12-20** (claim of Wild West performance 12/20/2026, 7:44:05 AM CT): Mounted review, race and salute implemented locally in the owner’s Chicago-4D-first-six-and-show.patch. Fair attraction and boundary tests and isolated Full and Light browser views passed. Project check 1/4 timed out before publish. In-city smoke and PR remain.
