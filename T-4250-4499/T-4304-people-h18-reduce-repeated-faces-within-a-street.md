@@ -47,3 +47,13 @@ H18 has deterministic identities from PRs [#2355](https://github.com/kevinrhaas/
 After H02, sample ten seeded routes per era. Count complete face, build, wardrobe and gait matches within 15 m. Eliminate avoidable repeats with compatible licensed options and report exceptions. Check identity and age across reloads, distances and outfits.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h18--t-4304) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H18 progress · 2026-12-20
+
+[PR #3087](https://github.com/kevinrhaas/chicago/pull/3087) merged into dev. 1,440 generic residents now move off a face that a neighbour within 15 m already wears, onto another of their own compatible faces (`assets/humans/web/photo_faces/streets.json`, written and checked by `tools/street_faces.mjs`).
+
+- Neighbours sharing a face, before → after: 1812 2,072 → 1,478; 1835 1,189 → 555; 1871 1,399 → 451; 1904 58 → 3.
+- Avoidable identical full combinations within 15 m: 0 in every era, globally and on all ten seeded routes per era. There is one unavoidable 1871 pair: two children of one household with a single compatible child face.
+- Identity, age, sex and height hold across reloads, distances and second outfits (`tools/test_street_faces.mjs`). The historical portrait library was rebuilt, because it pins `human-variation.js`; its textures are byte-identical.
+
+**Still open:** matched before and after views in motion, with browser or hardware evidence (T-4288's review set). Faces still repeat where a reference pool runs out; widening across pools is a depiction decision. Boot bytes with the 11.6 KB table were not re-measured. Any later change to `human-variation.js`, `human-skin.js`, `human-looks.js` or `human-hair-styles.js` needs `historical_photo_faces.py --all` and `photo_face_runtime.mjs` rerun.
