@@ -1,7 +1,7 @@
 ---
 id: T-4319
 title: People H34 — Smooth distant poses and card movement
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/19/2026, 7:51:50 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T01:51:50.765Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -55,3 +55,5 @@ Run matched 4K lateral pan and follow shots with projected heights and costs at 
 - Atlas memory: Light and Balanced are unchanged, so phones are unaffected. Full grows by 8.13 MiB, and by 13.54 MiB on 1871 with the run cycle. 1871 desktop was already over its 1675 line before this. Setting `CARD_RUN.full` to 0 holds the growth to 8.1 MiB.
 
 **Still open:** the 4K lateral pan and follow on real hardware, with before and after footage, to judge freeze, heading flips, strobe and props. The shader has only been compiled by CI's browser smokes. Seated far people are still standing bodies sunk into their seats. Loads are drawn only to 260 m. Prerequisite T-4291 was not rechecked.
+
+**Released 2026-12-20** (claim of run 12/19/2026, 7:51:50 PM CT): Card poses merged in PR #3089; the 4K pan and follow on real hardware and seated far poses remain
