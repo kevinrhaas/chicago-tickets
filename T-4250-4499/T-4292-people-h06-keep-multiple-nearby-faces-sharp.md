@@ -49,3 +49,13 @@ The earlier four-page prototype avoided repeat uploads across 20 nearest-person 
 Integrate behind the independent H05 budget. Repeat the four-person scene, speaker priority, eviction, failure and context restoration checks. Keep one page on limited devices.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h06--t-4292) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H06 progress · 2026-12-20
+
+[PR #3086](https://github.com/kevinrhaas/chicago/pull/3086) merged into dev. On a capable computer (`device.ultraEligible` and strong, or Ultra on), the photo-face cache now holds four detail pages plus one in transition under a 28,000,000-byte cap. Phones, headsets, memory-saving and weak computers keep the single 5.6 MB page.
+
+- In the Node fixture, four identities from four pages at 1–5 m stay sharp through 20 nearest-person swaps: 80 of 80 sharp samples, 0 blank bindings, 0 repeat uploads, 22,369,624 bytes resident. Before, the same swaps cost 21 uploads, 17 of them repeats.
+- Eviction, load failure with a 30 s back-off, context restore, prefetch and the one-page fallback are covered by `tools/test_photo_face_pages.mjs` in the gate.
+- `human-skin.js` is unchanged, so the three review libraries stay valid. The hooks live in `photo-face-pages.js`, which exports `setPhotoFaceCapacity()` and `watchPhotoContext()`. `api.photoFaces()` reports the stats for device evidence.
+
+**Still open:** speaker priority is in the cache's API but not wired. Passing the talking flag in `human-skin.js`'s `watchPhotoPage` means rebuilding all three review libraries with their generator. Real-hardware evidence on dev: the four-person scene on a strong desktop with matched views in motion, an upload count across 20 swaps from `api.photoFaces()`, GPU memory with the extra ~17 MB of pages, and a phone shown to stay on one page. Integration with T-4291's people budget. Blending mip changes during a page swap.
