@@ -48,3 +48,9 @@ H27 remains open. Of 35 non-fixture LOD0 bodies in assets/humans/web, 32 embed o
 Capture or license the six reference profiles, document rights, root motion and contacts, then compare the solver and verify one-frame marker alignment at 60 Hz and seamless loops.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h27--t-4312) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H27 progress · 2026-12-20
+
+- PR #3099 merged into dev (b826629c): motion library manifest and schema under data/humans/motion_library/, `tools/motion_library.py --check` and `tools/motion_reference_compare.mjs --check`, both gated. Seeded with the five embedded project clips (idle, idle_natural_v1, walk, sit_drive, sit_drive_look_v2; CC0-1.0 as their exports declare). Six candidate sources listed by name only; nothing fetched or licensed.
+- Solver vs embedded walk (Otis, Frances): knee curve 10–11° from the normative curve vs 22–23°; contact markers within 1 frame vs 3. Solver markers are within one 60 Hz frame on straight walks and the run. Otis's 90°/s turn is 3 frames off at toe-off; Frances's run jumps 22.5° in one frame at the loop seam.
+- Still open: approved clips for all six profiles (capture or licensing is the owner's decision), comparisons for loaded walk, pivot, reach and sit/stand, and before/after views in motion. Acceptance not met; claim released.
