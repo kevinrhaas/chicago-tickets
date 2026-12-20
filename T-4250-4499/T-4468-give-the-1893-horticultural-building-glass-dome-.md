@@ -1,7 +1,7 @@
 ---
 id: T-4468
 title: Give the 1893 Horticultural Building glass dome visible depth
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-20
 closed: null
-pr: null
+pr: 3106
 claimed_by: codex-1893-exteriors 12/20/2026, 7:28:48 AM CT
 blocked_on: null
 needs_bake: false
