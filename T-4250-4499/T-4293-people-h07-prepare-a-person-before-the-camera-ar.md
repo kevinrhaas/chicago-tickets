@@ -1,7 +1,7 @@
 ---
 id: T-4293
 title: People H07 — Prepare a person before the camera arrives
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 7:08:28 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T13:08:29.091Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4291,T-4293,T-4305,T-4455,T-4456
 ---
 
 ## H07 · Prepare a person before the camera arrives
@@ -56,3 +55,5 @@ Repeat the route on the shipped worker path, including real speech start and tim
 - PR #3104 merged into dev (cf735b8e): new `js/human-approach.js` ranks the people build queue by the camera's predicted path (in view first, closest approach within 2.5 s, tour hosts brought forward). On Full and Balanced the next nearer level of an approached person is prepared ahead (at most three, only while the queue is quiet); stale queued builds are dropped and stale running ones give up their turn. Light prepares nothing extra.
 - Node model, cold lap at 60 Hz: requested detail inside 20 m 98.83% → 99.69%, stand-in inside 10 m 0 s, queue p95 1. At 3× build cost 94.38% → 97.30%. Gated: `test_people_approach.mjs --quick`, `test_human_approach.mjs`.
 - Still open: tours don't yet feed `setRoute`/`setHosts` (real speech timing); Mac and weak-PC reruns of `measure_people_ready.mjs`; matched before/after views in motion; memory held by prepared levels on Full and Balanced (unmeasured against the 1,275 MB shared ceiling); door occlusion (H36). Acceptance not met; claim released.
+
+**Released 2026-12-20** (claim of run 12/20/2026, 7:08:28 AM CT): Approach-ranked build queue merged in #3104; hardware readiness, tour speech timing and memory still open
