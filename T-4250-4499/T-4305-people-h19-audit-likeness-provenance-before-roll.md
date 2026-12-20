@@ -48,3 +48,13 @@ H19 reuses PR [#2478](https://github.com/kevinrhaas/chicago/pull/2478)’s year 
 After H02, review both age flags and preserve explicit uncertainty. Confirm rights and labelling per upgrade with appropriate period and community review. Retain child exclusions and personal overrides across eras. Metadata checks alone cannot grant clearance.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h19--t-4305) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H19 progress · 2026-12-20
+
+PR [#3098](https://github.com/kevinrhaas/chicago/pull/3098) merged into dev (3c036fc4). `node tools/audit_likeness_provenance.mjs --check` is now gated in check.sh and passes on dev: 411 catalogue faces and 29 mapped people resolve to permitted sources and labels; across 8,705 people in four years no adult face reaches a child; no fitted or skinned face is replaced; protected 1904 people and visitor picks keep their refusals. Open items are declared in `data/humans/variation/likeness_provenance_register.json` and the check fails if they change silently:
+
+- McKinlock and Walker scene ages remain unattested (held for H02, T-4288).
+- 25 texture-rights confirmations (20 own portraits, 5 stand-ins) need a person to confirm; source records permit geometry only.
+- `clearance_granted` stays false. Period and community review per upgrade is human work.
+
+Acceptance stays open: the gate covers metadata only, and the evidence report is not yet stored in chicago-evidence. Claim released.
