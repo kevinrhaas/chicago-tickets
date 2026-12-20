@@ -27,3 +27,9 @@ Repair the 1933 Western Midway landing at stair 19 on the 23rd Street steel walk
 **Acceptance:** Join stair 19 of the 23rd Street steel walk to the Western Midway boundary walk. Verify the climb and descent and keep the elevated walk clear of the road. Follow the survey line and any baked bends on foot in both directions at Full and Light. Keep normal body, terrain, stair and façade constraints. Preserve the route names and the earlier audit IDs.
 
 Evidence and scope in T-4454. The scene date is July 1, 1933.
+
+**Local implementation and checks**
+
+The Western Midway walk now reaches stair 19. The elevated steel walk crosses above the intact fence, and a lamp clears the truss. The climb and descent are covered in tools/test_gallery_walks_1933.mjs. The combined 1933 sweep passed all 294 mapped walks and 129 curved centerlines in both directions on Full and Light, including all 59 reported walks.
+
+The owner handoff in 1933-six-repairs.zip contains T-4458.patch. Apply the six patches in order on 8f99c5355f. They also applied cleanly to 83e679a509. No PR has been opened.

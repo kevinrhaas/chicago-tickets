@@ -28,3 +28,9 @@ Unify the 1933 Florida Show tank and grandstands and clear the huts from the sea
 Evidence and scope in T-4454. The scene date is July 1, 1933.
 
 **Owner addition.** Recreate the live alligator wrestling exhibition in the Florida Show ring with a moving performer from the common people model. Synchronize the performer with the existing animal, preserve sightlines from the seats and distinguish the documented act from reconstructed movement. Verify Full and Light.
+
+**Local implementation and checks**
+
+One Florida Show now owns the tank, three banks of nine rows, five animated animals and a shared-model performer. Both fronts remain inspectable. The show uses one clock for the animal, performer and ripples. The April 1933 Sanborn plan, sheet 3, supports the U-shaped arena. The [official guide, page 123](https://archive.org/details/officialguideboo00centu/page/n134/mode/2up) describes the act. The routine, costume, count of animals, tank and seating detail are reconstructed. The 24-second loop omits the dive. Both levels passed tools/test_island_south_1933.mjs including sightlines, stair climbs and descents and hand targets. The rebuilt crowd passes the people and stroller suites. The review clip is Florida-Show-1933.mp4 in the owner handoff.
+
+The owner handoff in 1933-six-repairs.zip contains T-4462.patch. Apply the six patches in order on 8f99c5355f. They also applied cleanly to 83e679a509. No PR has been opened.

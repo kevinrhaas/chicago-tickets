@@ -27,3 +27,9 @@ Place eleven 1933 exhibition walk endpoints outside the viewing clearance.
 **Acceptance:** All eleven final approaches reach a usable viewpoint while preserving the existing 2.5 m clearance. Include earlier audit routes 190, 273 and 291. Follow the survey line and any baked bends on foot in both directions at Full and Light. Keep normal body, terrain, stair and façade constraints. Preserve the route names and the earlier audit IDs.
 
 Evidence and scope in T-4454. The scene date is July 1, 1933.
+
+**Local implementation and checks**
+
+Eleven stops now leave 2.75 m between the viewing position and the wall. The Press Club walkway still joins its neighbour. The drawn paving reaches the fronts and the collision distance stays unchanged. The clearance checks live in tools/test_fair_bends_1933.py. The combined 1933 sweep passed all 294 mapped walks and 129 curved centerlines in both directions on Full and Light, including all 59 reported walks.
+
+The owner handoff in 1933-six-repairs.zip contains T-4461.patch. Apply the six patches in order on 8f99c5355f. They also applied cleanly to 83e679a509. No PR has been opened.
