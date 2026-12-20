@@ -74,3 +74,19 @@ Kevin's "Keep going" (2026-12-19). The Court of Honor trek, held back until the 
 ![Trek complete at the Peristyle](https://github.com/kevinrhaas/chicago-evidence/raw/a2a8387c4af60890424e14fbfae0a30e53ae21a2/evidence/T-4410/coh/coh-complete.jpg)
 
 ![phone: aboard the Intramural](https://github.com/kevinrhaas/chicago-evidence/raw/a2a8387c4af60890424e14fbfae0a30e53ae21a2/evidence/T-4410/coh/coh-phone-aboard.jpg)
+
+## Where to get off, and the station stairs (PR #3084, 2026-12-20)
+
+Kevin's "Keep going" (2026-12-19): the two Court of Honor leftovers. Aboard the Intramural the banner now says "Stay aboard to Administration", then "Administration is next: press Get off" (board goal `ride_to`), and Guide me leads up the Midway station's stairs and down the Administration perron (goal `way`s, walked end to end). test_treks 1108 checks, trek QA complete with no page errors, gate green.
+
+### Before (aboard: "Head south-east"; at the gate the arrow pointed straight at the platform)
+
+![before aboard](https://github.com/kevinrhaas/chicago-evidence/raw/a2a8387c4af60890424e14fbfae0a30e53ae21a2/evidence/T-4410/coh/coh-aboard.jpg)
+
+### After
+
+![gate](https://github.com/kevinrhaas/chicago-evidence/raw/e23594dd278734d7b1d8e12f134eb7781ee9c8d6/evidence/T-4410/ride/ride-gate-stairs.jpg)
+
+![aboard](https://github.com/kevinrhaas/chicago-evidence/raw/e23594dd278734d7b1d8e12f134eb7781ee9c8d6/evidence/T-4410/ride/ride-stay-aboard.jpg)
+
+![off at Administration](https://github.com/kevinrhaas/chicago-evidence/raw/e23594dd278734d7b1d8e12f134eb7781ee9c8d6/evidence/T-4410/ride/ride-off-perron.jpg)
