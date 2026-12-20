@@ -1,7 +1,7 @@
 ---
 id: T-4452
 title: 1893 round shapes: anything meant to be round that reads faceted or blocky is smoothed
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-19
 closed: null
-pr: null
+pr: 3092
 claimed_by: run 12/19/2026, 9:14:25 PM CT
 blocked_on: null
 needs_bake: false
