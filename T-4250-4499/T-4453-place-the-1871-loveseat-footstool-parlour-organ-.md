@@ -1,7 +1,7 @@
 ---
 id: T-4453
 title: Place the 1871 loveseat, footstool, parlour organ, high chair, cradle, coffee mill and washboard in rooms
-state: open
+state: claimed
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-19
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/19/2026, 9:21:58 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-20T03:21:58.978Z
 decision: null
 decision_answer: null
 ---
