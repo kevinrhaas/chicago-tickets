@@ -272,7 +272,6 @@ T-4441 — 1893 round four: the fair's trains heard, Wooded Island globes, the I
 T-4446 — 1933 showroom cars: real 3D cars inside the GM and Chrysler showrooms behind glass, not flat cutouts
 T-4447 — 1933 rounded fidelity: smooth the period cars and every faceted thing that should be round
 T-4451 — 1933 textures: every solid surface carries a real material texture, no flat colour
-T-4453 — Place the 1871 loveseat, footstool, parlour organ, high chair, cradle, coffee mill and washboard in rooms
 T-4450 — 1893 surfaces: every solid-colour surface gets a material (wood, brick, stone, iron, paint, shingle)
 T-4452 — 1893 round shapes: anything meant to be round that reads faceted or blocky is smoothed
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
