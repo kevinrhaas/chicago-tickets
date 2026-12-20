@@ -23,4 +23,4 @@ decision_answer: null
 
 Reconstruct the 1933 Infant Incubators exhibit at Twenty-third Street Plaza from the owner's photograph.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Place map key 67 at Twenty-third Street Plaza by Streets of Paris. Use the owner view and a second photograph of the built exhibit to reconstruct the stepped frontage, lettering, scalloped canopy, diamond glazing and pennants. Distinguish 1933 finishes from the 1934 repaint. Verify Full and Light, visitor approaches and the inspection entry. Document the evidence and remaining estimates.
