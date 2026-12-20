@@ -274,3 +274,4 @@ T-4447 — 1933 rounded fidelity: smooth the period cars and every faceted thing
 T-4451 — 1933 textures: every solid surface carries a real material texture, no flat colour
 T-4449 — Period-furniture collection: museum and drawn pieces made 3D for the 1871 and 1904 rooms
 T-4450 — 1893 surfaces: every solid-colour surface gets a material (wood, brick, stone, iron, paint, shingle)
+T-4452 — 1893 round shapes: anything meant to be round that reads faceted or blocky is smoothed
