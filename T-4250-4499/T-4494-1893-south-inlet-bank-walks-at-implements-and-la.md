@@ -23,4 +23,8 @@ decision_answer: null
 
 1893 South Inlet bank walks at Implements and La Rábida.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Reconcile Honor 44 and 90 with deck and bank levels at both ends. Preserve rails, water exclusion and all 13 bridge round trips. Include the map or photographic evidence and document estimates. Check both detail levels.
+
+[1893 audit · A03](https://github.com/kevinrhaas/chicago-evidence/blob/218c4d027ff9604996f1ae92513e268cb5eba6f0/evidence/1893-fair-2026-12-20/audit/gaps.md)

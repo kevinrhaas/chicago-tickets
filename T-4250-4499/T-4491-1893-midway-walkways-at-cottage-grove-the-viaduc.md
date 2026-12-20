@@ -23,4 +23,8 @@ decision_answer: null
 
 1893 Midway walkways at Cottage Grove, the viaduct and the two south gates.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Repair Midway 1, 36, 47 and 53 at the visible public boundary. Walk out and back without bypassing walls, unblocking service barriers, or breaking either west subway. Include the map or photographic evidence and document estimates. Check both detail levels.
+
+[1893 audit · A01](https://github.com/kevinrhaas/chicago-evidence/blob/218c4d027ff9604996f1ae92513e268cb5eba6f0/evidence/1893-fair-2026-12-20/audit/gaps.md)
