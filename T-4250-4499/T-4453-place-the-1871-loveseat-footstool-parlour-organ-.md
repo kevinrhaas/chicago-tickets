@@ -21,6 +21,18 @@ decision: null
 decision_answer: null
 ---
 
-Place the 1871 loveseat, footstool, parlour organ, high chair, cradle, coffee mill and washboard in rooms.
+Kevin, 2026-12-20 (thread "Assess Tripo and AI 3D for higher fidelity", card "Which furniture work should
+come after the chair and sideboard fixes?"): "Fill 1871's new kinds". Eleven 1871 pieces were made in the
+collection's drawn batch (L4 run 50453315393) but no room placed their kinds.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Scope.** Seven of them, as new kinds with a procedural fallback, room rules and the drawn piece wired:
+loveseat, footstool and parlour organ in the parlour (footstool in the sitting room too), a high chair in
+the dining room, a cradle in a chamber (period kit; `chance`, a share of rooms, for what only some
+households had), a coffee mill on the kitchen table and a washboard in the wash room (dressing kit).
+The four lamps (gasolier, hanging lamp, bracket lamp, lantern) are drawn by the lighting code
+(lamp-draw.mjs, lamps.json), not the furniture kit, so they are left for a separate change.
+
+**Acceptance:**
+- Each of the seven appears in some 1871 houses and not in every room (probe of 41 houses).
+- Seats face the room (test_interiors_models), interiors tests green, walk and clearances held.
+- Gate green; phone keeps the procedural models.
