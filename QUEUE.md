@@ -302,3 +302,4 @@ T-4491 — 1893 Midway walkways at Cottage Grove, the viaduct and the two south 
 T-4492 — 1893 Stony Island, North entrance and northern pier gate walks
 T-4493 — 1893 Intramural 62nd Street second platform and service approaches
 T-4494 — 1893 South Inlet bank walks at Implements and La Rábida
+T-4495 — 1893 five constrained walks past the Casino, Krupp and northern exhibits
