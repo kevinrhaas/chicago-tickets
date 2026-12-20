@@ -1,7 +1,7 @@
 ---
 id: T-4326
 title: People H41 — Audit draw calls, mesh levels and memory
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/19/2026, 7:51:56 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T01:51:57.116Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -56,3 +56,5 @@ Preserve the garment fit. Measure GPU time and upload reuse before changing the 
 - `tools/human_upload_ledger.mjs` runs ten laps past all 35 figures with a modelled GPU. Memory levels off within 0.00% after the warm-up lap, and no picture is held twice. 2,768 identical geometry buffers (15.07 MiB) are held twice, and 81.12 MiB is uploaded again each lap after PARK_S.
 
 **Still open:** share identical immutable geometry in `createHumanAssets` (index, uv, skinIndex, skinWeight). Decide whether the re-upload churn is acceptable on phones. Lower the driver and Bardwell LOD3 garments through a new admitted retention recipe that keeps the fit. Measure GPU time per level in a real browser. The ledger does not run the cloth, variation, hair or hat passes.
+
+**Released 2026-12-19** (claim of run 12/19/2026, 7:51:56 PM CT): Measurement half merged in PR #3090; geometry sharing, LOD3 garment reduction and in-browser GPU timing remain
