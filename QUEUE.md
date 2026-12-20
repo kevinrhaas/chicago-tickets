@@ -273,3 +273,4 @@ T-4446 — 1933 showroom cars: real 3D cars inside the GM and Chrysler showrooms
 T-4447 — 1933 rounded fidelity: smooth the period cars and every faceted thing that should be round
 T-4448 — Dark navy bar along the 1933 lake horizon from the air (Ultra)
 T-4449 — Period-furniture collection: museum and drawn pieces made 3D for the 1871 and 1904 rooms
+T-4450 — 1893 surfaces: every solid-colour surface gets a material (wood, brick, stone, iron, paint, shingle)
