@@ -24,3 +24,45 @@ decision_answer: null
 Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+## 1933 session handover
+
+**Review date** 20 December 2026 · [App revision reviewed](https://github.com/kevinrhaas/chicago/tree/235fd0edcbc22212b7b314375990f12fd8a22583/chicago/4d) · [Walk the scene](https://dev.chicago.polecat.live/4d/dev/1933/) · [Photo catalogue](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/docs/RESEARCH/worlds-fairs/1933/PHOTOS.md)
+
+**Start with the Florida Show.** Seen from the stands, a second pool rim crosses the tank. Seen from above, two sets of tiers occupy the same space. Both Full and Light have the same geometry. The two centers are 6.23 m apart, the stands overlap by 73.31 m² and huts occupy another 31.37 m² of the nine walkable rows. A second stand covers 24.40 m² of the 47.53 m² animated tank.
+
+Resolve the overlap between `lincoln_drive_booths` and `seminole_village_1933` against [Sanborn sheet 3](https://www.loc.gov/resource/g4104cm.g017901933/?sp=3) and [guide p. 123](https://archive.org/details/officialguideboo00centu/page/n134/mode/1up). Preserve the high dive. Check one continuous rim, one animation, unobstructed huts and access up and down each row.
+
+## Fairgrounds in priority order
+
+1. **Circulation.** The old 258 m crossing of General Exhibits now goes around the rear. Of the 59 earlier flags, 55 pass every form. A fresh test in each detail setting finished 818 of 844 directional traversals. Both settings stopped at the same 26 positions by direction and line type, on 16 distinct routes. The separate [walk test](https://github.com/kevinrhaas/chicago/blob/235fd0edc/chicago/4d/tools/test_fair_routes_1933.mjs) fails on this baseline.
+2. **Concession footprints.** Trace the Morocco and Belgium compounds opposite Streets of Paris. Existing stands represent fragments. Fit the lagoon-facing Press and Publishers Club, Blue Ribbon, Victor Vienna, World a Million Years Ago and Walgreen. Locate the National Poultry Council competition, Domestic Animals hall and service yard. Keep promotional proposals and 1934 alterations separate from July 1 evidence.
+3. **Photographs.** The 137 site records comprise 19 north, 84 lagoon, 33 south and the Hall of Science. 38 use shared parts. 37 have photographs linked in the app, ten have multiple photographs and 61 have neither a catalogue image nor a supplementary in-app reference. A separate study may already have the evidence. The live app reports dry, clear destinations for all 36 registered picture positions. The 26 photographic views still need different levels of work.
+4. **High-impact sightlines.** At the Italian Pavilion, two foreground trees hide ITALIA and the prow. At Adler the stair axis is offset. At Shedd the raised drum is visible, but the framing cuts off the portico. At GM a lamp overlaps BUICK. Fit the observer’s position and lens before modifying the buildings. [PR 3081](https://github.com/kevinrhaas/chicago/pull/3081) added clear glass and 3D showroom cars after these captures. The cars share a generic body. Establish the specific marques, display arrangement and paint.
+5. **Street detail.** Resolve the flat serving front and café furniture at the miniature tavern, the faceted Sinclair dinosaur and rockwork, and the pipes, rods, wheel openings and boarding signs at the Burlington display. Confirm that details in the later picture book were present in July 1933.
+6. **People and transport.** The active common people system has 85 task assignments to review. Eleven counter cleaners use sweeping, eleven grounds sweepers lack a task, and 30 guides plus 33 sellers use inspection. Fit the shared bodies to the vehicle seats still occupied by separate shapes. Check the results against [later face changes](https://github.com/kevinrhaas/chicago/pull/3087) and [walking poses](https://github.com/kevinrhaas/chicago/pull/3089). All 156 board, ride and exit cycles passed across both detail settings. Review the 48 m Flying Turns transfer, tower lift access, Sky Ride car ends and trucks, lagoon wakes, and the timetable and loading lanes behind the eight buses in service.
+7. **Evening and materials.** The Time and Fortune covers and beams exist. The two small scenes below them read as geometric bands. Identify the paintings from a dated enlargement before painting the wall panels. Check the lit base of Havoline, broad light cones at the Hall of Religion, reflections below the Federal Building and a view down the Electrical pool. Test rail-platform lines and Sears shimmer in motion.
+
+## Walking repairs
+
+| Where | Next check |
+| --- | --- |
+| Roosevelt Road museum walk and Inner Drive stadium walk | Inspect both sidewalk joins to the viaduct fill. Both directions and both versions fail. |
+| Western Midway boundary | The reverse walk catches on stair 19 of the 23rd Street steel walk. |
+| Midway washrooms | The approach stops within 34 cm of the scenic railway lot in both directions. |
+| 242, lakeside village and rides | Adjust the reverse curve near Oriental Village. |
+| Eleven final approaches including 190, 273 and 291 | Move the destination or final segment to preserve the existing 2.5 m facing clearance. Removing it from scratch footprints cleared these and 242. The other four walks still failed at identical positions. |
+
+The surface review identified 34 stretches on 29 routes with no distinct paving or deck under the centerline. Establish whether grass, gravel, boards or paving belonged there. Start at Administration, Shedd, Dairy, the picnic shore and the model homes. Check the continuity of curb and planting edges as well as the arc walked.
+
+## Outside the gates
+
+Check the [guide’s 22nd Street streetcar connection](https://archive.org/details/officialguideboo00centu/page/142/mode/1up) over the viaduct first. The elevated and transfer routes pass within 50 m of 209 and 71 building centers respectively. Thirteen appear in both sets, giving 267 distinct candidates. Confirm visibility from each vehicle before detailing. Compare Central Station, the track throat, wires, embankments and skyline against [Koss](https://www.loc.gov/pictures/item/2007663371/) and [Kaufmann & Fabry](https://www.loc.gov/pictures/item/2007663370/).
+
+At Prairie Avenue, inspect the bare roof patch near the Keith houses and the stairs, property lines and garden edges. Across 4,498 background masses, three heights account for 2,389 entries. Of 577 earlier structure records, 459 still need individual July decisions. Verify address changes, demolition and alterations before carrying over a structure.
+
+## Delivery state
+
+The workspace contains the ranked site register with a next check for each record, 35 dated app captures, 26 photograph comparisons, five CSV files, the priority and paving maps, and the Florida overlap drawing. The captures use standing eye height with animation paused for the architecture pass. They cannot establish crowd density, flicker or ride motion.
+
+The documentation is staged on `steward/1933-photo-audit-4454`. No runtime changes. Local parts 1, 2 and 3 and preflight passed. Part 4 failed on the unrelated T-4072 interior lighting timing assertion in `tools/test_interiors_light.mjs`. Preserve the timing limit and repeat part 4 on a quiet runner before committing. The independent route findings above are outside that gate.
