@@ -1,7 +1,7 @@
 ---
 id: T-4441
 title: 1893 round four: the fair's trains heard, Wooded Island globes, the Illinois's searchlights, lit halls, a shaded fire portrait
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-19
-closed: null
+closed: 2026-12-20
 pr: 3071
 claimed_by: run 12/19/2026, 12:14:13 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-20T11:49:02Z
 claimed_run: null
 claimed_at: 2026-12-19T18:14:14.476Z
 decision: null
