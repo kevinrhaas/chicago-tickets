@@ -1,7 +1,7 @@
 ---
 id: T-4325
 title: People H40 — Reduce animation stalls on busy streets
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/19/2026, 7:51:53 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T01:51:53.899Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -127,3 +127,5 @@ On one quiet reference run, attribute long frames to skeleton, variation, cloth,
 - `tools/test_human_stalls.mjs` checks all of this in the gate.
 
 **Still open:** browser flame graphs on the reference route. The 3 ms people CPU p95 at 60 Hz is not met: the skeleton pass alone is about 8 ms for 40 people in Node. Zero people tasks over 50 ms after warmup on real routes is unproven. Splitting `dressSkin` (up to ~26 ms) and the height measure (up to ~20 ms) remains, as do the allocations left in `human-actions` `apply()`. The shared-GLTF mutation found here is filed as T-4455.
+
+**Released 2026-12-20** (claim of run 12/19/2026, 7:51:53 PM CT): Timing, pooling and budgeted build turns merged in PR #3091; 3 ms p95 on reference hardware and flame graphs remain
