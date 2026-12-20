@@ -1,7 +1,7 @@
 ---
 id: T-4456
 title: Fix arm and hand pose snaps at 120 Hz on Glessner and the 1812 private
-state: review
+state: done
 epic: META
 requested_by: steward
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-20
-closed: null
+closed: 2026-12-20
 pr: 3103
 claimed_by: run 12/20/2026, 7:08:28 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-20T18:47:49Z
 claimed_run: null
 claimed_at: 2026-12-20T13:08:29.091Z
 decision: null
