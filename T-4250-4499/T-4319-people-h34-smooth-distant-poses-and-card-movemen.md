@@ -47,3 +47,11 @@ H34 is partial. PR [#2974](https://github.com/kevinrhaas/chicago/pull/2974) prov
 Run matched 4K lateral pan and follow shots with projected heights and costs at 30, 50, 70 and 110 m. Check freeze, heading changes, props, stop, run and seated silhouettes, including fallback budgets.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h34--t-4319) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H34 progress · 2026-12-20
+
+[PR #3089](https://github.com/kevinrhaas/chicago/pull/3089) merged into dev. Far people now use more card poses and blend between them, headings wrap without flipping, and low-memory devices get the compact atlas. `tools/test_crowd_cards.mjs` covers this in the gate.
+
+- Atlas memory: Light and Balanced are unchanged, so phones are unaffected. Full grows by 8.13 MiB, and by 13.54 MiB on 1871 with the run cycle. 1871 desktop was already over its 1675 line before this. Setting `CARD_RUN.full` to 0 holds the growth to 8.1 MiB.
+
+**Still open:** the 4K lateral pan and follow on real hardware, with before and after footage, to judge freeze, heading flips, strobe and props. The shader has only been compiled by CI's browser smokes. Seated far people are still standing bodies sunk into their seats. Loads are drawn only to 260 m. Prerequisite T-4291 was not rechecked.
