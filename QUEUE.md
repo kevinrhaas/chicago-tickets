@@ -29,6 +29,7 @@
 # Owner, 2026-12-11 (thread "Cut low-end PC memory and 1871 load time": "Yes"): T-4107, T-4009, T-4010 up from the queue's foot, T-4107 first; the 1871 low-end load time and freezes folded into T-4107.
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 T-4455 — Building a figure must not change its shared GLTF source
+T-4456 — Fix arm and hand pose snaps at 120 Hz on Glessner and the 1812 private
 # Owner, 2026-12-12 (thread "List unfinished leftovers from past work": "file all these tickets ... put them in queue and start working them in parallel"): T-4163, T-4164, the speed and memory leftovers.
 
 

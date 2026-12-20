@@ -47,3 +47,14 @@ Dev [#2974](https://github.com/kevinrhaas/chicago/pull/2974), [#2993](https://gi
 Inject phase slip, contact, pose jumps, page churn, visible substitutions and timing defects. Detect all, save each failing frame and neighbours, verify three agreeing clean repeats and enforce confirmed errors in CI. Keep art review separate.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h44--t-4329) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H44 progress · 2026-12-20
+
+[PR #3088](https://github.com/kevinrhaas/chicago/pull/3088) merged into dev. Tooling only; nothing in the town changes.
+
+- `tools/people_motion_classify.mjs` sorts a motion trace into six classes (shoe slip, body contact, pose snaps, face-page churn, visible substitutions, timing). It keeps errors apart from art-review items and saves each failing frame with two neighbours either side.
+- `tools/test_people_motion_regression.mjs` injects one defect of each class into a clean walking trace and catches every one at its frame, at 30, 60 and 120 Hz. Review cases never become errors, and three clean repeats are byte-identical.
+- `tools/qa_people_motion_cpu.mjs --check` walks four figures on the CPU and ratchets error counts in the gate against `tools/people_motion_baseline.json`. The baseline holds 5 pose errors found on dev at 120 Hz: John Glessner's right forearm and hand, and the 1812 private's right hand. These are filed as T-4456.
+- `qa_people_motion_t3553.mjs` now records a classifier trace for each browser run.
+
+**Still open:** a real browser run of the classes with evidence attached. Shoe slip is measured only on CPU walks. Contact covers bodies only, not props. Matched before and after views in motion and the evidence write-up are not done. The ratchet gates counts, not frames. Integration depends on T-4294.
