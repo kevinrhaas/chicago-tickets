@@ -1,7 +1,7 @@
 ---
 id: T-4458
 title: Repair the 1933 Western Midway landing at stair 19 on the 23rd Street steel walk
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-20
 closed: null
-pr: null
+pr: 3107
 claimed_by: run 12/20/2026, 1:18:25 PM CT
 blocked_on: null
 needs_bake: false
