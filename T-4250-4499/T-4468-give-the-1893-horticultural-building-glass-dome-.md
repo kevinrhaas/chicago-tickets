@@ -5,7 +5,7 @@ state: open
 epic: RENDERING
 requested_by: owner
 seen: false
-effort: M
+effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-20
@@ -23,4 +23,8 @@ decision_answer: null
 
 Give the 1893 Horticultural Building glass dome visible depth.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Check dome and glazing against Official Views 43 and 57 from two viewpoints. Retain visible structural depth at both detail levels and avoid sorting artifacts.
+
+[1893 audit · A09](https://github.com/kevinrhaas/chicago-evidence/blob/218c4d027ff9604996f1ae92513e268cb5eba6f0/evidence/1893-fair-2026-12-20/audit/gaps.md)

@@ -23,4 +23,8 @@ decision_answer: null
 
 Open both 1893 west subway approaches through the Midway fence.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Align the 59th and 60th Street approaches to the mapped entrances and walk both ways in Full and Light. Preserve the fence outside each opening and document inferred width.
+
+[1893 audit · A01](https://github.com/kevinrhaas/chicago-evidence/blob/218c4d027ff9604996f1ae92513e268cb5eba6f0/evidence/1893-fair-2026-12-20/audit/gaps.md)

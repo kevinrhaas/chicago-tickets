@@ -5,7 +5,7 @@ state: open
 epic: RENDERING
 requested_by: owner
 seen: false
-effort: M
+effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-20
@@ -23,4 +23,8 @@ decision_answer: null
 
 Restore the 1893 Merchant Tailors portico and private landing.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Compare the six-column porch, pediment, dome and flared stair with Official Views 58. Preserve the public walk and verify the steps and bridge clearance in Full and Light.
+
+[1893 audit · A08](https://github.com/kevinrhaas/chicago-evidence/blob/218c4d027ff9604996f1ae92513e268cb5eba6f0/evidence/1893-fair-2026-12-20/audit/gaps.md)
