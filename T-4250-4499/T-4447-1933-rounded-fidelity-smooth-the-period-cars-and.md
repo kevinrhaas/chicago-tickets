@@ -24,3 +24,11 @@ decision_answer: null
 1933 rounded fidelity: smooth the period cars and every faceted thing that should be round.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+## Owner ask (Kevin, 2026-12-20 01:14Z)
+
+"That is an improvement but the cars are still pretty blocky can you do a sweep of 1933 and anything that's supposed to be rounded and is faceted blocky, please improve the fidelity of it."
+
+## Acceptance
+
+The early-1930s sedan reads as a rounded car: crowned roof and hood, rounded cab corners, curved fenders, round wheels. A sweep of 1933 lists the round things drawn faceted, and the worst are smoothed: domes, drums, towers, columns, lamps and vehicles. Before and after pictures on desktop and at 390x780. Light stays within budget, and no new image files.
