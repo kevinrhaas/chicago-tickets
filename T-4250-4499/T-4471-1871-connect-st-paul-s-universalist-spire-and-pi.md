@@ -1,7 +1,7 @@
 ---
 id: T-4471
 title: 1871: Connect St. Paul’s Universalist spire and pinnacles to the Wabash tower
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-20
 closed: null
 pr: null
-claimed_by: null
+claimed_by: 1871 repaired picture views 12/20/2026, 12:29:09 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-20T18:29:12.368Z
 decision: null
 decision_answer: null
+group: T-4469,T-4470,T-4471,T-4472
 ---
 
 Owner request, whole-city 1871 photographic review, 20 December 2026. “Go ahead and file and work these, start with 6 tickets in parallel”. Review baseline [235fd0edcb](https://github.com/kevinrhaas/chicago/tree/235fd0edcb/chicago/4d).
