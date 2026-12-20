@@ -1,7 +1,7 @@
 ---
 id: T-4450
 title: 1893 surfaces: every solid-colour surface gets a material (wood, brick, stone, iron, paint, shingle)
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-19
 closed: null
-pr: null
+pr: 3092
 claimed_by: run 12/19/2026, 7:35:39 PM CT
 blocked_on: null
 needs_bake: false
