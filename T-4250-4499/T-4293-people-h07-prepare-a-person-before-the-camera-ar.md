@@ -1,7 +1,7 @@
 ---
 id: T-4293
 title: People H07 — Prepare a person before the camera arrives
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/20/2026, 7:08:28 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-20T13:08:29.091Z
 decision: null
 decision_answer: null
+group: T-4291,T-4293,T-4305,T-4312,T-4455,T-4456
 ---
 
 ## H07 · Prepare a person before the camera arrives
