@@ -271,6 +271,5 @@ T-4091 — Interiors: First National Bank banking room and Field and Leiter sale
 T-4441 — 1893 round four: the fair's trains heard, Wooded Island globes, the Illinois's searchlights, lit halls, a shaded fire portrait
 T-4446 — 1933 showroom cars: real 3D cars inside the GM and Chrysler showrooms behind glass, not flat cutouts
 T-4447 — 1933 rounded fidelity: smooth the period cars and every faceted thing that should be round
-T-4448 — Dark navy bar along the 1933 lake horizon from the air (Ultra)
 T-4449 — Period-furniture collection: museum and drawn pieces made 3D for the 1871 and 1904 rooms
 T-4450 — 1893 surfaces: every solid-colour surface gets a material (wood, brick, stone, iron, paint, shingle)
