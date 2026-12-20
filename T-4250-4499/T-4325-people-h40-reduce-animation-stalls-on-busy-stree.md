@@ -116,3 +116,14 @@ On one quiet reference run, attribute long frames to skeleton, variation, cloth,
 ### Metal follow-up · 16 December 2026
 
 [24 matched cold starts](https://github.com/kevinrhaas/chicago-evidence/tree/2d1fa6b5f492eeae8b0bb144c551b022ac9ff894/evidence/people-8c-2026-12-16/contact/cold-starts.csv) with [method and limits](https://github.com/kevinrhaas/chicago-evidence/tree/2d1fa6b5f492eeae8b0bb144c551b022ac9ff894/evidence/people-8c-2026-12-16/contact#120-hz-and-cold-entry) compare 04a82cd103 with [#3015](https://github.com/kevinrhaas/chicago/pull/3015). Peak populations matched on all three routes. The worst frame interval on the fire route reached 243.3 ms. Median arrival of the closest detail on Lake took 5.28 s versus 5.12 s. Worker requests all completed. Next, separate initial preparation from simulation and rendering on these two routes. Cold submission times alone cannot attribute animation cost.
+
+## H40 progress · 2026-12-20
+
+[PR #3091](https://github.com/kevinrhaas/chicago/pull/3091) merged into dev. Poses, morphs and drawn IDs are bit-identical to dev every frame.
+
+- `__chicago4d.humans.measure()` and `timingReport()` give per-pass people timings (skeleton, variation, cloth, expression, preparation, other) and build-turn overruns.
+- Per-frame allocation on a 40-person street fell from 82,092 to about 28,300 bytes per posed figure. Frame time in Node fell from 11.7 to 9.4 ms for 40 people (a shared cloud machine, not reference hardware).
+- The build queue learns each step's cost and won't start one that would overrun its 3 ms budget. Loading the street: 489 steps over 193 turns, none over 50 ms.
+- `tools/test_human_stalls.mjs` checks all of this in the gate.
+
+**Still open:** browser flame graphs on the reference route. The 3 ms people CPU p95 at 60 Hz is not met: the skeleton pass alone is about 8 ms for 40 people in Node. Zero people tasks over 50 ms after warmup on real routes is unproven. Splitting `dressSkin` (up to ~26 ms) and the height measure (up to ~20 ms) remains, as do the allocations left in `human-actions` `apply()`. The shared-GLTF mutation found here is filed as T-4455.
