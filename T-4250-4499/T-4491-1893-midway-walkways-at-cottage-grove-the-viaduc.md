@@ -1,7 +1,7 @@
 ---
 id: T-4491
 title: 1893 Midway walkways at Cottage Grove, the viaduct and the two south gates
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-20
 closed: null
-pr: null
+pr: 3111
 claimed_by: codex-1893-walks 12/20/2026, 2:54:34 PM CT
 blocked_on: null
 needs_bake: false
