@@ -1,7 +1,7 @@
 ---
 id: T-4488
 title: 1871: Verify Full and Light transitions at the repaired sites and downtown
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-20
 closed: null
-pr: null
+pr: 3153
 claimed_by: 1871 city comparison T-4488 12/20/2026, 5:33:15 PM CT
 blocked_on: null
 needs_bake: false
