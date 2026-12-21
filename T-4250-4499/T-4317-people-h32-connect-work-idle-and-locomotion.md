@@ -1,7 +1,7 @@
 ---
 id: T-4317
 title: People H32 — Connect work, idle and locomotion
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 5:05:38 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T23:05:39.231Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -62,3 +62,5 @@ Merged into dev as PR [#3115](https://github.com/kevinrhaas/chicago/pull/3115) (
 
 - A basket set down in the crowd is still open (T-3553 P6).
 - Matched before and after views in motion on a real browser and phone, which the acceptance asks for.
+
+**Released 2026-12-20** (claim of run 12/20/2026, 5:05:38 PM CT): H32 partial: #3115 merged (all spans assigned, interruption test, 5 fixes); basket set-down and visual review remain
