@@ -29,4 +29,8 @@ A follow-up goes to the foot of band 9 unless dev's gate is red on it or the bui
 
 > The published desktop and asset checks for T-4490, T-4489 and T-4469 are red on a cross-origin furniture load, images changing between captures and an unfinished texture read.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+The published localhost smoke must load the same committed furniture GLBs named by the content-addressed kit. Unknown or missing files still fail. Do not change production URLs, content, browser security or the zero-page-error check.
+
+Wait for the real encoded texture read in T-1727, including a delayed read and a deliberately failed read. The fence captures must compare the same settled view before and after hiding the enclosure with the existing 96 × 96 grid and thresholds. Keep the Inspect focus return and visible style cue checks. Verify the affected desktop stages and both viewport sizes without dropping any assertion.
