@@ -1,7 +1,7 @@
 ---
 id: T-4502
 title: Help visitors find drinking water, comfort stations and meals around the 1933 fair
-state: claimed
+state: review
 epic: META
 requested_by: steward
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-20
 closed: null
-pr: null
+pr: 3121
 claimed_by: run 12/20/2026, 10:10:07 PM CT
 blocked_on: null
 needs_bake: false
