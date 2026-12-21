@@ -1,7 +1,7 @@
 ---
 id: T-4323
 title: People H38 — Connect people to pavement and interiors
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 9:12:34 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-21T03:12:35.265Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -47,3 +47,13 @@ Dev [#2726](https://github.com/kevinrhaas/chicago/pull/2726) and [#2928](https:/
 Capture one matched sun to shade to lamp route including window and fire exposure. Check eye and skin colour, dark folds, shoe contact shadows, hat occlusion, indirect light and actor to crowd transitions.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h38--t-4323) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H38 progress · 2026-12-21
+
+Merged into dev as #3124 (squash 07ca4fad). Partly met; the claim is released.
+
+- **Done and gated:** people now take the sun's shade at every distance they are drawn, out to the 240 m shadow box. Before, a built figure took shade only within 30 m, so a walker lit up at 30 m in a shaded street, and the crowd's bodies, cards and loads never took it. Hair cards, brows, headcloths, hats and spectacles never took shade at any distance, and a hat kept casting a shadow to 140 m after its body stopped. New `figure-shade.js`, called from humans.js and crowd.js. Gated by `tools/test_figure_shade_h38.mjs` (9,327 checks; fails on old dev).
+- **Memory:** no new bytes or programs (taking shade is a uniform). Extra shadow-map reads on far and crowd figures; device frame time not measured.
+- **Still open:** matched views in motion; a hardware look for speckled shadow on hair cards and hat crowns, which now take shade; contact shadows past 30 m and for the crowd; the fire-night mismatch (crowd.js `CROWD_GLOW` lights crowd figures but not built ones, so a person changes brightness at the hand-over); the evidence README; prerequisites T-4291, T-4297, T-4309.
+
+**Released 2026-12-21** (claim of run 12/20/2026, 9:12:34 PM CT): H38 progress merged as #3124; visual and device review remain
