@@ -47,3 +47,18 @@ H35 is partial. PR [#2929](https://github.com/kevinrhaas/chicago/pull/2929) adde
 Run 100 seeded crossings covering the garrison door, busy 1871 and Prairie traffic. Measure overlap beyond 5 cm for 0.2 s, stand-offs over 5 s and sideways skating.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h35--t-4320) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H35 progress · 2026-12-21
+
+Merged into dev as PR [#3118](https://github.com/kevinrhaas/chicago/pull/3118) (squash eabde1e1). Node evidence only, so the ticket stays open.
+
+**Done**
+
+- People now look ahead for others and for traffic in human-spacing.js (also humans.js, crowd.js, team-bodies.js).
+- New test `tools/test_people_anticipation.mjs` runs 100 seeded crossings with 1,098 people, including the 1835 garrison door, busy 1871 and Prairie traffic. It is gated in check.sh with a ceiling so it can only improve.
+- Today: 2 overlaps, 1 stand-off and 5 sideways skates, in 7 of the 100 crossings.
+
+**Remaining**
+
+- Those 7 crossings still break the acceptance limits (overlap past 5 cm for 0.2 s, stand-off past 5 s, skating). Lower the ceiling to zero as they are fixed.
+- Matched before and after views in motion on a real browser and phone.
