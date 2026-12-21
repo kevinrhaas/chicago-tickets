@@ -293,3 +293,4 @@ T-4091 — Interiors: First National Bank banking room and Field and Leiter sale
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
 T-4490 — 1871: Keep interior lighting within the phone frame budget
 T-4498 — 1893 fair direction boards and waste receptacles at visitor routes
+T-4501 — Make published 4D checks use local furniture and wait for texture and scene readiness
