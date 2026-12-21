@@ -92,29 +92,17 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # Owner, 2026-12-12 (same thread): leftovers from past work, worked in parallel, one thread per ticket: T-4161, T-4162 and T-4165 (all years), T-4166..T-4172 (1871). People leftovers went into T-3553.
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
-T-4469 — 1871: Seat the Livery Stable sign on Wright’s pavilion at State and Kinzie
-T-4470 — 1871: Connect North Presbyterian’s spire and belfry at Cass and Indiana
-T-4471 — 1871: Connect St. Paul’s Universalist spire and pinnacles to the Wabash tower
-T-4472 — 1871: Match First Congregational Church to Andreas p. 762
 T-4473 — 1871: Recheck 25 picture views of 20 changed models
 T-4474 — 1871: Fit dated cameras for six commercial fronts and Clarke House and classify 21 picture leads
-T-4475 — 1871: Check Grace Episcopal, Haven School and Centenary Methodist entrances against the plates
 T-4476 — 1871: Compare Court House Square and both Water Works grounds as complete views
-T-4477 — 1871: Verify the ground around the Couch tomb and the two north cemeteries
 T-4478 — 1871: Compare Great Central’s station throat, passenger house and lake edge with the photographs
-T-4479 — 1871: Trace a working river passage from Rush Street to the mouth
-T-4480 — 1871: Compare repeated residential fronts, yard gates and alleys across the divisions
-T-4481 — 1871: Check shop addresses, awnings and lettering on Lake east of Clark
 T-4482 — 1871: Reconcile the remaining Sanborn groups, starting with sheets 9, 3 and 24
 T-4483 — 1871: Check skipped yard structures on the State, Clark and West Side alleys
 T-4484 — 1871: Resolve the placement register for paving, fire alarms and hydrants
-T-4485 — 1871: Test four withheld crossing records against October evidence
 T-4486 — 1871: Check moving people, teams, wind and light along a street and bridge circuit
-T-4487 — 1871: Verify the fire sequence and surviving buildings across four dated views
 T-4488 — 1871: Verify Full and Light transitions at the repaired sites and downtown
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
-T-4489 — 1893: Stage Buffalo Bill’s Wild West riding show at 62nd and 63rd Streets
 
 # --- 7D. INTERIORS — every building enterable, 1871 first, then every year (owner, 2026-12-07, thread "Plan interiors for every
 #     1871 Chicago building": "you can file the tickets and I would like you to start work on them … I don't want you to merge
@@ -292,5 +280,4 @@ T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4407 — 1893: everything that carried people moves, and visitors can board it and drive it
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
-T-4501 — Make published 4D checks use local furniture and wait for texture and scene readiness
 T-4503 — 1893 fair visitor services at walking height, toilets, Public Comfort and lunch counters

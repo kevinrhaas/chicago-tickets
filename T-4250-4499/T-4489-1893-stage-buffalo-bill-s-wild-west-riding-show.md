@@ -1,7 +1,7 @@
 ---
 id: T-4489
 title: 1893: Stage Buffalo Bill’s Wild West riding show at 62nd and 63rd Streets
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-20
-closed: null
+closed: 2026-12-21
 pr: 3130
 claimed_by: Wild West photographic riders 12/20/2026, 8:13:46 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-21T14:50:13Z
 claimed_run: null
 claimed_at: 2026-12-20T14:13:48.374Z
 decision: null

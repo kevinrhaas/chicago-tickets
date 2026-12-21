@@ -1,7 +1,7 @@
 ---
 id: T-4487
 title: 1871: Verify the fire sequence and surviving buildings across four dated views
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-20
-closed: null
+closed: 2026-12-21
 pr: 3146
 claimed_by: 1871 city comparison T-4487 12/20/2026, 5:33:02 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-21T14:50:13Z
 claimed_run: null
 claimed_at: 2026-12-20T23:33:06.692Z
 decision: null

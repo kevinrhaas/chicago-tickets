@@ -1,7 +1,7 @@
 ---
 id: T-4481
 title: 1871: Check shop addresses, awnings and lettering on Lake east of Clark
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-20
-closed: null
+closed: 2026-12-21
 pr: 3144
 claimed_by: 1871 city comparison T-4481 12/20/2026, 5:28:51 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-21T14:50:13Z
 claimed_run: null
 claimed_at: 2026-12-20T23:28:54.429Z
 decision: null

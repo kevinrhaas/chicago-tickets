@@ -1,7 +1,7 @@
 ---
 id: T-4471
 title: 1871: Connect St. Paul’s Universalist spire and pinnacles to the Wabash tower
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-20
-closed: null
+closed: 2026-12-21
 pr: 3136
 claimed_by: 1871 repaired picture views 12/20/2026, 12:29:09 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-21T14:50:13Z
 claimed_run: null
 claimed_at: 2026-12-20T18:29:12.368Z
 decision: null
