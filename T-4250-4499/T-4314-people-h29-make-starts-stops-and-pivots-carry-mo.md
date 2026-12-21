@@ -1,7 +1,7 @@
 ---
 id: T-4314
 title: People H29 — Make starts, stops and pivots carry momentum
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 5:05:31 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T23:05:32.572Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -47,3 +47,21 @@ H29 is partial. PR [#3005](https://github.com/kevinrhaas/chicago/pull/3005) adde
 Replay 45°, 90° and 180° turns, door stops, false starts and interrupted paths at all three rates. Check planted spins, double steps, single-frame jumps and endpoint error under 5 cm.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h29--t-4314) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H29 progress · 2026-12-21
+
+PR [#3116](https://github.com/kevinrhaas/chicago/pull/3116) (draft, not merged) plans the stopping foot, braking distance and lead leg, and blends pelvis and torso anticipation on short paths and reversals. It stays unmerged by owner decision on 2026-12-21.
+
+**Why it is not merged**
+
+- `test_human_gait` fails on the toddler: pelvis bob 0.60 cm against a floor of about 0.84 cm. The planting at stride end is correct; the earlier pass was per-cycle luck. Honest fixes reach 0.76 cm. Passing needs the heel-strike angle lowered from 22° to 12°, which changes every walker, so it was declined.
+- After merging H28, knee error grew (brisk 12.9 → 15.3, transitions 7.6 → 11.6).
+
+**Still open**
+
+- `stopPath` still stops instantly; the planned stop is not used there.
+- H28 corner drift on turns.
+- `footShape` treats a 0.148 m toddler foot as bad data because of a 0.15 m floor. This is a real bug, separate from this ticket.
+- No visual run in motion, and no device run. The acceptance replays (45°, 90°, 180° turns, door stops, false starts, interrupted paths at three rates) are not done.
+
+**Released 2026-12-21** (claim of run 12/20/2026, 5:05:31 PM CT): H29 left unmerged (gait floor needs a heel-strike change); progress recorded
