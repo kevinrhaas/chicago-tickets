@@ -1,7 +1,7 @@
 ---
 id: T-4321
 title: People H36 — Stage entrances and exits continuously
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 5:05:48 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T23:05:48.872Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -47,3 +47,18 @@ H36 is partial. The kerb and routing suites exercise doors and cold arrivals. No
 Record 20 entry and exit cycles at plain, opening and blocked doors. Check identity continuity, approach, handle, leaf, threshold occlusion and cast preload at slow arrivals.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h36--t-4321) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H36 progress · 2026-12-21
+
+Merged into dev as [#3113](https://github.com/kevinrhaas/chicago/pull/3113) (squash 1261f801). Plain drawn doors now open a dark doorway while someone passes and shut behind them. A person going in steps aside while the way is busy, a person facing a shut door in sight keeps waiting, and a castmate shown at a door is built behind it before the door opens (12 s cap).
+
+**Evidence:** `tools/test_people_door_cycles.mjs` (gated, about 1 s): six scenes on the real `house-doors`, `human-days`, `jaunt-stage` and `HumanActor` code. On dev before the change it found 30 defects in 44 crossings (6 vanish in sight, 8 through a shut leaf, 6 appear in sight, 1 met on the stair, 3 castmates late). After the change, 22 entries and 22 exits at 7 kinds of door show none. This is Node-model evidence only.
+
+**Still open (so this stays open):**
+- No visual or hardware run of the twenty cycles, and no matched before/after views in motion.
+- The doorway quad needs visual review: 2.05 m head, 6 cm proud of the leaf, possible z-fighting, real leaf heights unknown. The plain doorway is a reconstruction and may want a liberty record.
+- Hands on the handle and the look of the leaf are not modelled.
+- 1812/1835 reconstructed entrances on bare walls still dissolve the old way; crowd door dissolves are not covered; castmates first built at their mark in sight (H07) are noted, not fixed.
+- Cast preload timing is not measured on a real device; the 1871 memory ceilings were not measured on device.
+
+**Released 2026-12-21** (claim of run 12/20/2026, 5:05:48 PM CT): H36 merged into dev as #3113; progress recorded; visual and hardware review still open
