@@ -55,3 +55,19 @@ Start with [C1174 and the priority list](https://github.com/kevinrhaas/chicago-e
 ### Paired visual review · 16 December 2026
 
 Two agents reviewed [eight clip pairs](https://github.com/kevinrhaas/chicago-evidence/tree/8c70bab09c7ae38daa2b32065cc8fa6a31b85276/evidence/people-8c-2026-12-16/contact) independently. Both saw better rear toe clearance in seven visible examples, clearest in C0805. Mary’s skirt hides both shoes in C1333. Neither review established sustained planted drift. Check the low passing swing and sharp toe hinge with a second angle and movement reference before changing stance. These are observations from the #3015 comparison, with human review outstanding.
+
+## H28 progress · 2026-12-21
+
+Merged into dev as PR [#3114](https://github.com/kevinrhaas/chicago/pull/3114) (squash 82bd25ed). Node evidence only, so the ticket stays open.
+
+**Done**
+
+- human-gait.js eases each heel onto its planted spot and lifts each toe off it, so the foot no longer sweeps at landing.
+- New tools: `human_landing_metrics.mjs`, `qa_human_landing.mjs --check` (gated in check.sh) and `test_human_landing_metrics.mjs`. comparison.json re-derived.
+- 18 straight CPU walks at 30, 60 and 120 Hz: every stance within 10 mm drift, p95 penetration within 5 mm, landing and release sweeps within 10 mm. Sweeps over 10 mm went from 200 of 255 to none.
+- The old 8 mm proximity window: 78 flagged segments, 77 confirmed defects and 1 false positive (a release sweep).
+
+**Remaining**
+
+- Stance drift at corners is still 100 to 197 mm (the gait's nudge compensation while turning). Reported, not gated. See H29 (T-4314), which changes the corner walk.
+- Slow replay in a real browser and phone, with matched before and after views, as the acceptance asks.
