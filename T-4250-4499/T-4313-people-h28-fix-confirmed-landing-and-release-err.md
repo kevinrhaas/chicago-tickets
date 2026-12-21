@@ -1,7 +1,7 @@
 ---
 id: T-4313
 title: People H28 — Fix confirmed landing and release errors
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 5:05:28 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T23:05:29.352Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -71,3 +71,5 @@ Merged into dev as PR [#3114](https://github.com/kevinrhaas/chicago/pull/3114) (
 
 - Stance drift at corners is still 100 to 197 mm (the gait's nudge compensation while turning). Reported, not gated. See H29 (T-4314), which changes the corner walk.
 - Slow replay in a real browser and phone, with matched before and after views, as the acceptance asks.
+
+**Released 2026-12-20** (claim of run 12/20/2026, 5:05:28 PM CT): H28 partial: #3114 merged (landing eased, straight walks within limits, gated); corner drift and slow-replay visual review remain
