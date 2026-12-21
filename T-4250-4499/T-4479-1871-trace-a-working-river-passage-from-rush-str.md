@@ -1,7 +1,7 @@
 ---
 id: T-4479
 title: 1871: Trace a working river passage from Rush Street to the mouth
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-20
 closed: null
-pr: null
+pr: 3142
 claimed_by: 1871 city comparison T-4479 12/20/2026, 5:12:02 PM CT
 blocked_on: null
 needs_bake: false
