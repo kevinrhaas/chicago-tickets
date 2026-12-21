@@ -1,7 +1,7 @@
 ---
 id: T-4474
 title: 1871: Fit dated cameras for six commercial fronts and Clarke House and classify 21 picture leads
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-20
 closed: null
-pr: null
+pr: 3155
 claimed_by: 1871 city photographs T-4474 12/21/2026, 4:34:01 AM CT
 blocked_on: null
 needs_bake: false
