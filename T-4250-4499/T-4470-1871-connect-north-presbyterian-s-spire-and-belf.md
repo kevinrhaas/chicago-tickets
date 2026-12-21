@@ -1,7 +1,7 @@
 ---
 id: T-4470
 title: 1871: Connect North Presbyterian’s spire and belfry at Cass and Indiana
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-20
 closed: null
-pr: null
+pr: 3135
 claimed_by: 1871 repaired picture views 12/20/2026, 12:29:09 PM CT
 blocked_on: null
 needs_bake: false
