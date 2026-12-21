@@ -1,7 +1,7 @@
 ---
 id: T-4306
 title: People H20 — Improve shoulders, wrists and weight-bearing joints
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 9:12:43 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-21T03:12:44.382Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -55,3 +55,26 @@ In the [hand release pair](https://github.com/kevinrhaas/chicago-evidence/tree/8
 ### Metal follow-up · 16 December 2026
 
 [Matched hands and skinned geometry](https://github.com/kevinrhaas/chicago-evidence/tree/2d1fa6b5f492eeae8b0bb144c551b022ac9ff894/evidence/people-8c-2026-12-16/T4396) reproduce the cause of the release problem in the dressed model. A secondary mesh shared the body material and changed both finger roots by 6.21 mm. [T-4396](T-4396-keep-little-fingers-attached-and-naturally-curve.md) owns this correction and the shorter-hand clasp regression. Continue the broader wrist, shoulder and loaded joint cases here.
+
+## H20 progress · 2026-12-21
+
+PR [#3132](https://github.com/kevinrhaas/chicago/pull/3132) (draft, **not merged**) adds `human-joints.js`, a last arm layer that moves part of a hand's turn about the forearm into the forearm bone (80 % pronation, 65 % supination, minus 2° slack, tapered off as the elbow bends from 90° to 140°); the hand ends where it was. Branch `claude/people-h20-joints`, last head c712c7ba (up to date with dev on 2026-12-21).
+
+**Evidence**
+
+- `tools/test_human_joints.mjs` over 35 bodies × 4 levels: wrist girth in a 100° pronation 0.652 → 0.874 (supination 0.652 → 0.738); every hand kept to 0 mm; no new skin spike; every clip and level still binds. All local people tests pass on the last head.
+
+**Why it is not merged**
+
+- CI's upload-release check (`tools/check_upload_release.mjs`, 25-minute cap) was cut off on all four runs over three heads, with every check printed before the cut passing. The desktop 1835 GPU-pick sections are what grow: frontage 1.2–3.3 min and enclosures 3.7–5.5 min on normal-speed runners, against about 0.3–0.6 and 0.5–2.4 on other branches in the same hours (1 of about 65 other runs had a slow frontage pick). H31, cut off on slow runners over the same hours, passed on its next head; H20 never has.
+- The layer's own CPU cost measured in Node is tiny (0.4–0.6 µs per figure per frame; bind 0.2–1 ms per level change), so the cause is not found. Chromium could not be installed in the cloud worker to measure it in a browser.
+
+**Next step**
+
+- Where a browser is available: run `CHECK_ONLY=desktop node tools/check_upload_release.mjs` on dev and on this branch two or three times each, then once with the two `this.joints` calls in humans.js commented out, and look at frames per second on the desktop 1835 page.
+
+**Still open (unchanged from the PR)**
+
+- Shoulder in front and overhead reaches; knee and hip in kneel and sit; crotch-seam spikes when kneeling or sitting; the fragile elbow crease in the 1812 and 1904 women's base mesh. These need Blender correctives or weights.
+
+**Released 2026-12-21** (claim of run 12/20/2026, 9:12:43 PM CT): H20 wrist-twist layer held unmerged: CI upload-release check times out on every run of this branch; cause not found
