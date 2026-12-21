@@ -1,7 +1,7 @@
 ---
 id: T-4499
 title: Restore direction signs and waste cans along the 1933 fair walks
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-20
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/20/2026, 7:38:45 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-21T01:38:46.392Z
 decision: null
 decision_answer: null
 ---
