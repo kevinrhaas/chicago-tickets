@@ -1,7 +1,7 @@
 ---
 id: T-4503
 title: 1893 fair visitor services at walking height, toilets, Public Comfort and lunch counters
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-21
 closed: null
-pr: null
+pr: 3160
 claimed_by: codex-1893-comfort 12/21/2026, 6:09:17 AM CT
 blocked_on: null
 needs_bake: false
