@@ -1,7 +1,7 @@
 ---
 id: T-4316
 title: People H31 — Give movement individual weight and timing
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 9:12:25 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-21T03:12:25.984Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -47,3 +47,20 @@ H31 is partial. PR [#2982](https://github.com/kevinrhaas/chicago/pull/2982) adde
 Compare ten simultaneous walkers and 45 seconds of waiting. Show load-dependent posture, child reference ranges and no repeated gestures on neighboring beats.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h31--t-4316) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H31 progress · 2026-12-21
+
+PR [#3127](https://github.com/kevinrhaas/chicago/pull/3127) merged into dev (squash 0ee6046a). Each person now draws a bounded bearing from their id (thorax counter-rotation, head steadiness by age, breath depth, a child's breathing rate by age). A carried basket, bucket or bundle leans the trunk by statics (at most 6° roll, 8° pitch, eyes level, legs untouched) and quickens the breath a little; crowd walkers and jaunt stages say what they carry. A gesture ledger stops neighbours within about 2.5 m starting the same look or weight shift on the same beat. Everything is in human-life.js; the walk's cadence stays with human-gait.js.
+
+**Evidence**
+
+- `tools/test_human_bearing.mjs` (gated): ten simultaneous walkers in reference cadence ranges (adults 110.6–116.4/min; children 147.7 at 6, 171.2 at 2); loads on John Glessner lean +2.8° to −7.8° with the head within 1.2° of level and feet unmoved; a 45 s waiting group of 8 at 0.6 m gives 0 neighbour pairs on the same gesture and beat (8 by chance when spread out).
+- The CI upload-release check timed out at its 25-minute cap on two earlier heads. Its logs show this on a slow runner type that also cut off other branches; the merged head passed every check.
+
+**Still open**
+
+- No visual before and after in motion and no device run.
+- Walkers who set off on the same frame at near-equal cadence can stay in step (1 pair of 9 in the harness); cadence belongs to the walk.
+- Load does not yet change cadence, step length or free-arm swing; slope is not used; step width is not varied; the garrison's musket is not passed as a load.
+
+**Released 2026-12-21** (claim of run 12/20/2026, 9:12:25 PM CT): H31 bearing and load lean merged to dev (#3127); visual review still open
