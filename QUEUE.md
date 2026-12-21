@@ -293,3 +293,4 @@ T-4407 — 1893: everything that carried people moves, and visitors can board it
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
 T-4501 — Make published 4D checks use local furniture and wait for texture and scene readiness
+T-4503 — 1893 fair visitor services at walking height, toilets, Public Comfort and lunch counters
