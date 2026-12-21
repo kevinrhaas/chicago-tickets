@@ -1,7 +1,7 @@
 ---
 id: T-4320
 title: People H35 — Anticipate other people and transport
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 5:05:44 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T23:05:45.594Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -62,3 +62,5 @@ Merged into dev as PR [#3118](https://github.com/kevinrhaas/chicago/pull/3118) (
 
 - Those 7 crossings still break the acceptance limits (overlap past 5 cm for 0.2 s, stand-off past 5 s, skating). Lower the ceiling to zero as they are fixed.
 - Matched before and after views in motion on a real browser and phone.
+
+**Released 2026-12-20** (claim of run 12/20/2026, 5:05:44 PM CT): H35 partial: #3118 merged (anticipation, 100-crossing test gated); 7 crossings still over limits; visual review remains
