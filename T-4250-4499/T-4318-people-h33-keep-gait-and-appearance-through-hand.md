@@ -1,7 +1,7 @@
 ---
 id: T-4318
 title: People H33 — Keep gait and appearance through handoffs
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/20/2026, 9:12:28 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-21T03:12:29.146Z
 decision: null
 decision_answer: null
 ---
