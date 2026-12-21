@@ -1,7 +1,7 @@
 ---
 id: T-4324
 title: People H39 — Stabilize thin edges in motion
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 9:12:37 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-21T03:12:38.318Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -47,3 +47,20 @@ Dev [#376](https://github.com/kevinrhaas/chicago/pull/376) enables multisampling
 Compare matched pans against current multisampling at both resolutions. Reduce tracked flicker by 30% or meet the agreed floor with no doubled fingers, hair, glasses or lace through cuts. Require prior poses and reset checks for temporal sampling.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h39--t-4324) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H39 progress · 2026-12-21
+
+PR [#3128](https://github.com/kevinrhaas/chicago/pull/3128) merged into dev (squash db364aa6). It adds an opt-in filtered strand edge for hair (`?hairedge=filtered`): on multisampled canvases, where strands resolve, the shader's own coverage reaches alpha-to-coverage without three's re-sharpening. **The default is unchanged**, so visitors see no difference yet.
+
+**Evidence**
+
+- `node tools/measure_strand_edge_flicker.mjs` models identical pans at 1440p and 4K over four framings and three card turns. Tracked flicker above the floor falls 33–68 % for resolved strands (round: 1440p −37.6 %, 4K −67.9 %; dither: −33.6 %, −58.4 %). Unresolved cases are bit-identical to before.
+- `tools/test_human_strand_edge.mjs` is gated in `check.sh`. No memory is added.
+
+**Still open**
+
+- This is a model of the shader arithmetic, not a GPU reading. Real-hardware pans at 1440p and 4K with matched before and after captures are not done, so the default stays off.
+- Fingers, glasses and lace are untouched, and so are unresolved strands and any temporal resolve.
+- Prerequisites T-4291, T-4302 and T-4309 are still open.
+
+**Released 2026-12-21** (claim of run 12/20/2026, 9:12:37 PM CT): H39 opt-in filtered hair edge merged to dev (#3128); hardware pans still open
