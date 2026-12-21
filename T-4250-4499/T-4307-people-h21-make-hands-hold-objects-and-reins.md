@@ -1,7 +1,7 @@
 ---
 id: T-4307
 title: People H21 — Make hands hold objects and reins
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 9:12:46 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-21T03:12:47.386Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -49,3 +49,22 @@ The [held grip](https://github.com/kevinrhaas/chicago-evidence/tree/17ca4d4d1f49
 Add grip sockets, curl, thumb opposition and wrist limits for reins, tools and baskets. Check hoe orientation and hip rest. Measure pickup through release at 60 Hz, p95 palm error below 10 mm, no inversion, missed handoff or penetration.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h21--t-4307) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H21 progress · 2026-12-21
+
+PR [#3129](https://github.com/kevinrhaas/chicago/pull/3129) merged into dev (squash 8ccce8aa). Riders' hands now close on their reins (new `rein-grip.js`): fingers wrap the slanted rein within Napier's joint limits, the thumb presses it onto the index finger, the palm turns in with the thumb up (75 % of the twist in the forearm), and the rein runs from the bit over the index finger into the fist. The hands take up the reins over 0.35 s once seated. At the dev merge it was joined with dev's new arena salute: the saluting right hand still gets the rein hold while it is raised.
+
+**Evidence**
+
+- `tools/test_rein_grip.mjs` (gated): 15 riding bodies × lod1 and lod2 through pickup, walk, trot and release at 60 Hz on CPU skinning. 10,860 held hand-frames; palm-to-rein p95 6.15 mm (was 28–34 mm under the palm's skin); 0 inverted palms, 0 open rein hands, 0 missed handoffs; 159,152 checks.
+- `test_riding.mjs` passes on the merged head (reins end at a grip socket within 2 mm).
+
+**Still open**
+
+- No rendered or device views; no owner visual review.
+- Not covered: cloth and sleeve fitting in the shader, glove folds, finger-to-finger contact, the rein's free end, and release on getting down (still dropped at once).
+- The saluting hand stays closed in the rein hold while raised; check in the visual review.
+- Tools, baskets and the hoe are untouched (human-actions.js has its own power grip).
+- H26 seating can use `pose.grip.socket(s)` / `path(s)`; not wired there.
+
+**Released 2026-12-21** (claim of run 12/20/2026, 9:12:46 PM CT): H21 rein grip merged to dev (#3129); visual review still open
