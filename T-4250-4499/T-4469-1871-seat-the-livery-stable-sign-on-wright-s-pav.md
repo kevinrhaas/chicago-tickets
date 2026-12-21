@@ -1,7 +1,7 @@
 ---
 id: T-4469
 title: 1871: Seat the Livery Stable sign on Wright’s pavilion at State and Kinzie
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-20
 closed: null
-pr: null
+pr: 3138
 claimed_by: 1871 repaired picture views 12/20/2026, 12:29:09 PM CT
 blocked_on: null
 needs_bake: false
