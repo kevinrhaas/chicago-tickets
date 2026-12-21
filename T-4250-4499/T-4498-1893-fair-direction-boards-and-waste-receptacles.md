@@ -1,7 +1,7 @@
 ---
 id: T-4498
 title: 1893 fair direction boards and waste receptacles at visitor routes
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-20
 closed: null
-pr: null
+pr: 3120
 claimed_by: codex-1893-signs 12/20/2026, 7:35:27 PM CT
 blocked_on: null
 needs_bake: false
