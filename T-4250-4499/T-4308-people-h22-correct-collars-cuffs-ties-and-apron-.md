@@ -1,7 +1,7 @@
 ---
 id: T-4308
 title: People H22 — Correct collars, cuffs, ties and apron edges
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 9:12:50 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-21T03:12:50.921Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -47,3 +47,16 @@ Dev [#2165](https://github.com/kevinrhaas/chicago/pull/2165), [#2171](https://gi
 Review John, Mary, Patrick and three additional roles at 1.5, 3 and 10 m through turns, deep breaths and reaches. Verify neckwear, stripe direction and apron attachment against dated plates. Check for floating trim, gaps or sharp cuts.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h22--t-4308) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H22 progress · 2026-12-21
+
+Merged into dev as [#3131](https://github.com/kevinrhaas/chicago/pull/3131) (squash d8f716a1). This is the independent fixture-and-evidence part (H08, T-4294, is still open) plus one fix: Kate the cook's apron bib is now skinned to her bodice and, where sewn, to the waistband (`human-collar.js` LAYERS with a new `tuck: false` option). Through-share of the bib over the waistband: LOD0 57% → 0%, LOD1 41% → 0%, LOD2 9% → 0.7%.
+
+**Evidence:** `tools/test_human_neckwear_motion.mjs` (gated, about 2.5 min): John, Mary, Patrick, Kate, the 1812 private and Peck at the LOD chosen at 1.5, 3 and 10 m on Full, Balanced and Light, in six poses (70° looks, a deep breath, three reaches), measuring through-share, lifted edges and new creases against bounds, with open defects held to `tools/neckwear_motion_baseline.json`. CPU only.
+
+**Still open (so this stays open):**
+- Recorded defects: John's tie through the lapel facings (49% at LOD0 on a turn) and his collar creases; Mary's cuffs over the bodice on a reach (10–15%) and strap-frill creases; Patrick's neckerchief at LOD2 (10%); the private's crossbelt creases; Peck's waistcoat through its rolled collar (45–50%) and lapels through the tailcoat (10–14%); Kate's bib sides on a reach across (5–20%).
+- Striped shirt sleeves run their stripes round the arm (98%); fixing it is a fabric.js change that needs the Charles coat re-admitted.
+- Visual review on a real build, period plates, and matched views in motion.
+
+**Released 2026-12-21** (claim of run 12/20/2026, 9:12:50 PM CT): H22 neckwear review and bib fix merged into dev as #3131; progress recorded; recorded defects and visual review still open
