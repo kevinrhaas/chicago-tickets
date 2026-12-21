@@ -24,3 +24,5 @@ decision_answer: null
 1893 fair visitor services at walking height, toilets, Public Comfort and lunch counters.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+Walk from the Woman’s Building to the Public Comfort station and see the reconstructed lunch and parcel service. Find the photographed popcorn and lemonade frontage near the Terminal. Direction signs and Inspect should identify documented free and paid facilities and eating places, distinguish unverified locations and avoid promising entry to closed interiors. Verify both detail settings, the registered walks, and the 1893 views on desktop and phone. See the [location guide and primary sources](https://github.com/kevinrhaas/chicago-evidence/tree/main/evidence/1893-fair-2026-12-20/signs/visitors).
