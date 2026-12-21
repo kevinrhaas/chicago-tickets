@@ -1,7 +1,7 @@
 ---
 id: T-4315
 title: People H30 — Plant feet independently on real ground
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 5:05:35 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T23:05:35.887Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -47,3 +47,22 @@ H30 is partial. PR [#2993](https://github.com/kevinrhaas/chicago/pull/2993) samp
 Trace heel and toe on real treads, slopes, planks and decks both ways. Check Pullman’s 23 cm drop, the 1812 runner destination and far edge visibility. Report p95 gaps and penetration below 10 mm.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h30--t-4315) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H30 progress · 2026-12-21
+
+PR [#3117](https://github.com/kevinrhaas/chicago/pull/3117) merged into dev (squash 1e4269c7). Each planted foot now reads the real ground under its heel, ball and sides; slopes lie along the shoe, nosings and kerbs stand the foot on the higher side, and the hips come down to the lower stance foot. `standOn` eases the root onto a path's height a step at a time, and crowd walkers read the walk 0.6–3 m ahead. The 1812 Errands covered-way stop now stands the visitor on the ground by the sally port (new anchor `first_fort_sally_port`). Merged on top of H28's foot timing (T-4313).
+
+**Evidence**
+
+- `tools/human_ground_trace.mjs` traces four bodies over the 1904 Kimball stoop, the 1812 river bank and an 1871 plank edge, both ways. p95 planted gap and penetration ≤ 3.1 mm (worst frame 8.4 mm), down from 160–170 mm sinking on the stoop. Largest one-frame root move 34 mm (was 159). Gated by `test_human_ground_trace.mjs` (127 checks).
+- `qa_human_landing --check`, `test_human_gait`, `test_crowd` and `check_jaunt_views` pass on the merged head.
+
+**Still open**
+
+- Node only: no device or visual review.
+- Pullman's 23 cm drop is partly done: the groom's staged mark sits on the conservatory floor grid and his walk goes off its edge; moving the mark needs in-app review.
+- The 1812 runner stop's framing needs in-app review.
+- Far edge visibility is not measurable in Node.
+- Not covered: moving decks, running, idle stance on steep cross-slopes (clipped at 20° roll), and toe dips of up to 133 mm for a few frames at impact on the stoop.
+
+**Released 2026-12-21** (claim of run 12/20/2026, 5:05:35 PM CT): H30 ground-reading feet merged to dev (#3117); device and visual review still open
