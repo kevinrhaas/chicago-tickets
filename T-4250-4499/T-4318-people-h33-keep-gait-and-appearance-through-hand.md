@@ -1,7 +1,7 @@
 ---
 id: T-4318
 title: People H33 — Keep gait and appearance through handoffs
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 9:12:28 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-21T03:12:29.146Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -98,3 +98,17 @@ Check both visible boundaries on current dev for outfit, silhouette, knot, carry
 ### Metal follow-up · 16 December 2026
 
 [PR #3015](https://github.com/kevinrhaas/chicago/pull/3015) passed [320 transitions and 48 exchanges](https://github.com/kevinrhaas/chicago-evidence/tree/2d1fa6b5f492eeae8b0bb144c551b022ac9ff894/evidence/people-8c-2026-12-16/contact#120-hz-and-cold-entry) on M5 Max Metal at 120 Hz. No missing or duplicate walkers, backwards steps or identity swaps in the probe. The revised course averaged 116.64 callbacks per second and paused once for 100 ms. Keep the outfit, carrying pose and visible fade checks open.
+
+## H33 progress · 2026-12-21
+
+Merged into dev as [#3126](https://github.com/kevinrhaas/chicago/pull/3126) (squash 3d5c2fae). A crowd walker who becomes a whole figure now keeps the same dress (dealt by the crowd's own key), complexion, hair colour and stature as the middle body and the far card. Before, 2,582 of 9,280 1871 walker cases and 119 of 424 Prairie dresses at each of the 1893 and 1933 fairs changed clothes at the near hand-over, and every walker changed skin and hair colour.
+
+**Evidence:** `tools/test_crowd_handoff_looks.mjs` (gated, about 8 s): a sweep of 10,120 walker cases, and real figures crossing both boundaries 20 times each way with the eye reversing at 30, 60 and 120 Hz and 20 fps, frame by frame. 0 differences after the change; 5,496 cloth, 2,748 skin and 2,748 hair differences with it reverted. CPU only.
+
+**Still open (so this stays open):**
+- Card and shoe silhouette changes, the knot, the distant arm's carrying pose, real-step contact during reversal and the dithered fade's look all need a GPU and a person reviewing.
+- No matched before/after video of a walker approaching in 1871.
+- Patterns and trims are compared only at their far mean.
+- An anonymous walker's photographed face may now differ (it is now matched to the drawn complexion); worth a look in review.
+
+**Released 2026-12-21** (claim of run 12/20/2026, 9:12:28 PM CT): H33 appearance at hand-overs merged into dev as #3126; progress recorded; GPU and visual review still open
