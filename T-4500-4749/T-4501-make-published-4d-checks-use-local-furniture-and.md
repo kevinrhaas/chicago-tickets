@@ -1,7 +1,7 @@
 ---
 id: T-4501
 title: Make published 4D checks use local furniture and wait for texture and scene readiness
-state: claimed
+state: review
 epic: PIPELINE
 requested_by: steward
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-20
 closed: null
-pr: null
+pr: 3133
 claimed_by: run 12/20/2026, 9:47:01 PM CT
 blocked_on: null
 needs_bake: false
