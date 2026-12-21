@@ -1,7 +1,7 @@
 ---
 id: T-4484
 title: 1871: Resolve the placement register for paving, fire alarms and hydrants
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-20
 closed: null
-pr: null
+pr: 3151
 claimed_by: 1871 city comparison T-4484 12/20/2026, 5:30:26 PM CT
 blocked_on: null
 needs_bake: false
