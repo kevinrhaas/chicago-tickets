@@ -1,7 +1,7 @@
 ---
 id: T-4322
 title: People H37 — Make groups respond to one another
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 9:12:31 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-21T03:12:32.171Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -47,3 +47,17 @@ H37 is partial. PR [#2969](https://github.com/kevinrhaas/chicago/pull/2969) adds
 Review 60-second household, queue, work and play interactions across years. Verify listeners, interruptions, personal space, group pace and freedom from synchronized gestures or staring.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h37--t-4322) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H37 progress · 2026-12-21
+
+Merged into dev as [#3125](https://github.com/kevinrhaas/chicago/pull/3125) (squash 2e7a60f4). A new `renderers/web/js/group-talk.js` gives each turn an addressee, short pauses between turns, interruptions only by the addressee, listeners who turn at their own moments and glance away, nods one at a time, companies of more than four split into conversations of two to four, and a seeded start per conversation. `main.js` passes it to `human-days.js` (knot talks) and `human-duties.js` (garrison knots). Invented incidental behaviour under the existing liberty L-human-life-3402; nothing is said.
+
+**Evidence:** `tools/test_group_talk.mjs` (gated, 833 checks). All 147 knot talks over 60 s, old talk against new: longest stare 59.5 s → 4.23 s; companies starting in the same 0.25 s window 147 → 18; most nods in one conversation on one frame 22 → 1. Node-model evidence only.
+
+**Still open (so this stays open):**
+- No browser or human 60 s visual review across years, and no matched before/after views in motion.
+- Knot talks exist only in 1812 (144) and 1904 (3); 1835 and 1871 have none, and there is no queue behaviour to review.
+- Group walking pace is not done; personal space is unchanged.
+- No new liberty entry was written (the PR cites L-human-life-3402).
+
+**Released 2026-12-21** (claim of run 12/20/2026, 9:12:31 PM CT): H37 merged into dev as #3125; progress recorded; visual review and group walking pace still open
