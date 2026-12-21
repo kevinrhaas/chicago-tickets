@@ -47,3 +47,18 @@ H32 is partial. The current task fixture recognizes 343 of 349 work spans across
 Reconcile all six unassigned spans against the five originally flagged. Document rests or add tasks. Repeat ten interruptions with support, basket, tool release and single attachment checks.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h32--t-4317) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H32 progress · 2026-12-21
+
+Merged into dev as PR [#3115](https://github.com/kevinrhaas/chicago/pull/3115) (squash 16ef29f2). Node evidence only, so the ticket stays open.
+
+**Done**
+
+- All six unassigned spans now have a task. New `hay` and `quench` tasks, with tongs and trough props, cover the spans that had none.
+- A new interruption test repeats a mid-action interruption on each task. It found five bugs (support release, prop left in hand after release, duplicate attach on promotion, reset on stand-up, set-down order), now fixed in humans.js, human-gait.js, human-tasks.js, human-days.js and task-props.js.
+- People tests (tasks, stalls, LOD park, ultra budget, motion regression, frame time) pass on dev merged with this change.
+
+**Remaining**
+
+- A basket set down in the crowd is still open (T-3553 P6).
+- Matched before and after views in motion on a real browser and phone, which the acceptance asks for.
