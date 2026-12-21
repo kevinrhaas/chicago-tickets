@@ -1,7 +1,7 @@
 ---
 id: T-4310
 title: People H25 — Give skirts, aprons and tails weight
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/20/2026, 9:12:53 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-21T03:12:54.253Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -47,3 +47,17 @@ Dev [#1979](https://github.com/kevinrhaas/chicago/pull/1979), [#2133](https://gi
 Run 20 transitions per role at three rates across stairs, turns, benches, acceleration and raised arms. Include the coachman’s underarm. Preserve rest drape with p95 hem divergence below 2 cm and no sustained penetration, hovering or unstable recovery.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h25--t-4310) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H25 progress · 2026-12-21
+
+Merged into dev as [#3134](https://github.com/kevinrhaas/chicago/pull/3134) (squash 87f72c70). In `human-skirt.js`, a leg now opens hanging cloth no faster than 3 m/s, a still leg inside a swinging bell stops the swing instead of opening the cloth, and sitting down or standing up blends the skin weights over 0.4 s instead of switching in one frame.
+
+**Evidence:** `tools/qa_human_cloth_weight.mjs`, gated as seven per-role steps (`--check --repeats 4`). On dev before the change, a raised knee came 2–16 cm through skirts and coats and stayed there, and sit/stand made the hem jump 20–35 cm. After: seven roles, five transitions, 20 repeats at 30, 60 and 120 Hz; p95 hem divergence under 2 cm (worst 1.90 cm); no leg through the cloth for 0.1 s or longer except the case below; hem back within 1 cm in at most 1.4 s. CPU skinning only.
+
+**Still open (so this stays open):**
+- The Potawatomi man's breechcloth on stairs and the bench: 4–5.3 cm at the knee, reported but not gated.
+- The coachman's underarm with raised arms is not measured.
+- No device or GPU run, and no matched before/after views in motion.
+- `human-skirt.js` `depth()` is also changed by H29 (#3116, not merged).
+
+**Released 2026-12-21** (claim of run 12/20/2026, 9:12:53 PM CT): H25 merged into dev as #3134; progress recorded; breechcloth case and visual/GPU review still open
