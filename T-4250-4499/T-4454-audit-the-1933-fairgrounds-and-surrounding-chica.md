@@ -23,7 +23,28 @@ decision_answer: null
 
 Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## July 1, 1933 · priorities updated December 22
+
+**Start at the Midway opposite Streets of Paris.** This is the ranked audit for [the current reconstruction](https://github.com/kevinrhaas/chicago/blob/b68fbe2409b043c7d307ed1148d776cec7489dbc/chicago/4d). Use [T-4390](T-4390-animate-1933-fair-ride-attendants-and-lagoon-cre.md) for people and crews. The rows below are proposed work packages, not separate queue entries.
+
+| Order | Work | How to check it |
+| --- | --- | --- |
+| 1 | **Missing and partial exhibits.** Trace the Morocco and Belgium courts, the Press Club and Blue Ribbon waterfront, then the south Poultry Council and Domestic Animals sites. | Compare both street returns and rooflines against Sanborn and a dated view. [Record the July evidence](https://github.com/kevinrhaas/chicago/blob/b68fbe2409b043c7d307ed1148d776cec7489dbc/chicago/4d/docs/RESEARCH/worlds-fairs/1933/EXHIBIT-REVIEW.md) before adding planned lots or features seen only in 1934. |
+| 2 | **Photographs and façades.** Start with the Shedd crown and portico, Adler steps, the trees across ITALIA and the lamp across BUICK. | Reproduce lens and eye position first. Link original pictures in Inspect, verify a clear on-foot arrival, then compare silhouettes, letters, glazing and foreground against a second view. |
+| 3 | **Walking surfaces and gardens.** Recheck Administration, Shedd, Dairy, the picnic shore and model homes. | Revisit the earlier 34 possible surface gaps on 29 walks. Distinguish grass or gravel from missing paving. Check corners, curbs, stairs, planting and deck seams both ways in Full and Light. |
+| 4 | **Ride access and vehicle detail.** Trace the [48 m Flying Turns transfer](https://github.com/kevinrhaas/chicago/blob/b68fbe2409b043c7d307ed1148d776cec7489dbc/chicago/4d/docs/RESEARCH/worlds-fairs/1933/TURNS-SERVICE.md), tower access, Brother Crawford trucks and glazing, Greyhound loading lanes and launch wakes. | Follow an entire trip from queue to exit. Match the machinery and the passenger view. Verify dispatch evidence before changing bus counts. |
+| 5 | **People at work and seated.** [T-4390](T-4390-animate-1933-fair-ride-attendants-and-lagoon-cre.md) owns staff actions, shared vehicle figures and the Lido dress defect. | Record motion from the counter, the seat and the platform. Keep this work in one ticket. |
+| 6 | **Day and night detail.** Miniature tavern, Sinclair rockwork, Burlington running gear, Time-Fortune art, Havoline and Electrical pool reflections. | Pair day and night captures. Record moving approaches to the rail platforms and Sears tower to isolate disappearing lines and shimmer. Identify the paintings before repainting them. |
+| 7 | **Outside the gates.** Check 22nd Street and the rail approach to Central Station first, then Prairie Avenue, Keith and the skyline. | Verify sightlines from moving vehicles and compare the panoramas. Check address changes, construction, alterations and demolition by July 1 before reusing earlier buildings. |
+
+**Photo coverage.** [Site register with the next check for each entry](../evidence/T-4454-1933-photo-coverage.csv) covers 138 records in the same district sample as the original audit, including the new Infant Incubators entry. Of these, 38 have a linked photo, 25 have a scene viewpoint for at least one photo and 61 lack both a picture and a supplementary reference in the app. These counts describe links, not the availability of archival evidence or the accuracy of the models. The register excludes the city and separately indexed bridge and basin records. It joins the district sites through the south exhibition grounds plus the Hall of Science to the generated 1933 picture catalogue and Go to by site ID.
+
+**Already merged.** [Walks and sightlines](https://github.com/kevinrhaas/chicago/pull/3107), [one working Florida Show arena](https://github.com/kevinrhaas/chicago/pull/3109), [Infant Incubators](https://github.com/kevinrhaas/chicago/pull/3110), [direction posts and bins](https://github.com/kevinrhaas/chicago/pull/3119), [fountains, restroom and meal directions](https://github.com/kevinrhaas/chicago/pull/3121) and [Paris café tables and Lido seating](https://github.com/kevinrhaas/chicago/pull/3180). The last walk check passed 294 routes and 129 curved centerlines, including the 59 earlier flags, in both directions in both detail settings. Keep the [route test](https://github.com/kevinrhaas/chicago/blob/b68fbe2409b043c7d307ed1148d776cec7489dbc/chicago/4d/tools/test_fair_routes_1933.mjs) as a regression check. The separate Hall of Science test still assumes the old scene spawn. Test that viewpoint independently of the North Entrance start.
+
+**Acceptance.** Publish the ranked photo comparisons with source dates, camera positions, remaining differences and the next check for each site. Mark repaired items and unresolved historical evidence separately. The visual audit can close when the comparisons are linked and the ranking is verified. Construction follows separately.
+
+<details>
+<summary>December 20 observations before the repairs. Use the updated list above for scheduling.</summary>
 
 ## 1933 session handover
 
@@ -66,3 +87,5 @@ At Prairie Avenue, inspect the bare roof patch near the Keith houses and the sta
 The workspace contains the ranked site register with a next check for each record, 35 dated app captures, 26 photograph comparisons, five CSV files, the priority and paving maps, and the Florida overlap drawing. The captures use standing eye height with animation paused for the architecture pass. They cannot establish crowd density, flicker or ride motion.
 
 The documentation is staged on `steward/1933-photo-audit-4454`. No runtime changes. Local parts 1, 2 and 3 and preflight passed. Part 4 failed on the unrelated T-4072 interior lighting timing assertion in `tools/test_interiors_light.mjs`. Preserve the timing limit and repeat part 4 on a quiet runner before committing. The independent route findings above are outside that gate.
+
+</details>

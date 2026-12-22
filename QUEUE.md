@@ -93,6 +93,8 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
+# 1933 • T-4454 ranks the remaining fairground and city work and links the photo register.
+#        T-4390 covers ride crews, staff actions and seated figures. Both retain their queue positions.
 
 # --- 7D. INTERIORS — every building enterable, 1871 first, then every year (owner, 2026-12-07, thread "Plan interiors for every
 #     1871 Chicago building": "you can file the tickets and I would like you to start work on them … I don't want you to merge
