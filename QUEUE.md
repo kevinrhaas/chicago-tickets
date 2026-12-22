@@ -235,6 +235,7 @@ T-4507 — Prairie Avenue photographic lighting pilot for Ultra at street level
 T-4532 — Ultra lighting across years — add per-scene controls and repeatable comparison runs
 T-4536 — Ultra lighting for 1812 and 1835 — fort timber, clapboard and riverfront shadows
 T-4537 — Ultra lighting for 1871 and 1893 downtown — masonry, shop windows and elevated streets
+T-4538 — Ultra lighting for the 1893 and 1933 fairs — exhibition halls, water and night lighting
 T-4526 — 1835 CAM-16 — Keep the walking view usable while the visitor loads
 T-4527 — 1835 CAM-17 — Restore camera control cleanly across rides and interruptions
 T-4528 — 1835 CAM-18 — Prepare the camera review and cross-year isolation checks
