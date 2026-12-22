@@ -23,4 +23,4 @@ decision_answer: null
 
 1835 CAM-18 — Prepare the camera review and cross-year isolation checks.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance** — Provide a walk-through for the owner's 1835 review, a reusable list of checks for a later approved year and tests with synthetic inputs that keep other years and production off. Do not turn on any other year or make a rollout decision. T-4524 stays blocked.
