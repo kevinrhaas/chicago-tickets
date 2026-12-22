@@ -78,3 +78,5 @@ PR [#3132](https://github.com/kevinrhaas/chicago/pull/3132) (draft, **not merged
 - Shoulder in front and overhead reaches; knee and hip in kneel and sit; crotch-seam spikes when kneeling or sitting; the fragile elbow crease in the 1812 and 1904 women's base mesh. These need Blender correctives or weights.
 
 **Released 2026-12-21** (claim of run 12/20/2026, 9:12:43 PM CT): H20 wrist-twist layer held unmerged: CI upload-release check times out on every run of this branch; cause not found
+
+**Update · 2026-12-22:** Kevin merged PR #3132 into dev on 2026-12-22 (4fb1a3c8). The upload-release timeout above is still unexplained; watch the desktop 1835 GPU-pick sections in later upload-release runs on dev.
