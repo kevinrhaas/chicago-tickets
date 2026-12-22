@@ -284,5 +284,4 @@ T-4086 — Interiors: Crosby's Opera House auditorium to the 1866 engraving
 T-4407 — 1893: everything that carried people moves, and visitors can board it and drive it
 T-4091 — Interiors: First National Bank banking room and Field and Leiter sales floors
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
-T-4505 — 1893 Terminal promenade, match the refreshment stand lawns, lamps and seating to plate 38
 T-4507 — Prairie Avenue photographic lighting pilot for Ultra at street level
