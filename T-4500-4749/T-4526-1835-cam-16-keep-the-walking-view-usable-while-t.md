@@ -23,4 +23,6 @@ decision_answer: null
 
 1835 CAM-16 — Keep the walking view usable while the visitor loads.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance** — Start preparing the selected visitor as soon as the user opts into an exterior view. Keep an ordinary usable eye while loading and tell the visitor what is happening. Show one correct body when ready. Cover delayed assets, failed loads and retry, changes of clothes, and disabling before load completes. No eagerly loaded visitor before opt-in.
+
+Limit the change to the opt-in 1835 dev camera. Keep production and other years unchanged. T-4524 still requires explicit owner approval.

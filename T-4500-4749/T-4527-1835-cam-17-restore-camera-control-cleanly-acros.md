@@ -23,4 +23,6 @@ decision_answer: null
 
 1835 CAM-17 — Restore camera control cleanly across rides and interruptions.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance** — Verify that handing the view to and from an occupied seat, the native ride controls or a temporary interruption keeps the camera on the right subject. Prevent stale framing, stuck focus, duplicate bodies and residual zoom after leaving. Check first person, motion reduction and teardown.
+
+Limit the change to the opt-in 1835 dev camera. Keep production and other years unchanged. T-4524 still requires explicit owner approval.
