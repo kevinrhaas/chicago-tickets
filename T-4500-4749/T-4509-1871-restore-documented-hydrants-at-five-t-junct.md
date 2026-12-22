@@ -24,3 +24,7 @@ decision_answer: null
 1871: Restore documented hydrants at five T junctions and locate Edwards fire alarm 272.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+- Recover the five listed hydrants at Desplaines and Pierce, Market and Hinsdale, Market and Whiting, Sedgwick and Division, and Sedgwick and Hill. Check the final post against its named quadrant. Reject a placement if its location cannot be resolved or if the walk, clearance or railway tests fail.
+- Reconcile Edwards box 272 with the historical street register and plot it only if the junction is unique and a kerb is clear. Separate the attested intersection from inferred placement.
+- Keep every existing placement stable, regenerate the street furniture, test the fallback and rejections, and check the resulting scene and the known omissions. Document the historical evidence and uncertainty.
