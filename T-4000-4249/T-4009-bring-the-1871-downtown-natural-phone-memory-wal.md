@@ -1,7 +1,7 @@
 ---
 id: T-4009
 title: Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
-state: claimed
+state: open
 epic: RENDERING
 requested_by: loop
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-04
 closed: null
 pr: null
-claimed_by: run 12/22/2026, 5:14:46 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-22T11:14:47.523Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -143,3 +143,5 @@ The installed Chromium and SwiftShader libraries are stripped. Neither has a mat
 **Kevin's iPhone crash logs, December 6–7, 2026 ([PR 2721](https://github.com/kevinrhaas/chicago/pull/2721)).** Three 1871 black-box logs from Kevin's iPhone (dev `8ff31c316` and `51b81ba6b`, Light) ended with the page killed at about 380 MB of renderer geometry. The `pick` bursts in them are the Nearby menu's 31-point look-round, not taps. At 854,−533 (390×780 Light) the PR cuts after-GC total from 1,057 to 957 MB and the natural peak from 1,085 to 998 MB: street-canopy typed cell indexes and column rows (~60 MB heap), Float32 lots with the doc dropped, railway crib build lists cleared, `context:1871` page normals kept only for detail fronts, and phones box-pick the Nearby fan beside and behind. Pixel diffs at four stands differ only on stray fence edges (0.01–0.13%). The 900 MiB target is still not met; the claim stays with the verification loop.
 
 **December 22, 2026, T-4525, [PR 3174](https://github.com/kevinrhaas/chicago/pull/3174).** The [eight natural memory walks and touch check](../evidence/T-4525/README.md) include T-3989 through T-3992 and record every station. On Chromium 154, three dev runs peaked at 1,060.6, 1,118.3 and 1,071.5 MiB. The new map, packed street indexes, compressed cold attributes, train and hull changes first peaked at 974.7 and 992.8 MiB. After adding the compiled street corner entry the peaks were 1,209.9, 1,002.4 and 1,022.6 MiB. At E834 N−77 facing south, backing storage reached 511.1 MiB on the high run, then fell to 258.7 at the next stop. Trace those boot allocations as well as the southern peak at E−311 N−1962. No run came in below 900 MiB. No limits, collection timing, camera stops or detail settings changed. This ticket remains open.
+
+**Released 2026-12-22** (claim of run 12/22/2026, 5:14:46 AM CT): T-4525 reduces retained storage. Eight matched and repeat walks show a transient 511.1 MiB backing allocation at the second station and no sub-900 MiB peak. Keep strict verification open with the measured reports.
