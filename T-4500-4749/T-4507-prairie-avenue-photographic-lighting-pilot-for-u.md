@@ -1,7 +1,7 @@
 ---
 id: T-4507
 title: Prairie Avenue photographic lighting pilot for Ultra at street level
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-22
-closed: null
+closed: 2026-12-22
 pr: 3184
 claimed_by: run 12/22/2026, 2:49:11 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-22T21:20:01Z
 claimed_run: null
 claimed_at: 2026-12-22T20:49:12.865Z
 decision: null
