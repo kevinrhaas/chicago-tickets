@@ -170,21 +170,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # Owner, 2026-11-12, thread "Consolidate ticket queue": Mark Beaubien is one of all the 1835 people given days, as 1812 and 1904 were, not his own tickets (T-2673..T-2675 folded in).
 
 # Camera experiments, 1835 dev only. Independent tasks can run in parallel. T-4524 remains on owner hold in 8b.
-T-4508 — 1835 CAM-00 — Isolate the opt-in camera experiment in 1835 development
-T-4510 — 1835 CAM-01 — Look around while holding a walking course
-T-4511 — 1835 CAM-02 — Show the customized visitor on foot
-T-4512 — 1835 CAM-03 — Switch between first person, shoulder, close, elevated and orbit views
-T-4513 — 1835 CAM-04 — Keep the camera clear of walls, gates, people and terrain
-T-4514 — 1835 CAM-05 — Blend views without losing the visitor or the horizon
-T-4515 — 1835 CAM-13 — Expose camera controls and comfort settings on desktop, touch and gamepad
-T-4516 — 1835 CAM-08 — Match the visitor’s stride, turns and stops to the walk
-T-4517 — 1835 CAM-06 — Adapt framing to walking, running and stopping
-T-4518 — 1835 CAM-07 — Orbit and track the moving visitor with manual override
-T-4519 — 1835 CAM-09 — Hold focus on a person, landmark or object while moving
-T-4520 — 1835 CAM-10 — Frame the rider and horse at different gaits
-T-4521 — 1835 CAM-11 — Switch between passenger, driver and exterior views on water and land
-T-4522 — 1835 CAM-12 — Add optional cinematic framing to tours and automatic travel
-T-4523 — 1835 CAM-14 — Verify the 1835 camera experience, performance and isolation
 
 # --- 5. 1812 — the 1812 scene's open work, one band for its own agent (owner, 2026-11-05).
 # Owner, 2026-10-13, thread "1812 structures": build every documented 1812 structure. T-2484 came down from the foot of band 7.

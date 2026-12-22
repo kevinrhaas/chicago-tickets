@@ -1,7 +1,7 @@
 ---
 id: T-4521
 title: 1835 CAM-11 — Switch between passenger, driver and exterior views on water and land
-state: review
+state: done
 epic: TOWN
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-22
-closed: null
+closed: 2026-12-22
 pr: 3178
 claimed_by: 1835 camera dev integration 12/22/2026, 6:23:12 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-22T17:28:44Z
 claimed_run: null
 claimed_at: 2026-12-22T12:23:13.817Z
 decision: null
