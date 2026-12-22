@@ -1,6 +1,6 @@
 ---
 id: T-4407
-title: 1893: everything that carried people moves, and visitors can board it and drive it
+title: 1893 transport — finish Moving Sidewalk transfers and fare, steamship deck access and rider checks
 state: open
 epic: META
 requested_by: owner
@@ -20,6 +20,18 @@ claimed_at: null
 decision: null
 decision_answer: null
 ---
+
+## Remaining work · December 22, 2026
+
+[Boats and the fair calendar](https://github.com/kevinrhaas/chicago/pull/3031) and [rail service and the Moving Sidewalk ride](https://github.com/kevinrhaas/chicago/pull/3041) merged to dev. Use the existing services. Check the following against the original acceptance below and fix any gaps in this ticket.
+
+- Walk from the pier onto the slow strip, cross to the fast one, sit, ride and step off safely. Verify a single five-cent charge in Pack per paid trip, no repeat on transfer and no charge out of service. Record the date assumption.
+- Board the Christopher Columbus by gangway, walk the promenade to the pilot house, take the wheel, hand back and disembark. Check free movement separately from the seated ride.
+- Record station stops and visible boarding and alighting. Retest crew handover on rail and water, wheel movement, alignment and distant riders on desktop and 390 × 780 phone. Include service dates, before and after views and phone budget results.
+
+See the [1893 photo priorities](../1893-PHOTO-REVIEW.md) for separate scenery work.
+
+## Original request and acceptance
 
 1893 Intramural trains run between stations with riders.
 

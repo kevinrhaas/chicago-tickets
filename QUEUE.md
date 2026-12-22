@@ -93,6 +93,8 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
+# 1893 • [Ranked photo work](1893-PHOTO-REVIEW.md) and [215 fair sites](1893-PHOTO-SITES.csv).
+#        Keep transport follow-ups under T-4407 in its existing queue position.
 # 1933 • T-4454 ranks the remaining fairground and city work and links the photo register.
 #        T-4390 covers ride crews, staff actions and seated figures. Both retain their queue positions.
 
@@ -221,7 +223,7 @@ T-4331 — People H46 — Roll out and certify all four scenes
 # BLOCKED-TECH T-3958 (opened 2026-11-30, PIPELINE) — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded besi…
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4086 — 1871 interiors — match Crosby’s auditorium to the 1866 engraving
-T-4407 — 1893: everything that carried people moves, and visitors can board it and drive it
+T-4407 — 1893 transport — finish Moving Sidewalk transfers and fare, steamship deck access and rider checks
 T-4091 — 1871 interiors — finish the bank vault, offices and Field, Leiter sales floors
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
 T-4507 — Prairie Avenue photographic lighting pilot for Ultra at street level
