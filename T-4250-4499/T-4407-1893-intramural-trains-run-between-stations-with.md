@@ -1,7 +1,7 @@
 ---
 id: T-4407
 title: 1893: everything that carried people moves, and visitors can board it and drive it
-state: claimed
+state: open
 epic: META
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-18
 closed: null
 pr: null
-claimed_by: run 12/18/2026, 9:04:02 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-18T15:04:03.356Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -47,3 +47,5 @@ Kevin 2026-12-18 (thread "Assess what 1893 is still missing", screenshot of an I
 **Added 2026-12-18 14:15Z.** Kevin: "And the steamship?" The whaleback Christopher Columbus at the landing pier is included: board by her gangways, walk her promenade, ride with her crew on the downtown run or take the wheel in the pilot house, within the lake water that is drawn.
 
 **Added 2026-12-18 15:03Z.** Kevin: "Yes make sure we have and add drive and ride the electric launches". The electric launches come first in this ticket: board at a landing, ride with the pilot on the lagoon circuit, or take the wheel.
+
+**Released 2026-12-22** (claim of run 12/18/2026, 9:04:02 AM CT): Expired December 18 claim. Boat and rail work merged in chicago PRs 3031 and 3041. Keep the remaining boarding and fare checks in this ticket.
