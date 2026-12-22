@@ -237,3 +237,4 @@ T-4535 — 1871: Check the August fire alarm revisions against the October stree
 
 # --- EPICS — owner promotion before implementation.
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
+T-4543 — Repair clothing layers and period silhouettes across the six Chicago years
