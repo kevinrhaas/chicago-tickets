@@ -23,4 +23,4 @@ decision_answer: null
 
 Prairie Avenue photographic lighting pilot for Ultra at street level.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** In the 1904 walkthrough, use Ultra to improve close-up sun shadows and glazing on Prairie Avenue while preserving the distant shadow coverage. Compare Glessner and Kimball from street level with the effects off and on. Reuse the existing occlusion pass. Apply the same granite colour in photo review and at street level. Keep the other detail levels, source records, meshes and confidence controls intact. Verify desktop and phone fallback and report software rendering limits.
