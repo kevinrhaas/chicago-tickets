@@ -1,7 +1,7 @@
 ---
 id: T-4528
 title: 1835 CAM-18 — Prepare the camera review and cross-year isolation checks
-state: open
+state: claimed
 epic: TOWN
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-22
 closed: null
 pr: null
-claimed_by: null
+claimed_by: 1835 visitor and camera handoffs 12/22/2026, 11:36:26 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-22T17:36:27.720Z
 decision: null
 decision_answer: null
 ---
