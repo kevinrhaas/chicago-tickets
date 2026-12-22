@@ -1,7 +1,7 @@
 ---
 id: T-4536
 title: Ultra lighting for 1812 and 1835 — fort timber, clapboard and riverfront shadows
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-22
 closed: null
-pr: null
+pr: 3185
 claimed_by: run 12/22/2026, 3:42:41 PM CT
 blocked_on: null
 needs_bake: false
