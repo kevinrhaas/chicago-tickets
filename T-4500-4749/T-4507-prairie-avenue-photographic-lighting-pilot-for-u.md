@@ -36,3 +36,11 @@ Prepared 14-file patches for 4aafa0afbf, b68fbe2409 and 7f6302e8bd. All apply to
 Before merge, verify the complete street in motion on a real GPU with all the assets available. Review shadow shimmer and edge reflections, compare median and p95 frame times and memory with earlier Ultra at matched poses, and rerun the integration checks on the target revision. The four original desktop views cost 58–71 extra draw calls per frame. No other scene is enabled. T-4532 defines common controls, measurements and independent rollback. T-4536, T-4537 and T-4538 cover the remaining six scenes.
 
 **Released 2026-12-22** (claim of run 12/22/2026, 11:44:45 AM CT): All four batches passed on the original pilot base. The owner has the comparison and patch for 7f6302e8bd. Real GPU review, target-branch checks and integration remain open. No Chicago PR or production release.
+
+## Local Mac hardware test
+
+The owner can download the [Mac walkthrough kit](https://chicago-lighting-study-1835-1904.zesty-hill-9712.chatgpt.site/prairie/checks/#mac) in the private lighting study. The ZIP includes the source patch for kevinrhaas/chicago at `7f6302e8bd6590b93094bf7aaf2fa7d7c8340015`. It does not modify the published preview. The local session can run the test without a Chicago checkout.
+
+In the unzipped Prairie-Mac-GPU folder on a Mac with Node 22 or later and Chrome installed, run `npm ci --ignore-scripts --no-audit --no-fund`, then `node test.cjs` and `node walk.cjs`. Keep Chrome visible. It validates hardware WebGL, the dev build and module contents, both house models, camera coordinates, resolution and the lighting state. The four timed passes run original, pilot, pilot, original. The capture phase writes matched stills and a canvas-only pilot video. The results remain on that Mac. Read README.md before interpreting frame intervals or resource counts. A dev revision mismatch requires revalidation.
+
+Log hardware identity, frame intervals, draw calls, resource counts, reported problems, visual review and a decision on any regression here. Run the target branch integration checks before merge. The cloud rehearsal reported SwiftShader, so no Mac performance evidence has been recorded here yet. Keep T-4532 and the remaining scenes off pending pilot review.
