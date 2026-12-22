@@ -1,7 +1,7 @@
 ---
 id: T-4304
 title: People H18 — Reduce repeated faces within a street
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-20
 pr: 3087
 claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-20T07:03:54Z
 claimed_run: null
 claimed_at: null
 decision: null

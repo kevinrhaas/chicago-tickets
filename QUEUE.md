@@ -179,15 +179,12 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 T-4287 — People H01 — Establish a reproducible high-end baseline
 T-4288 — People H02 — Build a reference and review set
 # High-end settings, streaming and the first portrait pair
-T-4291 — People H05 — Give strong desktops independent people settings
 T-4292 — People H06 — Keep multiple nearby faces sharp
 T-4293 — People H07 — Prepare a person before the camera arrives
 T-4294 — People H08 — Prove a close-up head and outfit together
 # Measure cost, check provenance and build reference motions
 T-4325 — People H40 — Reduce animation stalls on busy streets
 T-4326 — People H41 — Audit draw calls, mesh levels and memory
-T-4305 — People H19 — Audit likeness provenance before rollout
-T-4312 — People H27 — Build a reference motion library
 # Faces, speech and hair
 T-4295 — People H09 — Fit head shape in profile and expression
 T-4296 — People H10 — Raise usable face texture resolution
@@ -204,14 +201,12 @@ T-4309 — People H24 — Differentiate wool, cotton, silk, felt and leather
 T-4313 — People H28 — Fix confirmed landing and release errors
 T-4314 — People H29 — Make starts, stops and pivots carry momentum
 # Handoffs, lighting, regression tests and the Prairie encounter
-T-4318 — People H33 — Keep gait and appearance through handoffs
 T-4323 — People H38 — Connect people to pavement and interiors
 T-4329 — People H44 — Automate visual and motion regression checks
 T-4330 — People H45 — Prove one complete street encounter
 # Extend the approved approach to the wider cast
 T-4299 — People H13 — Move eyes, lids, head and shoulders together
 T-4303 — People H17 — Preserve hair under motion and hats
-T-4304 — People H18 — Reduce repeated faces within a street
 T-3553 — Finish people's clothing: no breakthrough in motion, better collars and seats, the six-role wardrobe reviewed beside period photographs, coat tails that sway
 T-4310 — People H25 — Give skirts, aprons and tails weight
 T-4311 — People H26 — Fit seated riders and passengers
@@ -224,7 +219,6 @@ T-4320 — People H35 — Anticipate other people and transport
 T-4321 — People H36 — Stage entrances and exits continuously
 # Temporal quality and performance under load
 T-4324 — People H39 — Stabilize thin edges in motion
-T-4327 — People H42 — Protect motion under changing GPU load
 # Groups, weather and final certification
 T-4322 — People H37 — Make groups respond to one another
 T-4328 — People H43 — Add weather and wear by material

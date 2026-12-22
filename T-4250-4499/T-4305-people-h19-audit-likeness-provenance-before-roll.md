@@ -1,7 +1,7 @@
 ---
 id: T-4305
 title: People H19 — Audit likeness provenance before rollout
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-20
 pr: 3098
 claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-20T19:20:57Z
 claimed_run: null
 claimed_at: null
 decision: null
