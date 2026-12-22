@@ -1,7 +1,7 @@
 ---
 id: T-4518
 title: 1835 CAM-07 — Orbit and track the moving visitor with manual override
-state: open
+state: claimed
 epic: TOWN
 requested_by: owner
 seen: true
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-22
 closed: null
 pr: null
-claimed_by: null
+claimed_by: 1835 camera dev integration 12/22/2026, 6:23:07 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-22T12:23:08.815Z
 decision: null
 decision_answer: null
+group: T-4513,T-4514,T-4516,T-4517,T-4518
 ---
 
 Add a user-started tracking orbit and front, side and elevated framing. A manual look takes control immediately.
