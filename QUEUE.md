@@ -285,3 +285,4 @@ T-4091 — Interiors: First National Bank banking room and Field and Leiter sale
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
 T-4507 — Prairie Avenue photographic lighting pilot for Ultra at street level
 T-4526 — 1835 CAM-16 — Keep the walking view usable while the visitor loads
+T-4527 — 1835 CAM-17 — Restore camera control cleanly across rides and interruptions
