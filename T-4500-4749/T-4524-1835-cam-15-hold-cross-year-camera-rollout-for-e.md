@@ -1,7 +1,7 @@
 ---
 id: T-4524
 title: 1835 CAM-15 — Hold cross-year camera rollout for explicit owner approval
-state: blocked-owner
+state: open
 epic: TOWN
 requested_by: owner
 seen: true
@@ -12,7 +12,7 @@ opened: 2026-12-22
 closed: null
 pr: null
 claimed_by: null
-blocked_on: Explicit owner approval naming a destination year after the 1835 review. Leave 1904 untouched until the owner explicitly approves 1904.
+blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
@@ -28,3 +28,7 @@ Keep rollout blocked pending an explicit decision after reviewing the 1835 evide
 **Acceptance** — No implementation or activation while blocked. A passing test, ticket merge or elapsed time never constitutes approval. Require explicit approval naming 1904 before any change to it.
 
 **Owner boundary** — Opt-in 1835 development only. Keep production and all other years unchanged. Leave 1904 alone until the owner explicitly approves it.
+
+## Owner decision, 2026-12-22
+
+The owner has now directed rollout to “all other years” and a merge to dev when green. This replaces the prior hold for every currently supported year, including 1904. Approved destinations on dev are 1812, 1835, 1871, the 1880 door, 1893 including downtown, 1904 and 1933. Keep production, alternate datasets, and unknown scenes excluded. Preserve the ordinary walk at entry. Verify each supported year, including its visitor wardrobe, a change of view and return to walking. Roll back by disabling the dev entry points or reverting this integration PR on dev while preserving existing profiles and controls.

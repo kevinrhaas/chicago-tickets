@@ -219,8 +219,6 @@ T-4331 — People H46 — Roll out and certify all four scenes
 # --- 8b. BLOCKED AND WAITING — every ticket that is not workable and not finished
 # Commented on purpose: visible to the owner, never claimable. `ticket.mjs block` writes these lines and `check`
 # refuses a blocked ticket that is missing from this band (T-1518, T-1541).
-# BLOCKED-OWNER T-4524 (opened 2026-12-22, TOWN) — 1835 CAM-15 — Hold cross-year camera rollout for explicit owner approval
-#     waits: Explicit owner approval naming a destination year after the 1835 review. Leave 1904 untouched until the owner explicitly approves 1904.
 # BLOCKED-TECH T-1407 (opened 2026-09-19, META) — The crews of the vessels in port and the harbour-works gang seated, once a committed source gives a schooner her comp…
 #     waits: a committed source giving an 1830s Great Lakes schooner her complement, and the Chief Engineer's 1835 harbour-works report. Neither is in the corpus.
 # BLOCKED-OWNER T-3957 (opened 2026-11-30, PIPELINE) — Sign and notarize the Mac preview with the owner's Apple Developer ID, so a downloaded app opens with a normal double-c…
@@ -244,3 +242,4 @@ T-4535 — 1871: Check the August fire alarm revisions against the October stree
 
 # --- EPICS — owner promotion before implementation.
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
+T-4524 — 1835 CAM-15 — Hold cross-year camera rollout for explicit owner approval
