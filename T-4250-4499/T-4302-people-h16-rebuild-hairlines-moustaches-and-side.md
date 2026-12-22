@@ -48,3 +48,9 @@ H16 already has strand cards, facial roots, scalp coverage and tapered temples f
 After H08, verify John’s upper lip in speech and the 1812 hairline under backlight. Check fibre highlights and density around a full rotation. Inspect scalp gaps, penetration and edge crawl in a 10 s pan.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h16--t-4302) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H16 progress · 2026-12-22
+
+Merged into dev as kevinrhaas/chicago#3165 (squash cd738db6). Each facial card now binds to its own root triangle (blended skin weights and morph deltas), moustache roots stay off jaw-carried skin, and cards sit 0.4 mm clear of the face. Measured in Node with CPU skinning: John's photo moustache drifts 0.19 mm worst through speech (was 0.70), drawn moustache 1.09 mm (was 1.80), nothing inside the lip. New gated tests: test_human_facial_hair_speech and test_human_hair_rotation (gaps ≤ 0.24 % over 24 views).
+
+Still open: the 1812 hairline's hard cap edge is in front on up to 80 % of the hairline (needs a visual decision, H17 owns hair budgets); backlight, fibre highlights, edge crawl in a 10 s pan, motion views and on-device review.
