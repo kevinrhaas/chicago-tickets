@@ -18,7 +18,7 @@ Start with the Terminal café. It has a repeatable view and specific differences
 | Order | Proposed ticket | Evidence and finish line |
 | --- | --- | --- |
 | 7 | Complete the fair approaches | Compare 57th and Stony Island shop returns, [59th Street hotels](https://github.com/kevinrhaas/chicago/blob/b68fbe2409b043c7d307ed1148d776cec7489dbc/chicago/4d/docs/RESEARCH/worlds-fairs/1893/HOTEL-ARCHITECTURE.md) and Woodlawn yards to street views. Verify parcel dates, awnings, verandas and setbacks. |
-| 8 | Match downtown street walls and the lakefront | Start with the [Palmer House State Street front and Wabash connections](https://github.com/kevinrhaas/chicago/blob/b68fbe2409b043c7d307ed1148d776cec7489dbc/chicago/4d/docs/RESEARCH/worlds-fairs/1893/downtown/FRONTAGES.md), Congress station and Lake Park. Check Prairie Avenue reuse against dated occupancy and demolition records before importing details. |
+| 8 | Match downtown street walls and the lakefront | Start with the [Palmer House State Street front and Wabash connections](https://github.com/kevinrhaas/chicago/blob/b68fbe2409b043c7d307ed1148d776cec7489dbc/chicago/4d/docs/RESEARCH/worlds-fairs/1893/downtown/FRONTAGES.md), Congress station and Lake Park. Keep downtown lighting in [T-4537](T-4500-4749/T-4537-ultra-lighting-for-1871-and-1893-downtown-masonr.md). Check Prairie Avenue reuse against dated occupancy and demolition records before importing details. |
 
 ## How to verify
 
