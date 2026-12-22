@@ -1,7 +1,7 @@
 ---
 id: T-4301
 title: People H15 — Drive lips from timed sounds
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/21/2026, 9:03:49 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-22T03:03:50.168Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4295,T-4298,T-4299,T-4301,T-4302,T-4303,T-4309,T-4311,T-4328
 ---
 
 ## H15 · Drive lips from timed sounds
@@ -59,3 +58,5 @@ PR [#3162](https://github.com/kevinrhaas/chicago/pull/3162) merged into dev (squ
 - No recorded host line has phoneme timings, so nothing changes on screen yet. Align three real voiced stops, review the timings and add them to the narration index.
 - Only the jaw is drawn. Lip, tooth and tongue values go to `mouth.articulate(pose)`, which should be wired to H14's `speak()` (#3163, merged).
 - On-device display latency, before/after evidence and visual review.
+
+**Released 2026-12-21** (claim of run 12/21/2026, 9:03:49 PM CT): H15 timed visemes merged to dev (#3162); real-line alignment, lip drawing and visual review open
