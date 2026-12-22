@@ -1,7 +1,7 @@
 ---
 id: T-4507
 title: Prairie Avenue photographic lighting pilot for Ultra at street level
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-22
 closed: null
 pr: null
-claimed_by: run 12/22/2026, 2:27:12 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-22T20:27:13.438Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -44,3 +44,5 @@ The owner can download the [Mac walkthrough kit](https://chicago-lighting-study-
 In the unzipped Prairie-Mac-GPU folder on a Mac with Node 22 or later and Chrome installed, run `npm ci --ignore-scripts --no-audit --no-fund`, then `node test.cjs` and `node walk.cjs`. Keep Chrome visible. It validates hardware WebGL, the dev build and module contents, both house models, camera coordinates, resolution and the lighting state. The four timed passes run original, pilot, pilot, original. The capture phase writes matched stills and a canvas-only pilot video. The results remain on that Mac. Read README.md before interpreting frame intervals or resource counts. A dev revision mismatch requires revalidation.
 
 Log hardware identity, frame intervals, draw calls, resource counts, reported problems, visual review and a decision on any regression here. Run the target branch integration checks before merge. The cloud rehearsal reported SwiftShader, so no Mac performance evidence has been recorded here yet. Keep T-4532 and the remaining scenes off pending pilot review.
+
+**Released 2026-12-22** (claim of run 12/22/2026, 2:27:12 PM CT): Mac test kit is ready for the owner’s local session. Confirm hardware results, visual review and target-branch checks before integration. No production or other-year changes.
