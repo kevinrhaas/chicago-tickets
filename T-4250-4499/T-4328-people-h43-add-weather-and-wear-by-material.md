@@ -48,3 +48,9 @@ H43 can reuse PR [#2466](https://github.com/kevinrhaas/chicago/pull/2466)’s se
 After H24 and H38, model deterministic dampness, dust, mud and wear by material, weather and job. Film a worker and passerby dry, wet and recovering at 3 and 10 m. Check indoor causes, repeated stains, popping and material differences.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h43--t-4328) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H43 progress · 2026-12-22
+
+Merged into dev as kevinrhaas/chicago#3167 (squash e96d931c). Each built figure now keeps damp, mud, dust and wear per garment, set by cloth, where it is worn, the person's work and the weather, so a felt hat sheds rain while a wool coat soaks and dries slowly, mud lasts on hems after the coat dries, and nobody indoors gets wet. Frame-rate independent (30/60/120 Hz agree), no popping, per-person stain noise (max mud correlation 0.25 over 400 people). New gated test test_garment_weather_h43 (79 checks). fabric.js and human-looks.js untouched.
+
+Still open: filming one worker and one passerby at 3 and 10 m on a GPU, before/after views in motion, device memory and frame time. Crowd figures past about 28 m and drivers still take the town's single wetness, so a person handed between crowd and built figure in rain can change shade; shelter under awnings is not modelled.
