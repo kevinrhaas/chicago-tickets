@@ -48,3 +48,9 @@ H13 has convergence and timed gaze from PRs [#2453](https://github.com/kevinrhaa
 After H12, test target priority by activity and speaker during two-person dialogue, a passing visitor and a stationary group for 30 s. Require holds within 3° and review synchronized blinks, eye snaps, oscillation and excessive visitor tracking.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h13--t-4299) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H13 progress · 2026-12-22
+
+Merged into dev as kevinrhaas/chicago#3168 (squash 8b846e72). Who looks at whom is now settled per scene: a dialogue holds a mutual gaze, talking groups follow the speaker and settle on one target in under a second, a passerby is noticed by a few bystanders rather than all of them, and eye, head and shoulders move in order with blinks out of step. Eyes stay within 0.3° of target in every Node scene; the new gated test test_human_gaze_scenes covers a dialogue, a visitor passing a kerb and a group of four at 60 and 30 Hz.
+
+Still open: eyelines checked on screen and in a recorded scene, and on-device review. All measurements are Node only.
