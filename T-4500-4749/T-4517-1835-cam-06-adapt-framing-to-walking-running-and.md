@@ -1,7 +1,7 @@
 ---
 id: T-4517
 title: 1835 CAM-06 — Adapt framing to walking, running and stopping
-state: claimed
+state: review
 epic: TOWN
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-22
 closed: null
-pr: null
+pr: 3177
 claimed_by: 1835 camera dev integration 12/22/2026, 6:23:07 AM CT
 blocked_on: null
 needs_bake: false
