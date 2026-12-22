@@ -229,10 +229,6 @@ T-4086 — 1871 interiors — match Crosby’s auditorium to the 1866 engraving
 T-4407 — 1893 transport — finish Moving Sidewalk transfers and fare, steamship deck access and rider checks
 T-4091 — 1871 interiors — finish the bank vault, offices and Field, Leiter sales floors
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
-T-4532 — Ultra lighting across years — add per-scene controls and repeatable comparison runs
-T-4536 — Ultra lighting for 1812 and 1835 — fort timber, clapboard and riverfront shadows
-T-4537 — Ultra lighting for 1871 and 1893 downtown — masonry, shop windows and elevated streets
-T-4538 — Ultra lighting for the 1893 and 1933 fairs — exhibition halls, water and night lighting
 T-4530 — 1871: Keep Lake Street shop signs clear of upper windows on phones
 T-4531 — 1871: Replace boxy cabs and the omnibus outside Great Central Depot
 T-4533 — 1871: Break up repeated tree crowns and soften the Seminary lot edge
