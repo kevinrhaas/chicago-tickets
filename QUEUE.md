@@ -267,3 +267,4 @@ T-4091 — Interiors: First National Bank banking room and Field and Leiter sale
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
 T-4505 — 1893 Terminal promenade, match the refreshment stand lawns, lamps and seating to plate 38
 T-4507 — Prairie Avenue photographic lighting pilot for Ultra at street level
+T-4509 — 1871: Restore documented hydrants at five T junctions and locate Edwards fire alarm 272
