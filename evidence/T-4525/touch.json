@@ -1,0 +1,146 @@
+{
+  "pose": {
+    "e": 648.9517,
+    "n": -257.0868,
+    "yaw": 179.29,
+    "pitch": 20.536
+  },
+  "cold": {
+    "detail": "light",
+    "nearMeshes": 3278,
+    "nearInstances": 58976,
+    "buildings": 58976,
+    "viewport": [
+      390,
+      780
+    ],
+    "coarse": true,
+    "hit": {
+      "id": "context:1871:context1871_core_0165_010_s_r04",
+      "signKind": "fascia"
+    },
+    "stats": {
+      "drawCalls": 1385,
+      "rendererCalls": 605,
+      "multiDraw": true,
+      "triangles": 1174699,
+      "programs": 170,
+      "geometries": 996,
+      "textures": 847,
+      "batches": 114,
+      "wallRelief": {
+        "off": false,
+        "substrates": {
+          "clapboard": {
+            "id": "clapboard_board_face",
+            "px": 512,
+            "tileM": 4.48,
+            "meanRough": 0.867,
+            "ktx2": true
+          },
+          "hewn_log": {
+            "id": "hewn_log_face",
+            "px": 512,
+            "tileM": 4.08,
+            "meanRough": 0.907,
+            "ktx2": true
+          }
+        }
+      },
+      "brickBond": {
+        "off": false,
+        "panels": {
+          "pressed_red_running": 215,
+          "common_buff_common_6": 17
+        }
+      },
+      "structures": 296,
+      "structuresExpected": 296,
+      "structuresStanding": 296,
+      "bytes": 30078076,
+      "fps": 0,
+      "cameraNear": 0.1,
+      "budget": {
+        "drawCalls": 7800,
+        "triangles": 1305000
+      },
+      "withinBudget": true,
+      "farBudget": null
+    },
+    "problems": [
+      "interiors: Failed to fetch dynamically imported module: http://127.0.0.1:42969/interiors/lib/door.mjs",
+      "town-1871: 1 of 1204 households have no walk near their place and are not drawn"
+    ],
+    "bootDetail": "light",
+    "errors": []
+  },
+  "switched": {
+    "detail": "light",
+    "nearMeshes": 3278,
+    "nearInstances": 58976,
+    "buildings": 58976,
+    "viewport": [
+      390,
+      780
+    ],
+    "coarse": true,
+    "hit": {
+      "id": "context:1871:context1871_core_0165_010_s_r04",
+      "signKind": "fascia"
+    },
+    "stats": {
+      "drawCalls": 1386,
+      "rendererCalls": 607,
+      "multiDraw": true,
+      "triangles": 1174763,
+      "programs": 165,
+      "geometries": 837,
+      "textures": 850,
+      "batches": 114,
+      "wallRelief": {
+        "off": false,
+        "substrates": {
+          "clapboard": {
+            "id": "clapboard_board_face",
+            "px": 512,
+            "tileM": 4.48,
+            "meanRough": 0.867,
+            "ktx2": true
+          },
+          "hewn_log": {
+            "id": "hewn_log_face",
+            "px": 512,
+            "tileM": 4.08,
+            "meanRough": 0.907,
+            "ktx2": true
+          }
+        }
+      },
+      "brickBond": {
+        "off": false,
+        "panels": {
+          "pressed_red_running": 215,
+          "common_buff_common_6": 17
+        }
+      },
+      "structures": 296,
+      "structuresExpected": 296,
+      "structuresStanding": 296,
+      "bytes": 30078076,
+      "fps": 0,
+      "cameraNear": 0.1,
+      "budget": {
+        "drawCalls": 7800,
+        "triangles": 1305000
+      },
+      "withinBudget": true,
+      "farBudget": null
+    },
+    "problems": [
+      "interiors: Failed to fetch dynamically imported module: http://127.0.0.1:42969/interiors/lib/door.mjs",
+      "town-1871: 1 of 1204 households have no walk near their place and are not drawn"
+    ],
+    "bootDetail": "light",
+    "errors": []
+  }
+}
