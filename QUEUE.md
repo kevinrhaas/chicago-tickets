@@ -226,6 +226,7 @@ T-4091 — 1871 interiors — finish the bank vault, offices and Field, Leiter s
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
 T-4507 — Prairie Avenue photographic lighting pilot for Ultra at street level
 T-4532 — Ultra lighting across years — add per-scene controls and repeatable comparison runs
+T-4536 — Ultra lighting for 1812 and 1835 — fort timber, clapboard and riverfront shadows
 T-4526 — 1835 CAM-16 — Keep the walking view usable while the visitor loads
 T-4527 — 1835 CAM-17 — Restore camera control cleanly across rides and interruptions
 T-4528 — 1835 CAM-18 — Prepare the camera review and cross-year isolation checks
