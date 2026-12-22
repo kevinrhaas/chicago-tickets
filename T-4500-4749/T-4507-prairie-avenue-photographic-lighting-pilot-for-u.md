@@ -1,7 +1,7 @@
 ---
 id: T-4507
 title: Prairie Avenue photographic lighting pilot for Ultra at street level
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-22
 closed: null
 pr: null
-claimed_by: run 12/22/2026, 11:44:45 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-22T17:44:47.431Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -34,3 +34,5 @@ All four repository check batches passed on the pilot based on 4aafa0afbf, with 
 Prepared 14-file patches for 4aafa0afbf, b68fbe2409 and 7f6302e8bd. All apply to their named bases. The newer bases passed the two report checks, 10 Ultra tests, 2,520 scene and setting combinations per revision and the isolated rendering tests. On Chromium SwiftShader all 14 outbound model frames matched across revisions and all 12 return frames matched the outgoing frames within each run. A fixed receiver matched the old shadows at offsets of 28 m and 32 m. All 17 close shadow targets were disposed. These are controlled tests. The full repository and entry results apply to the original base only.
 
 Before merge, verify the complete street in motion on a real GPU with all the assets available. Review shadow shimmer and edge reflections, compare median and p95 frame times and memory with earlier Ultra at matched poses, and rerun the integration checks on the target revision. The four original desktop views cost 58–71 extra draw calls per frame. No other scene is enabled. T-4532 defines common controls, measurements and independent rollback. T-4536, T-4537 and T-4538 cover the remaining six scenes.
+
+**Released 2026-12-22** (claim of run 12/22/2026, 11:44:45 AM CT): All four batches passed on the original pilot base. The owner has the comparison and patch for 7f6302e8bd. Real GPU review, target-branch checks and integration remain open. No Chicago PR or production release.
