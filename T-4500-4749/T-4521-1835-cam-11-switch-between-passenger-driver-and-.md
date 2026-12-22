@@ -1,7 +1,7 @@
 ---
 id: T-4521
 title: 1835 CAM-11 — Switch between passenger, driver and exterior views on water and land
-state: open
+state: claimed
 epic: TOWN
 requested_by: owner
 seen: true
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-22
 closed: null
 pr: null
-claimed_by: null
+claimed_by: 1835 camera dev integration 12/22/2026, 6:23:12 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-22T12:23:13.817Z
 decision: null
 decision_answer: null
+group: T-4519,T-4520,T-4521,T-4522,T-4523
 ---
 
 Use existing carriage, wagon and boat ride state to frame the occupied seat or follow the vehicle from outside. Respect available passenger, pilot and driver roles.
