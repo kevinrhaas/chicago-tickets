@@ -1,7 +1,7 @@
 ---
 id: T-4505
 title: 1893 Terminal promenade, match the refreshment stand lawns, lamps and seating to plate 38
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-22
 closed: null
-pr: null
+pr: 3179
 claimed_by: codex-1893-terminal 12/22/2026, 5:11:29 AM CT
 blocked_on: null
 needs_bake: false
