@@ -46,3 +46,23 @@ In the unzipped Prairie-Mac-GPU folder on a Mac with Node 22 or later and Chrome
 Log hardware identity, frame intervals, draw calls, resource counts, reported problems, visual review and a decision on any regression here. Run the target branch integration checks before merge. The cloud rehearsal reported SwiftShader, so no Mac performance evidence has been recorded here yet. Keep T-4532 and the remaining scenes off pending pilot review.
 
 **Released 2026-12-22** (claim of run 12/22/2026, 2:27:12 PM CT): Mac test kit is ready for the owner’s local session. Confirm hardware results, visual review and target-branch checks before integration. No production or other-year changes.
+
+## Mac hardware review · 2026-12-22
+
+[Chicago PR #3184](https://github.com/kevinrhaas/chicago/pull/3184) targets dev. The kit base and preview matched 7f6302e8bd. The revised run used the seven renderer modules of aee5207b2, with the same camera path, hardware checks, ABBA order, simulation hold and clock. The Mac reported Apple M5 Max through ANGLE Metal, WebGL 2 enabled, Chrome 159.0.8154.113. Full detail, Ultra eligible and drawn, 1280 × 800 drawing buffer at 10:30. All 1,046 poses matched in each pass. Both source GLBs loaded and both houses drew (3,008 Glessner and 31 Kimball batch entries). No recorded asset failures, scene problems, renderer errors or context loss.
+
+| Run | Original 1 | Pilot 2 | Pilot 3 | Original 4 | Pooled original | Pooled pilot |
+|---|---|---|---|---|---|---|
+| Supplied kit | 15.9 / 25.1 | 17.2 / 20.2 | 17.1 / 19.8 | 14.9 / 18.2 | 15.3 / 23.3 | 17.1 / 20.0 |
+| Supplied kit with two full warm-up walks | 15.3 / 18.7 | 17.6 / 20.9 | 17.4 / 20.2 | 15.6 / 19.0 | 15.5 / 18.9 | 17.5 / 20.5 |
+| Revised tree shadows | 15.0 / 23.3 | 16.8 / 19.4 | 16.7 / 19.3 | 14.6 / 17.7 | 14.8 / 21.2 | 16.8 / 19.3 |
+
+Each cell gives median / p95 frame interval in ms, including browser pacing. The first original passes had stalls. The warm repeat shows a cost at both percentiles. In the revised run the median increased by 2.0 ms (+13.5%), and the pilot p95 exceeded the last original pass by 1.6 ms. All 2,092 revised pilot intervals were ≤23.5 ms. This cost is acceptable for opt-in desktop Ultra on this machine given the visible improvement, with no inference about slower hardware. SwiftShader checks establish correctness only.
+
+Revised pooled medians increased from 640 to 815 draws, 5.07 to 6.33 million triangles and 13.8 to 15.9 ms of CPU submission. The four finishes had 3,327 / 3,357 / 3,357 / 3,355 textures, 1,614 geometries each and 1,103 / 1,209 / 1,164 / 1,120 MiB of JS heap. The Ultra targets reported 43,008,000 bytes in both modes. The separate 2048² close map adds an estimated 20 MiB alongside the 6144² district map. These are renderer counts and estimates, not physical VRAM. Turning Ultra off removed the close map, reset the district map to 4096 and released the Ultra targets.
+
+Reviewed four original/pilot still pairs for both versions and sampled the canvas recordings, including the Glessner approach, turn and Kimball return. Glessner's dapple and Kimball's trim resolve more clearly. Glazing is subtle. No hard diagonal or horizontal blend boundary, sudden loss of distant shade or detached edge reflection stood out in the inspected views. This does not establish historical fidelity.
+
+The owner noticed tree shade popping. Reproduced on untouched dev, including a large change across the Glessner wall and walk. At 17 fixed poses I compared images before and after settling the street-tree detail transition, without moving the camera or advancing wind. In the bottom 160 rows at pose 183, 75,904 pixels changed by over 20/255 luminance on stock dev, 77,391 on the supplied pilot and zero with the revision. The revised close and district maps share a mid-distance tree shape while visible leaves refine. Fine leaf silhouettes can differ from their shadows and more distant detail changes remain possible. Near six seconds the revised walk keeps the wall shade in place.
+
+Keep the pilot limited to 1904 Ultra. Use `prairieLight=0` for rollback. The hardware and visual review passes for this scope. Integration remains subject to branch checks. Production and the other years are unchanged.
