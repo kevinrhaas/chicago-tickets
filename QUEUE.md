@@ -245,3 +245,4 @@ T-4529 — 1871 interiors — compare rooms to period references and prioritize 
 T-4524 — 1835 CAM-15 — Hold cross-year camera rollout for explicit owner approval
 T-4539 — Cycle camera views from the default map ring and controller
 T-4540 — Offer the visitor character setup in launch Settings and carry it into town
+T-4541 — Verify camera controls and visitor handoffs across every dev town
