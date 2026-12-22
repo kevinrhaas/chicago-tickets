@@ -1,7 +1,7 @@
 ---
 id: T-4300
 title: People H14 — Articulate speech and facial emotion
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/21/2026, 9:03:49 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-22T03:03:50.168Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4295,T-4298,T-4299,T-4300,T-4301,T-4302,T-4303,T-4309,T-4311,T-4328
 ---
 
 ## H14 · Articulate speech and facial emotion
@@ -59,3 +58,5 @@ PR [#3163](https://github.com/kevinrhaas/chicago/pull/3163) merged into dev (squ
 - Memory decision for Kevin: the 32 MiB Full expression budget fits only two lod0 heads, not four; four articulated heads need about 73–91 MiB.
 - H15's timed visemes send lip, tooth and tongue values to `mouth.articulate(pose)`; nothing yet connects that hook to H14's `speak()`.
 - GPU run, matched before/after views in motion and visual review. `test_human_emotion_runtime` needs a browser.
+
+**Released 2026-12-21** (claim of run 12/21/2026, 9:03:49 PM CT): H14 face fields merged to dev (#3163); memory budget decision, viseme wiring and visual review open
