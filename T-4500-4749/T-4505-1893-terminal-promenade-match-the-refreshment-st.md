@@ -23,4 +23,4 @@ decision_answer: null
 
 1893 Terminal promenade, match the refreshment stand lawns, lamps and seating to plate 38.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Follow the lower-right detail in [Official Views 38](https://www.gutenberg.org/files/22847/22847-h/images/038.jpg). Visitors should reach the open popcorn window on paving from the Transportation walk and walk around the west wall. Keep the cords along the facing lawns clear of this route. Place the bench, lamp standards and box in their photographed relationship. Identify the spacing as estimated and leave the box’s use unassigned. Verify that the lamps work at night, check the view in both detail settings and repeat the full walking regression.
