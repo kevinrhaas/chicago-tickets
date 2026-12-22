@@ -1,7 +1,7 @@
 ---
 id: T-4543
 title: Repair clothing layers and period silhouettes across the six Chicago years
-state: claimed
+state: review
 epic: TOWN
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-22
 closed: null
-pr: null
+pr: 3187
 claimed_by: Codex clothing team 12/22/2026, 5:10:09 PM CT
 blocked_on: null
 needs_bake: false
