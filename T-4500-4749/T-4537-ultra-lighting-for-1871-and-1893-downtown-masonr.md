@@ -23,7 +23,15 @@ decision_answer: null
 
 Ultra lighting for 1871 and 1893 downtown — masonry, shop windows and elevated streets.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** After T-4507 and T-4532, qualify `1871` and `1893_downtown` independently with the matched views, motion, device budgets, fallback and rollback checks in T-4532. Keep the fairgrounds selector separate.
+
+## 1871
+
+Reuse the T-4534 street views where possible. Walk a Lake Street storefront block and the river crossing, then check a residential street. Compare carved trim, projecting signs, awnings and glass at eye level. Ensure details remain readable in shade, the existing October sun and exposure are preserved, and shadow transitions hold in a long view. Check window glow after dark and verify that inspection and confidence colors still work.
+
+## 1893 downtown
+
+Compare the Palmer House frontage and the approach beneath the Congress terminal. Check shadow continuity on stairs and below the tracks, storefront panes at glancing angles, and a long street view outside the close map. Test a transition between downtown and the exposition with just one enabled. Save evidence and enable or roll back each scene separately.
 
 **1893 downtown comparisons · December 22, 2026**
 
