@@ -1,7 +1,7 @@
 ---
 id: T-4309
 title: People H24 — Differentiate wool, cotton, silk, felt and leather
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/21/2026, 9:03:49 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-22T03:03:50.169Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4295,T-4298,T-4299,T-4302,T-4303,T-4309,T-4311,T-4328
 ---
 
 ## H24 · Differentiate wool, cotton, silk, felt and leather
@@ -59,3 +58,5 @@ Merged into dev as [#3164](https://github.com/kevinrhaas/chicago/pull/3164) (squ
 - No new texture, geometry or program, so the 1871 phone and shared ceilings are unchanged (not measured on device).
 
 **Still open (needs eyes or a device):** two reviewers telling four of five materials apart under moving light; dark lapels, brass and slow-pan flicker on a real GPU; matched before/after motion views. Evidence so far is Node-only, so the ticket stays open per PEOPLE-REALISM.
+
+**Released 2026-12-21** (claim of run 12/21/2026, 9:03:49 PM CT): H24 merged into dev as #3164; remaining acceptance needs reviewers and a device
