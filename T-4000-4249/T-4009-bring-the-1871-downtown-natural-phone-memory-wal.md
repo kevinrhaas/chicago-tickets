@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-04
 closed: null
 pr: null
-claimed_by: 1871 memory verification 12/4/2026, 6:26:10 PM CT
+claimed_by: run 12/22/2026, 5:14:46 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-05T00:26:11.905Z
+claimed_at: 2026-12-22T11:14:47.523Z
 decision: null
 decision_answer: null
 ---
