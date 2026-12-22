@@ -1,7 +1,7 @@
 ---
 id: T-4523
 title: 1835 CAM-14 — Verify the 1835 camera experience, performance and isolation
-state: open
+state: claimed
 epic: TOWN
 requested_by: owner
 seen: true
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-22
 closed: null
 pr: null
-claimed_by: null
+claimed_by: Codex 1835 camera team 12/22/2026, 5:19:15 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-22T11:19:17.170Z
 decision: null
 decision_answer: null
+group: T-4519,T-4520,T-4521,T-4522,T-4523
 ---
 
 Exercise the complete experience in 1835 dev. Compare frame time, draw calls, loading and memory with the switch off and on. Check normal navigation, inspection, saved links, Follow, tours and ride transitions.
