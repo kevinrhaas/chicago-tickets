@@ -48,3 +48,14 @@ Dev [#1733](https://github.com/kevinrhaas/chicago/pull/1733) and [#2378](https:/
 Use identical moving light on wool, cotton, silk, felt and leather. Two reviewers must each distinguish at least four. Verify dark lapels, brass and slow-pan flicker.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h24--t-4309) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H24 progress · 2026-12-22
+
+Merged into dev as [#3164](https://github.com/kevinrhaas/chicago/pull/3164) (squash a85b8c74).
+
+- New `tools/test_fabric_swatches.mjs` (gated) puts wool, cotton, silk, felt and leather under one moving sun using fabric.js itself. Every mid and dark pair is now at least 2.09 L* apart (dark wool–cotton was 1.69).
+- fabric.js: cotton twill sheen 0.16 → 0.04; the heather's two fine octaves fade by `fwidth` before they alias (slow-pan shimmer at 20 mm per pixel 0.75 → 0.13 L* RMS or below); brass, gilt and white-metal buttons drawn at metalness 0.9 via `metalFor()`.
+- Charles coat admission and derivation re-pinned; his coat draws as before.
+- No new texture, geometry or program, so the 1871 phone and shared ceilings are unchanged (not measured on device).
+
+**Still open (needs eyes or a device):** two reviewers telling four of five materials apart under moving light; dark lapels, brass and slow-pan flicker on a real GPU; matched before/after motion views. Evidence so far is Node-only, so the ticket stays open per PEOPLE-REALISM.
