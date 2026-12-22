@@ -28,3 +28,5 @@ decision_answer: null
 - Recover the five listed hydrants at Desplaines and Pierce, Market and Hinsdale, Market and Whiting, Sedgwick and Division, and Sedgwick and Hill. Check the final post against its named quadrant. Reject a placement if its location cannot be resolved or if the walk, clearance or railway tests fail.
 - Reconcile Edwards box 272 with the historical street register and plot it only if the junction is unique and a kerb is clear. Separate the attested intersection from inferred placement.
 - Keep every existing placement stable, regenerate the street furniture, test the fallback and rejections, and check the resulting scene and the known omissions. Document the historical evidence and uncertainty.
+
+**Additional source check, December 22.** Keep all prior placements stable except hydrant.0049. The 1871 Board report p. 80 puts this hydrant on the northeast corner of Lake and Market. Its walk tip is east of the junction while its final post falls west. Apply the same final-quadrant test there, keep its ID and check the corrected post against the other objects and the railway.
