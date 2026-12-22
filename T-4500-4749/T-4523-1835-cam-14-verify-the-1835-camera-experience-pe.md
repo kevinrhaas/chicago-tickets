@@ -1,0 +1,30 @@
+---
+id: T-4523
+title: 1835 CAM-14 — Verify the 1835 camera experience, performance and isolation
+state: open
+epic: TOWN
+requested_by: owner
+seen: true
+effort: M
+legacy_id: null
+parent: null
+opened: 2026-12-22
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+Exercise the complete experience in 1835 dev. Compare frame time, draw calls, loading and memory with the switch off and on. Check normal navigation, inspection, saved links, Follow, tours and ride transitions.
+
+**Integration prerequisites** — T-4508, T-4510, T-4511, T-4512, T-4513, T-4514, T-4517, T-4518, T-4516, T-4519, T-4520, T-4521, T-4522, T-4515. Independent work and isolated tests may proceed in parallel.
+
+**Acceptance** — Record hardware, viewport and reproducible results, including desktop and phone. Test the year and production guards with synthetic inputs. Keep existing budgets and baselines intact. Separate software checks from real device evidence.
+
+**Owner boundary** — Opt-in 1835 development only. Keep production and all other years unchanged. Leave 1904 alone until the owner explicitly approves it.
