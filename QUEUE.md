@@ -28,7 +28,6 @@
 # Owner, 2026-11-05 re-rank: dev's red content-build smoke and the phone's shadow-caster cut, moved up from 8b's foot and band 7.
 # Owner, 2026-12-11 (thread "Cut low-end PC memory and 1871 load time": "Yes"): T-4107, T-4009, T-4010 up from the queue's foot, T-4107 first; the 1871 low-end load time and freezes folded into T-4107.
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
-T-4525 — 1871: Reduce phone memory for the street map, unseen city blocks, train stock and hulls
 # Owner, 2026-12-12 (thread "List unfinished leftovers from past work": "file all these tickets ... put them in queue and start working them in parallel"): T-4163, T-4164, the speed and memory leftovers.
 
 
@@ -287,4 +286,3 @@ T-4091 — Interiors: First National Bank banking room and Field and Leiter sale
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
 T-4505 — 1893 Terminal promenade, match the refreshment stand lawns, lamps and seating to plate 38
 T-4507 — Prairie Avenue photographic lighting pilot for Ultra at street level
-T-4509 — 1871: Restore documented hydrants at five T junctions and locate Edwards fire alarm 272

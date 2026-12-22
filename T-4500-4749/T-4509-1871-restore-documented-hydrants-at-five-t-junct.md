@@ -1,7 +1,7 @@
 ---
 id: T-4509
 title: 1871: Restore documented hydrants at five T junctions and locate Edwards fire alarm 272
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-22
-closed: null
+closed: 2026-12-22
 pr: 3174
 claimed_by: run 12/22/2026, 5:17:22 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-22T14:53:14Z
 claimed_run: null
 claimed_at: 2026-12-22T11:17:23.905Z
 decision: null
