@@ -1,7 +1,7 @@
 ---
 id: T-4525
 title: 1871: Reduce phone memory for the street map, unseen city blocks, train stock and hulls
-state: open
+state: claimed
 epic: RENDERING
 requested_by: loop
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-22
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/22/2026, 5:32:17 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-22T11:32:18.885Z
 decision: null
 decision_answer: null
 ---
