@@ -80,3 +80,4 @@ PR [#3132](https://github.com/kevinrhaas/chicago/pull/3132) (draft, **not merged
 **Released 2026-12-21** (claim of run 12/20/2026, 9:12:43 PM CT): H20 wrist-twist layer held unmerged: CI upload-release check times out on every run of this branch; cause not found
 
 **Update · 2026-12-22:** Kevin merged PR #3132 into dev on 2026-12-22 (4fb1a3c8). The upload-release timeout above is still unexplained; watch the desktop 1835 GPU-pick sections in later upload-release runs on dev.
+It landed through Kevin's batch PR #3156 (merge commit 121fde8e). That batch also added 9bb3f556, which stops background drawing on desktop while the GPU and raycaster compare fixed taps in tools/check_upload_release.mjs. With it, upload-release passed on 9bb3f556 in 21.6 of its 25 minutes, so the margin is still thin.

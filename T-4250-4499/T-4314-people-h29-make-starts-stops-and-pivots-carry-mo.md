@@ -65,3 +65,5 @@ PR [#3116](https://github.com/kevinrhaas/chicago/pull/3116) (draft, not merged) 
 - No visual run in motion, and no device run. The acceptance replays (45°, 90°, 180° turns, door stops, false starts, interrupted paths at three rates) are not done.
 
 **Released 2026-12-21** (claim of run 12/20/2026, 5:05:31 PM CT): H29 left unmerged (gait floor needs a heel-strike change); progress recorded
+
+**Update · 2026-12-22:** PR #3116 landed on dev through Kevin's batch PR #3156 (merge commit 121fde8e, merged by Kevin). The batch adds an estimated flatter heel strike for early walkers through age seven and scales the small-shoe check to leg length, which addresses the toddler and footShape notes above.
