@@ -19,7 +19,7 @@ claimed_run: null
 claimed_at: 2026-12-22T03:03:50.169Z
 decision: null
 decision_answer: null
-group: T-4295,T-4298,T-4299,T-4303,T-4311,T-4328
+group: T-4295,T-4298,T-4303,T-4311,T-4328
 ---
 
 ## H43 · Add weather and wear by material
