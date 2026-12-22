@@ -1,7 +1,7 @@
 ---
 id: T-4506
 title: Set the 1933 Lido and Streets of Paris café tables and seat lagoon diners
-state: open
+state: claimed
 epic: META
 requested_by: steward
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-22
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/22/2026, 5:11:48 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-22T11:11:49.752Z
 decision: null
 decision_answer: null
 ---
