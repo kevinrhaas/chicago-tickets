@@ -57,3 +57,7 @@ Merged into dev as #3124 (squash 07ca4fad). Partly met; the claim is released.
 - **Still open:** matched views in motion; a hardware look for speckled shadow on hair cards and hat crowns, which now take shade; contact shadows past 30 m and for the crowd; the fire-night mismatch (crowd.js `CROWD_GLOW` lights crowd figures but not built ones, so a person changes brightness at the hand-over); the evidence README; prerequisites T-4291, T-4297, T-4309.
 
 **Released 2026-12-21** (claim of run 12/20/2026, 9:12:34 PM CT): H38 progress merged as #3124; visual and device review remain
+
+## Photographic review · 22 December 2026
+
+For the 1871 interior leg, follow the same person from the street through Palmer’s entrance into the exchange and up to the stair landing. Record the threshold in both directions on phone and desktop. Check shoes on the first riser, hat shadows and skin and coat exposure against the adjacent floor and wall. [#3175](https://github.com/kevinrhaas/chicago/pull/3175) covered furniture and stair shadows. Moving figures stay here. Reuse the matched views for T-4529.

@@ -50,3 +50,6 @@ After (round 2 frames):
 
 Leftovers the critic names: flat, bright light (near-white walls and ceilings, unlit lamps, clipped sun patches); casings read as flat boards; anchors that miss their labels (the stair, the hoist door, the sliding doors) and two pairs sharing poses; props that read poorly; bare walls and empty shop shelves; a thin white line still along the back store's rear skirting. Scores: chicago-evidence `evidence/T-4075/critic1-scores-phone.json`, `critic2-scores-phone.json`; docs/INTERIORS.md "The fix round and the verdict".
 
+## Photographic review · 22 December 2026
+
+The owner’s pause still applies to this block. T-4529 can use the saved frames as a baseline. If another round is authorized, correct the stair, hoist and sliding-door camera targets and remove duplicate poses before scoring. Keep the original poses for comparison. Recheck the skirting seam, shelf stock and sun clipping on the same route. Retain the original visual, frame, memory and smoke requirements.

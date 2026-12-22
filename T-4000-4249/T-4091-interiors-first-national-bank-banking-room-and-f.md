@@ -1,6 +1,6 @@
 ---
 id: T-4091
-title: Interiors: First National Bank banking room and Field and Leiter sales floors
+title: 1871 interiors — finish the bank vault, offices and Field, Leiter sales floors
 state: open
 epic: TOWN
 requested_by: owner
@@ -25,7 +25,7 @@ Interiors: First National Bank banking room and Field and Leiter sales floors.
 
 Requested by the owner on 2026-12-07 (thread "Plan interiors for every 1871 Chicago building"; plan: the "1871 interiors plan" doc). Owner answers the same day: hotel guest floors are walkable; the fire may reach a visitor who stays inside, with no lockout; the room library must serve every year (1812, 1835, 1871, 1904), with 1871 built first.
 
-**After:** T-4075. Held off dev: worked in the interiors thread as draft PRs into dev, not merged until the owner says (owner, 2026-12-07: "I don't want you to merge anything to dev yet").
+The original landmark hold was lifted on 14 December 2026 (T-4075). Lake Street sign-off is separate.
 
 Both from their text and pictorial sources.
 
@@ -49,3 +49,11 @@ Both buildings are walkable from the street in 1871. First National Bank: up 13 
 ![Second floor](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/claude/project-thread-ia8hyp/evidence/T-4091/after-fl-upstairs.png)
 
 **Reopened 2026-12-18:** PR #3044 was closed without merging.
+
+## Photographic review · 22 December 2026
+
+The reopening note describes the original PR only. [Batch #3045](https://github.com/kevinrhaas/chicago/pull/3045) merged both buildings. [#3075](https://github.com/kevinrhaas/chicago/pull/3075) replaced the globe lamps. Recheck the current furniture before changing the models.
+
+- [ ] Start with the lowest-rated views, the vault and two offices (3.5/10 in round one). The safe needs a visible door, hinges and lock. Show the clerks’ work surfaces and account books from the doorway.
+- [ ] Check both store floors. Distinguish fabric bolts, folded goods, walnut counters and iron columns at walking distance. Keep aisles and stairs clear.
+- [ ] Repeat the 18 views across all 13 rooms on mobile and desktop. Compare with the first score sheet and record the eight-axis result for each building under T-4529. Keep the existing room grades and sources.

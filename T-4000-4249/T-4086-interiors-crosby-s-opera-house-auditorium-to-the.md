@@ -1,6 +1,6 @@
 ---
 id: T-4086
-title: Interiors: Crosby's Opera House auditorium to the 1866 engraving
+title: 1871 interiors — match Crosby’s auditorium to the 1866 engraving
 state: open
 epic: TOWN
 requested_by: owner
@@ -25,7 +25,7 @@ Interiors: Crosby's Opera House auditorium to the 1866 engraving.
 
 Requested by the owner on 2026-12-07 (thread "Plan interiors for every 1871 Chicago building"; plan: the "1871 interiors plan" doc). Owner answers the same day: hotel guest floors are walkable; the fire may reach a visitor who stays inside, with no lockout; the room library must serve every year (1812, 1835, 1871, 1904), with 1871 built first.
 
-**After:** T-4075. Held off dev: worked in the interiors thread as draft PRs into dev, not merged until the owner says (owner, 2026-12-07: "I don't want you to merge anything to dev yet").
+The original landmark hold was lifted on 14 December 2026 (T-4075). Lake Street sign-off is separate.
 
 The auditorium shell, tiers, boxes and seating built to Leslie's 10 Nov 1866 engraving; settle the redecoration date first.
 
@@ -33,3 +33,12 @@ The auditorium shell, tiers, boxes and seating built to Leslie's 10 Nov 1866 eng
 - The interior image gate at matches.
 
 **Released 2026-12-15** (claim of interiors-thread 12/15/2026, 6:32:13 PM CT): PR #2930 landed on dev at f4b8d0b0b4. The 40-room route is walkable. Keep the ticket open to match the tiers, boxes, curtains and stage to the 1866 engraving.
+
+## Photographic review · 22 December 2026
+
+[PR #2930](https://github.com/kevinrhaas/chicago/pull/2930) delivered the walk. Use the [updated entrance geometry](https://github.com/kevinrhaas/chicago/commit/b1eb5b5bb2). The remaining test is the view inside.
+
+- [ ] Match the camera to the [1866 engraving](https://hd.housedivided.dickinson.edu/node/45796). Compare tier heights and curves, box fronts, curtains and proscenium. Document supported 1871 changes separately.
+- [ ] Save a labeled comparison and the interior image verdict. Check the same geometry from the box and stage on phone and desktop. The exterior match cannot close this ticket.
+
+T-4529 tracks shared materials, lighting and the gallery review. Keep the auditorium comparison here.
