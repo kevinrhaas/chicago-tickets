@@ -271,3 +271,4 @@ T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period pho
 T-4507 — Prairie Avenue photographic lighting pilot for Ultra at street level
 T-4526 — 1835 CAM-16 — Keep the walking view usable while the visitor loads
 T-4527 — 1835 CAM-17 — Restore camera control cleanly across rides and interruptions
+T-4528 — 1835 CAM-18 — Prepare the camera review and cross-year isolation checks
