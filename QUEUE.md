@@ -275,3 +275,4 @@ T-4526 — 1835 CAM-16 — Keep the walking view usable while the visitor loads
 T-4527 — 1835 CAM-17 — Restore camera control cleanly across rides and interruptions
 T-4528 — 1835 CAM-18 — Prepare the camera review and cross-year isolation checks
 T-4530 — 1871: Keep Lake Street shop signs clear of upper windows on phones
+T-4531 — 1871: Replace boxy cabs and the omnibus outside Great Central Depot
