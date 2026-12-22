@@ -19,7 +19,7 @@ claimed_run: null
 claimed_at: 2026-12-22T20:25:33.580Z
 decision: null
 decision_answer: null
-group: T-4524,T-4539,T-4540,T-4541
+group: T-4524,T-4539,T-4540,T-4541,T-4542
 ---
 
 Offer the visitor character setup in launch Settings and carry it into town.

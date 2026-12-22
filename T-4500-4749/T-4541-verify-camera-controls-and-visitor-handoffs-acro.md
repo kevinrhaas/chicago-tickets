@@ -19,7 +19,7 @@ claimed_run: null
 claimed_at: 2026-12-22T20:25:33.581Z
 decision: null
 decision_answer: null
-group: T-4524,T-4539,T-4540,T-4541
+group: T-4524,T-4539,T-4540,T-4541,T-4542
 ---
 
 Verify camera controls and visitor handoffs across every dev town.
