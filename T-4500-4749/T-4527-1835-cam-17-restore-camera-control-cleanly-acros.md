@@ -1,7 +1,7 @@
 ---
 id: T-4527
 title: 1835 CAM-17 — Restore camera control cleanly across rides and interruptions
-state: review
+state: done
 epic: TOWN
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-22
-closed: null
+closed: 2026-12-22
 pr: 3181
 claimed_by: 1835 visitor and camera handoffs 12/22/2026, 11:34:57 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-22T18:31:26Z
 claimed_run: null
 claimed_at: 2026-12-22T17:34:58.025Z
 decision: null
