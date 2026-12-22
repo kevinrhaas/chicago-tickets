@@ -47,3 +47,9 @@ Dev [#2974](https://github.com/kevinrhaas/chicago/pull/2974), [#2993](https://gi
 After H45, verify every body and level and sample every role in motion. Sign off 1812, 1835, 1871 and 1904 on target hardware with 1280×800 and 390×780 pairs. Check weaker devices, counts, rights and newer shared scenes. Publish exceptions and rollback settings.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h46--t-4331) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## 1871 review · 22 December 2026
+
+For 1871, reuse the T-4315 planted-foot and T-4323 lighting captures and the six review items in T-4504. Check the merged [people batch](https://github.com/kevinrhaas/chicago/pull/3173) for nearby faces, hair under hats, group walking, seated riders and hand-to-rein contact in a populated scene. Link each remaining issue back to its existing people ticket. A passing browser run alone cannot certify appearance or device frame times. Keep the other three years and H45 prerequisite intact.
+
+[Citywide review](../evidence/1871-photo-review-2026-12-22/README.md)

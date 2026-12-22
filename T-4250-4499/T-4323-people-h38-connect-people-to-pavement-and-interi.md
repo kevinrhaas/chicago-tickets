@@ -61,3 +61,9 @@ Merged into dev as #3124 (squash 07ca4fad). Partly met; the claim is released.
 ## Photographic review · 22 December 2026
 
 For the 1871 interior leg, follow the same person from the street through Palmer’s entrance into the exchange and up to the stair landing. Record the threshold in both directions on phone and desktop. Check shoes on the first riser, hat shadows and skin and coat exposure against the adjacent floor and wall. [#3175](https://github.com/kevinrhaas/chicago/pull/3175) covered furniture and stair shadows. Moving figures stay here. Reuse the matched views for T-4529.
+
+## 1871 review · 22 December 2026
+
+For the outdoor leg of the Palmer route above, follow the same walker on a sunlit pavement, under an awning and beside a lit window. Repeat at dusk. Use a separate dated fire view to check exposure. Compare face and hat shading, dark fabric, foot shadows and light changes when crowd detail switches. Match camera, roster and exposure within each pair. Use the [T-4486 street circuit](https://github.com/kevinrhaas/chicago/blob/b68fbe2409b043c7d307ed1148d776cec7489dbc/chicago/4d/docs/RESEARCH/T-4486/README.md) as the control for the sun and street surface. Leave planted-foot geometry to T-4315.
+
+[Citywide review](../evidence/1871-photo-review-2026-12-22/README.md)

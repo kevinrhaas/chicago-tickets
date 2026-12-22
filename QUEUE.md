@@ -90,7 +90,12 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # ---     vehicles, then the Great Fire jaunt. Two or more further 1871 jaunts are filed here once Kevin picks them.
 # Owner, 2026-12-12 (same thread): leftovers from past work, worked in parallel, one thread per ticket: T-4161, T-4162 and T-4165 (all years), T-4166..T-4172 (1871). People leftovers went into T-3553.
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
-#   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
+#   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150 and T-4469..T-4488 are complete.
+
+# 1871 photographic follow-up · 2026-12-22 · evidence/1871-photo-review-2026-12-22/README.md
+# 44 saved comparisons to refresh are listed in comparisons.md. Record individual findings in the match files.
+# Lake signs T-4530 · depot vehicles T-4531 · Seminary trees and lot T-4533 · moving downtown view T-4534 · alarm register T-4535
+# Shared work stays in place. T-4315, T-4323 and T-4331 cover people. T-4529, T-4086 and T-4091 cover rooms. T-4009 covers phone memory.
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 # 1893 • [Ranked photo work](1893-PHOTO-REVIEW.md) and [215 fair sites](1893-PHOTO-SITES.csv).

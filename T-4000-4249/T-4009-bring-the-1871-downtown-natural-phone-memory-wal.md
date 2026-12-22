@@ -145,3 +145,11 @@ The installed Chromium and SwiftShader libraries are stripped. Neither has a mat
 **December 22, 2026, T-4525, [PR 3174](https://github.com/kevinrhaas/chicago/pull/3174).** The [eight natural memory walks and touch check](../evidence/T-4525/README.md) include T-3989 through T-3992 and record every station. On Chromium 154, three dev runs peaked at 1,060.6, 1,118.3 and 1,071.5 MiB. The new map, packed street indexes, compressed cold attributes, train and hull changes first peaked at 974.7 and 992.8 MiB. After adding the compiled street corner entry the peaks were 1,209.9, 1,002.4 and 1,022.6 MiB. At E834 N−77 facing south, backing storage reached 511.1 MiB on the high run, then fell to 258.7 at the next stop. Trace those boot allocations as well as the southern peak at E−311 N−1962. No run came in below 900 MiB. No limits, collection timing, camera stops or detail settings changed. This ticket remains open.
 
 **Released 2026-12-22** (claim of run 12/22/2026, 5:14:46 AM CT): T-4525 reduces retained storage. Eight matched and repeat walks show a transient 511.1 MiB backing allocation at the second station and no sub-900 MiB peak. Keep strict verification open with the measured reports.
+
+## 1871 review · 22 December 2026
+
+Use the [eight published measurements](../evidence/T-4525/README.md) as the starting point. T-4525 shipped in #3173. Its rebuilt candidate had a 1,022.6 MiB median peak across three runs, compared with 1,071.5 on the three controls. These measurements predate the combined people build.
+
+Prioritize the opening turn at E834 N−77. Separate temporary backing storage from still-referenced arrays and GPU allocations between stops 2 and 3. Repeat the southern check at E−311 N−1962 and the return to E834 N−77. Keep diagnostics separate from the unchanged natural walk. Report all ten stops and every failed run. The 900 MiB requirement and the existing coverage checks stand.
+
+[Citywide review](../evidence/1871-photo-review-2026-12-22/README.md)

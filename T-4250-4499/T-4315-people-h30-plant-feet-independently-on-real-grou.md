@@ -66,3 +66,9 @@ PR [#3117](https://github.com/kevinrhaas/chicago/pull/3117) merged into dev (squ
 - Not covered: moving decks, running, idle stance on steep cross-slopes (clipped at 20° roll), and toe dips of up to 133 mm for a few frames at impact on the stoop.
 
 **Released 2026-12-21** (claim of run 12/20/2026, 5:05:35 PM CT): H30 ground-reading feet merged to dev (#3117); device and visual review still open
+
+## 1871 review · 22 December 2026
+
+Use the [T-4486 street circuit](https://github.com/kevinrhaas/chicago/blob/b68fbe2409b043c7d307ed1148d776cec7489dbc/chicago/4d/docs/RESEARCH/T-4486/README.md) for the 1871 grade check. Record a planted shoe through a real plank edge or approach ramp in both directions, with a moving pedestrian on screen. Log gap, penetration and slide through contact and release against the existing tolerances. The level-ground sample does not establish behavior on a change of grade. Keep the other eras and the outstanding device review in scope. T-4323 owns contact shadows.
+
+[Citywide review](../evidence/1871-photo-review-2026-12-22/README.md)
