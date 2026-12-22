@@ -1,7 +1,7 @@
 ---
 id: T-4473
 title: 1871: Recheck 25 picture views of 20 changed models
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-20
-closed: null
+closed: 2026-12-21
 pr: 3157
 claimed_by: 1871 city photographs T-4473 12/21/2026, 4:33:53 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-22T00:30:58Z
 claimed_run: null
 claimed_at: 2026-12-21T10:33:56.542Z
 decision: null

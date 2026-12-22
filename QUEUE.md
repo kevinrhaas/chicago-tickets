@@ -90,15 +90,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # Owner, 2026-12-12 (same thread): leftovers from past work, worked in parallel, one thread per ticket: T-4161, T-4162 and T-4165 (all years), T-4166..T-4172 (1871). People leftovers went into T-3553.
 # Kevin's 1871 walkthrough (owner, 2026-12-11): "identify anything that as an impartial observer looks off and not photographic
 #   correct or looks badly animated or looks off, build that completist of tickets". T-4136..T-4150, pictures in each; nothing fixed yet.
-T-4473 — 1871: Recheck 25 picture views of 20 changed models
-T-4474 — 1871: Fit dated cameras for six commercial fronts and Clarke House and classify 21 picture leads
-T-4476 — 1871: Compare Court House Square and both Water Works grounds as complete views
-T-4478 — 1871: Compare Great Central’s station throat, passenger house and lake edge with the photographs
-T-4482 — 1871: Reconcile the remaining Sanborn groups, starting with sheets 9, 3 and 24
-T-4483 — 1871: Check skipped yard structures on the State, Clark and West Side alleys
-T-4484 — 1871: Resolve the placement register for paving, fire alarms and hydrants
-T-4486 — 1871: Check moving people, teams, wind and light along a street and bridge circuit
-T-4488 — 1871: Verify Full and Light transitions at the repaired sites and downtown
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 
