@@ -1,7 +1,7 @@
 ---
 id: T-4537
 title: Ultra lighting for 1871 and 1893 downtown — masonry, shop windows and elevated streets
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-22
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/22/2026, 3:42:41 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-22T21:42:42.243Z
 decision: null
 decision_answer: null
+group: T-4532,T-4536,T-4537,T-4538
 ---
 
 Ultra lighting for 1871 and 1893 downtown — masonry, shop windows and elevated streets.
