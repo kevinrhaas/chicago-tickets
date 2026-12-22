@@ -1,7 +1,7 @@
 ---
 id: T-4508
 title: 1835 CAM-00 — Isolate the opt-in camera experiment in 1835 development
-state: open
+state: claimed
 epic: TOWN
 requested_by: owner
 seen: true
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-22
 closed: null
 pr: null
-claimed_by: null
+claimed_by: 1835 camera dev integration 12/22/2026, 6:23:02 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-22T12:23:03.916Z
 decision: null
 decision_answer: null
+group: T-4508,T-4510,T-4511,T-4512,T-4515
 ---
 
 Gate a separate camera module on both the development environment and the resolved 1835 scene. Add an Experimental camera switch that starts off. Tear down controls, transforms and visitor on disable or exit.

@@ -1,7 +1,7 @@
 ---
 id: T-4510
 title: 1835 CAM-01 — Look around while holding a walking course
-state: open
+state: claimed
 epic: TOWN
 requested_by: owner
 seen: true
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-22
 closed: null
 pr: null
-claimed_by: null
+claimed_by: 1835 camera dev integration 12/22/2026, 6:23:02 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-22T12:23:03.920Z
 decision: null
 decision_answer: null
+group: T-4508,T-4510,T-4511,T-4512,T-4515
 ---
 
 Keep the walker authoritative for position, collisions and course. Separate look yaw and pitch from walking intent. Keep map position, travel and Follow tied to the visitor.

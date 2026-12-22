@@ -1,7 +1,7 @@
 ---
 id: T-4512
 title: 1835 CAM-03 — Switch between first person, shoulder, close, elevated and orbit views
-state: open
+state: claimed
 epic: TOWN
 requested_by: owner
 seen: true
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-22
 closed: null
 pr: null
-claimed_by: null
+claimed_by: 1835 camera dev integration 12/22/2026, 6:23:02 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-22T12:23:03.921Z
 decision: null
 decision_answer: null
+group: T-4508,T-4510,T-4511,T-4512,T-4515
 ---
 
 Offer eye level, shoulder, close chase, standard and elevated follow, and adjustable free orbit around the same walker. Preserve free flight separately.
