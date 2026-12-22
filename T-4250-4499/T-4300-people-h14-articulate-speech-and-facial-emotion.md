@@ -48,3 +48,14 @@ H14 inherits six face fields, neutral restoration, blink and voice handling, and
 After H09, add independent lips, asymmetric brows, cheek and lid corrections. Test six speaking and blinking heads in neutral, greeting, smile, concentration and surprise. Verify exact reset, tooth attachment, clearance and four-head fallback.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h14--t-4300) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H14 progress · 2026-12-22
+
+PR [#3163](https://github.com/kevinrhaas/chicago/pull/3163) merged into dev (squash 24ef88bb). New `renderers/web/js/human-face-articulation.js` adds five bounded face fields on top of the six: upper lip alone, lower lip alone (split by jaw skinning weight), one-sided brow, one-sided mouth corner and cheek, and lid-skin aperture that stops short of the lid margins. Teeth and anything more than 2 mm behind the lips never move. Adds a `concentration` expression, an `asymmetry` option, a per-person lean, and speech lip controls (`speak({upper, lower, round})`, `HumanActor.setSpeech`) that sit over any expression without easing. Only Full uses the extra fields, from spare expression budget; Balanced and Light are unchanged.
+
+- `tools/test_human_face_articulation.mjs` (gated, about 30 s): six real lod0 heads, speaking and blinking, through neutral, greeting, smile, concentration and surprise. Every state reached and distinct; neutral restores geometry exactly. Worst: teeth drift 9e-16 m, gum hidden by 1.93 mm, lips 3.19 mm in front of the teeth, lid margins move 0.0125 mm. Heads 5 and 6 fall back to jaw and blink.
+
+**Still open:**
+- Memory decision for Kevin: the 32 MiB Full expression budget fits only two lod0 heads, not four; four articulated heads need about 73–91 MiB.
+- H15's timed visemes send lip, tooth and tongue values to `mouth.articulate(pose)`; nothing yet connects that hook to H14's `speak()`.
+- GPU run, matched before/after views in motion and visual review. `test_human_emotion_runtime` needs a browser.

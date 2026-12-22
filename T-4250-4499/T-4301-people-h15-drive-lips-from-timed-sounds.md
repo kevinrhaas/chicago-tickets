@@ -48,3 +48,14 @@ H15 has PR [#1975](https://github.com/kevinrhaas/chicago/pull/1975)’s talk and
 After H14, review timing on three voiced stops, blend sounds into lip, jaw, tooth and tongue poses, and preserve unaligned audio fallback. Test closure, vowels, pauses, interrupt, seek, language changes and silence. Require closure median below 50 ms and p95 below 90 ms.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h15--t-4301) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H15 progress · 2026-12-22
+
+PR [#3162](https://github.com/kevinrhaas/chicago/pull/3162) merged into dev (squash 0bcc51e1). New `renderers/web/js/human-visemes.js` turns a line's reviewed phoneme timings into mouth shapes on the recording's clock (English and Spanish symbol sets; jaw, closure, rounding, spread, teeth, tongue, with blending), copes with seek, stall and audio latency, and shuts the jaw when the voice goes silent. Only timings marked reviewed are used; otherwise the level or beat drive runs as before. `human-mouth.js` `say()` takes `{exact}` so short closures shut; `narration.js` gains `cue()`; `jaunt-hosts.js` takes a `cue` option; `main.js` passes it.
+
+- `tools/test_human_visemes.mjs` (gated): real hosts and jaw on three synthetic lines across 36 frame-rate, clock and latency conditions. Lip-closure error median 8.7 ms, p95 37.7 ms over 864 closures (bar 50 / 90 ms). Interrupt, seek, language change, detail swap, silence and fallbacks pass.
+
+**Still open:**
+- No recorded host line has phoneme timings, so nothing changes on screen yet. Align three real voiced stops, review the timings and add them to the narration index.
+- Only the jaw is drawn. Lip, tooth and tongue values go to `mouth.articulate(pose)`, which should be wired to H14's `speak()` (#3163, merged).
+- On-device display latency, before/after evidence and visual review.
