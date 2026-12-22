@@ -1,7 +1,7 @@
 ---
 id: T-4302
 title: People H16 — Rebuild hairlines, moustaches and sideburns
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/21/2026, 9:03:49 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-22T03:03:50.168Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4295,T-4298,T-4299,T-4302,T-4303,T-4311,T-4328
 ---
 
 ## H16 · Rebuild hairlines, moustaches and sideburns
@@ -54,3 +53,5 @@ After H08, verify John’s upper lip in speech and the 1812 hairline under backl
 Merged into dev as kevinrhaas/chicago#3165 (squash cd738db6). Each facial card now binds to its own root triangle (blended skin weights and morph deltas), moustache roots stay off jaw-carried skin, and cards sit 0.4 mm clear of the face. Measured in Node with CPU skinning: John's photo moustache drifts 0.19 mm worst through speech (was 0.70), drawn moustache 1.09 mm (was 1.80), nothing inside the lip. New gated tests: test_human_facial_hair_speech and test_human_hair_rotation (gaps ≤ 0.24 % over 24 views).
 
 Still open: the 1812 hairline's hard cap edge is in front on up to 80 % of the hairline (needs a visual decision, H17 owns hair budgets); backlight, fibre highlights, edge crawl in a 10 s pan, motion views and on-device review.
+
+**Released 2026-12-21** (claim of run 12/21/2026, 9:03:49 PM CT): H16 merged into dev as #3165; 1812 hairline edge, backlight and device review remain
