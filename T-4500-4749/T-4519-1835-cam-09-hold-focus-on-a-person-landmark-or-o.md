@@ -1,7 +1,7 @@
 ---
 id: T-4519
 title: 1835 CAM-09 — Hold focus on a person, landmark or object while moving
-state: claimed
+state: review
 epic: TOWN
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-22
 closed: null
-pr: null
+pr: 3178
 claimed_by: 1835 camera dev integration 12/22/2026, 6:23:12 AM CT
 blocked_on: null
 needs_bake: false
