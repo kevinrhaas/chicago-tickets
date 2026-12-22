@@ -50,8 +50,6 @@ After H12, test target priority by activity and speaker during two-person dialog
 
 ## H13 progress · 2026-12-22
 
-Merged into dev as kevinrhaas/chicago#3168 (squash 8b846e72). Who looks at whom is now settled per scene: a dialogue holds a mutual gaze, talking groups follow the speaker and settle on one target in under a second, a passerby is noticed by a few bystanders rather than all of them, and eye, head and shoulders move in order with blinks out of step. Eyes stay within 0.3° of target in every Node scene; the new gated test test_human_gaze_scenes covers a dialogue, a visitor passing a kerb and a group of four at 60 and 30 Hz.
+Merged into dev as kevinrhaas/chicago#3168 (squash 8b846e72). Looks now aim at the other person's live eyes and follow them as they move (was a fixed 1.6 m point, missing a child by up to 28°). Eye speed is capped at saccade speed, holds last at least 0.35 s, darting and head back-and-forth are gone, nearby blinks no longer start in step, and bystanders watch a passing visitor 23–26 % of the time (was 53–73 %). Node measurements: worst holds 0.91° dialogue, 2.57° passing visitor, 2.07° group of four; peak eye speed 612°/s. New gated test test_human_gaze_scenes.
 
-Still open: eyelines checked on screen and in a recorded scene, and on-device review. All measurements are Node only.
-
-**Released 2026-12-21** (claim of run 12/21/2026, 9:03:49 PM CT): H13 merged into dev as #3168; on-screen eyelines and device review remain
+Still open: the 30 s visual review in motion, before/after footage, device and lower-tier checks. H12 eye seating was not merged when these were measured.
