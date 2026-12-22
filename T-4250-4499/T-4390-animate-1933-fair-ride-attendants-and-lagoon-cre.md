@@ -1,7 +1,7 @@
 ---
 id: T-4390
 title: Animate 1933 fair ride attendants and lagoon crews at work
-state: claimed
+state: open
 epic: META
 requested_by: steward
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-16
 closed: null
 pr: null
-claimed_by: run 12/16/2026, 11:13:52 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-16T17:13:53.430Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -34,3 +34,5 @@ Animate 1933 fair ride attendants and lagoon crews at work.
 **Retain existing work.** T-4425 added steering and rowing. T-4430 added shared chair and rickshaw attendants. Verify wheel, oar and handle contact underway and at stops. Older studies predate these changes. Keep the [Lido party limits](https://github.com/kevinrhaas/chicago/pull/3180) of 4, 8 and 14 people in Light, Balanced and Full.
 
 **Acceptance.** Compare the counter, Flying Turns gate, both Sky Ride decks, bus driver, lagoon landing, chair turnaround and terrace from a moving visitor’s eye level. Save before and after clips in Full and Light. Confirm people keep their footing, grip, seat and clothing as vehicles move and detail changes. Recheck boarding and exit, and run the fair people, boat crew, roller chair, bus and Sky Ride tests.
+
+**Released 2026-12-22** (claim of run 12/16/2026, 11:13:52 AM CT): Prior claim expired. The December 22 review separates merged 1933 work from the remaining checks. See the updated acceptance criteria above.

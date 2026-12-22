@@ -1,7 +1,7 @@
 ---
 id: T-4454
 title: Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
-state: claimed
+state: open
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-19
 closed: null
 pr: null
-claimed_by: run 12/19/2026, 10:10:44 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-20T04:10:47.302Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -89,3 +89,5 @@ The workspace contains the ranked site register with a next check for each recor
 The documentation is staged on `steward/1933-photo-audit-4454`. No runtime changes. Local parts 1, 2 and 3 and preflight passed. Part 4 failed on the unrelated T-4072 interior lighting timing assertion in `tools/test_interiors_light.mjs`. Preserve the timing limit and repeat part 4 on a quiet runner before committing. The independent route findings above are outside that gate.
 
 </details>
+
+**Released 2026-12-22** (claim of run 12/19/2026, 10:10:44 PM CT): Prior claim expired. The December 22 review separates merged 1933 work from the remaining checks. See the updated acceptance criteria above.
