@@ -1,7 +1,7 @@
 ---
 id: T-4517
 title: 1835 CAM-06 — Adapt framing to walking, running and stopping
-state: open
+state: claimed
 epic: TOWN
 requested_by: owner
 seen: true
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-22
 closed: null
 pr: null
-claimed_by: null
+claimed_by: Codex 1835 camera team 12/22/2026, 5:19:10 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-22T11:19:11.650Z
 decision: null
 decision_answer: null
+group: T-4513,T-4514,T-4516,T-4517,T-4518
 ---
 
 Ease the follow distance, height and field of view with actual speed while respecting manual framing and collision limits.
