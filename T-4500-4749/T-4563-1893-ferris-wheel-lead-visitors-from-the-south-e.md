@@ -1,7 +1,7 @@
 ---
 id: T-4563
 title: 1893 Ferris Wheel — lead visitors from the south exit and trek marker to tickets and boarding
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-23
 closed: null
-pr: null
+pr: 3198
 claimed_by: 1893 ride checks continued 12/23/2026, 12:58:18 PM CT
 blocked_on: null
 needs_bake: false

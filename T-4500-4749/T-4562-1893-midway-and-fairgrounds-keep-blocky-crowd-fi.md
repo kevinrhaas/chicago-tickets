@@ -1,7 +1,7 @@
 ---
 id: T-4562
 title: 1893 Midway and fairgrounds — keep blocky crowd figures out of the foreground
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-23
 closed: null
-pr: null
+pr: 3198
 claimed_by: 1893 ride checks continued 12/23/2026, 12:43:59 PM CT
 blocked_on: null
 needs_bake: false
