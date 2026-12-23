@@ -1,7 +1,7 @@
 ---
 id: T-4553
 title: Tailor work trouser panels and sleeves for natural folds in motion
-state: open
+state: claimed
 epic: TOWN
 requested_by: owner
 seen: true
@@ -11,16 +11,16 @@ parent: null
 opened: 2026-12-23
 closed: null
 pr: null
-claimed_by: null
+claimed_by: Codex clothing team 12/23/2026, 6:20:45 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-23T12:20:47.547Z
 decision: null
 decision_answer: null
 ---
 
 Tailor work trouser panels and sleeves for natural folds in motion.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Shape work trousers and sleeves to hang from seams, respond to a bent leg and gather at the cuff. Check the results against matching views on dev, with real skinned geometry, layer clearance, seated and moving poses, and frame budgets. Keep period cuts, the prepared wardrobe and distant figures stable. Merge to dev after the full gate.
