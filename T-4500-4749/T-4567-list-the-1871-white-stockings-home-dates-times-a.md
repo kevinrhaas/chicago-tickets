@@ -1,7 +1,7 @@
 ---
 id: T-4567
 title: List the 1871 White Stockings home dates, times and opponents on the ballpark info card
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-23
 closed: null
-pr: null
+pr: 3196
 claimed_by: run 12/23/2026, 11:18:56 AM CT
 blocked_on: null
 needs_bake: false
