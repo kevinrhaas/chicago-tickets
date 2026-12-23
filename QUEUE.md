@@ -98,7 +98,7 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # T-4537 covers downtown lighting. T-4315, T-4323 and T-4331 cover people. T-4529, T-4086 and T-4091 cover rooms. T-4009 covers phone memory.
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
-# 1893 • [Ranked photo work](1893-PHOTO-REVIEW.md) and [215 fair sites](1893-PHOTO-SITES.csv).
+# 1893 • [Handover and proposed tickets](1893-HANDOVER.md) · [Photo priorities](1893-PHOTO-REVIEW.md) · [215 sites](1893-PHOTO-SITES.csv).
 #        Keep transport follow-ups under T-4407 in its existing queue position.
 # 1933 • T-4454 ranks the remaining fairground and city work and links the photo register.
 #        T-4390 covers ride crews, staff actions and seated figures. Both retain their queue positions.

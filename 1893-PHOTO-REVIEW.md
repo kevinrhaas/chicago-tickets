@@ -1,5 +1,7 @@
 # 1893 photographic priorities · December 22, 2026
 
+[December 23 handover and detailed ticket proposals](1893-HANDOVER.md) · Fair and downtown Ultra lighting merged in [#3185](https://github.com/kevinrhaas/chicago/pull/3185). The comparisons below remain useful for visual review.
+
 Start with the Terminal café. It has a repeatable view and specific differences to test. These are proposed tickets in priority order. [T-4407](T-4250-4499/T-4407-1893-intramural-trains-run-between-stations-with.md) already covers visitor transport.
 
 ## Fairgrounds first
