@@ -244,3 +244,4 @@ T-4563 — 1893 Ferris Wheel — lead visitors from the south exit and trek mark
 T-4564 — 1893 Captive Balloon — stop basket rail shimmer and check the eastward roofs aloft
 T-4565 — 1893 Intramural — board along the whole platform at Mount Vernon and the other ten stations
 T-4566 — 1893 Intramural — give seated passengers detailed faces, relaxed hands and natural movement
+T-4567 — List the 1871 White Stockings home dates, times and opponents on the ballpark info card
