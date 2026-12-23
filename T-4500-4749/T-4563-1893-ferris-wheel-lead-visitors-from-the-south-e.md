@@ -25,3 +25,5 @@ group: T-4562,T-4563,T-4564
 1893 Ferris Wheel — lead visitors from the south exit and trek marker to tickets and boarding.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+At 3:45 pm, a visitor on foot by the south booth can find the ticket window, pay the simulated 50¢ once, reach a north landing and board. The trek leads to the sale and then the gate. Keep all six landings usable on foot and check reduced motion, closed hours, stale choices and the return to the south side in Full and Light.
