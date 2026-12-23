@@ -1,7 +1,7 @@
 ---
 id: T-4553
 title: Tailor work trouser panels and sleeves for natural folds in motion
-state: claimed
+state: review
 epic: TOWN
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-23
 closed: null
-pr: null
+pr: 3193
 claimed_by: Codex clothing team 12/23/2026, 6:20:45 AM CT
 blocked_on: null
 needs_bake: false
