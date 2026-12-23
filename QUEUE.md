@@ -240,3 +240,4 @@ T-4535 — 1871: Check the August fire alarm revisions against the October stree
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
 T-4561 — Pick a specific day from the free-roam clock without Expert mode
 T-4562 — 1893 Midway and fairgrounds — keep blocky crowd figures out of the foreground
+T-4563 — 1893 Ferris Wheel — lead visitors from the south exit and trek marker to tickets and boarding
