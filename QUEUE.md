@@ -245,3 +245,4 @@ T-4564 — 1893 Captive Balloon — stop basket rail shimmer and check the eastw
 T-4565 — 1893 Intramural — board along the whole platform at Mount Vernon and the other ten stations
 T-4566 — 1893 Intramural — give seated passengers detailed faces, relaxed hands and natural movement
 T-4567 — List the 1871 White Stockings home dates, times and opponents on the ballpark info card
+T-4568 — Keep grandstands populated from a distance and bring parties to their seats at four outdoor shows
