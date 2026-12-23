@@ -24,3 +24,5 @@ decision_answer: null
 1893 Midway and fairgrounds — keep blocky crowd figures out of the foreground.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+The owner saw angular people at arm's length westbound by Libbey Glass and walkers floating down at the Woodlawn Avenue viaduct on the Ferris Wheel trek. Prefer fewer people over conspicuous low-detail figures. Keep detailed walkers on the Midway through their turns, check overflow and loading at all three detail settings, preserve attendants and distant crowds within existing budgets, and test both directions under the three viaduct bays as well as the upper road.
