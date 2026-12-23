@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-23
 closed: null
 pr: null
-claimed_by: run 12/23/2026, 10:04:36 AM CT
+claimed_by: 1893 ride checks continued 12/23/2026, 1:05:21 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-23T16:04:39.131Z
+claimed_at: 2026-12-23T19:05:22.987Z
 decision: null
 decision_answer: null
 group: T-4562,T-4563,T-4564,T-4565,T-4566
