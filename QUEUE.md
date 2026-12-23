@@ -243,6 +243,8 @@ T-4534 — 1871: Check for visible detail changes on a continuous walk from Stat
 T-4535 — 1871: Check the August fire alarm revisions against the October street plan
 # BLOCKED-OWNER T-0002 (opened 2026-08-17, RENDERING) — Weathered facades: unpainted boards, no two buildings alike
 #     waits: which source does the owner accept?
+# BLOCKED-TECH T-0003 (opened 2026-08-17, TOWN) — Town furniture: fences, signboards, wagons, porches, docks
+#     waits: T-0001
 
 # --- EPICS — owner promotion before implementation.
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
