@@ -34,19 +34,6 @@ T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on th
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4390 — Animate 1933 fair ride attendants and lagoon crews at work
 T-4504 — People review: check six merged people changes by eye and on devices
-T-4546 — A finding filed beside the work
-T-4547 — a finding that should be a paragraph
-T-4548 — filed over the budget
-T-4549 — run A files something
-T-4550 — run B files something else
-T-4551 — a ticket nobody has started
-T-4552 — a ticket a sibling is already on
-T-4554 — a finding that should be a paragraph
-T-4555 — filed over the budget
-T-4556 — run A files something
-T-4557 — run B files something else
-T-4558 — a ticket nobody has started
-T-4559 — a ticket a sibling is already on
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
@@ -247,8 +234,6 @@ T-4531 — 1871: Replace boxy cabs and the omnibus outside Great Central Depot
 T-4533 — 1871: Break up repeated tree crowns and soften the Seminary lot edge
 T-4534 — 1871: Check for visible detail changes on a continuous walk from State and Madison to the river
 T-4535 — 1871: Check the August fire alarm revisions against the October street plan
-# BLOCKED-TECH T-0002 (opened 2026-08-17, RENDERING) — Weathered facades: unpainted boards, no two buildings alike
-#     waits: a source
 
 # --- EPICS — owner promotion before implementation.
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
