@@ -25,3 +25,5 @@ group: T-4562,T-4563,T-4564,T-4565,T-4566
 1893 Intramural — give seated passengers detailed faces, relaxed hands and natural movement.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+At passenger eye level, nearby riders have more detailed faces and less rigid hands than the distant stand-ins. Gaze and small movements vary between riders. Preserve seating, boarding, exits and the visitor’s seat. Bound the cost on desktop and at Light detail. Check the view aboard an Intramural train.
