@@ -25,3 +25,5 @@ group: T-4562,T-4563,T-4564,T-4565
 1893 Intramural — board along the whole platform at Mount Vernon and the other ten stations.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+At Mount Vernon and the other ten Intramural stations, a visitor on either raised platform can board along its length in the matching direction. The visitor can choose to wait when no train is stopped. No boarding from the ground below or the opposite track. Check near the stairs and at the platform ends, with the existing seat and exit.
