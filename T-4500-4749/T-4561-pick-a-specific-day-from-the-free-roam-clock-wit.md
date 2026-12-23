@@ -23,4 +23,8 @@ decision_answer: null
 
 Pick a specific day from the free-roam clock without Expert mode.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+- With Expert mode off, open the clock from the year badge in free roam and pick a date within the scene year. Keep the same location and time setting. Update the badge, clock, season, landscape and viewing date together.
+- Check September 29, 1871 in the afternoon at Lake Park and change to a day without a home game. Verify that the players follow the date.
+- Support phone and desktop, keyboard input and English and Spanish labels. Reject invalid years. Preserve the existing 1893 fair calendar, guided stops, Great Fire and aftermath clocks.
