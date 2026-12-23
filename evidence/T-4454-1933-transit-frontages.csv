@@ -1,0 +1,268 @@
+corridor,nearest_elevated_anchor,mass_index_zero_based,east_m,north_m,distance_to_el_line_m,distance_to_transfer_m,model_width_m,model_depth_m,model_height_m,mass_type,observation
+Both,Cermak Road · 22nd Street,1812,903.3,-3709.8,29.64,35.4,26.7,42.7,21.0,Other,Check both sightlines
+Both,Cermak Road · 22nd Street,1813,973.3,-3709.8,40.36,36.03,14.7,42.7,17.6,Other,Check both sightlines
+Both,Cermak Road · 22nd Street,4417,927.39,-3761.68,5.72,16.48,22.0,22.61,10.75,Kit,Check both sightlines
+Both,Cermak Road · 22nd Street,1817,899.3,-3783.8,33.95,24.36,18.7,30.7,17.8,Other,Check both sightlines
+Both,Cermak Road · 22nd Street,1818,977.3,-3783.8,44.05,37.75,38.7,30.7,21.9,Other,Check both sightlines
+Both,Cermak Road · 22nd Street,1823,903.3,-3831.8,30.24,27.93,26.7,46.7,20.6,Other,Check both sightlines
+Both,Cermak Road · 22nd Street,1828,903.3,-3879.8,30.53,27.51,26.7,46.7,23.0,Other,Check both sightlines
+Both,Cermak Road · 22nd Street,1833,903.3,-3911.8,30.72,27.23,26.7,14.7,9.0,Other,Check both sightlines
+Both,Cermak Road · 22nd Street,1832,983.3,-3915.8,49.25,30.6,10.7,38.7,17.6,Other,Check both sightlines
+Both,Cermak Road · 22nd Street,4418,946.44,-3940.13,12.25,8.67,6.34,15.25,6.5,Kit,Check both sightlines
+Both,Cermak Road · 22nd Street,4419,891.2,-3966.2,43.15,17.4,19.25,14.99,7.5,Kit,Check both sightlines
+Both,Cermak Road · 22nd Street,1836,973.3,-3987.8,38.82,40.27,46.7,22.7,17.2,Other,Check both sightlines
+Both,Cermak Road · 22nd Street,1835,903.3,-3989.8,31.19,41.0,26.7,26.7,21.1,Other,Check both sightlines
+Elevated,Roosevelt Road,1672,883.3,-2113.8,45.98,1631.4,26.7,18.7,20.6,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,4381,877.39,-2152.54,45.74,1592.66,20.79,14.99,7.5,Kit,Check roof and rear wall from train
+Elevated,Roosevelt Road,4384,971.34,-2163.15,48.12,1582.11,6.6,16.31,8.15,Kit,Check roof and rear wall from train
+Elevated,Roosevelt Road,4380,878.29,-2171.58,45.0,1573.62,22.26,22.61,7.5,Kit,Check roof and rear wall from train
+Elevated,Roosevelt Road,1675,961.3,-2181.8,37.92,1563.41,30.7,18.7,21.1,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,1677,881.3,-2201.8,42.25,1543.4,14.7,26.7,14.6,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,1680,959.3,-2227.8,35.53,1517.4,42.7,14.7,20.6,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,4379,878.02,-2228.74,45.76,1516.46,20.71,14.99,7.5,Kit,Check roof and rear wall from train
+Elevated,Roosevelt Road,1682,969.3,-2259.8,45.26,1485.45,22.7,46.7,23.0,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,1684,891.3,-2275.8,32.88,1469.4,34.7,46.7,20.6,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,1687,961.3,-2289.8,37.0,1455.41,38.7,10.7,22.3,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,4383,973.42,-2307.91,48.97,1437.38,15.49,22.56,8.15,Kit,Check roof and rear wall from train
+Elevated,Roosevelt Road,1689,885.3,-2311.8,39.18,1433.4,22.7,22.7,21.1,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,1691,969.3,-2365.8,44.36,1379.45,22.7,26.7,23.4,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,1692,891.3,-2379.8,33.76,1365.4,26.7,46.7,22.8,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,1695,973.3,-2411.8,47.97,1333.5,14.7,46.7,20.6,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,1696,953.3,-2415.8,27.94,1329.4,22.7,46.7,17.0,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,1698,891.3,-2427.8,34.16,1317.4,34.7,46.7,20.6,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,1701,973.3,-2457.8,47.58,1287.5,14.7,42.7,20.6,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,1702,953.3,-2459.8,27.56,1285.4,22.7,38.7,17.6,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,1704,891.3,-2463.8,34.47,1281.4,34.7,22.7,21.1,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,4382,974.57,-2490.79,48.57,1254.53,6.97,17.12,8.15,Kit,Check roof and rear wall from train
+Elevated,Roosevelt Road,1706,893.3,-2495.8,32.74,1249.4,30.7,38.7,20.6,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,1709,973.3,-2507.8,47.16,1237.51,22.7,22.7,17.2,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,1712,893.3,-2575.8,33.42,1169.4,30.7,46.7,22.8,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,1715,963.3,-2599.8,36.38,1145.42,42.7,46.7,17.6,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,4390,882.74,-2623.47,44.38,1121.73,23.21,14.99,10.75,Kit,Check roof and rear wall from train
+Elevated,Roosevelt Road,1717,969.3,-2645.8,41.99,1099.47,30.7,42.7,21.0,Other,Check roof and rear wall from train
+Elevated,Roosevelt Road,1719,891.3,-2659.8,36.13,1085.4,26.7,46.7,21.0,Other,Check roof and rear wall from train
+Elevated,18th Street,4396,976.56,-2672.18,49.02,1073.2,7.09,19.59,11.4,Kit,Check roof and rear wall from train
+Elevated,18th Street,1722,891.3,-2703.8,36.5,1041.4,26.7,38.7,23.4,Other,Check roof and rear wall from train
+Elevated,18th Street,1724,965.3,-2711.8,37.43,1033.43,38.7,38.7,20.6,Other,Check roof and rear wall from train
+Elevated,18th Street,4389,883.42,-2737.77,44.67,1007.43,22.57,14.99,4.25,Kit,Check roof and rear wall from train
+Elevated,18th Street,4388,881.57,-2756.83,46.68,988.37,18.52,22.61,10.75,Kit,Check roof and rear wall from train
+Elevated,18th Street,1726,965.3,-2759.8,37.02,985.43,38.7,22.7,17.0,Other,Check roof and rear wall from train
+Elevated,18th Street,4387,882.46,-2779.69,45.98,965.51,19.9,22.61,7.5,Kit,Check roof and rear wall from train
+Elevated,18th Street,4395,976.5,-2794.1,47.93,951.3,6.74,20.5,8.15,Kit,Check roof and rear wall from train
+Elevated,18th Street,1729,895.3,-2803.8,33.35,941.4,34.7,22.7,20.6,Other,Check roof and rear wall from train
+Elevated,18th Street,1731,961.3,-2831.8,32.41,913.41,30.7,46.7,17.6,Other,Check roof and rear wall from train
+Elevated,18th Street,1734,887.3,-2851.8,41.76,893.4,18.7,38.7,21.0,Other,Check roof and rear wall from train
+Elevated,18th Street,4392,978.46,-2893.15,49.05,852.32,6.61,18.86,8.15,Kit,Check roof and rear wall from train
+Elevated,18th Street,4386,882.92,-2897.8,46.53,847.4,18.76,14.99,7.5,Kit,Check roof and rear wall from train
+Elevated,18th Street,4385,885.41,-2916.83,44.2,828.37,23.39,22.61,14.0,Kit,Check roof and rear wall from train
+Elevated,18th Street,1740,967.3,-2983.8,37.12,761.47,42.7,14.7,10.6,Other,Check roof and rear wall from train
+Elevated,18th Street,1739,897.3,-2999.8,33.01,745.4,30.7,46.7,8.9,Other,Check roof and rear wall from train
+Elevated,18th Street,4399,980.39,-3019.79,49.91,725.79,7.01,19.58,8.15,Kit,Check roof and rear wall from train
+Elevated,18th Street,1744,897.3,-3047.8,33.42,697.4,30.7,46.7,13.7,Other,Check roof and rear wall from train
+Elevated,18th Street,1749,899.3,-3085.8,31.74,659.4,34.7,26.7,12.2,Other,Check roof and rear wall from train
+Elevated,18th Street,1751,971.3,-3093.8,40.19,651.56,42.7,10.7,11.6,Other,Check roof and rear wall from train
+Elevated,18th Street,1754,981.3,-3121.8,49.95,623.87,22.7,42.7,10.3,Other,Check roof and rear wall from train
+Elevated,18th Street,4404,886.05,-3126.63,45.34,618.57,23.54,22.61,7.5,Kit,Check roof and rear wall from train
+Elevated,18th Street,1759,959.3,-3129.8,27.89,615.4,18.7,26.7,11.1,Other,Check roof and rear wall from train
+Elevated,18th Street,1758,911.3,-3135.8,20.16,609.4,10.7,38.7,10.6,Other,Check roof and rear wall from train
+Elevated,18th Street,4405,884.18,-3149.5,47.4,595.7,19.7,22.61,10.75,Kit,Check roof and rear wall from train
+Elevated,18th Street,1762,977.3,-3159.8,45.63,585.75,30.7,14.7,11.8,Other,Check roof and rear wall from train
+Elevated,18th Street,4406,885.78,-3187.59,46.12,557.61,22.77,7.37,14.0,Kit,Check roof and rear wall from train
+Elevated,18th Street,1766,973.3,-3231.8,41.24,513.66,38.7,14.7,10.9,Other,Check roof and rear wall from train
+Elevated,18th Street,1765,897.3,-3247.8,34.79,497.4,22.7,46.7,9.0,Other,Check roof and rear wall from train
+Elevated,18th Street,1770,977.3,-3257.8,45.19,487.82,30.7,34.7,13.9,Other,Check roof and rear wall from train
+Elevated,18th Street,1774,901.3,-3295.8,30.88,449.4,30.7,46.7,9.3,Other,Check roof and rear wall from train
+Elevated,18th Street,1776,901.3,-3331.8,30.94,413.4,30.7,22.7,12.9,Other,Check roof and rear wall from train
+Elevated,18th Street,1777,965.3,-3355.8,33.01,389.49,30.7,46.7,14.3,Other,Check roof and rear wall from train
+Elevated,18th Street,1780,901.3,-3379.8,31.03,365.4,30.7,46.7,9.3,Other,Check roof and rear wall from train
+Elevated,18th Street,1783,965.3,-3395.8,32.94,349.5,30.7,30.7,10.2,Other,Check roof and rear wall from train
+Elevated,18th Street,1786,901.3,-3423.8,31.11,321.4,30.7,38.7,14.3,Other,Check roof and rear wall from train
+Elevated,18th Street,1787,973.3,-3425.8,40.88,319.8,46.7,10.7,11.4,Other,Check roof and rear wall from train
+Elevated,Cermak Road · 22nd Street,1793,901.3,-3503.8,31.26,241.4,30.7,38.7,23.0,Other,Check roof and rear wall from train
+Elevated,Cermak Road · 22nd Street,1795,973.3,-3525.8,40.7,219.88,46.7,10.7,21.1,Other,Check roof and rear wall from train
+Elevated,Cermak Road · 22nd Street,4412,888.54,-3540.52,44.09,204.68,21.22,14.99,10.75,Kit,Check roof and rear wall from train
+Elevated,Cermak Road · 22nd Street,4413,889.87,-3570.99,42.81,174.21,23.24,14.99,7.5,Kit,Check roof and rear wall from train
+Elevated,Cermak Road · 22nd Street,1799,973.3,-3571.8,40.61,173.92,46.7,22.7,20.6,Other,Check roof and rear wall from train
+Elevated,Cermak Road · 22nd Street,4414,888.67,-3582.43,44.03,162.77,20.62,7.37,10.75,Kit,Check roof and rear wall from train
+Elevated,Cermak Road · 22nd Street,4415,903.83,-3605.0,28.92,140.2,6.3,13.82,3.5,Kit,Check roof and rear wall from train
+Elevated,Cermak Road · 22nd Street,1804,901.3,-3629.8,31.49,115.4,30.7,18.7,22.8,Other,Check roof and rear wall from train
+Elevated,Cermak Road · 22nd Street,1805,971.3,-3641.8,38.49,103.89,10.7,42.7,20.6,Other,Check roof and rear wall from train
+Elevated,Cermak Road · 22nd Street,1806,903.3,-3663.8,29.55,81.4,26.7,46.7,18.1,Other,Check roof and rear wall from train
+Elevated,Cermak Road · 22nd Street,1829,967.3,-3887.8,33.42,59.88,34.7,14.7,21.9,Other,Check roof and rear wall from train
+Elevated,Cermak Road · 22nd Street,1840,905.3,-4027.8,29.42,79.0,22.7,46.7,21.1,Other,Check roof and rear wall from train
+Elevated,Cermak Road · 22nd Street,1844,965.3,-4071.8,30.31,123.28,30.7,46.7,23.4,Other,Check roof and rear wall from train
+Elevated,Cermak Road · 22nd Street,1846,903.3,-4075.8,31.71,127.0,26.7,46.7,23.0,Other,Check roof and rear wall from train
+Elevated,Cermak Road · 22nd Street,1849,983.3,-4107.8,48.09,160.68,34.7,22.7,23.0,Other,Check roof and rear wall from train
+Elevated,Cermak Road · 22nd Street,1850,903.3,-4123.8,32.0,175.0,26.7,46.7,21.9,Other,Check roof and rear wall from train
+Elevated,26th Street,1852,907.3,-4181.8,28.36,233.0,26.7,18.7,17.2,Other,Check roof and rear wall from train
+Elevated,26th Street,4428,894.17,-4203.06,41.61,254.26,21.89,22.61,4.25,Kit,Check roof and rear wall from train
+Elevated,26th Street,4427,895.3,-4225.91,40.62,277.11,23.83,22.61,7.5,Kit,Check roof and rear wall from train
+Elevated,26th Street,4426,893.43,-4248.78,42.63,299.98,19.78,22.61,7.5,Kit,Check roof and rear wall from train
+Elevated,26th Street,1859,907.3,-4271.8,28.9,323.0,26.7,14.7,9.0,Other,Check roof and rear wall from train
+Elevated,26th Street,4425,893.69,-4305.93,42.72,357.13,19.49,14.99,7.5,Kit,Check roof and rear wall from train
+Elevated,26th Street,4424,893.95,-4321.17,42.55,372.37,19.8,14.99,7.5,Kit,Check roof and rear wall from train
+Elevated,26th Street,1865,907.3,-4345.8,29.35,397.0,26.7,26.7,9.5,Other,Check roof and rear wall from train
+Elevated,26th Street,1866,977.3,-4345.8,40.65,397.52,46.7,26.7,13.9,Other,Check roof and rear wall from train
+Elevated,26th Street,1868,907.3,-4407.8,29.72,459.0,26.7,46.7,9.3,Other,Check roof and rear wall from train
+Elevated,26th Street,1869,959.3,-4407.8,22.28,459.01,10.7,46.7,11.6,Other,Check roof and rear wall from train
+Elevated,26th Street,1873,979.3,-4435.8,42.11,487.51,10.7,46.7,10.3,Other,Check roof and rear wall from train
+Elevated,26th Street,1874,903.3,-4455.8,34.01,507.0,18.7,46.7,13.1,Other,Check roof and rear wall from train
+Elevated,26th Street,1875,959.3,-4455.8,21.98,507.01,10.7,46.7,11.3,Other,Check roof and rear wall from train
+Elevated,26th Street,1878,971.3,-4483.8,33.82,535.19,10.7,46.7,9.6,Other,Check roof and rear wall from train
+Elevated,26th Street,1881,907.3,-4491.8,30.23,543.0,26.7,22.7,11.3,Other,Check roof and rear wall from train
+Elevated,26th Street,1882,959.3,-4503.8,21.69,555.0,10.7,46.7,11.5,Other,Check roof and rear wall from train
+Elevated,26th Street,1884,971.3,-4531.8,33.52,583.18,10.7,46.7,11.4,Other,Check roof and rear wall from train
+Elevated,26th Street,1885,903.3,-4535.8,34.5,587.0,10.7,38.7,10.5,Other,Check roof and rear wall from train
+Elevated,26th Street,1894,983.3,-4601.8,44.98,653.53,42.7,26.7,10.3,Other,Check roof and rear wall from train
+Elevated,26th Street,1891,903.3,-4603.8,35.04,655.0,10.7,46.7,13.9,Other,Check roof and rear wall from train
+Elevated,26th Street,1895,905.3,-4651.8,33.51,703.0,14.7,46.7,10.8,Other,Check roof and rear wall from train
+Elevated,26th Street,1902,973.3,-4703.8,33.98,755.18,30.7,46.7,14.0,Other,Check roof and rear wall from train
+Elevated,26th Street,1907,905.3,-4717.8,34.16,769.0,14.7,42.7,9.7,Other,Check roof and rear wall from train
+Elevated,26th Street,1911,977.3,-4751.8,37.51,803.26,22.7,46.7,12.3,Other,Check roof and rear wall from train
+Elevated,26th Street,4432,899.48,-4758.84,40.38,810.04,20.46,14.99,10.75,Kit,Check roof and rear wall from train
+Elevated,29th Street,4433,898.98,-4774.09,41.03,825.29,18.91,14.99,7.5,Kit,Check roof and rear wall from train
+Elevated,29th Street,1916,907.3,-4797.8,32.94,849.0,18.7,26.7,12.3,Other,Check roof and rear wall from train
+Elevated,29th Street,4434,900.29,-4854.09,40.5,905.29,18.61,22.61,10.75,Kit,Check roof and rear wall from train
+Elevated,29th Street,1921,981.3,-4859.8,40.45,911.32,22.7,46.7,12.1,Other,Check roof and rear wall from train
+Elevated,29th Street,1923,907.3,-4891.8,33.86,943.0,10.7,46.7,11.4,Other,Check roof and rear wall from train
+Elevated,29th Street,1924,963.3,-4895.8,22.1,947.02,10.7,38.7,10.8,Other,Check roof and rear wall from train
+Elevated,29th Street,1927,981.3,-4899.8,40.05,951.31,22.7,30.7,11.5,Other,Check roof and rear wall from train
+Elevated,29th Street,1931,981.3,-4941.8,39.64,993.3,38.7,18.7,9.8,Other,Check roof and rear wall from train
+Elevated,29th Street,1930,913.3,-4945.8,28.39,997.0,22.7,34.7,13.9,Other,Check roof and rear wall from train
+Elevated,29th Street,4445,902.78,-5006.86,39.44,1058.06,18.08,14.99,7.5,Kit,Check roof and rear wall from train
+Elevated,29th Street,1935,989.3,-5035.8,46.86,1087.48,46.7,30.7,12.1,Other,Check roof and rear wall from train
+Elevated,29th Street,1937,909.3,-5043.8,33.19,1095.0,14.7,30.7,11.7,Other,Check roof and rear wall from train
+Elevated,29th Street,1940,911.3,-5091.8,31.55,1143.0,18.7,38.7,9.4,Other,Check roof and rear wall from train
+Elevated,29th Street,1942,977.3,-5099.8,34.39,1151.18,14.7,30.7,10.0,Other,Check roof and rear wall from train
+Elevated,29th Street,4446,905.36,-5124.95,37.73,1176.15,18.94,22.61,7.5,Kit,Check roof and rear wall from train
+Elevated,29th Street,1946,913.3,-5171.8,30.14,1223.0,22.7,46.7,11.6,Other,Check roof and rear wall from train
+Elevated,31st Street,1949,913.3,-5215.8,30.47,1267.0,22.7,38.7,9.9,Other,Check roof and rear wall from train
+Elevated,31st Street,1953,967.3,-5277.8,23.07,1329.04,10.7,42.7,10.0,Other,Check roof and rear wall from train
+Elevated,31st Street,1952,915.3,-5279.8,28.94,1331.0,18.7,46.7,15.0,Other,Check roof and rear wall from train
+Elevated,31st Street,1960,991.3,-5323.8,46.73,1375.43,18.7,38.7,10.8,Other,Check roof and rear wall from train
+Elevated,31st Street,1959,915.3,-5327.8,29.3,1379.0,18.7,46.7,11.5,Other,Check roof and rear wall from train
+Elevated,31st Street,1965,981.3,-5365.8,36.42,1417.21,38.7,10.7,12.6,Other,Check roof and rear wall from train
+Elevated,31st Street,4450,947.17,-5400.72,1.94,1451.92,22.0,22.61,4.25,Kit,Check roof and rear wall from train
+Elevated,31st Street,1969,993.3,-5403.8,48.03,1455.45,46.7,22.7,10.9,Other,Check roof and rear wall from train
+Elevated,31st Street,1968,913.3,-5415.8,32.11,1467.0,14.7,46.7,14.2,Other,Check roof and rear wall from train
+Elevated,31st Street,1974,913.3,-5463.8,32.7,1515.0,14.7,46.7,13.8,Other,Check roof and rear wall from train
+Elevated,31st Street,1977,993.3,-5475.8,47.15,1527.43,46.7,22.7,11.2,Other,Check roof and rear wall from train
+Elevated,31st Street,1979,919.3,-5511.8,27.28,1563.0,18.7,46.7,9.1,Other,Check roof and rear wall from train
+Elevated,31st Street,1983,919.3,-5553.8,27.8,1605.0,18.7,34.7,10.7,Other,Check roof and rear wall from train
+Elevated,33rd Street,1990,919.3,-5619.8,28.6,1671.0,18.7,46.7,10.5,Other,Check roof and rear wall from train
+Elevated,33rd Street,1995,921.3,-5667.8,27.19,1719.0,22.7,46.7,9.6,Other,Check roof and rear wall from train
+Elevated,33rd Street,1999,921.3,-5715.8,27.78,1767.0,22.7,46.7,10.2,Other,Check roof and rear wall from train
+Elevated,33rd Street,2002,921.3,-5759.8,28.32,1811.0,22.7,38.7,10.9,Other,Check roof and rear wall from train
+Elevated,33rd Street,2006,921.3,-5813.8,28.93,1865.0,22.7,18.7,11.6,Other,Check roof and rear wall from train
+Elevated,33rd Street,2008,923.3,-5847.8,27.28,1899.0,18.7,46.7,11.5,Other,Check roof and rear wall from train
+Elevated,33rd Street,2011,923.3,-5891.8,27.73,1943.0,18.7,38.7,10.9,Other,Check roof and rear wall from train
+Elevated,33rd Street,2017,923.3,-5947.8,28.3,1999.0,18.7,46.7,9.9,Other,Check roof and rear wall from train
+Elevated,35th Street,2022,921.3,-6017.8,31.01,2069.0,14.7,34.7,10.8,Other,Check roof and rear wall from train
+Elevated,35th Street,2027,925.3,-6057.8,27.42,2109.0,22.7,18.7,11.1,Other,Check roof and rear wall from train
+Elevated,35th Street,2029,991.3,-6071.8,38.43,2123.28,34.7,14.7,11.5,Other,Check roof and rear wall from train
+Elevated,35th Street,2030,927.3,-6091.8,25.77,2143.0,18.7,46.7,11.3,Other,Check roof and rear wall from train
+Elevated,35th Street,2035,927.3,-6139.8,26.26,2191.0,18.7,46.7,11.9,Other,Check roof and rear wall from train
+Elevated,35th Street,2037,997.3,-6161.8,43.51,2213.37,46.7,18.7,9.5,Other,Check roof and rear wall from train
+Elevated,35th Street,4455,942.96,-6201.65,11.25,2252.85,22.0,22.61,10.75,Kit,Check roof and rear wall from train
+Elevated,35th Street,4456,983.54,-6202.6,29.32,2253.96,22.0,22.61,7.5,Kit,Check roof and rear wall from train
+Elevated,35th Street,2041,923.3,-6219.8,31.1,2271.0,10.7,46.7,9.0,Other,Check roof and rear wall from train
+Elevated,35th Street,2045,925.3,-6265.8,29.61,2317.0,14.7,42.7,10.5,Other,Check roof and rear wall from train
+Elevated,35th Street,2048,987.3,-6307.8,31.92,2359.19,10.7,46.7,11.7,Other,Check roof and rear wall from train
+Elevated,35th Street,2050,999.3,-6311.8,43.87,2363.38,10.7,38.7,11.6,Other,Check roof and rear wall from train
+Elevated,35th Street,2051,927.3,-6319.8,28.21,2371.0,18.7,30.7,11.0,Other,Check roof and rear wall from train
+Elevated,35th Street,4462,965.9,-6367.68,9.86,2418.9,6.85,18.57,8.15,Kit,Check roof and rear wall from train
+Elevated,35th Street,4461,958.28,-6368.76,2.23,2419.96,6.63,20.34,8.15,Kit,Check roof and rear wall from train
+Elevated,35th Street,4463,988.76,-6369.69,32.69,2421.1,6.96,20.27,8.15,Kit,Check roof and rear wall from train
+Elevated,35th Street,2054,929.3,-6369.8,26.76,2421.0,22.7,18.7,9.6,Other,Check roof and rear wall from train
+Elevated,35th Street,4467,950.66,-6419.69,5.96,2470.89,7.0,20.76,8.15,Kit,Check roof and rear wall from train
+Elevated,35th Street,4470,1004.0,-6420.89,47.37,2472.54,7.08,19.52,11.4,Kit,Check roof and rear wall from train
+Elevated,35th Street,4468,973.52,-6421.18,16.89,2472.44,16.89,37.8,11.4,Kit,Check roof and rear wall from train
+Elevated,35th Street,4469,996.38,-6421.77,39.74,2473.28,7.1,18.53,8.15,Kit,Check roof and rear wall from train
+Elevated,35th Street,2061,1001.3,-6457.8,44.26,2509.39,46.7,10.7,10.7,Other,Check roof and rear wall from train
+Elevated,35th Street,2060,929.3,-6463.8,27.8,2515.0,22.7,22.7,9.9,Other,Check roof and rear wall from train
+Elevated,35th Street,2069,931.3,-6561.8,26.89,2613.0,18.7,34.7,11.6,Other,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4476,1005.0,-6612.14,46.25,2663.77,6.63,17.62,8.15,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4474,982.14,-6613.37,23.38,2664.69,6.76,18.28,8.15,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4473,974.52,-6613.64,15.76,2664.9,6.86,20.91,8.15,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4475,989.76,-6615.48,30.98,2666.88,6.62,20.82,8.15,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,2072,931.3,-6627.8,27.62,2679.0,18.7,46.7,13.5,Other,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,2075,933.3,-6663.8,26.01,2715.0,22.7,22.7,11.4,Other,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4479,989.76,-6670.73,30.37,2722.13,6.62,19.33,8.15,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4478,974.52,-6671.01,15.12,2722.27,6.86,20.74,8.15,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4480,997.38,-6672.19,37.97,2723.69,6.65,17.03,8.15,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4477,966.9,-6672.71,7.49,2723.93,6.81,16.33,11.4,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4486,963.5,-6711.15,3.66,2762.36,16.76,45.42,8.15,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4485,936.83,-6711.24,23.01,2762.44,6.89,16.93,8.15,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4484,922.28,-6717.6,37.63,2768.8,22.0,14.99,14.0,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4483,922.34,-6732.84,37.74,2784.04,22.0,14.99,4.25,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,2081,995.3,-6735.8,35.19,2787.26,10.7,38.7,11.6,Other,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4482,922.47,-6763.99,37.95,2815.19,22.0,14.99,7.5,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4490,997.79,-6772.96,37.26,2824.45,18.89,22.56,11.4,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4489,974.93,-6773.01,14.41,2824.27,6.86,20.74,8.15,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4487,959.69,-6773.54,0.84,2824.74,6.81,17.5,8.15,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,4488,967.31,-6774.45,6.77,2825.67,6.36,14.66,3.5,Kit,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,2085,935.3,-6827.8,25.83,2879.0,18.7,46.7,14.4,Other,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,2087,1005.3,-6843.8,43.99,2895.4,14.7,46.7,15.0,Other,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,2090,989.3,-6855.8,27.86,2907.18,14.7,30.7,11.5,Other,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,2093,935.3,-6875.8,26.36,2927.0,18.7,46.7,9.3,Other,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,2098,935.3,-6923.8,26.89,2975.0,18.7,46.7,12.8,Other,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,2101,935.3,-6963.8,27.33,3015.0,18.7,30.7,12.1,Other,Check roof and rear wall from train
+Elevated,Pershing Road · 39th Street,2105,929.3,-7031.8,48.44,3083.0,22.7,46.7,10.3,Other,Check roof and rear wall from train
+Transfer,Cermak Road · 22nd Street,1810,989.3,-3703.8,56.37,42.67,14.7,46.7,17.0,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,1811,1051.3,-3703.8,118.37,48.46,10.7,46.7,22.3,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,1814,1079.3,-3709.8,146.36,45.35,34.7,26.7,21.0,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,1815,1035.3,-3717.8,102.35,32.9,18.7,34.7,23.4,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,317,1126.35,-3729.8,193.37,29.37,26.7,26.7,15.85,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,1816,1081.3,-3731.8,148.32,23.67,30.7,14.7,23.0,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,321,1169.3,-3731.8,236.32,37.13,22.7,6.7,13.65,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,326,1175.3,-3741.8,242.3,35.23,26.7,10.7,10.4,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,329,1126.61,-3779.74,193.38,19.02,26.7,22.7,12.05,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,1819,1049.3,-3779.8,116.08,27.35,46.7,22.7,23.0,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,1820,1089.3,-3779.8,156.07,23.26,30.7,22.7,23.0,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,330,1177.3,-3780.75,244.07,31.62,30.7,30.7,19.65,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,334,1172.28,-3819.8,238.81,25.61,30.7,38.7,15.85,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2201,1130.43,-3828.05,196.91,16.43,21.79,14.99,10.75,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,1825,845.3,-3835.8,88.26,30.1,30.7,14.7,21.0,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,340,1128.41,-3857.72,194.71,19.2,26.7,34.7,23.45,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,339,1573.3,-3859.8,639.58,47.8,6.7,46.7,7.15,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,341,1173.38,-3861.8,239.66,25.65,30.7,42.7,19.65,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,342,1563.3,-3861.8,629.57,45.8,10.7,42.7,15.85,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,345,1203.3,-3871.8,269.52,43.8,18.7,30.7,12.05,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,344,1295.3,-3875.8,361.49,39.8,10.7,46.7,15.85,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2148,1348.64,-3883.41,414.78,31.73,16.66,22.56,11.4,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,347,1585.3,-3883.8,651.44,23.8,14.7,14.7,10.4,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2152,1516.38,-3889.14,582.48,19.02,6.88,19.32,8.15,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,346,1129.31,-3891.71,195.41,19.17,26.7,30.7,19.65,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,349,1567.3,-3891.8,633.39,15.8,18.7,14.7,7.15,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2151,1501.19,-3892.69,567.27,16.06,15.5,22.56,8.15,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2150,1379.27,-3893.5,445.35,20.26,6.87,20.95,11.4,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2149,1371.68,-3895.65,437.75,18.46,6.78,18.71,11.4,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,348,1173.98,-3895.8,240.05,19.8,30.7,22.7,19.65,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,350,1453.3,-3895.8,519.37,14.79,30.7,14.7,12.05,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2128,1310.28,-3896.65,376.34,18.95,6.71,20.09,11.4,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2127,1234.08,-3898.02,300.14,17.58,6.82,16.33,11.4,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2126,1215.03,-3899.78,281.08,15.82,14.42,30.18,8.15,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,1830,995.3,-3903.8,61.33,40.86,10.7,46.7,22.3,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,1831,1047.3,-3903.8,113.32,29.64,42.7,30.7,17.6,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,353,1593.3,-3925.8,659.18,13.8,30.7,10.7,13.65,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,1834,849.3,-3927.8,84.82,26.91,22.7,22.7,20.6,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,351,1509.3,-3931.8,575.15,18.94,38.7,22.7,23.45,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,352,1565.3,-3931.8,631.15,19.8,22.7,22.7,15.85,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2185,1367.02,-3932.56,432.86,13.81,6.9,17.46,11.4,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,355,1241.3,-3933.8,307.14,13.8,46.7,10.7,23.45,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,357,1631.3,-3935.8,697.12,23.8,26.7,14.7,7.15,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,359,1597.3,-3937.8,663.11,25.8,22.7,10.7,10.4,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,356,1303.3,-3939.8,369.1,19.8,26.7,22.7,15.85,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,354,1182.51,-3939.83,248.31,19.83,46.7,22.7,19.65,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,358,1130.17,-3943.74,195.95,25.86,26.7,22.7,12.05,Other,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2207,1070.39,-3945.6,136.16,16.16,7.03,19.1,8.15,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2173,1329.51,-3946.3,395.27,26.3,6.97,18.25,8.15,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2184,1374.52,-3947.52,440.27,29.09,6.98,18.75,8.15,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2208,1032.5,-3953.53,98.22,15.72,6.28,14.38,3.5,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2172,1331.78,-3953.89,397.5,33.89,7.08,20.98,8.15,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2183,1378.38,-3955.0,444.09,36.74,6.71,16.12,11.4,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,4421,992.61,-3961.53,58.29,15.77,22.81,7.37,10.75,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2182,1381.42,-3962.51,447.08,44.38,6.68,16.13,8.15,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2209,1032.43,-3968.77,98.06,30.59,17.4,22.56,8.15,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,4423,990.86,-3969.16,56.49,23.22,7.0,19.36,8.15,Kit,Check street frontage from transfer
+Transfer,Cermak Road · 22nd Street,2210,1034.38,-3983.99,99.92,45.87,7.03,20.37,8.15,Kit,Check street frontage from transfer
