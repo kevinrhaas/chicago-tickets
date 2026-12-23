@@ -238,9 +238,4 @@ T-4535 — 1871: Check the August fire alarm revisions against the October stree
 
 # --- EPICS — owner promotion before implementation.
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
-T-4562 — 1893 Midway and fairgrounds — keep blocky crowd figures out of the foreground
-T-4563 — 1893 Ferris Wheel — lead visitors from the south exit and trek marker to tickets and boarding
-T-4564 — 1893 Captive Balloon — stop basket rail shimmer and check the eastward roofs aloft
-T-4565 — 1893 Intramural — board along the whole platform at Mount Vernon and the other ten stations
-T-4566 — 1893 Intramural — give seated passengers detailed faces, relaxed hands and natural movement
 T-4568 — Keep grandstands populated from a distance and bring parties to their seats at four outdoor shows

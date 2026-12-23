@@ -1,7 +1,7 @@
 ---
 id: T-4564
 title: 1893 Captive Balloon — stop basket rail shimmer and check the eastward roofs aloft
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-23
-closed: null
+closed: 2026-12-23
 pr: 3198
 claimed_by: 1893 ride checks continued 12/23/2026, 1:05:21 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-23T22:23:11Z
 claimed_run: null
 claimed_at: 2026-12-23T19:05:22.987Z
 decision: null
