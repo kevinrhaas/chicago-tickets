@@ -16,7 +16,7 @@ blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: Stand audiences
-claimed_at: 2026-12-23T17:36:17.691Z
+claimed_at: 2026-12-23T19:31:35.340Z
 decision: null
 decision_answer: null
 ---
@@ -33,3 +33,11 @@ Alligator Show and Wings of a Century. Keep shows empty when inactive,
 respect the fire override, preserve transit seating and keep cost bounded.
 Exercise approaching and stationary views, seating, exit, pauses, holds,
 off hours and detail tiers. Document reconstructed choices.
+
+## Validation in progress
+
+Linux parts 1 and 2 passed. The four-venue approach and activity test
+passed in part 3. Rerunning after regenerating the one-line source coverage
+count. Inspected isolated Chromium renders of every grandstand with the
+published pose pack, including a phone-sized view of the Florida Show.
+Hardware frame pacing still needs a Mac pass.
