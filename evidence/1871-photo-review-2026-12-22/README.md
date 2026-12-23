@@ -1,5 +1,7 @@
 # Chicago on October 8, 1871 · Photographic review
 
+[December 23 handover](../../1871-HANDOVER.md) · The Ultra lighting changes have merged. The handover lists the device checks still needed and confirms which comparisons need review.
+
 **22 December 2026** · The [original 20 reviews](https://github.com/kevinrhaas/chicago-tickets/commit/84579f43) are complete. This list separates confirmed visible issues from checks that still need a camera or a dated source. It is based on the published comparisons, the current queue and a fresh image record check on dev at `b68fbe2409`. No new live city walk was run for this review.
 
 | What to work on | Where the evidence lives | Queue |

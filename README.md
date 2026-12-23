@@ -5,6 +5,8 @@ and what is everything in flight"** for [4D Chicago](https://chicago.polecat.liv
 (code: [kevinrhaas/chicago](https://github.com/kevinrhaas/chicago)). Manager's
 **4D Board** reads it; the owner orders `QUEUE.md`.
 
+[1871 city handover](1871-HANDOVER.md) · Completed work, photographic evidence, open tickets and the next visitor tests.
+
 ## Why this is its own repository (2026-09-23)
 
 Until 2026-09-23 the tickets lived inside the code repo at `chicago/4d/tickets/`, and
