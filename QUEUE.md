@@ -241,6 +241,8 @@ T-4531 — 1871: Replace boxy cabs and the omnibus outside Great Central Depot
 T-4533 — 1871: Break up repeated tree crowns and soften the Seminary lot edge
 T-4534 — 1871: Check for visible detail changes on a continuous walk from State and Madison to the river
 T-4535 — 1871: Check the August fire alarm revisions against the October street plan
+# BLOCKED-TECH T-0002 (opened 2026-08-17, RENDERING) — Weathered facades: unpainted boards, no two buildings alike
+#     waits: a committed source for the complement
 
 # --- EPICS — owner promotion before implementation.
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
