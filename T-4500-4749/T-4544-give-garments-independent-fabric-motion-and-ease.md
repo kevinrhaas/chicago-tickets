@@ -1,7 +1,7 @@
 ---
 id: T-4544
 title: Give garments independent fabric motion and ease tight cuts across all six years
-state: review
+state: done
 epic: TOWN
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-23
-closed: null
+closed: 2026-12-23
 pr: 3191
 claimed_by: Codex clothing team 12/23/2026, 2:33:05 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-23T10:08:37Z
 claimed_run: null
 claimed_at: 2026-12-23T08:33:07.440Z
 decision: null
