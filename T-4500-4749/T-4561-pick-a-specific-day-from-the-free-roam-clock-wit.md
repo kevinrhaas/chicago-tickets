@@ -1,7 +1,7 @@
 ---
 id: T-4561
 title: Pick a specific day from the free-roam clock without Expert mode
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-23
-closed: null
+closed: 2026-12-23
 pr: 3195
 claimed_by: run 12/23/2026, 9:27:08 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-23T17:31:45Z
 claimed_run: null
 claimed_at: 2026-12-23T15:27:09.782Z
 decision: null
