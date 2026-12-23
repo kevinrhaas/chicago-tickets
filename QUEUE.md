@@ -242,3 +242,4 @@ T-4561 — Pick a specific day from the free-roam clock without Expert mode
 T-4562 — 1893 Midway and fairgrounds — keep blocky crowd figures out of the foreground
 T-4563 — 1893 Ferris Wheel — lead visitors from the south exit and trek marker to tickets and boarding
 T-4564 — 1893 Captive Balloon — stop basket rail shimmer and check the eastward roofs aloft
+T-4565 — 1893 Intramural — board along the whole platform at Mount Vernon and the other ten stations
