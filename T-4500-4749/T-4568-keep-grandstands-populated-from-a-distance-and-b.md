@@ -23,4 +23,13 @@ decision_answer: null
 
 Keep grandstands populated from a distance and bring parties to their seats at four outdoor shows.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Keep each seated section populated on approach and across detail changes.
+Use shared human poses and varied clothing. Give individuals and parties
+continuous paths to rows and seats. Include watching, companion exchanges
+and refreshments. Cover the Wild West, Lake Park ball games, Florida
+Alligator Show and Wings of a Century. Keep shows empty when inactive,
+respect the fire override, preserve transit seating and keep cost bounded.
+Exercise approaching and stationary views, seating, exit, pauses, holds,
+off hours and detail tiers. Document reconstructed choices.
