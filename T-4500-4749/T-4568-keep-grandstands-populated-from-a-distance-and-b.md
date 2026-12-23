@@ -1,7 +1,7 @@
 ---
 id: T-4568
 title: Keep grandstands populated from a distance and bring parties to their seats at four outdoor shows
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-23
-closed: null
+closed: 2026-12-23
 pr: 3197
 claimed_by: run 12/23/2026, 11:36:15 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-23T22:26:27Z
 claimed_run: Stand audiences
 claimed_at: 2026-12-23T19:31:35.340Z
 decision: null
