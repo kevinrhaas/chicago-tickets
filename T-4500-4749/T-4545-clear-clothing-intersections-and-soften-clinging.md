@@ -1,7 +1,7 @@
 ---
 id: T-4545
 title: Clear clothing intersections and soften clinging silhouettes across all six eras
-state: claimed
+state: review
 epic: TOWN
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-23
 closed: null
-pr: null
+pr: 3192
 claimed_by: Codex clothing team 12/23/2026, 5:13:00 AM CT
 blocked_on: null
 needs_bake: false
