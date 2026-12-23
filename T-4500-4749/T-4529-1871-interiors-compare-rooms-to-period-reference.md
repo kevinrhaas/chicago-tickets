@@ -23,6 +23,8 @@ decision_answer: null
 
 ## Photographic review · 22 December 2026
 
+[Read the 23 December handover](../1871-INTERIORS-HANDOVER.md) for the delivery record, proposed tickets, visitor routes, acceptance tests and room scores.
+
 Start with the same views on [dev at b68fbe2409](https://github.com/kevinrhaas/chicago/tree/b68fbe2409b043c7d307ed1148d776cec7489dbc/chicago/4d/interiors). The earlier hotel review scored materials lowest (4.60/10). The Water Works, elevator, cottage and barn had the lowest group mean (3.24/10). Both reviews preceded later fixes. Verify each defect before assigning work.
 
 ### Priority order
