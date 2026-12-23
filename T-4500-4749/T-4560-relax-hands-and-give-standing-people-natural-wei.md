@@ -23,4 +23,4 @@ decision_answer: null
 
 Relax hands and give standing people natural weight shifts, shoulders and breath across six eras.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Across 1812, 1835, 1871, 1893, 1904 and 1933, make actors stand with soft elbows, relaxed fingers and a natural weight-bearing leg. Let the shoulders follow the breath and settle on a shift. Preserve planted feet, independent timing, gait, props, seated poses and performance. Check real animated visitors and the launch portrait, run the full gate, and verify on dev.
