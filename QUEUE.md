@@ -249,6 +249,7 @@ T-4590 — 1933 north approach round 8: North Entrance from the spawn, Central S
 T-4591 — 1933 museums and courts round 8: Field, Shedd, Adler, Soldier Field, Hall of Science court, planting
 T-4592 — 1933 Northerly Island round 8: Hollywood, Electrical group, Enchanted Island, island halls
 T-4593 — 1933 Midway and villages round 8: show fronts, rides, Paris, Belgian Village, lit signs
+T-4594 — 1933 south end and central halls round 8: Chrysler, General Motors, Travel and Transport, exhibit halls, pavilions
 T-4576 — 1893 fidelity sweep, round 3: ten areas of the fair in parallel
 T-4577 — 1871 stables, lofts and works furnished with drawn pieces (stalls, feed boxes, carriage, racks, work tables, furnace)
 T-4578 — 1871 house furniture drawn from the collection: beds, bureaus, washstands, tables, clock, range, sink
