@@ -1,7 +1,7 @@
 ---
 id: T-4591
 title: 1933 museums and courts round 8: Field, Shedd, Adler, Soldier Field, Hall of Science court, planting
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3258
 claimed_by: run 12/24/2026, 2:20:02 PM CT
 blocked_on: null
 needs_bake: false
