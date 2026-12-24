@@ -1,7 +1,7 @@
 ---
 id: T-4592
 title: 1933 Northerly Island round 8: Hollywood, Electrical group, Enchanted Island, island halls
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3258
 claimed_by: run 12/24/2026, 2:20:06 PM CT
 blocked_on: null
 needs_bake: false
