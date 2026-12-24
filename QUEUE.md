@@ -253,6 +253,7 @@ T-4594 — 1933 south end and central halls round 8: Chrysler, General Motors, T
 T-4595 — 1933 light and air round 8: dusk at 7:45, moonlit night, haze
 T-4596 — 1933 South Side round 8: parkways, stoops, shop fronts, billboards, Light tier yards
 T-4597 — 1933 fair life round 8: crowds as photographed, rolling chairs in use, sellers from the sources, phone crowd
+T-4598 — 1933 water and shore round 8: lagoon banks, landings, reflections, Sky Ride, lake front
 T-4576 — 1893 fidelity sweep, round 3: ten areas of the fair in parallel
 T-4577 — 1871 stables, lofts and works furnished with drawn pieces (stalls, feed boxes, carriage, racks, work tables, furnace)
 T-4578 — 1871 house furniture drawn from the collection: beds, bureaus, washstands, tables, clock, range, sink
