@@ -1,7 +1,7 @@
 ---
 id: T-4091
 title: 1871 interiors — finish the bank vault, offices and Field, Leiter sales floors
-state: claimed
+state: review
 epic: TOWN
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-07
 closed: null
-pr: null
+pr: 3243
 claimed_by: run 12/24/2026, 2:55:11 PM CT
 blocked_on: null
 needs_bake: false
@@ -19,6 +19,7 @@ claimed_run: null
 claimed_at: 2026-12-24T20:55:12.737Z
 decision: null
 decision_answer: null
+group: T-4086,T-4091
 ---
 
 Interiors: First National Bank banking room and Field and Leiter sales floors.
