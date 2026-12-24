@@ -61,3 +61,9 @@ Merged into dev as [#3134](https://github.com/kevinrhaas/chicago/pull/3134) (squ
 - `human-skirt.js` `depth()` is also changed by H29 (#3116, not merged).
 
 **Released 2026-12-21** (claim of run 12/20/2026, 9:12:53 PM CT): H25 merged into dev as #3134; progress recorded; breechcloth case and visual/GPU review still open
+
+## H25 progress · 2026-12-24
+
+Merged into dev as kevinrhaas/chicago#3203 (squash 2b570533). The 1812 Potawatomi man's breechcloth is now gated like every other hanging garment: over 20 repeats at 30, 60 and 120 Hz there are no sustained penetrations (dev had the knee 3.9–5.3 cm through it on stairs and the bench). Fixes are in human-skirt.js: edge-sampled rest surface for under-layers, waist-bone turn accounted for in solve(), OPEN_MS limiting real speed, still-leg stop on every coat ray.
+
+Still open: the coachman's underarm with the arms raised sideways (236 mm² at LOD0, bound 8 mm²) needs corrective shapes rebuilt in the GLB; no GPU or device run; views in motion and visual review.
