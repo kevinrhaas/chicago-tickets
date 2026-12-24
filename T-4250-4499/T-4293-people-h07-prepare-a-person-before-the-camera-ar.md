@@ -57,3 +57,9 @@ Repeat the route on the shipped worker path, including real speech start and tim
 - Still open: tours don't yet feed `setRoute`/`setHosts` (real speech timing); Mac and weak-PC reruns of `measure_people_ready.mjs`; matched before/after views in motion; memory held by prepared levels on Full and Balanced (unmeasured against the 1,275 MB shared ceiling); door occlusion (H36). Acceptance not met; claim released.
 
 **Released 2026-12-20** (claim of run 12/20/2026, 7:08:28 AM CT): Approach-ranked build queue merged in #3104; hardware readiness, tour speech timing and memory still open
+
+## H07 progress · 2026-12-24
+
+Merged into dev as kevinrhaas/chicago#3200 (squash 8880d9d6). Jaunts now feed the people build queue: new tour-approach.js passes each leg's route and the next stop's first host to setRoute/setHosts, and the speaker is prepared at the nearest level within 6 s of speaking. In the Node model the speaker is ready 4.2–6.0 s before speech (was 0.7–3.4 s, and in the gated 30 Hz run 0.37 s after speech started). Levels prepared ahead peak at 52 MB on Full and 27 MB on Balanced on a cold lap (Node geometry only). New gated test_tour_approach.
+
+Still open: Mac and weak-PC reruns, the in-world timeout path, device memory against the 925/1275 MB ceilings, before/after views in motion, door occlusion (H36).
