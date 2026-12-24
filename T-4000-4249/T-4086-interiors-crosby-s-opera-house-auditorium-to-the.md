@@ -43,3 +43,39 @@ The auditorium shell, tiers, boxes and seating built to Leslie's 10 Nov 1866 eng
 - [ ] Save a labeled comparison and the interior image verdict. Check the same geometry from the box and stage on phone and desktop. The exterior match cannot close this ticket.
 
 T-4529 tracks shared materials, lighting and the gallery review. Keep the auditorium comparison here.
+
+## Completion note (2026-12-24, PR #3243)
+
+The auditorium was compared with the 1866 engraving from the engraving's own standpoint and changed where the two disagreed. Before is on the left and after on the right in each picture.
+
+**What now matches the engraving:** the balcony and family circles stop short of the box stacks, tall round-headed panels fill the wall between, the boxes have looped curtains, and the circle fronts are white and gold wire-work (Sheahan, 1866).
+
+**What follows the 1871 refit, kept apart:** the Tribune of 16 July and 29 September 1871 says the summer refit changed everything but the architecture. The crimson parquet chairs, scarlet circle sofas and walnut orchestra rail come from that account, so the engraving sets the shapes and the 1871 report sets the finishes (L-1871-crosbys-auditorium-match-4086).
+
+**Labeled comparison with the engraving** (Frank Leslie's, 1866; scan from House Divided, Dickinson College):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/cmp.png?raw=true" width="900">
+
+**From the engraving's standpoint:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/cro1.png?raw=true" width="900">
+
+**From the parquet, toward the stage:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/cro2.png?raw=true" width="900">
+
+**From a box:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/cro3.png?raw=true" width="900">
+
+**On the phone (390 x 780), same standpoint:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/cro1p.png?raw=true" width="560">
+
+**Verdict:** closer, not a match. Still wrong after this one round, and not started again:
+- the circles are straight runs, not a horseshoe with bulging fronts
+- the box stacks have one pilaster where the engraving shows paired columns under a Gothic top
+- the proscenium drapery is plain
+- the parquet floor is level, not raked
+
+The tool's named `engraving` view is mirrored (stage on the left); the solved camera is `leslie` = [-4, -4, 9, 11, 0, 12]. Phone views hold 60 draws, and triangles peak at 148,606 of the 150,000 allowed.

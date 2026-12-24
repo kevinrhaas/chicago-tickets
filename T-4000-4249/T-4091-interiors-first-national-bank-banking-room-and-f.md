@@ -58,3 +58,39 @@ The reopening note describes the original PR only. [Batch #3045](https://github.
 - [ ] Start with the lowest-rated views, the vault and two offices (3.5/10 in round one). The safe needs a visible door, hinges and lock. Show the clerks’ work surfaces and account books from the doorway.
 - [ ] Check both store floors. Distinguish fabric bolts, folded goods, walnut counters and iron columns at walking distance. Keep aisles and stairs clear.
 - [ ] Repeat the 18 views across all 13 rooms on mobile and desktop. Compare with the first score sheet and record the eight-axis result for each building under T-4529. Keep the existing room grades and sources.
+
+## Completion note (2026-12-24, PR #3243)
+
+Before is on the left and after on the right in each picture.
+
+- **The vault.** A great two-door safe with hinges, dial, keyhole and maker's plate, sized from the Tribune of 18 August 1868 for a twelve-ton safe, in an iron-lined vault behind an open vault door.
+- **The offices.** Account books and ledgers lie open on the desks, and the cashier's room has a standing desk.
+- **Field, Leiter & Co.** The shelves and tables carry flat bolts, folded piles and unrolled lengths, placed by department (Tribune, 13 October 1868). The walnut is darker and the iron columns are bronze green with gilt bands; before, they read as marble.
+
+The safe's finish, the books and the goods' colours are reconstructed (L-1871-bank-vault-store-goods-4091).
+
+**The vault:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/bnk1.png?raw=true" width="900">
+
+**The president's room:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/bnk2.png?raw=true" width="900">
+
+**The banking room, with the counter's iron dark:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/bnk3.png?raw=true" width="900">
+
+**Field, Leiter's north wall:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/bnk4.png?raw=true" width="900">
+
+**The counter's brass and spittoon:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/gls3.png?raw=true" width="900">
+
+**On the phone (390 x 780), the vault:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/bnk1p.png?raw=true" width="560">
+
+Left over after this one round: the vault's open door is too pale, bolts can read as books from a distance, the counters keep their pine grain, and the second-floor offices have no books. Phone views are at 46 to 49 draws.

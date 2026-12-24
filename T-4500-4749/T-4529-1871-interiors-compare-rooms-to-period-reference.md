@@ -43,3 +43,55 @@ Start with the same views on [dev at b68fbe2409](https://github.com/kevinrhaas/c
 - [ ] An independent reviewer scores all eight axes. Report each building and viewport separately. Require mean ≥8/10 and every axis ≥7, with a specific fix below 8. Keep the phone draw, triangle, memory and frame limits. Record unresolved gaps after four rounds.
 
 This epic collects the evidence and work list. Extend the linked tickets before creating more. Implementation priority remains with the owner.
+
+## Progress note (2026-12-24, PR #3243): ten streams from the handover
+
+Ten leftovers from `1871-INTERIORS-HANDOVER.md` were built in parallel and folded into one pull request. T-4086 and T-4091 carry their own notes. Before is on the left and after on the right.
+
+**Sunbeams through windows** (the "flat daylight" leftover):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/sun1.png?raw=true" width="900">
+
+**Churches: pew ends, pulpit screen, half-round lecture room, altars:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/chu1.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/chu3.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/chu4.png?raw=true" width="900">
+
+**Hotel public rooms show their trade:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/pub1.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/pub3.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/pub5.png?raw=true" width="900">
+
+**Hotel guest chambers differ (Sherman 203 and 210):**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/gst1.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/gst3.png?raw=true" width="900">
+
+**Court House and Chamber of Commerce:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/civ1.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/civ4.png?raw=true" width="900">
+
+**Water Works and Galena elevator:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/wrk1.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/wrk3.png?raw=true" width="900">
+
+**Surfaces (A2): boards no longer repeat across the grain:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/srf3.png?raw=true" width="900">
+
+**Glass and metal (A4):**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/gls2.png?raw=true" width="900">
+
+Still open from the handover after this round: boards repeat every two metres along their length; goblets read as grey cups and the looking glass as a pale plate; lamp shades take no finish; no rotunda under the Court House dome; Crosby's circles are straight, not a horseshoe. The full list is in the pull request.
