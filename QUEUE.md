@@ -254,3 +254,4 @@ T-4581 — Draw period patterns on carpets, rugs, curtains, covers, coverlets, p
 T-4583 — Furnish the Glessner house rooms: open its main first-floor rooms and place the wing chair and partners desk
 T-4585 — Open the 1812 houses and fort quarters to walk into and furnish them with drawn 1812 pieces
 T-4587 — 1871 shops and bars: drawn counters, back bar, show case, shelves, barber chair, scales (repeating bays for long runs)
+T-4588 — 1904 Prairie Avenue house furniture leftovers: centre table, settee, rocker, hall stand, nursery pieces, failed retries
