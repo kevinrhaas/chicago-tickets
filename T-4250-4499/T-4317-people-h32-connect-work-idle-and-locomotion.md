@@ -99,16 +99,18 @@ The other six kinds (weeding, the axe, the wood haul, the pail, the pedlar's bas
 
 Before (top) and after, a frame every tenth of a second. The rake, desktop window:
 
-![rake, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/5d0e8589369c658c05b38320afa0c9f10d0be07e/evidence/T-4317/rd.png?raw=true)
+![rake, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/cfff7bda3a45e811f4fe0d0cb30126d90ef47c23/evidence/T-4317/rd.png?raw=true)
 
 The broom, phone window:
 
-![broom, phone](https://github.com/kevinrhaas/chicago-evidence/blob/5d0e8589369c658c05b38320afa0c9f10d0be07e/evidence/T-4317/bp.png?raw=true)
+![broom, phone](https://github.com/kevinrhaas/chicago-evidence/blob/cfff7bda3a45e811f4fe0d0cb30126d90ef47c23/evidence/T-4317/bp.png?raw=true)
 
 The far card, before (left pair) and after, from the first part of the PR:
 
 ![far card, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/25a695b45f3163b906bd45b3bb7953772bd666fc/evidence/T-4317/fd.png?raw=true)
 
-Films, before and after side by side: [desktop](https://github.com/kevinrhaas/chicago-evidence/blob/5d0e8589369c658c05b38320afa0c9f10d0be07e/evidence/T-4317/swing-desk.mp4), [phone](https://github.com/kevinrhaas/chicago-evidence/blob/5d0e8589369c658c05b38320afa0c9f10d0be07e/evidence/T-4317/swing-phone.mp4).
+Films, before and after side by side: [desktop](https://github.com/kevinrhaas/chicago-evidence/blob/cfff7bda3a45e811f4fe0d0cb30126d90ef47c23/evidence/T-4317/swing-desk.mp4), [phone](https://github.com/kevinrhaas/chicago-evidence/blob/cfff7bda3a45e811f4fe0d0cb30126d90ef47c23/evidence/T-4317/swing-phone.mp4).
 
 Left as they are, no tickets: the swing is brisk (0.6 s inside the shared 0.7 s ease); the shouldered tool settles for a second after the swing; a skirted figure carries a trowel before her waist (the owner's earlier ruling); the kneeling maid's apron shows a dark triangle where the skirt comes through (clothing); the far card's dark red waist patch. A real phone in the hand is the owner's look.
+
+Run on real hardware too, the same day: an M5 Max on Metal, 30 Hz, desktop and phone windows, dev against the PR at 3cc062557. Before jumped in one frame at every join; after swung in the fist with no jump. The frames showed the turn bunched into the middle of the swing and the rake's handle close to her cheek: both fixed in the PR's last commit (the turn spread over the whole swing, 23 degrees a frame at most for the maid; the handle tipped a little out to the side). Left: for about a tenth of a second as the rake is lifted, its upper end passes close by her right hip.
