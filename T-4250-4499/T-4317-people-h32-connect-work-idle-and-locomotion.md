@@ -1,7 +1,7 @@
 ---
 id: T-4317
 title: People H32 — Connect work, idle and locomotion
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/24/2026, 2:55:30 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-24T20:55:32.829Z
 decision: null
 decision_answer: null
 ---
@@ -88,3 +88,27 @@ PR [#3229](https://github.com/kevinrhaas/chicago/pull/3229) into dev. The far ca
 Open: views in motion on real hardware and a phone. Pre-existing, not new: a dark red patch at the maid card's waist, before and after (her belt colour through the card mask, by the look of it).
 
 **Released 2026-12-24** (claim of run 12/24/2026, 12:34:22 PM CT): H32 far card in PR #3229; views in motion on real hardware and a phone remain, so the ticket stays open
+
+## H32 views in motion · 2026-12-24
+
+PR [#3229](https://github.com/kevinrhaas/chicago/pull/3229) into dev, second part. Each of the eight kinds of work the audit names was filmed through its joins for a maid and a man (`tools/qa_task_blend_t4317.mjs`: at work, called away, work taken up, on to the next place, work over; software renderer, desktop and phone windows).
+
+Found: a broom, rake or hoe jumped between its carry and the work. Off a skirted figure's shoulder the handle went 116 degrees round in one frame at 30 Hz, a man's 40 to 50 degrees at his side, the hand half a metre off the handle meanwhile, and back the same way when the work was left. Fixed: the tool is swung over about 0.6 s in the fist that carries it, tipped forward over the top off a shoulder, and the hands close on it as it comes. `test_human_task_interrupts.mjs` now holds no tool flip and the carrying hand by the handle; dev fails both.
+
+The other six kinds (weeding, the axe, the wood haul, the pail, the pedlar's basket, the smith's tongs) showed no jump, sliding kneel, or tool left behind.
+
+Before (top) and after, a frame every tenth of a second. The rake, desktop window:
+
+![rake, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/5d0e8589369c658c05b38320afa0c9f10d0be07e/evidence/T-4317/rd.png?raw=true)
+
+The broom, phone window:
+
+![broom, phone](https://github.com/kevinrhaas/chicago-evidence/blob/5d0e8589369c658c05b38320afa0c9f10d0be07e/evidence/T-4317/bp.png?raw=true)
+
+The far card, before (left pair) and after, from the first part of the PR:
+
+![far card, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/25a695b45f3163b906bd45b3bb7953772bd666fc/evidence/T-4317/fd.png?raw=true)
+
+Films, before and after side by side: [desktop](https://github.com/kevinrhaas/chicago-evidence/blob/5d0e8589369c658c05b38320afa0c9f10d0be07e/evidence/T-4317/swing-desk.mp4), [phone](https://github.com/kevinrhaas/chicago-evidence/blob/5d0e8589369c658c05b38320afa0c9f10d0be07e/evidence/T-4317/swing-phone.mp4).
+
+Left as they are, no tickets: the swing is brisk (0.6 s inside the shared 0.7 s ease); the shouldered tool settles for a second after the swing; a skirted figure carries a trowel before her waist (the owner's earlier ruling); the kneeling maid's apron shows a dark triangle where the skirt comes through (clothing); the far card's dark red waist patch. A real phone in the hand is the owner's look.
