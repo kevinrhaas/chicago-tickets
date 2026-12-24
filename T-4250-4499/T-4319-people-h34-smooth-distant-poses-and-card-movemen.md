@@ -1,7 +1,7 @@
 ---
 id: T-4319
 title: People H34 — Smooth distant poses and card movement
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/24/2026, 12:21:06 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-24T06:21:07.720Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -68,3 +68,5 @@ Run matched 4K lateral pan and follow shots with projected heights and costs at 
 Merged into dev as kevinrhaas/chicago#3213. Seated far people: on Full, the shared crowd bodies store a bench-sitting rest pose (same `bench` posture as the near figure) and the card atlas bakes one picture from it. The 1933 fair sitters and built figures held in bench, sit or bench_feet past their drawing range now use it at their near figure's seat height, so the hip matches at the hand-over. Gated by test_crowd_seated (far joints within 0.3 mm of the near figure; body below the seat behind the knees 15–21% → 0–1.5%). Memory: Light and Balanced unchanged; Full atlas +1.35 MiB plus about 0.2 MiB of stored animation.
 
 Still open: on Light and Balanced a seated far person is still a standing body sunk to the hip; figures seated by a clip (drivers on a box); loads drawn past 260 m; the 4K pan and follow on real hardware with before and after footage.
+
+**Released 2026-12-24** (claim of run 12/24/2026, 12:21:06 AM CT): H34 seated far poses merged into dev as #3213; hardware pans and lower tiers remain
