@@ -1,7 +1,7 @@
 ---
 id: T-4293
 title: People H07 — Prepare a person before the camera arrives
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/21/2026, 11:29:30 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-22T05:29:31.732Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -63,3 +63,5 @@ Repeat the route on the shipped worker path, including real speech start and tim
 Merged into dev as kevinrhaas/chicago#3200 (squash 8880d9d6). Jaunts now feed the people build queue: new tour-approach.js passes each leg's route and the next stop's first host to setRoute/setHosts, and the speaker is prepared at the nearest level within 6 s of speaking. In the Node model the speaker is ready 4.2–6.0 s before speech (was 0.7–3.4 s, and in the gated 30 Hz run 0.37 s after speech started). Levels prepared ahead peak at 52 MB on Full and 27 MB on Balanced on a cold lap (Node geometry only). New gated test_tour_approach.
 
 Still open: Mac and weak-PC reruns, the in-world timeout path, device memory against the 925/1275 MB ceilings, before/after views in motion, door occlusion (H36).
+
+**Released 2026-12-23** (claim of run 12/21/2026, 11:29:30 PM CT): H07 tours feed merged into dev as #3200; hardware reruns and views remain
