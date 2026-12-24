@@ -72,3 +72,13 @@ PR [#3117](https://github.com/kevinrhaas/chicago/pull/3117) merged into dev (squ
 Use the [T-4486 street circuit](https://github.com/kevinrhaas/chicago/blob/b68fbe2409b043c7d307ed1148d776cec7489dbc/chicago/4d/docs/RESEARCH/T-4486/README.md) for the 1871 grade check. Record a planted shoe through a real plank edge or approach ramp in both directions, with a moving pedestrian on screen. Log gap, penetration and slide through contact and release against the existing tolerances. The level-ground sample does not establish behavior on a change of grade. Keep the other eras and the outstanding device review in scope. T-4323 owns contact shadows.
 
 [Citywide review](../evidence/1871-photo-review-2026-12-22/README.md)
+
+## H30 progress · 2026-12-24
+
+Merged into dev as kevinrhaas/chicago#3210. Feet now stay on the ground at landing, when standing, and on decks (human-gait.js, humans.js deckGround, fleet-helm.js actor.deck):
+- Landing reads the ground where the heel actually lands, a planted foot is no longer clamped to reach, and swing clearance checks the pitched toe. Worst planted-shoe dip on the Kimball stoop 137.6 → 4.6 mm; swinging toes 73.7 → 36 mm worst.
+- Standing soles are fitted to the ground under each: on the 20% 1812 bank the worst sunk heel 69 → 3.1 mm, across the slope 60 → 3.1 mm.
+- Deck hands on a heeled deck under way 6–12 mm into the deck → 2.4 mm or less.
+test_human_ground_trace now covers cross-slope, worst-frame stance (≤10 mm) and swing (≤50 mm), standing soles and deck hands (314 checks).
+
+Still open: Pullman's staged mark, the 1812 runner framing, the far crowd as seen in the app, walking on a moving deck (no figure does yet), views in motion and device review.
