@@ -1,7 +1,7 @@
 ---
 id: T-4314
 title: People H29 — Make starts, stops and pivots carry momentum
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-15
 closed: null
-pr: null
+pr: 3244
 claimed_by: run 12/24/2026, 12:35:32 PM CT
 blocked_on: null
 needs_bake: false
@@ -75,3 +75,33 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 **Status correction:** this is no longer held. The head of #3116 (35205c88) is an ancestor of dev, through #3156. `qa_people_momentum.mjs --check` **passes** on current dev: 63 of 63 replays (45, 90 and 180 degree turns, door stops, false starts, redirects and interruptions, three bodies, 30, 60 and 120 Hz) with no planted spin, double step or pose jump, endpoints within 5 cm. This is a CPU check.
 
 Open: how starts, stops and turns look needs a person, and a phone.
+
+## H29 second pass · 2026-12-24
+
+PR [#3244](https://github.com/kevinrhaas/chicago/pull/3244) into dev. Filming dev at speed showed four things the first pass left; all four are fixed there.
+
+**Someone you look at froze in mid-stride.** Now they pull up over two steps, head first, turn to you and stand; let go, they walk on along the same way. Test strip, then the app in 1812 on a phone (390×780) and a desktop (1280×720):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2959c03ddb51acbed20c5b33c62fba2ee2041489/evidence/T-4314/hail.png?raw=true" width=900>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2959c03ddb51acbed20c5b33c62fba2ee2041489/evidence/T-4314/ph.png?raw=true" width=900>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2959c03ddb51acbed20c5b33c62fba2ee2041489/evidence/T-4314/dk.png?raw=true" width=900>
+
+**A corner turned the walk's travel in a single frame.** Corners of 12° to 105° are walked round on an arc; sharper ones are stood at and turned on the spot.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2959c03ddb51acbed20c5b33c62fba2ee2041489/evidence/T-4314/top.png?raw=true" width=900>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2959c03ddb51acbed20c5b33c62fba2ee2041489/evidence/T-4314/pc.png?raw=true" width=900>
+
+**Turns started and stopped at full rate**, and **the trunk ignored speed changes.** The turning rate now gathers and settles, and the body leans into a start, straightens as it brakes and tips into a corner. In motion, before left and after right:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2959c03ddb51acbed20c5b33c62fba2ee2041489/evidence/T-4314/hail.gif?raw=true" width=900>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2959c03ddb51acbed20c5b33c62fba2ee2041489/evidence/T-4314/turn90.gif?raw=true" width=900>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2959c03ddb51acbed20c5b33c62fba2ee2041489/evidence/T-4314/start.gif?raw=true" width=900>
+
+**Acceptance.** `qa_people_momentum.mjs --check` replays 45°, 90° and 180° turns, a door stop, a false start, a redirect, an interrupted walk and a hailed stop on three bodies at 30, 60 and 120 Hz: 72 of 72 end within 5 cm with no planted spin, double step, treadmill or single-frame pose jump. Two new measures are gated: velocity change at a corner (10.9 m/s² on dev, 1.5 now, gate 4.0) and turning-rate change (about 13,000 °/s² on dev, at most 1,800 now, gate 2,000).
+
+**Left, no tickets filed:** other callers' instant stops (socials, host moves, `stopPath`); looped-route and far-crowd walkers still take corners square; corners on treads are not rounded; the reversal's pivot step still lifts the knee high; a shouldered broom flips the forearm every few strides (on dev too), so the lean is off for anyone carrying a tool or load; a run stopped in flight jumps the pelvis 6 to 10 mm (found by the H31 stream). The pictures are from a software renderer: nobody has watched this on a real phone yet.
