@@ -60,3 +60,9 @@ Merged into dev as [#3131](https://github.com/kevinrhaas/chicago/pull/3131) (squ
 - Visual review on a real build, period plates, and matched views in motion.
 
 **Released 2026-12-21** (claim of run 12/20/2026, 9:12:50 PM CT): H22 neckwear review and bib fix merged into dev as #3131; progress recorded; recorded defects and visual review still open
+
+## H22 progress · 2026-12-24
+
+Merged into dev as kevinrhaas/chicago#3205 (squash 696842ca). Fixed in code (human-collar.js hangFromNeck and new LAYERS rows; human-drape.js SEWN_ON): John Glessner's four-in-hand no longer crosses his lapel facings on a reach (49% → 0% at LOD0), Peck's rolled collar stays on his waistcoat (0% at LOD0/1, 4% at LOD2 against 5%), and Peck's collar points and Patrick's neckerchief follow the garment under them. Some other reductions come from a measurement fix in test_human_neckwear_motion.mjs (each ray keeps the body part nearest at rest), not from code.
+
+Still open: John's collar creases on a turn, Mary's strap-frill creases, the bib over the bodice at LOD1 and lifting at LOD2, the striped-sleeve fix (needs the Charles coat re-admitted), and matched views in motion with a person's review.
