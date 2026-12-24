@@ -248,3 +248,4 @@ T-4576 — 1893 fidelity sweep, round 3: ten areas of the fair in parallel
 T-4577 — 1871 stables, lofts and works furnished with drawn pieces (stalls, feed boxes, carriage, racks, work tables, furnace)
 T-4578 — 1871 house furniture drawn from the collection: beds, bureaus, washstands, tables, clock, range, sink
 T-4579 — Open the 1835 houses to walk into from the street and furnish them with drawn 1835 pieces
+T-4580 — Draw the 1871 churches', court's and halls' pews, pulpit, benches and long tables
