@@ -1,7 +1,7 @@
 ---
 id: T-4319
 title: People H34 — Smooth distant poses and card movement
-state: review
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,13 +10,13 @@ legacy_id: null
 parent: null
 opened: 2026-12-15
 closed: null
-pr: 3248
-claimed_by: run 12/24/2026, 2:43:18 PM CT
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-24T20:43:19.506Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -78,3 +78,13 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 Not run: this Mac has no 4K display, and the repo has no pan-and-follow check.
 
 Open: the 4K pan, and seated far people on Light and Balanced (code).
+
+## H34 round 7 · 2026-12-24
+
+[PR #3248](https://github.com/kevinrhaas/chicago/pull/3248) into dev. Far seated people now sit at Balanced and Light off the memory diet. Phones and weak computers are always on the diet, so they are unchanged. Far loads are drawn past 260 m for as long as they cover 1.5 px, out to the far edge. New `tools/qa_crowd_pan_follow.mjs` runs a 4K pan and follow on a stepped clock and reports flips, strobes, freezes, hand-over gaps, missing loads and sitters drawn standing. It also logs projected height and cost, and `REAL_GPU=1` runs it on hardware.
+
+SwiftShader 4K results at Full, Balanced and phone, before and after: 0 flips, 0 strobes, 0 freezes. Sitters drawn sitting at Balanced went from 0 to 1,788 of 1,788 frames, and 350 m loads from 0 to 288 of 288. [Evidence](https://github.com/kevinrhaas/chicago-evidence/tree/7d5b57d6f8e77bfdbc5f736a36365507a8330a88/evidence/T-4319).
+
+Still open: the pan and follow on real 4K hardware; seated far people on the memory diet (phones), which would cost about 1 MiB; drivers seated by a clip; dark patches through a long skirt's lap on the seated middle body.
+
+**Released 2026-12-24** (hand-reopened after `done --pr`, as round 6 was): the real-hardware pan and the phone seats remain, so the merge must not settle the ticket done.
