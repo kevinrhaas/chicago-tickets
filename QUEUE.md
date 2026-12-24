@@ -269,3 +269,4 @@ T-4601 — 1933 Northerly Island halls round 9: Foods and Agriculture, Dairy, St
 T-4602 — 1933 central mainland halls round 9: General Exhibits, Illinois Host House, Hall of Religion, American Radiator, Soldier Field
 T-4603 — 1933 south end round 9: Home Planning, Johns-Manville, Air Show, Chrysler pool, rail exhibit trains
 T-4604 — 1933 history group round 9: Fort Dearborn, the Lincoln group, Wigwam, Sinclair rock
+T-4605 — 1933 lake shore and Sky Ride round 9: beach, sea wall, lake side of the island, towers, stations, rocket cars
