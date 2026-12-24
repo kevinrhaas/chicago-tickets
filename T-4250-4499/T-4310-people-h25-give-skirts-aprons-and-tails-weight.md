@@ -1,7 +1,7 @@
 ---
 id: T-4310
 title: People H25 — Give skirts, aprons and tails weight
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/21/2026, 11:29:44 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-22T05:29:44.910Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -67,3 +67,5 @@ Merged into dev as [#3134](https://github.com/kevinrhaas/chicago/pull/3134) (squ
 Merged into dev as kevinrhaas/chicago#3203 (squash 2b570533). The 1812 Potawatomi man's breechcloth is now gated like every other hanging garment: over 20 repeats at 30, 60 and 120 Hz there are no sustained penetrations (dev had the knee 3.9–5.3 cm through it on stairs and the bench). Fixes are in human-skirt.js: edge-sampled rest surface for under-layers, waist-bone turn accounted for in solve(), OPEN_MS limiting real speed, still-leg stop on every coat ray.
 
 Still open: the coachman's underarm with the arms raised sideways (236 mm² at LOD0, bound 8 mm²) needs corrective shapes rebuilt in the GLB; no GPU or device run; views in motion and visual review.
+
+**Released 2026-12-24** (claim of run 12/21/2026, 11:29:44 PM CT): H25 breechcloth merged into dev as #3203; coachman underarm needs a GLB rebuild
