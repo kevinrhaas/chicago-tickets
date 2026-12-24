@@ -1,7 +1,7 @@
 ---
 id: T-4325
 title: People H40 — Reduce animation stalls on busy streets
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/23/2026, 10:50:13 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-24T04:50:14.633Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -135,3 +135,5 @@ On one quiet reference run, attribute long frames to skeleton, variation, cloth,
 Merged into dev as kevinrhaas/chicago#3209. On current dev the long steps were the height measure (up to 34 ms) and the hair cards with their ear and collar room (up to 80 ms), not dressSkin (now up to ~14 ms). New human-height.js measures height in 4096-vertex slices (~4x faster, bit-identical to Box3.setFromObject on all 144 body levels); human-hair-room.js runs in steps; dressSkin and the eye fit each get their own build step; repeated bone-chain walks and reach cloning removed in human-actions.js. On the 40-person Node street: longest build step after warmup 8–21 ms (none over 50 ms), build preparation ~985 → 750 ms, skeleton pass median ~8.2 → 7.1 ms. Poses, morphs, IDs, heights, boxes and hair cards are bit-identical to dev. test_human_stalls gates the sliced height, a build digest and a 50 ms step ceiling.
 
 Still open: the 3 ms p95 people CPU target (skeleton pass still ~6–7 ms, mostly matrix updates and three's internals); allocations in the walking-arm section; the once-per-parse source step in pinned human-skin.js; flame graphs on the reference route and real hardware.
+
+**Released 2026-12-24** (claim of run 12/23/2026, 10:50:13 PM CT): H40 sliced height and hair room merged into dev as #3209; 3 ms p95 and hardware timing remain
