@@ -253,3 +253,4 @@ T-4580 — Draw the 1871 churches', court's and halls' pews, pulpit, benches and
 T-4581 — Draw period patterns on carpets, rugs, curtains, covers, coverlets, prints and shades
 T-4583 — Furnish the Glessner house rooms: open its main first-floor rooms and place the wing chair and partners desk
 T-4585 — Open the 1812 houses and fort quarters to walk into and furnish them with drawn 1812 pieces
+T-4587 — 1871 shops and bars: drawn counters, back bar, show case, shelves, barber chair, scales (repeating bays for long runs)
