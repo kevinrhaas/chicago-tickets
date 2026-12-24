@@ -1,7 +1,7 @@
 ---
 id: T-4311
 title: People H26 — Fit seated riders and passengers
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/21/2026, 9:03:49 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-22T03:03:50.169Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -55,3 +55,5 @@ Verify physical seat error within 15 mm and foot support through sit, board, rid
 Merged into dev as kevinrhaas/chicago#3169 (squash f4c330a3). At the phone level (lod2) the side-saddle riding habit now covers the raised thigh: 0 px of bare leg from five views at every pace for every side-saddle woman (Mary Flynn showed 52 px before). New gated test_seated_fit skins all 35 seatings on the real horse and tack: hips stay within 4.5 mm of their seat through walk, trot, canter and gallop, and feet stay on their treads.
 
 Found, not fixed (needs the owner's eye): every rider sits 1.9–7.1 cm into the drawn saddle leather; the stirrup tread passes 1.9–5.7 cm into the sole; Mr. Glessner sits up to 17.4 cm under the cab cushion top. Also open: no rider figure is drawn while mounting or dismounting, the Brougham corners need a browser, and GPU, device and visual review.
+
+**Released 2026-12-23** (claim of run 12/21/2026, 9:03:49 PM CT): H26 merged into dev as #3169; seat sink, stirrup tread and visual review remain
