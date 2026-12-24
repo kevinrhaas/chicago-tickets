@@ -1,7 +1,7 @@
 ---
 id: T-4309
 title: People H24 — Differentiate wool, cotton, silk, felt and leather
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/24/2026, 12:34:43 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-24T18:34:45.388Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -107,3 +107,5 @@ Before and after, phone (390 wide, Light detail):
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/1fff4bc444b30a9b3fedc95fec37c68048a755aa/evidence/T-4309/ph.png?raw=true" width=700>
 
 **Still open (needs eyes or a device):** two reviewers telling four of five materials apart under moving light, and a look on a real GPU; these pictures are from the cloud's software renderer. Leftovers, not filed: T-4328's dry-day dust greys a coachman's black boots and silk hat; boot and shoe shapes are still low-polygon; silk is found only where a record says "silk dress" or "silk gown" or the finery says silk.
+
+**Released 2026-12-24** (claim of run 12/24/2026, 12:34:43 PM CT): H24 leather, deerskin and silk merged into dev as #3236 (f71884cb4); remaining acceptance needs two reviewers and a real GPU
