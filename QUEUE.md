@@ -243,3 +243,4 @@ T-4570 — 1893 Columbian Fountain: round the sea horses, rowers, heralds and do
 T-4571 — 1933 surfaces round 7: wall streaks, plaza crack lines, lit-glass patchwork, ballast, giant wood grain, flat roads
 T-4572 — 1933 round shapes round 7: cars close up, IC coaches, Travel and Transport drum, Victory Monument, merry-go-round
 T-4573 — 1933 South Side round 7: block interiors, alleys, front walks, storefronts, lit windows and street lamps, people
+T-4574 — 1933 fair landmarks round 7: North Entrance pylons, Chrysler, Sky Ride bases, Central Station, Hall of Science court
