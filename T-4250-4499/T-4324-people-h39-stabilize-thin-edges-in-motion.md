@@ -1,7 +1,7 @@
 ---
 id: T-4324
 title: People H39 — Stabilize thin edges in motion
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/24/2026, 12:21:14 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-24T06:21:15.019Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -79,3 +79,5 @@ Still open:
 - A real lace-trimmed gown under the lace switch was not run in Node.
 - Fingers would need a temporal resolve (not attempted).
 - Prerequisites T-4291, T-4302 and T-4309 remain open.
+
+**Released 2026-12-24** (claim of run 12/24/2026, 12:21:14 AM CT): H39 opt-in rim and lace edge switches merged to dev (#3217); hardware pans still open
