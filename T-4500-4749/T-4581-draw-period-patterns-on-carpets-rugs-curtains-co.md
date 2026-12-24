@@ -1,7 +1,7 @@
 ---
 id: T-4581
 title: Draw period patterns on carpets, rugs, curtains, covers, coverlets, prints and shades
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3239
 claimed_by: run 12/24/2026, 12:47:12 PM CT
 blocked_on: null
 needs_bake: false
