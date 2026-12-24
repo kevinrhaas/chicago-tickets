@@ -1,7 +1,7 @@
 ---
 id: T-4596
 title: 1933 South Side round 8: parkways, stoops, shop fronts, billboards, Light tier yards
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-24
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/24/2026, 2:20:23 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-24T20:20:24.722Z
 decision: null
 decision_answer: null
 ---
