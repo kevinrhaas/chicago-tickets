@@ -1,7 +1,7 @@
 ---
 id: T-4574
 title: 1933 fair landmarks round 7: North Entrance pylons, Chrysler, Sky Ride bases, Central Station, Hall of Science court
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3238
 claimed_by: run 12/24/2026, 11:50:33 AM CT
 blocked_on: null
 needs_bake: false
