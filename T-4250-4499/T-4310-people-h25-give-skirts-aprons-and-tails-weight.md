@@ -77,3 +77,17 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 Not run here.
 
 Open: the coachman's underarm needs a GLB rebuild, then visual review.
+
+## H25 coachman's underarm · 2026-12-24
+
+In review as kevinrhaas/chicago#3234. No GLB rebuild needed: a shoulder corrective is worked out per parse for the skin a close-cut coat covers (livery coat, 1812 regulars' coats; LOD0/1) and laid on each person's varied body after variation. `qa_human_underarm_raise.mjs`: LOD0 worst 236 → 4 mm² (now gated, `--check`), LOD1 108 → 36 mm² (the one left is jaw skin under the standing collar).
+
+Before (left) and after (right), close up at the armpit:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/491cece0fa793eab85e393b4156875c83a649f16/evidence/T-4310/cb.png?raw=true" width=400> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/491cece0fa793eab85e393b4156875c83a649f16/evidence/T-4310/ca.png?raw=true" width=400>
+
+Desktop and phone, arms raising:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/491cece0fa793eab85e393b4156875c83a649f16/evidence/T-4310/dk.png?raw=true" width=400> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/491cece0fa793eab85e393b4156875c83a649f16/evidence/T-4310/ph.png?raw=true" width=400>
+
+Still open: the grey wedge at the pit past about 70° (the coat folding over itself); no GPU or device run.
