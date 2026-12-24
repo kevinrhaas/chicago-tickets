@@ -258,6 +258,7 @@ T-4577 — 1871 stables, lofts and works furnished with drawn pieces (stalls, fe
 T-4578 — 1871 house furniture drawn from the collection: beds, bureaus, washstands, tables, clock, range, sink
 T-4579 — Open the 1835 houses to walk into from the street and furnish them with drawn 1835 pieces
 T-4580 — Draw the 1871 churches', court's and halls' pews, pulpit, benches and long tables
+T-4599 — Draw the 1871 churches' altars, pulpit, altar rail, font and organ case in place of plain blocks
 T-4581 — Draw period patterns on carpets, rugs, curtains, covers, coverlets, prints and shades
 T-4583 — Furnish the Glessner house rooms: open its main first-floor rooms and place the wing chair and partners desk
 T-4585 — Open the 1812 houses and fort quarters to walk into and furnish them with drawn 1812 pieces
