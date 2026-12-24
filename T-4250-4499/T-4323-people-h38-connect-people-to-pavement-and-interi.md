@@ -67,3 +67,9 @@ For the 1871 interior leg, follow the same person from the street through Palmer
 For the outdoor leg of the Palmer route above, follow the same walker on a sunlit pavement, under an awning and beside a lit window. Repeat at dusk. Use a separate dated fire view to check exposure. Compare face and hat shading, dark fabric, foot shadows and light changes when crowd detail switches. Match camera, roster and exposure within each pair. Use the [T-4486 street circuit](https://github.com/kevinrhaas/chicago/blob/b68fbe2409b043c7d307ed1148d776cec7489dbc/chicago/4d/docs/RESEARCH/T-4486/README.md) as the control for the sun and street surface. Leave planted-foot geometry to T-4315.
 
 [Citywide review](../evidence/1871-photo-review-2026-12-22/README.md)
+
+## H38 progress · 2026-12-24
+
+Merged into dev as kevinrhaas/chicago#3207. On the 1871 fire night, whole street figures now take the same fire glow as crowd figures (new figure-glow.js shared by crowd.js and humans.js), so a walker no longer darkens by up to 68% when the crowd hands them to a whole figure inside 28 m and brightens again past 40 m. Days and other nights are unchanged. Gated by test_figure_glow_h38. No memory added.
+
+Still open: contact shadows past 30 m and for the crowd (needs a new far contact-shadow element, a look decision that adds draws); goods carried by whole walkers still miss the glow; near teams and horses against their far cards; views in motion, the hair and hat hardware look and the photographic Palmer and 1871 routes.
