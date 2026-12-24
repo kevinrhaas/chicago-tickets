@@ -32,3 +32,21 @@ decision_answer: null
 ## Scope and acceptance
 
 Stream 5 of ten in round 8. The Midway's fronts, rides and villages are checked against their pictures; signs that were lit are lit, by a per-sign reading. The stream starts with its own short look at its district on a phone and a desktop, takes the worst things first, and lists what it leaves with the reason. Round 7's leftovers for this stream are part of it. Nothing is added that a photograph on file contradicts. Before and after pictures, at least half at 390x780. No new image files. Light keeps its frame rate.
+
+## Completion note (2026-12-24, PR #3258)
+
+- The show fronts are matched again to the street photograph: Carter's wall paintings and picture boards, the Snake Show's umbrella and ticket box.
+- The Hey Dey is drawn as a ride, not a wall round a box. ODDITORIUM is lit from its row of hooded fittings after dark, by a per-sign reading.
+- Found, not built: the Belgian and Moroccan villages are not in the scene at all (their plot is lawn).
+
+![Model beside the street photograph](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4593/s1.jpg?raw=true)
+
+![Show fronts, phone](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4593/s2.jpg?raw=true)
+
+![Hey Dey, phone](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4593/s3.jpg?raw=true)
+
+![Fronts at night](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4593/s4.jpg?raw=true)
+
+**Left, with the reason:** The Belgian and Moroccan villages are not in the scene at all. Ride bulb outlines are not drawn: no picture shows them. The builder was cut off before its report.
+
+Each picture is before on the left and after on the right.

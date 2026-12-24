@@ -32,3 +32,20 @@ decision_answer: null
 ## Scope and acceptance
 
 Stream 10 of ten in round 8. Lagoon and lake edges are built edges, not razor lines; the water carries the fair's lights at night; the Sky Ride and landings lose raw faces. The stream starts with its own short look at its district on a phone and a desktop, takes the worst things first, and lists what it leaves with the reason. Round 7's leftovers for this stream are part of it. Nothing is added that a photograph on file contradicts. Before and after pictures, at least half at 390x780. No new image files. Light keeps its frame rate.
+
+## Completion note (2026-12-24, PR #3258)
+
+- A low wall runs along the island's lagoon bank and a fringe of tall grass along the mainland's; the banks are no longer razor lines.
+- At night the walk lamps and floodlit fronts lie on the lagoon as streaks. Sky Ride riders are rounder on the phone tier.
+
+![Lagoon bank, phone](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4598/s1.jpg?raw=true)
+
+![Lagoon at night, phone](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4598/s2.jpg?raw=true)
+
+![Island wall](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4598/s3.jpg?raw=true)
+
+![Up the lagoon at night](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4598/s4.jpg?raw=true)
+
+**Left, with the reason:** The lake side (beach, sea wall) and the Sky Ride towers and stations were not reached. The builder was cut off before its report.
+
+Each picture is before on the left and after on the right.

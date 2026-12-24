@@ -32,3 +32,20 @@ decision_answer: null
 ## Scope and acceptance
 
 Stream 3 of ten in round 8. The Hall of Science court is laid out as the Guide's pictures show; the museum campus and Soldier Field lose raw faces and bare ground. The stream starts with its own short look at its district on a phone and a desktop, takes the worst things first, and lists what it leaves with the reason. Round 7's leftovers for this stream are part of it. Nothing is added that a photograph on file contradicts. Before and after pictures, at least half at 390x780. No new image files. Light keeps its frame rate.
+
+## Completion note (2026-12-24, PR #3258)
+
+- The Hall of Science court is three hedge-bordered lawns with young trees, as the Guide pp. 21 and 31 show, not a white plaza.
+- Soldier Field has its outer wall under the colonnades. The Hall of Science and Adler esplanade tests are green again.
+
+![Hall of Science court, phone](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4591/s1.jpg?raw=true)
+
+![Court from the east, phone](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4591/s2.jpg?raw=true)
+
+![Court from the air, phone](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4591/s3.jpg?raw=true)
+
+![Soldier Field, phone](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4591/s4.jpg?raw=true)
+
+**Left, with the reason:** Planting close-ups elsewhere on the grounds were not reached. The builder was cut off before its report.
+
+Each picture is before on the left and after on the right.

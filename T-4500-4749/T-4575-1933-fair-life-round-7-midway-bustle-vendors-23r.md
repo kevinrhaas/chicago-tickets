@@ -32,3 +32,26 @@ decision_answer: null
 ## Scope and acceptance
 
 The findings for this ticket are in /mnt/project-files/1933-round7/audit/FINDINGS.md, the round-7 audit walk of 66 poses. Each finding taken is fixed, or listed as a leftover with the reason. Before and after pictures on desktop and at 390x780. No new image files unless the site budget allows. Light keeps its frame rate.
+
+## Completion note (2026-12-24, PR #3238)
+
+- Visitors walk the edges of Leif Eriksen Drive and stand in parties on the walks and lawns; 14 Greyhound coaches run (were 8).
+- 23rd Street gate: two ticket queues, waiting parties and a quicker stream; framed fence panels and dressed booths.
+- Five hired gondolas on the lagoons. Go to Hollywood faces the Sound Stage.
+- The Midway street takes a soft warm wash at night. Strings of lamps drawn over the street were withdrawn before this PR: the Midway street photograph on file shows open sky and globe lamps, no strings.
+
+![Midway at night](https://github.com/kevinrhaas/chicago-evidence/blob/32de81591c625091905ab4f0940bddb21e31fac6/evidence/T-4575/s1.jpg?raw=true)
+
+![Hall of Science court](https://github.com/kevinrhaas/chicago-evidence/blob/32de81591c625091905ab4f0940bddb21e31fac6/evidence/T-4575/s2.jpg?raw=true)
+
+![Midway by day](https://github.com/kevinrhaas/chicago-evidence/blob/32de81591c625091905ab4f0940bddb21e31fac6/evidence/T-4575/s3.jpg?raw=true)
+
+![23rd Street gate](https://github.com/kevinrhaas/chicago-evidence/blob/32de81591c625091905ab4f0940bddb21e31fac6/evidence/T-4575/s4.jpg?raw=true)
+
+![Lagoon](https://github.com/kevinrhaas/chicago-evidence/blob/32de81591c625091905ab4f0940bddb21e31fac6/evidence/T-4575/s5.jpg?raw=true)
+
+![Midway, phone](https://github.com/kevinrhaas/chicago-evidence/blob/32de81591c625091905ab4f0940bddb21e31fac6/evidence/T-4575/s6.jpg?raw=true)
+
+**Left, with the reason:** Strings of lamps drawn over the Midway were withdrawn before the PR: the street photograph on file shows open sky and globe lamps. No roving vendors: no source found. Roller chairs in use went to T-4597.
+
+Each picture is before on the left and after on the right.

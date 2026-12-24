@@ -32,3 +32,20 @@ decision_answer: null
 ## Scope and acceptance
 
 Stream 8 of ten in round 8. Streets near the fair have parkways and stoops; shop fronts face streets only; billboards carry period advertising from sources; phones see yards and porches. The stream starts with its own short look at its district on a phone and a desktop, takes the worst things first, and lists what it leaves with the reason. Round 7's leftovers for this stream are part of it. Nothing is added that a photograph on file contradicts. Before and after pictures, at least half at 390x780. No new image files. Light keeps its frame rate.
+
+## Completion note (2026-12-24, PR #3258)
+
+- Residential streets have grass plats between kerb and walk, front lawns and stoops; shop fronts are on street faces only.
+- The phone tier draws porches, stoops, fences and weeds. Billboards read as stale, torn paper, not flat colour (no dated design was found to copy).
+
+![Indiana at 33rd, phone](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4596/s1.jpg?raw=true)
+
+![Calumet at 34th, phone](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4596/s2.jpg?raw=true)
+
+![31st Street shop front, phone](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4596/s3.jpg?raw=true)
+
+![31st Street shop rear, phone](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4596/s4.jpg?raw=true)
+
+**Left, with the reason:** Billboards carry no advertising: no dated 1930-33 design with clear rights was found. The builder was cut off before its report.
+
+Each picture is before on the left and after on the right.

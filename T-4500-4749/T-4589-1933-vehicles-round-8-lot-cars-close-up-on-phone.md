@@ -32,3 +32,20 @@ decision_answer: null
 ## Scope and acceptance
 
 Stream 1 of ten in round 8. Lot cars keep their modelled form within a few metres on a phone; traffic vehicles carry real seated figures behind glass or open windows; no box figures. The stream starts with its own short look at its district on a phone and a desktop, takes the worst things first, and lists what it leaves with the reason. Round 7's leftovers for this stream are part of it. Nothing is added that a photograph on file contradicts. Before and after pictures, at least half at 390x780. No new image files. Light keeps its frame rate.
+
+## Completion note (2026-12-24, PR #3258)
+
+- Lot cars are drawn each at their own distance, so a car a few metres away on a phone is the modelled car, not the far box; near cars are glazed.
+- Traffic drivers are figures of the shared people layer behind tinted glass, with a passenger beside two in five on Full. No box figures.
+
+![Lot car at 3 m at a tile end, phone](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4589/s1.jpg?raw=true)
+
+![Lot row at 20 m, phone](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4589/s2.jpg?raw=true)
+
+![Traffic car and driver, phone](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4589/s3.jpg?raw=true)
+
+![Lot car at 3 m, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/a0ca2bb6d3aa637727051a9cd7eef54de4a954ae/evidence/T-4589/s4.jpg?raw=true)
+
+**Left, with the reason:** Light-tier glazing is tinted, not transparent. The builder was cut off before its own report; the fold ran its tests.
+
+Each picture is before on the left and after on the right.

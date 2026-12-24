@@ -32,3 +32,24 @@ decision_answer: null
 ## Scope and acceptance
 
 The findings for this ticket are in /mnt/project-files/1933-round7/audit/FINDINGS.md, the round-7 audit walk of 66 poses. Each finding taken is fixed, or listed as a leftover with the reason. Before and after pictures on desktop and at 390x780. No new image files unless the site budget allows. Light keeps its frame rate.
+
+## Completion note (2026-12-24, PR #3238)
+
+- Fair walls no longer smear into streaks close up: each face carries its own flat grain frame.
+- The wavy crack lines on the fair plazas are gone; cement shows tooled joints.
+- Lit glass at night is an even glow by storey, not random blocks; glass by day holds the sky.
+- The Illinois Central ballast is drawn stone by stone, with no repeat. The Greyhound lanes take asphalt grain.
+
+![Sears wall](https://github.com/kevinrhaas/chicago-evidence/blob/32de81591c625091905ab4f0940bddb21e31fac6/evidence/T-4571/s1.jpg?raw=true)
+
+![Electrical Building at night](https://github.com/kevinrhaas/chicago-evidence/blob/32de81591c625091905ab4f0940bddb21e31fac6/evidence/T-4571/s2.jpg?raw=true)
+
+![Midway plaza](https://github.com/kevinrhaas/chicago-evidence/blob/32de81591c625091905ab4f0940bddb21e31fac6/evidence/T-4571/s3.jpg?raw=true)
+
+![IC ballast](https://github.com/kevinrhaas/chicago-evidence/blob/32de81591c625091905ab4f0940bddb21e31fac6/evidence/T-4571/s4.jpg?raw=true)
+
+![Sears wall, phone](https://github.com/kevinrhaas/chicago-evidence/blob/32de81591c625091905ab4f0940bddb21e31fac6/evidence/T-4571/s5.jpg?raw=true)
+
+**Left, with the reason:** The Adler drive's asphalt grain went in at the fold. Sheds, garages and fences got board and brick grain in T-4573. Lit lettering on the Midway fronts was left for a per-sign reading (done for ODDITORIUM in T-4593).
+
+Each picture is before on the left and after on the right.
