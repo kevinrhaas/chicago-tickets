@@ -75,3 +75,11 @@ Merged into dev as kevinrhaas/chicago#3207. On the 1871 fire night, whole street
 Still open: contact shadows past 30 m and for the crowd (needs a new far contact-shadow element, a look decision that adds draws); goods carried by whole walkers still miss the glow; near teams and horses against their far cards; views in motion, the hair and hat hardware look and the photographic Palmer and 1871 routes.
 
 **Released 2026-12-24** (claim of run 12/23/2026, 10:50:10 PM CT): H38 fire glow merged into dev as #3207; far contact shadows and views remain
+
+## H38 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+`qa_figure_light_t4030.mjs` ran clean on Metal for an 1835 night and the 1871 fire. The night light added no draws, and frame time with it on and off was 12.1 / 12.6 ms and 39.6 / 40.7 ms. No whole figure was in either view, so this does not cover hair, hats or hand-overs.
+
+Open: far contact shadows need a look decision and code; the sun-to-lamp and Palmer routes need a person and a phone.

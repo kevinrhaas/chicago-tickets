@@ -510,3 +510,10 @@ Built: tools/lay_1871_animals.py lays 16,903 animals (cows at their sheds with t
 | Phone, O'Leary yard | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-3553-P11/before_oleary-yard-phone.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-3553-P11/after_oleary-yard-phone.jpg) |
 | Phone, west block | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-3553-P11/before_west-block-yards-phone.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/3d1e51db4d72167f78b45ba7f79ffd7b87e57df3/evidence/1871-missing-places-2026-12-18/T-3553-P11/after_west-block-yards-phone.jpg) |
 
+## H23 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+No garment check was run for H23. One clothing fault seen in passing, the torn crossbelts on the 1812 soldiers, is on H22, T-4308.
+
+Open: more accurate garments (code and assets), then visual review from front, side, back and seated, and a phone.

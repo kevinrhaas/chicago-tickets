@@ -72,3 +72,11 @@ Merged into dev as kevinrhaas/chicago#3208. The basket leftover (T-3553 P6) turn
 Still open: the far card still shows the basket past 110 m (about 3 px); the maid's arm swing comes from the baked walk clip; views in motion and device review.
 
 **Released 2026-12-24** (claim of run 12/23/2026, 10:50:04 PM CT): H32 crowd basket merged into dev as #3208; far card and views remain
+
+## H32 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+`qa_human_tasks_t3553.mjs` drew every task for two bodies on Metal with no page errors (360 stills). No one has judged the pictures.
+
+Open: far-card basket (code), views in motion and a phone.

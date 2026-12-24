@@ -84,3 +84,11 @@ test_human_ground_trace now covers cross-slope, worst-frame stance (≤10 mm) an
 Still open: Pullman's staged mark, the 1812 runner framing, the far crowd as seen in the app, walking on a moving deck (no figure does yet), views in motion and device review.
 
 **Released 2026-12-24** (claim of run 12/23/2026, 10:49:58 PM CT): H30 landing, standing and deck feet merged into dev as #3210; staged marks and views remain
+
+## H30 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+Not run here beyond the general motion audit.
+
+Open: Pullman's mark and the 1812 runner framing need in-app review; views in motion and a phone.

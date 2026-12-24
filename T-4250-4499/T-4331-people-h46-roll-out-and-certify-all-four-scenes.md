@@ -53,3 +53,11 @@ After H45, verify every body and level and sample every role in motion. Sign off
 For 1871, reuse the T-4315 planted-foot and T-4323 lighting captures and the six review items in T-4504. Check the merged [people batch](https://github.com/kevinrhaas/chicago/pull/3173) for nearby faces, hair under hats, group walking, seated riders and hand-to-rein contact in a populated scene. Link each remaining issue back to its existing people ticket. A passing browser run alone cannot certify appearance or device frame times. Keep the other three years and H45 prerequisite intact.
 
 [Citywide review](../evidence/1871-photo-review-2026-12-22/README.md)
+
+## H46 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+Not run: H45 has to pass first.
+
+Open: also needs a phone and sign-off per era.

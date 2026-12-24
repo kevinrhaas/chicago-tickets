@@ -68,3 +68,11 @@ Merged into dev as kevinrhaas/chicago#3205 (squash 696842ca). Fixed in code (hum
 Still open: John's collar creases on a turn, Mary's strap-frill creases, the bib over the bodice at LOD1 and lifting at LOD2, the striped-sleeve fix (needs the Charles coat re-admitted), and matched views in motion with a person's review.
 
 **Released 2026-12-24** (claim of run 12/21/2026, 11:29:39 PM CT): H22 neckwear fixes merged into dev as #3205; creases, bib and views in motion remain
+
+## H22 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+**Visible fault.** At the 1812 fort the soldiers' white crossbelts are torn into jagged edges at the shoulder, with the coat showing through, on two men near the camera at Full. See pictures/route-1812-full.jpg.
+
+Open: needs code, with the creases already listed, then visual review.

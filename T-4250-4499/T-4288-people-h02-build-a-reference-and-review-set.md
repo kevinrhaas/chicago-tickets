@@ -59,3 +59,11 @@ Add licensed movement references, a voiced line and matched motion review. Reche
 ### Paired visual review · 16 December 2026
 
 The [matched role review](https://github.com/kevinrhaas/chicago-evidence/tree/8c70bab09c7ae38daa2b32065cc8fa6a31b85276/evidence/people-8c-2026-12-16/contact/review/roles.md) covers 18 observations across six actors with 27 pairs from 04a82cd103 and #3015 at 6327117122. John’s coat still bridges the stride. Mary’s bow appears detached. Charles Lee and Isabella lack matching full stride views in this set. The stage pairs do not replace the original three-distance series, licensed movement or independent human assessment.
+
+## H02 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+Not run here. Nothing left on this ticket is an automated check.
+
+Open: licensed movement references, a voiced line and human review.

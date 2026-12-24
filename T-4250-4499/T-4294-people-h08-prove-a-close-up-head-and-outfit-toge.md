@@ -47,3 +47,11 @@ H08 can reuse skin and eyelid work from PR [#2495](https://github.com/kevinrhaas
 After H02, build a switchable John and Mary pair in Blender and the web scene. Record talking and turntable views at 1.5 and 3 m in sun and shade. Check sockets, hair attachment, jaw, collars and identity. Blind preference must reach 8 of 10.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h08--t-4294) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H08 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+Not run here: the John and Mary pair has not been built.
+
+Open: Blender and code work, then a blind review.

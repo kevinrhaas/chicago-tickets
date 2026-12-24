@@ -81,3 +81,11 @@ PR [#3132](https://github.com/kevinrhaas/chicago/pull/3132) (draft, **not merged
 
 **Update · 2026-12-22:** Kevin merged PR #3132 into dev on 2026-12-22 (4fb1a3c8). The upload-release timeout above is still unexplained; watch the desktop 1835 GPU-pick sections in later upload-release runs on dev.
 It landed through Kevin's batch PR #3156 (merge commit 121fde8e). That batch also added 9bb3f556, which stops background drawing on desktop while the GPU and raycaster compare fixed taps in tools/check_upload_release.mjs. With it, upload-release passed on 9bb3f556 in 21.6 of its 25 minutes, so the margin is still thin.
+
+## H20 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+`test_human_joints.mjs` **passes** on current dev (140 rigs, 1,120 poses). The upload-release timing question was not rerun.
+
+Open: shoulder, knee, hip and elbow correctives need an asset rebuild. The wrist layer itself is on dev through #3156.

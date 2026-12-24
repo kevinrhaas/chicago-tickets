@@ -55,3 +55,11 @@ Merged into dev as kevinrhaas/chicago#3161 (squash f122e9d5). New tools/head_fit
 Still open: refitting the outlier heads, missing profiles, the child-boy jaw seam (GLB rebuild), ear and cheek volume, and visual review against portraits in motion.
 
 **Released 2026-12-23** (claim of run 12/21/2026, 9:03:49 PM CT): H09 merged into dev as #3161; outlier refits, missing profiles and the jaw-seam GLB rebuild remain
+
+## H09 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+Not run here.
+
+Open: head refits, missing profiles and the child-boy jaw seam need a GLB rebuild, then visual review.

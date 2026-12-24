@@ -47,3 +47,11 @@ Dev [#2999](https://github.com/kevinrhaas/chicago/pull/2999) measured loader cal
 Record uncut 60 s before and after on Prairie Avenue with John, Mary, another face page, conversation, task and departure. Require fixed settings, native stills, H01 timing, no warm people stall over 50 ms, at least 8 of 10 blind votes and zero critical contact, identity or continuity faults.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h45--t-4330) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H45 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+Not run: H06, H07 and H40 fail here and are prerequisites.
+
+Open: waits on those, then needs blind votes.

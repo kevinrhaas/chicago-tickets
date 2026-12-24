@@ -55,3 +55,11 @@ Merged into dev as kevinrhaas/chicago#3170 (squash d35f7c4a), with the three pho
 Still open: at full gaze the open margin overlaps the iris by up to 0.71 mm (needs the varied rest lids reshaped), up to 9 oblique samples show the folded lid's inner skin, pupils in shade, catchlights, tear line, and before/after views at 1 m and 3 m for human review.
 
 **Released 2026-12-23** (claim of run 12/21/2026, 9:03:49 PM CT): H12 merged into dev as #3170; open-lid iris overlap and GPU eye review remain
+
+## H12 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+No browser check exists for what is left.
+
+Open: open-lid iris overlap needs code; shaded pupils, catchlights and tear line need a person to look.

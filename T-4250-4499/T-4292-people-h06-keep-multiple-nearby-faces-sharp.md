@@ -61,3 +61,11 @@ Integrate behind the independent H05 budget. Repeat the four-person scene, speak
 **Still open:** speaker priority is in the cache's API but not wired. Passing the talking flag in `human-skin.js`'s `watchPhotoPage` means rebuilding all three review libraries with their generator. Real-hardware evidence on dev: the four-person scene on a strong desktop with matched views in motion, an upload count across 20 swaps from `api.photoFaces()`, GPU memory with the extra ~17 MB of pages, and a phone shown to stay on one page. Integration with T-4291's people budget. Blending mip changes during a page swap.
 
 **Released 2026-12-20** (claim of run 12/19/2026, 7:51:39 PM CT): Four-page face cache merged in PR #3086; speaker wiring and real-hardware evidence remain
+
+## H06 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+**Fails on the 1871 street.** On the fire route `api.photoFaces()` counted 112 page uploads, 91 of them repeats, over about three minutes. Resident pages stayed at 4 (22.4 MB) under the 28 MB cap. On Prairie and at the Fort there were 4 uploads and 0 repeats. The 20-swap four-person scene was not staged in the browser.
+
+Open: page turnover in a dense crowd needs code; speaker priority needs the three review libraries rebuilt; a phone must be shown to stay on one page.

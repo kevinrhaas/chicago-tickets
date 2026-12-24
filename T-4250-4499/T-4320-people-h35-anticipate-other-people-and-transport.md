@@ -72,3 +72,11 @@ Merged into dev as kevinrhaas/chicago#3211. Three of the seven failing crossings
 Still open: #63 (two walkers enter the barracks doorway from both sides; the test doesn't play the one-way door rule), #41 and #89 (a walker reverses a turn round a talking group), #96 (a corner at a run; the test doesn't brake for corners). Whether waiting 5 s or more for a slow wagon should count as a stand-off is the owner's call (asked Kevin). Views in motion on browser and phone.
 
 **Released 2026-12-24** (claim of run 12/23/2026, 10:50:07 PM CT): H35 three crossings fixed, merged into dev as #3211; four crossings and views remain
+
+## H35 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+**Fails acceptance.** `test_people_anticipation.mjs` on current dev: 1 overlap and 4 sideways skates in 4 of 100 crossings. It stays within its gate ceiling, but the acceptance is zero. The browser motion audit also counted 423 body contacts at one stop, water-for-the-garrison stop 1 in 1812. Whether those are real or men in close ranks needs a look.
+
+Open: needs code, Kevin's answer on waiting for slow wagons, and a phone.

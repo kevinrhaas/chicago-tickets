@@ -81,3 +81,11 @@ Still open:
 - No before/after video in motion and no device run.
 
 **Released 2026-12-24** (claim of run 12/23/2026, 10:50:01 PM CT): H31 load, slope and step width merged to dev (#3212); in-step walkers and visual review still open
+
+## H31 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+Not run here beyond the general motion audit.
+
+Open: walkers falling in step needs code; views in motion and a phone.

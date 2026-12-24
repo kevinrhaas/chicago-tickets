@@ -60,3 +60,11 @@ PR [#3163](https://github.com/kevinrhaas/chicago/pull/3163) merged into dev (squ
 - GPU run, matched before/after views in motion and visual review. `test_human_emotion_runtime` needs a browser.
 
 **Released 2026-12-21** (claim of run 12/21/2026, 9:03:49 PM CT): H14 face fields merged to dev (#3163); memory budget decision, viseme wiring and visual review open
+
+## H14 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+`test_human_emotion_runtime.mjs` **passes** on Metal, which was the check waiting for a browser.
+
+Open: Kevin's decision on the expression memory budget, viseme wiring (code) and visual review.

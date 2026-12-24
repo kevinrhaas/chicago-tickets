@@ -55,3 +55,11 @@ Merged into dev as kevinrhaas/chicago#3166 (squash 6a41d25e). Hair layers enteri
 Still open: GPU pixel coverage and density, before/after views in motion, Ultra or detail switches still let go in one frame by H05's design, neck animation against the collar, hat-band crossings (reported only), and the room's build cost on a phone.
 
 **Released 2026-12-23** (claim of run 12/21/2026, 9:03:49 PM CT): H17 merged into dev as #3166; GPU coverage and visual review remain
+
+## H17 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+No browser check exists for what is left.
+
+Open: visual review in motion, and a phone for build cost.

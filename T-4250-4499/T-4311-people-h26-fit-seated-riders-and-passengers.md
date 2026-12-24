@@ -57,3 +57,11 @@ Merged into dev as kevinrhaas/chicago#3169 (squash f4c330a3). At the phone level
 Found, not fixed (needs the owner's eye): every rider sits 1.9–7.1 cm into the drawn saddle leather; the stirrup tread passes 1.9–5.7 cm into the sole; Mr. Glessner sits up to 17.4 cm under the cab cushion top. Also open: no rider figure is drawn while mounting or dismounting, the Brougham corners need a browser, and GPU, device and visual review.
 
 **Released 2026-12-23** (claim of run 12/21/2026, 9:03:49 PM CT): H26 merged into dev as #3169; seat sink, stirrup tread and visual review remain
+
+## H26 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+Not run here.
+
+Open: saddle sink, stirrup and cab cushion need Kevin's eye, then code; the Brougham corners need a look in the browser.

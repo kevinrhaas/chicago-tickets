@@ -69,3 +69,11 @@ Merged into dev as kevinrhaas/chicago#3171 (squash 46967645). Two people walking
 Still open: the 1871 crowd parties walking together (only outings of two keep a shared pace), personal space unchanged, and the 60 s visual review.
 
 **Released 2026-12-23** (claim of run 12/21/2026, 11:29:52 PM CT): H37 merged into dev as #3171; crowd parties walking together and visual review remain
+
+## H37 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+Not run here.
+
+Open: 1871 parties walking together needs code; the 60 s review needs a person.

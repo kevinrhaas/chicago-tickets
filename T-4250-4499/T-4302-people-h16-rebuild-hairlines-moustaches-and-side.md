@@ -55,3 +55,11 @@ Merged into dev as kevinrhaas/chicago#3165 (squash cd738db6). Each facial card n
 Still open: the 1812 hairline's hard cap edge is in front on up to 80 % of the hairline (needs a visual decision, H17 owns hair budgets); backlight, fibre highlights, edge crawl in a 10 s pan, motion views and on-device review.
 
 **Released 2026-12-21** (claim of run 12/21/2026, 9:03:49 PM CT): H16 merged into dev as #3165; 1812 hairline edge, backlight and device review remain
+
+## H16 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+No browser check exists for what is left.
+
+Open: the 1812 hairline edge needs Kevin's visual decision; backlight and edge crawl need a person.

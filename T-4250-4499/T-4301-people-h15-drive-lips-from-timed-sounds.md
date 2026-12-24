@@ -60,3 +60,11 @@ PR [#3162](https://github.com/kevinrhaas/chicago/pull/3162) merged into dev (squ
 - On-device display latency, before/after evidence and visual review.
 
 **Released 2026-12-21** (claim of run 12/21/2026, 9:03:49 PM CT): H15 timed visemes merged to dev (#3162); real-line alignment, lip drawing and visual review open
+
+## H15 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+Not run here: no recorded line has phoneme timings yet.
+
+Open: align three voiced stops and wire the lips (code), then visual review.

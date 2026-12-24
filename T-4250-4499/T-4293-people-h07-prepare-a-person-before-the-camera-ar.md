@@ -65,3 +65,11 @@ Merged into dev as kevinrhaas/chicago#3200 (squash 8880d9d6). Jaunts now feed th
 Still open: Mac and weak-PC reruns, the in-world timeout path, device memory against the 925/1275 MB ceilings, before/after views in motion, door occlusion (H36).
 
 **Released 2026-12-23** (claim of run 12/21/2026, 11:29:30 PM CT): H07 tours feed merged into dev as #3200; hardware reruns and views remain
+
+## H07 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+**Prairie passes, 1871 does not.** Prairie warm walk, three 62 s runs at Full: after the first 5 s, 712 of 712 person-seconds inside 20 m were at the requested detail and none were stand-ins. Everyone was first ready at 5.5, 3.0 and 4.0 s; queue p95 was 11, 7 and 7. In 1871 on the deployed dev site, after the fire at Clark and Washington, seconds 20 to 40 averaged 0.3 whole street walkers inside 20 m against 14.3 still drawn as coarse crowd bodies, 4.3 of those waiting for their figure. Local build counters over the same view show 83 cancelled builds and 25 still queued, which suggests builds are dropped before they finish; the cause is not confirmed. `probe_roam_people_1871.mjs` always reports 0 whole figures there because it does not count street walkers, so that tool needs a fix too.
+
+Open: 1871 readiness needs code. Real speech timing, the timeout path, device memory and a weak PC were not tested.

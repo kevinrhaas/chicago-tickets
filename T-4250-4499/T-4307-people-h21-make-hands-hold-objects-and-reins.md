@@ -76,3 +76,11 @@ Merged into dev as kevinrhaas/chicago#3202 (squash 75d0e2ab). Riders no longer d
 Still open: tools are still far from the palm-contact standard (palm error up to 47 mm, fingers off the handle, inverted palms on the axe and pestle, finger joints jumping up to 111° per frame on a hold switch), reported with --strict; fixing it changes how every tool looks, so it needs a look decision. Also open: before/after views and visual review.
 
 **Released 2026-12-23** (claim of run 12/21/2026, 11:29:35 PM CT): H21 rein release merged into dev as #3202; tool palm contact needs a look decision
+
+## H21 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+No browser check exists for rein or tool contact. The task strips in H32 drew every tool without a page error, which says nothing about grip.
+
+Open: tool palm contact needs Kevin's look decision and then code; reins need visual review.

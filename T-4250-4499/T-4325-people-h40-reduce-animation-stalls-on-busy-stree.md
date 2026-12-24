@@ -137,3 +137,11 @@ Merged into dev as kevinrhaas/chicago#3209. On current dev the long steps were t
 Still open: the 3 ms p95 people CPU target (skeleton pass still ~6–7 ms, mostly matrix updates and three's internals); allocations in the walking-arm section; the once-per-parse source step in pinned human-skin.js; flame graphs on the reference route and real hardware.
 
 **Released 2026-12-24** (claim of run 12/23/2026, 10:50:13 PM CT): H40 sliced height and hair room merged into dev as #3209; 3 ms p95 and hardware timing remain
+
+## H40 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+**Fails.** People CPU p95 from `timingReport()` over 60 s at Full, against 3 ms: Prairie 5.3 ms, Fort 17.3 ms, 1871 fire 11.2 ms, Lake at Canal 0.1 ms. At the Fort the skeleton pass alone averaged 7.0 ms. The part that passes: no people build turn went over 50 ms on any route; the longest people frame was 35.4 ms. Flame graphs were not taken.
+
+Open: needs code.

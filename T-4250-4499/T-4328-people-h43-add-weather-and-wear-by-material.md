@@ -55,3 +55,11 @@ Merged into dev as kevinrhaas/chicago#3167 (squash e96d931c). Each built figure 
 Still open: filming one worker and one passerby at 3 and 10 m on a GPU, before/after views in motion, device memory and frame time. Crowd figures past about 28 m and drivers still take the town's single wetness, so a person handed between crowd and built figure in rain can change shade; shelter under awnings is not modelled.
 
 **Released 2026-12-21** (claim of run 12/21/2026, 9:03:49 PM CT): H43 merged into dev as #3167; GPU views and crowd-figure wetness remain
+
+## H43 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+Not run here.
+
+Open: crowd-figure wetness needs code; the wet and dry film needs a person.

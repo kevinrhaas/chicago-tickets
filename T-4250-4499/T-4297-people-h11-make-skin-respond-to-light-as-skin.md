@@ -47,3 +47,11 @@ H11 inherits procedural pores, scatter, sheen and roughness from PR [#1748](http
 After H09 and H10, calibrate albedo, micro-normal, thickness, diffusion and ear transmission. Compare face, neck, hands and ears in overcast, backlight and lamplight across ages and complexions. Check jaw seams, wax sheen, fixed shadows and H05 cost.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h11--t-4297) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H11 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+Not run here.
+
+Open: needs the skin calibration (code), then visual review.

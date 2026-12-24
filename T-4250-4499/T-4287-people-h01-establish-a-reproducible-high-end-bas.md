@@ -73,3 +73,11 @@ The M5 Max Metal run for [#2978](https://github.com/kevinrhaas/chicago/pull/2978
 Repeat on quiet hardware against updated dev, with a separate presentation trace and a supported 4K60 display. Supply one baseline to H05, H40, H41 and H42.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h01--t-4287) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H01 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+**Fails.** One 60 s pass per route, 2560×1440 buffer at 120 Hz, fixed pacing. Submission interval p95 / p99 in ms, Full then Ultra: Prairie 17.0 / 25.0, 24.8 / 25.1; Lake at Canal 16.7 / 17.6, 16.8 / 17.6; Fort 50.0 / 58.3, 56.7 / 66.7; 1871 fire at the Court House 50.0 / 66.6, 50.0 / 58.4. No route meets 9 / 12.5. Only one pass each, since the target is missed by a wide margin.
+
+Open: needs faster frames (code), then three passes per route, a quiet machine and a 4K60 display.

@@ -81,3 +81,11 @@ Still open:
 - Prerequisites T-4291, T-4302 and T-4309 remain open.
 
 **Released 2026-12-24** (claim of run 12/24/2026, 12:21:14 AM CT): H39 opt-in rim and lace edge switches merged to dev (#3217); hardware pans still open
+
+## H39 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+Not run: the repo has no GPU pan or flicker check for the three edge switches, and this Mac has no 4K display.
+
+Open: a hardware pan tool (code), then Kevin's decision on turning the switches on.

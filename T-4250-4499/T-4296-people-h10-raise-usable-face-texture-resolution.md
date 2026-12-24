@@ -47,3 +47,11 @@ H10 inherits PRs [#2355](https://github.com/kevinrhaas/chicago/pull/2355) and [#
 After H06 and H08, qualify licensed originals, isolate hair and brows, and measure usable source texels per output pixel at 1.5 m. Require at least 1 across central features or document exceptions. Reverse light and inspect mips, bleed, repeated brows and baked glints.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h10--t-4296) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H10 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+Not run here.
+
+Open: needs the high-resolution face work (code and assets).

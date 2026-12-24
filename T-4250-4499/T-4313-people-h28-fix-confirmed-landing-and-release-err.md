@@ -88,3 +88,11 @@ Still open (Node evidence only, so not closed):
 - Corners of other shapes (gentle bends, winding paths) are only partly weighed by `cornerW`; only the 90° corner is gated.
 
 **Released 2026-12-24** (claim of run 12/21/2026, 11:29:48 PM CT): Corner landing merged into dev (#3201); browser and phone replay still to do
+
+## H28 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+`qa_human_landing.mjs --check` **passes** on current dev: 18 straight and 18 corner walks within 10 mm drift, 5 mm p95 penetration and 10 mm sweeps. This is a CPU check. The slow browser replay was not judged.
+
+Open: slow replay needs a person, and a phone.

@@ -70,3 +70,11 @@ Merged into dev as kevinrhaas/chicago#3214. Bare-wall entrances in 1812 and 1835
 Still open: 1904's two bare entrances (fronts inside geometry) and 1904 doors up steps keep the old fade; castmates first built at their mark in sight (H07); hands on the handle and the leaf's look; visual review of the bare-wall quad (Wolf Point's log bulge, something 1.5 m out at a Tremont House jamb) and a possible liberty record; device runs.
 
 **Released 2026-12-24** (claim of run 12/24/2026, 12:21:10 AM CT): H36 bare-wall and crowd doorways merged into dev as #3214; visual review and 1904 steps remain
+
+## H36 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+`test_people_door_cycles.mjs` **passes** on current dev (Node). The door cycles were not recorded in the browser.
+
+Open: the doorway look needs a person; 1904 step doors need code; a phone.

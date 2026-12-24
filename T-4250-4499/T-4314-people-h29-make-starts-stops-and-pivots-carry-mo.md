@@ -67,3 +67,11 @@ PR [#3116](https://github.com/kevinrhaas/chicago/pull/3116) (draft, not merged) 
 **Released 2026-12-21** (claim of run 12/20/2026, 5:05:31 PM CT): H29 left unmerged (gait floor needs a heel-strike change); progress recorded
 
 **Update · 2026-12-22:** PR #3116 landed on dev through Kevin's batch PR #3156 (merge commit 121fde8e, merged by Kevin). The batch adds an estimated flatter heel strike for early walkers through age seven and scales the small-shoe check to leg length, which addresses the toddler and footShape notes above.
+
+## H29 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+**Status correction:** this is no longer held. The head of #3116 (35205c88) is an ancestor of dev, through #3156. `qa_people_momentum.mjs --check` **passes** on current dev: 63 of 63 replays (45, 90 and 180 degree turns, door stops, false starts, redirects and interruptions, three bodies, 30, 60 and 120 Hz) with no planted spin, double step or pose jump, endpoints within 5 cm. This is a CPU check.
+
+Open: how starts, stops and turns look needs a person, and a phone.

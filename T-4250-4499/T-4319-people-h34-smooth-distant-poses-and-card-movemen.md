@@ -70,3 +70,11 @@ Merged into dev as kevinrhaas/chicago#3213. Seated far people: on Full, the shar
 Still open: on Light and Balanced a seated far person is still a standing body sunk to the hip; figures seated by a clip (drivers on a box); loads drawn past 260 m; the 4K pan and follow on real hardware with before and after footage.
 
 **Released 2026-12-24** (claim of run 12/24/2026, 12:21:06 AM CT): H34 seated far poses merged into dev as #3213; hardware pans and lower tiers remain
+
+## H34 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+Not run: this Mac has no 4K display, and the repo has no pan-and-follow check.
+
+Open: the 4K pan, and seated far people on Light and Balanced (code).

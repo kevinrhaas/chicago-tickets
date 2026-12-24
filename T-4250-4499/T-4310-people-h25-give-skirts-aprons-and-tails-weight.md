@@ -69,3 +69,11 @@ Merged into dev as kevinrhaas/chicago#3203 (squash 2b570533). The 1812 Potawatom
 Still open: the coachman's underarm with the arms raised sideways (236 mm² at LOD0, bound 8 mm²) needs corrective shapes rebuilt in the GLB; no GPU or device run; views in motion and visual review.
 
 **Released 2026-12-24** (claim of run 12/21/2026, 11:29:44 PM CT): H25 breechcloth merged into dev as #3203; coachman underarm needs a GLB rebuild
+
+## H25 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+Not run here.
+
+Open: the coachman's underarm needs a GLB rebuild, then visual review.

@@ -70,3 +70,11 @@ Recorded in the baseline, not fixed (follow-up candidates): axe or hoe 4–13 cm
 Still open: a real browser run of the classes with evidence, matched before/after views in motion.
 
 **Released 2026-12-24** (claim of run 12/24/2026, 12:21:21 AM CT): H44 prop and grip contact checks merged into dev as #3215; browser run with evidence remains
+
+## H44 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+**The browser run now exists, and it does not repeat.** 301 runs across 1812, 1835, 1871 and 1904 on Metal, no page errors. The classifier reported 861 pose, 469 contact, 15 timing and 1 churn error. Three identical runs of glessner-household-tour stops 1 and 2 gave 6, 1 and 1 pose errors at stop 1 and 0, 0 and 1 at stop 2, with different digests, so browser counts are not yet a stable measure. Likely real because it recurs at the same size across many people: the 1904 maids' right little finger stepping about 41° in one frame, 231 times in the saved 1904 runs. The CPU baseline already lists it and puts it down to the held brush's grip. The CPU ratchet and injected-defect tests pass.
+
+Open: the browser recorder needs to be made repeatable (code), the maid's finger fixed, and views in motion.

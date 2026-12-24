@@ -53,3 +53,11 @@ After H12, test target priority by activity and speaker during two-person dialog
 Merged into dev as kevinrhaas/chicago#3168 (squash 8b846e72). Looks now aim at the other person's live eyes and follow them as they move (was a fixed 1.6 m point, missing a child by up to 28°). Eye speed is capped at saccade speed, holds last at least 0.35 s, darting and head back-and-forth are gone, nearby blinks no longer start in step, and bystanders watch a passing visitor 23–26 % of the time (was 53–73 %). Node measurements: worst holds 0.91° dialogue, 2.57° passing visitor, 2.07° group of four; peak eye speed 612°/s. New gated test test_human_gaze_scenes.
 
 Still open: the 30 s visual review in motion, before/after footage, device and lower-tier checks. H12 eye seating was not merged when these were measured.
+
+## H13 Mac check · 2026-12-24
+
+MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24).
+
+No browser check exists for what is left.
+
+Open: the 30 s review in motion needs a person, and a phone.
