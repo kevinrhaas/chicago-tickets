@@ -1,7 +1,7 @@
 ---
 id: T-4307
 title: People H21 — Make hands hold objects and reins
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/21/2026, 11:29:35 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-22T05:29:36.232Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -74,3 +74,5 @@ PR [#3129](https://github.com/kevinrhaas/chicago/pull/3129) merged into dev (squ
 Merged into dev as kevinrhaas/chicago#3202 (squash 75d0e2ab). Riders no longer drop the reins in one frame when they get down: over 0.9 s the hands open and each rein slides out past the fingertips onto the horse's neck, and the rider stays up until it is let go. Tool hands no longer jump 57–595 mm in one frame when work is let go; they ease out with the body. New gated test_tool_grip; test_rein_grip extended.
 
 Still open: tools are still far from the palm-contact standard (palm error up to 47 mm, fingers off the handle, inverted palms on the axe and pestle, finger joints jumping up to 111° per frame on a hold switch), reported with --strict; fixing it changes how every tool looks, so it needs a look decision. Also open: before/after views and visual review.
+
+**Released 2026-12-23** (claim of run 12/21/2026, 11:29:35 PM CT): H21 rein release merged into dev as #3202; tool palm contact needs a look decision
