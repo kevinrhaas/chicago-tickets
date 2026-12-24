@@ -89,3 +89,13 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 Not run here beyond the general motion audit.
 
 Open: walkers falling in step needs code; views in motion and a phone.
+
+## H31 progress · 2026-12-24 (each grown person's own step)
+
+PR [#3235](https://github.com/kevinrhaas/chicago/pull/3235) into dev. Cloud work: code, Node tests and SwiftShader films; no device run. [Evidence](https://github.com/kevinrhaas/chicago-evidence/tree/ac97309d1361d63dbe997283d09f472887a575c9/evidence/people-gait-step-T-4316-2026-12-24).
+
+- **Own step:** each grown person's step is drawn once from their id (x0.96-1.04 at the same pace). Cadence spread in a rank set off together widens from SD 3.3-4.3 to 4.6-5.8 steps/min. Gait bench: ten set off together 1 → 0 pairs in step, crowd of 40 5 → 2 (now gated).
+- **In the town** heights already spread cadence: same-beat pairs were at chance on dev and stay there. The "walkers stay in step" item was a bench effect (fixed heights).
+- **First step from standing** is lifted no higher than the cycle's deepest swing knee: toddler 71-76 → 68 deg in the bench (16 ids); small in the town walk (65-69 → 65-67).
+- **Children keep their age's step**: with their own, a boy going down Kimball's stoop brushes a nosing up to 69 mm for a frame (dev 20-46 mm by id; gate 50). Logged on T-4315.
+- Still open: children's own step (waits on the stair-descent swing), device review.

@@ -92,3 +92,7 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 Not run here beyond the general motion audit.
 
 Open: Pullman's mark and the 1812 runner framing need in-app review; views in motion and a phone.
+
+## Finding from T-4316 · 2026-12-24
+
+Sweeping `qa_human_ground_trace.mjs` over walker ids (the instance id with `#0`-`#7` appended; 3 grown bodies × 4 fixtures, dev `8a8d672fc`): going down Kimball's stoop a planted heel can land inside the riser behind it, 146 mm for five frames at impact (private `#7` on dev; John Glessner `#2` and Mary Reynolds `#2` on the 1871 plank edge, 164 mm, with a 4 % step of their own). And a child's swinging shoe going down the stoop brushes a nosing for a frame by 20-46 mm on dev depending on id, up to 69 mm with a step moved 4 %. The gate passes because each body is traced at one pinned id. [Evidence](https://github.com/kevinrhaas/chicago-evidence/tree/ac97309d1361d63dbe997283d09f472887a575c9/evidence/people-gait-step-T-4316-2026-12-24) (Limits).
