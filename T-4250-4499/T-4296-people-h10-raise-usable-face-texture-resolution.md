@@ -55,3 +55,39 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 Not run here.
 
 Open: needs the high-resolution face work (code and assets).
+
+## H10 progress · 2026-12-24 (close-up tiles)
+
+PR [#3251](https://github.com/kevinrhaas/chicago/pull/3251) into dev. Cloud work: code, bake, Node test and software-renderer pictures; no device run. [Evidence: files, settings, readings](https://github.com/kevinrhaas/chicago-evidence/tree/bfe530059d7d0fe6156acb74c20691101fc6f23e/evidence/T-4296).
+
+- **Finding:** no larger originals exist. The 256 px page tile lays about 760 texels a metre across eyes and mouth; the portraits hold a median 1,017 px a metre. The tile, not the photograph, was the limit.
+- **Built:** each face baked again through the library's pinned recipe at 512 px (`closeups/<id>.webp`, 408 files, 3.0 MB), tone-matched to its page tile so nothing shifts when it arrives. Shown only while a head is drawn at 608 px a metre or more: one close-up on a phone, four on a capable computer. Lower tiers and every identity are unchanged; no library was re-pinned.
+- **Insufficient inputs (marked, no file):** William W. Kimball (437 px a metre) and two children's reference faces.
+- **At 1.5 m** (`photo_face_closeups.py --report`, faces with one usable source texel per drawn pixel, before → after): phone and desktops to 1080p 410-411 → the same (already met); high-density laptop at starting sharpness 0 → 320; at High 0 → 10; 4K 0 → 8. Above about 1,000 px a metre the portraits themselves run out.
+- **Still open:** real originals for the faces the sources limit, T-4294 (H08), a run on a real graphics card and a phone in hand.
+
+**Before (left) and after (right), 0.7 m, laptop sharpness**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/bfe530059d7d0fe6156acb74c20691101fc6f23e/evidence/T-4296/t07.png?raw=true" width=820>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/bfe530059d7d0fe6156acb74c20691101fc6f23e/evidence/T-4296/eye.png?raw=true" width=820>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/bfe530059d7d0fe6156acb74c20691101fc6f23e/evidence/T-4296/lip.png?raw=true" width=820>
+
+**Light reversed (9 AM, sun behind him)**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/bfe530059d7d0fe6156acb74c20691101fc6f23e/evidence/T-4296/m07.png?raw=true" width=820>
+
+**Walking round him, 0.8 m**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/bfe530059d7d0fe6156acb74c20691101fc6f23e/evidence/T-4296/trn.png?raw=true" width=820>
+
+**The ticket's 1.5 m, same screen**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/bfe530059d7d0fe6156acb74c20691101fc6f23e/evidence/T-4296/t15.png?raw=true" width=820>
+
+**Your own person's picture, and a phone at 0.5 m**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/bfe530059d7d0fe6156acb74c20691101fc6f23e/evidence/T-4296/pt.png?raw=true" width=600>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/bfe530059d7d0fe6156acb74c20691101fc6f23e/evidence/T-4296/p05.png?raw=true" width=600>
