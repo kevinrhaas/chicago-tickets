@@ -63,3 +63,17 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 Not run here.
 
 Open: crowd-figure wetness needs code; the wet and dry film needs a person.
+
+## H43 crowd figures · 2026-12-24
+
+kevinrhaas/chicago#3249 (draft into dev): the crowd's middle bodies and cards now share each person's own garment weather with the figure built up close, so nobody changes shade at the hand-over (measured gap 81.1/255 before, 1.6/255 after). Coachmen's livery weathers; closed-carriage passengers stay dry. 1835, before / after, dry then rain:
+
+Phone (390×780):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/0228fac7c4c326d41bf03b5604200812870170bd/evidence/T-4328/p-zoom.png?raw=true" width=640>
+
+Desktop (1280×800):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/0228fac7c4c326d41bf03b5604200812870170bd/evidence/T-4328/d-zoom.png?raw=true" width=640>
+
+Left over: awnings don't shelter, traffic-cards teams take no weather, phone GPU cost unmeasured, the middle bodies show damp as colour, not gloss.
