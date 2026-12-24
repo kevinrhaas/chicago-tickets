@@ -64,3 +64,18 @@ PR [#3128](https://github.com/kevinrhaas/chicago/pull/3128) merged into dev (squ
 - Prerequisites T-4291, T-4302 and T-4309 are still open.
 
 **Released 2026-12-21** (claim of run 12/20/2026, 9:12:37 PM CT): H39 opt-in filtered hair edge merged to dev (#3128); hardware pans still open
+
+## H39 progress · 2026-12-24
+
+Merged to dev in #3217 (squash ed61fac7). Cloud work only: a flicker model and gated Node test (`test_human_thin_edge.mjs`); no GPU reading.
+
+- **Rims:** opt-in `?rimedge=filtered` draws a spectacle wire narrower than 1 px at 1 px with matching opacity. Model: excess tracked flicker down 96.2 % at 1440p and 78.3 % at 4K.
+- **Lace:** opt-in `?laceedge=filtered` widens the lace net and flower edges to the pixel footprint. Model: down 76.3 % at 1440p and 77.3 % at 4K. fabric.js is not edited, so the Charles coat pin holds.
+- **Fingers:** measured, no switch. A finger is several pixels wide at every framing; the thin part is the gap between fingers. 4x multisampling already removes about three quarters of their flicker.
+- Both switches are off by default, so visitors see no change. No changed case flickers more; static error never rises by more than 0.005.
+
+Still open:
+- Real-hardware pans at 1440p and 4K with matched before/after captures. The defaults stay off until then.
+- A real lace-trimmed gown under the lace switch was not run in Node.
+- Fingers would need a temporal resolve (not attempted).
+- Prerequisites T-4291, T-4302 and T-4309 remain open.

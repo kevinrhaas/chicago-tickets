@@ -64,3 +64,18 @@ PR [#3127](https://github.com/kevinrhaas/chicago/pull/3127) merged into dev (squ
 - Load does not yet change cadence, step length or free-arm swing; slope is not used; step width is not varied; the garrison's musket is not passed as a load.
 
 **Released 2026-12-21** (claim of run 12/20/2026, 9:12:25 PM CT): H31 bearing and load lean merged to dev (#3127); visual review still open
+
+## H31 progress · 2026-12-24
+
+Merged to dev in #3212 (squash 4593bd43). Cloud work only: code, CPU measurements and a gated Node test (`test_human_bearing.mjs`); no visual or device review.
+
+- **Load and the walk:** the walk now takes the carried load as a share of body mass. Stride shortens, cadence rises, chosen pace drops (more with a weight in one hand) and the base widens. Glessner at 1.3 m/s: 108 steps a minute empty-handed, 109 with a bucket; own pace 1.36 / 1.34 (featherbed) / 1.32 m/s (bucket).
+- **Free arm:** swings less under a load (at least 0.7 of normal) and is held out against a one-handed weight: 21.1° to 18.3° swing, 8.9° further out.
+- **Slope:** read off the ground walked (every 0.1 m over the last metre; rises steeper than 0.5 count as level). 10 % uphill: 1.36 to 1.25 m/s, stride ×0.909, chest 2.5° forward, eyes level; downhill chest 1.5° back. Kerbs and stairs read as level.
+- **Step width:** drawn once per person, ×0.8 to ×1.2 of the base.
+- **Musket:** the garrison's musket is now a load (4.6 kg shouldered, 1.5 kg at the order).
+
+Still open:
+- Walkers who set off together at near-equal cadence can stay in step (5 of 39 pairs in a crowd of 40). A per-person step length fixes it but exposes two existing faults first: a heel held 15.7 mm above the 1871 plank edge, and a pelvis jump of up to 11 mm when a run stops in flight. Both need fixing, or phase-swept fixtures, first.
+- No child reference for loaded walking. Sizes are reconstructed from published directions.
+- No before/after video in motion and no device run.
