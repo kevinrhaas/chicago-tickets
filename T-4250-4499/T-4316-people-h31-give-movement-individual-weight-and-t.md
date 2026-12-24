@@ -1,7 +1,7 @@
 ---
 id: T-4316
 title: People H31 — Give movement individual weight and timing
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/24/2026, 12:37:28 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-24T18:37:30.535Z
 decision: null
 decision_answer: null
 ---
