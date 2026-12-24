@@ -68,3 +68,23 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 `test_human_emotion_runtime.mjs` **passes** on Metal, which was the check waiting for a browser.
 
 Open: Kevin's decision on the expression memory budget, viseme wiring (code) and visual review.
+
+## H14 completion · 2026-12-24
+
+PR [#3230](https://github.com/kevinrhaas/chicago/pull/3230) into dev. A talking mouth's own lips (`human-mouth.js` `lips`: its syllables, a voice's level, or a reviewed timed line through `mouth.articulate(pose)`) now drive Full's articulated lip fields whenever no `speak()` is set. That closes the viseme wiring for H15. Talk alone never takes the six symmetric fields.
+
+**Memory decision** (taken under Kevin's 2026-12-24 "do whatever you think is the best option"): Ultra holds four articulated heads in 96 MiB (`PEOPLE_ULTRA.expressions`; four lod0 heads measure 73 to 90 MiB). Full keeps 32 MiB: four expressive heads, two of them articulated. Balanced, Light and phones are unchanged.
+
+Before (left) and after (right), desktop Full, talking through neutral, greeting, smile, concentration and surprise:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/123539a74c0ecc275057107b3fa548d9428288e7/evidence/T-4300/k1.png?raw=true" width=400> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/123539a74c0ecc275057107b3fa548d9428288e7/evidence/T-4300/j1.png?raw=true" width=400>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/123539a74c0ecc275057107b3fa548d9428288e7/evidence/T-4300/k.gif?raw=true" width=480>
+
+Phone (Balanced), pixel-identical by design:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/123539a74c0ecc275057107b3fa548d9428288e7/evidence/T-4300/p1.png?raw=true" width=400>
+
+Evidence (build, route, settings, limits): [speech-lips-T-4300-2026-12-24](https://github.com/kevinrhaas/chicago-evidence/tree/123539a74c0ecc275057107b3fa548d9428288e7/evidence/speech-lips-T-4300-2026-12-24). The tests are `test_human_face_articulation.mjs` sections 6 and 7 (six heads by syllables, level and timed line: gums hidden by at least 1.93 mm, lips 3.14 mm in front of the teeth and 0.93 mm apart, exact restore; Ultra four articulated heads) and `test_human_mouth.mjs` (pose to lips, lips lifecycle).
+
+Limits: the shots use bare assets (no photo faces) under SwiftShader. Timed lips appear in the town only once H15 aligns and reviews three real voiced stops.
