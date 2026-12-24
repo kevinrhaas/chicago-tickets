@@ -1,7 +1,7 @@
 ---
 id: T-4328
 title: People H43 — Add weather and wear by material
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/24/2026, 1:53:28 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-24T19:53:30.326Z
 decision: null
 decision_answer: null
 ---
