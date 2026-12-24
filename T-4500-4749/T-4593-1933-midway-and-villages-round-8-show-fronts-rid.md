@@ -1,7 +1,7 @@
 ---
 id: T-4593
 title: 1933 Midway and villages round 8: show fronts, rides, Paris, Belgian Village, lit signs
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-24
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/24/2026, 2:20:10 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-24T20:20:11.722Z
 decision: null
 decision_answer: null
 ---
