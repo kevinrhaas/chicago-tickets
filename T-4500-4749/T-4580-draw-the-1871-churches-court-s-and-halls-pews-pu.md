@@ -48,3 +48,32 @@ own those years' pieces.
 - A phone keeps the procedural models; the GLBs are hosted, not in the site.
 - Interiors tests and the gate green; pictures before and after (Second Presbyterian, St. Michael's, the
   Court House, the Chamber of Commerce).
+
+**Completion note (2026-12-24, PR #3237).** Six pieces drawn from AI-made references (marked reconstructed,
+liberty L-1871-church-hall-pieces-4580) and placed wherever 1871's walkable rooms seat these kinds: walnut
+pews with scroll ends at the Second Presbyterian Church, Gothic oak pews at St. Michael's and the Court
+House, the Second Presbyterian pulpit, lecture-room benches, the judge's bench and Board of Trade
+president's desk, and the long tables of the court, the session room, the Exchange and the trades. Pews,
+benches and tables keep their carved ends at their own size and stretch only their plain middle to fill
+runs of 2.4 to 7.2 m (`glb.run`). Phones keep the procedural models; the GLBs are hosted on R2. Before on
+the left, after on the right:
+
+![Second Presbyterian pews](https://github.com/kevinrhaas/chicago-evidence/blob/7ccb66cc5830fb7496e2d414c89055cef16c0110/evidence/T-4580/sp1.png?raw=true)
+
+![Second Presbyterian from the pulpit](https://github.com/kevinrhaas/chicago-evidence/blob/7ccb66cc5830fb7496e2d414c89055cef16c0110/evidence/T-4580/sp2.png?raw=true)
+
+![Second Presbyterian lecture room](https://github.com/kevinrhaas/chicago-evidence/blob/7ccb66cc5830fb7496e2d414c89055cef16c0110/evidence/T-4580/sp3.png?raw=true)
+
+![St. Michael's nave](https://github.com/kevinrhaas/chicago-evidence/blob/7ccb66cc5830fb7496e2d414c89055cef16c0110/evidence/T-4580/sm1.png?raw=true)
+
+![St. Michael's pews](https://github.com/kevinrhaas/chicago-evidence/blob/7ccb66cc5830fb7496e2d414c89055cef16c0110/evidence/T-4580/sm2.png?raw=true)
+
+![Court House circuit court](https://github.com/kevinrhaas/chicago-evidence/blob/7ccb66cc5830fb7496e2d414c89055cef16c0110/evidence/T-4580/ch1.png?raw=true)
+
+![Court House jury room](https://github.com/kevinrhaas/chicago-evidence/blob/7ccb66cc5830fb7496e2d414c89055cef16c0110/evidence/T-4580/ch2.png?raw=true)
+
+![Chamber of Commerce exchange](https://github.com/kevinrhaas/chicago-evidence/blob/7ccb66cc5830fb7496e2d414c89055cef16c0110/evidence/T-4580/cc1.png?raw=true)
+
+Leftovers: bunk, double_bunk, mess_table, arms_rack, globe and school_map stay procedural, because no 1871
+room places them yet (1871's schools, barracks and firehouses are not walkable). A stretched piece's middle
+carving stretches with it, so a pew with panelled ends reads best; the drawn pieces' backs are guessed.
