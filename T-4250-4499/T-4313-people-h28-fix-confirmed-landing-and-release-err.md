@@ -73,3 +73,16 @@ Merged into dev as PR [#3114](https://github.com/kevinrhaas/chicago/pull/3114) (
 - Slow replay in a real browser and phone, with matched before and after views, as the acceptance asks.
 
 **Released 2026-12-20** (claim of run 12/20/2026, 5:05:28 PM CT): H28 partial: #3114 merged (landing eased, straight walks within limits, gated); corner drift and slow-replay visual review remain
+
+## H28 progress · 2026-12-24
+
+Merged into dev as #3201 (squash c1dd4203), after dev's own two reds (tour approach #3218, maid hand #3219) were fixed.
+
+- Corner landings: the landing spot and the shoe's heading are held in the world from 0.85 of the swing and settled from 0.95, only at corners (weight `cornerW` from the body's turn rate, the walk's skew from its heading, fading over 2 s). Straight walks, stairs and steady curves are dev's path (`cornerW` 0).
+- Worst landing sweep on the 90° corner route: 4.4 mm (59.8 mm before). Worst corner stance drift 8.4 mm against the 10 mm limit (child, 120 Hz). p95 penetration ≤ 2.5 mm. The old 8 mm proximity window flags 5 segments, all false positives (motion under the limit).
+- `qa_human_landing.mjs --check` now gates 18 straight and 18 corner CPU walks.
+- Passed locally on the final head: qa_human_landing --check, motion_reference_compare --check, qa_people_motion_cpu --check, test_tool_grip, test_human_stalls, test_tour_approach --quick; earlier on this branch: ground_trace (314), gait, bearing, test_motion_reference_compare, motion regression.
+
+Still open (Node evidence only, so not closed):
+- Slow replay in a real browser and on a phone; matched before/after clips for a human look (`node tools/qa_human_landing.mjs --out DIR` writes the report and replay links).
+- Corners of other shapes (gentle bends, winding paths) are only partly weighed by `cornerW`; only the 90° corner is gated.
