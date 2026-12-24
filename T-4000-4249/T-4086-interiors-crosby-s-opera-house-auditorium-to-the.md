@@ -1,7 +1,7 @@
 ---
 id: T-4086
 title: 1871 interiors — match Crosby’s auditorium to the 1866 engraving
-state: open
+state: claimed
 epic: TOWN
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-07
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/24/2026, 2:55:06 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-24T20:55:08.342Z
 decision: null
 decision_answer: null
 ---
