@@ -272,3 +272,4 @@ T-4604 — 1933 history group round 9: Fort Dearborn, the Lincoln group, Wigwam,
 T-4605 — 1933 lake shore and Sky Ride round 9: beach, sea wall, lake side of the island, towers, stations, rocket cars
 T-4606 — 1933 walks and Go to round 9: every named walk passable, every stand facing a front
 T-4607 — 1933 people round 9: the crowd reads as 1933, not 1900
+T-4608 — 1933 planting and grounds round 9: beds, hedges, lawns, trees and seats across the fair
