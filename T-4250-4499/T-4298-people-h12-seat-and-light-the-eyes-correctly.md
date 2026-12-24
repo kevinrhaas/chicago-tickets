@@ -1,7 +1,7 @@
 ---
 id: T-4298
 title: People H12 — Seat and light the eyes correctly
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/21/2026, 9:03:49 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-22T03:03:50.168Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4298,T-4303,T-4311
 ---
 
 ## H12 · Seat and light the eyes correctly
@@ -54,3 +53,5 @@ After H09, verify physical lid contact, tear line, iris depth, clipping, leaks, 
 Merged into dev as kevinrhaas/chicago#3170 (squash d35f7c4a), with the three photo-face review libraries re-pinned to the new human-skin.js. Shut lids now overlap by 0.2 mm and sit outside each fitted eye globe, so no sample of the eye shows between shut lids from nine views at 1, 3, 8 and 12 m on any of the 74 near-level heads (was 839 samples). New gated test_human_eye_seat (152 figures). Lashes, spectacles and hats clear the eye in geometry.
 
 Still open: at full gaze the open margin overlaps the iris by up to 0.71 mm (needs the varied rest lids reshaped), up to 9 oblique samples show the folded lid's inner skin, pupils in shade, catchlights, tear line, and before/after views at 1 m and 3 m for human review.
+
+**Released 2026-12-23** (claim of run 12/21/2026, 9:03:49 PM CT): H12 merged into dev as #3170; open-lid iris overlap and GPU eye review remain
