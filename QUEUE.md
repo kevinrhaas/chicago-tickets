@@ -162,7 +162,6 @@ T-4301 — People H15 — Drive lips from timed sounds
 T-4302 — People H16 — Rebuild hairlines, moustaches and sideburns
 # Body, hands, costume materials and transitions
 T-4306 — People H20 — Improve shoulders, wrists and weight-bearing joints
-T-4307 — People H21 — Make hands hold objects and reins
 T-4308 — People H22 — Correct collars, cuffs, ties and apron edges
 T-4309 — People H24 — Differentiate wool, cotton, silk, felt and leather
 T-4313 — People H28 — Fix confirmed landing and release errors

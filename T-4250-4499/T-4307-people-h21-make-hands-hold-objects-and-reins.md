@@ -1,7 +1,7 @@
 ---
 id: T-4307
 title: People H21 — Make hands hold objects and reins
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-24
 pr: 3246
 claimed_by: run 12/24/2026, 12:37:06 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-24T23:32:35Z
 claimed_run: People stream hands H21 12/24
 claimed_at: 2026-12-24T18:37:07.930Z
 decision: null
