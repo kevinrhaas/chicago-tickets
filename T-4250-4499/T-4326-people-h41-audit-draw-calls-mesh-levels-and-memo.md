@@ -1,7 +1,7 @@
 ---
 id: T-4326
 title: People H41 — Audit draw calls, mesh levels and memory
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/24/2026, 12:21:17 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-24T06:21:18.390Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -72,3 +72,5 @@ Still open (Node evidence only, so not closed):
 - Whether the ~81 MiB per lap of re-upload churn after PARK_S is acceptable on phones (device measurement and an owner decision).
 - Lowering the driver and Bardwell LOD3 garments (needs a GLB rebuild and a fit review).
 - GPU time per level and 1871 phone/shared memory in a real browser; matched before and after views in motion.
+
+**Released 2026-12-24** (claim of run 12/24/2026, 12:21:17 AM CT): Geometry sharing merged into dev (#3216); phone churn decision and browser checks still to do
