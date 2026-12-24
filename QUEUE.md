@@ -249,3 +249,4 @@ T-4577 — 1871 stables, lofts and works furnished with drawn pieces (stalls, fe
 T-4578 — 1871 house furniture drawn from the collection: beds, bureaus, washstands, tables, clock, range, sink
 T-4579 — Open the 1835 houses to walk into from the street and furnish them with drawn 1835 pieces
 T-4580 — Draw the 1871 churches', court's and halls' pews, pulpit, benches and long tables
+T-4581 — Draw period patterns on carpets, rugs, curtains, covers, coverlets, prints and shades
