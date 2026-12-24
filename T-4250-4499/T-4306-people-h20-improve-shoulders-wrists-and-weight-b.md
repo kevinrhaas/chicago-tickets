@@ -1,7 +1,7 @@
 ---
 id: T-4306
 title: People H20 — Improve shoulders, wrists and weight-bearing joints
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/24/2026, 2:37:09 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-24T20:37:10.535Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -89,3 +89,14 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 `test_human_joints.mjs` **passes** on current dev (140 rigs, 1,120 poses). The upload-release timing question was not rerun.
 
 Open: shoulder, knee, hip and elbow correctives need an asset rebuild. The wrist layer itself is on dev through #3156.
+
+## H20 progress · 2026-12-24 (shoulder in a reach overhead)
+
+PR [#3245](https://github.com/kevinrhaas/chicago/pull/3245) into dev: `human-joints.js` `ROLL` spreads an upper arm's turn about its own line down a straight arm (shoulder keeps 20 %, elbow 35 %, wrist 45 %; fades as the elbow bends 15→45°, as the forearm already carries its own turn, and near a half turn). Hands kept exactly (1e-5 mm), elbow joint unmoved, no bone/weight/point change.
+
+- `test_human_joints.mjs`, 35 bodies × 4 levels, reach overhead in front: shoulder p05 0.309 → 0.751 (min 0.228 → 0.745); elbow 0.997 → 0.898; wrist 1.000 → 0.855; spiked skin edges 700 → 32. Town arm layers at LOD0: 560 arms, worst joint better on 29, worse on 3 (≤ 0.0048). New rules + self-test in the test.
+- Dressed before/after (desktop + phone, SwiftShader): [evidence/T-4306](https://github.com/kevinrhaas/chicago-evidence/tree/8552a0a91329325ee543cfc0abe838b9a71ea82b/evidence/T-4306).
+
+Still open (unchanged): knees and hips in a kneel or sit (p05 0.71–0.73), the folded elbow crease, chest–arm skin in a lift, the crotch seam. These need pose-space correctives baked with the assets. No device/GPU run.
+
+**Released 2026-12-24** (claim of run 12/24/2026, 2:37:09 PM CT): shoulder-overhead pass in PR #3245 (merge thread lands it); knees/hips/elbow crease need asset correctives, left open
