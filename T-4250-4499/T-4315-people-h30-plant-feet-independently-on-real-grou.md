@@ -1,7 +1,7 @@
 ---
 id: T-4315
 title: People H30 — Plant feet independently on real ground
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/23/2026, 10:49:58 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-24T04:49:59.345Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -82,3 +82,5 @@ Merged into dev as kevinrhaas/chicago#3210. Feet now stay on the ground at landi
 test_human_ground_trace now covers cross-slope, worst-frame stance (≤10 mm) and swing (≤50 mm), standing soles and deck hands (314 checks).
 
 Still open: Pullman's staged mark, the 1812 runner framing, the far crowd as seen in the app, walking on a moving deck (no figure does yet), views in motion and device review.
+
+**Released 2026-12-24** (claim of run 12/23/2026, 10:49:58 PM CT): H30 landing, standing and deck feet merged into dev as #3210; staged marks and views remain
