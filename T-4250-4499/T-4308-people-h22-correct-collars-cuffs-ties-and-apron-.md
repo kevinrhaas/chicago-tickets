@@ -1,7 +1,7 @@
 ---
 id: T-4308
 title: People H22 — Correct collars, cuffs, ties and apron edges
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/21/2026, 11:29:39 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-22T05:29:40.549Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -66,3 +66,5 @@ Merged into dev as [#3131](https://github.com/kevinrhaas/chicago/pull/3131) (squ
 Merged into dev as kevinrhaas/chicago#3205 (squash 696842ca). Fixed in code (human-collar.js hangFromNeck and new LAYERS rows; human-drape.js SEWN_ON): John Glessner's four-in-hand no longer crosses his lapel facings on a reach (49% → 0% at LOD0), Peck's rolled collar stays on his waistcoat (0% at LOD0/1, 4% at LOD2 against 5%), and Peck's collar points and Patrick's neckerchief follow the garment under them. Some other reductions come from a measurement fix in test_human_neckwear_motion.mjs (each ray keeps the body part nearest at rest), not from code.
 
 Still open: John's collar creases on a turn, Mary's strap-frill creases, the bib over the bodice at LOD1 and lifting at LOD2, the striped-sleeve fix (needs the Charles coat re-admitted), and matched views in motion with a person's review.
+
+**Released 2026-12-24** (claim of run 12/21/2026, 11:29:39 PM CT): H22 neckwear fixes merged into dev as #3205; creases, bib and views in motion remain
