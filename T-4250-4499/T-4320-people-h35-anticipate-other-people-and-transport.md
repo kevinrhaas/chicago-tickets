@@ -1,7 +1,7 @@
 ---
 id: T-4320
 title: People H35 — Anticipate other people and transport
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/23/2026, 10:50:07 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-24T04:50:08.553Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -70,3 +70,5 @@ Merged into dev as PR [#3118](https://github.com/kevinrhaas/chicago/pull/3118) (
 Merged into dev as kevinrhaas/chicago#3211. Three of the seven failing crossings are fixed in human-spacing.js: the sideways step looks half a second ahead (not a whole second), the applied step can go as far as the chosen way round, and a walker held by a passing wagon turns in place before stepping aside. test_people_anticipation's ceiling drops from 2 overlaps / 1 stand-off / 5 skates in 7 crossings to 1 / 0 / 4 in 4. A --from flag runs 100 other crossings ungated: on 200 others dev has 38 with an event, this branch 31.
 
 Still open: #63 (two walkers enter the barracks doorway from both sides; the test doesn't play the one-way door rule), #41 and #89 (a walker reverses a turn round a talking group), #96 (a corner at a run; the test doesn't brake for corners). Whether waiting 5 s or more for a slow wagon should count as a stand-off is the owner's call (asked Kevin). Views in motion on browser and phone.
+
+**Released 2026-12-24** (claim of run 12/23/2026, 10:50:07 PM CT): H35 three crossings fixed, merged into dev as #3211; four crossings and views remain
