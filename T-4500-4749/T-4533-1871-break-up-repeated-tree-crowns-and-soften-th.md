@@ -1,7 +1,7 @@
 ---
 id: T-4533
 title: 1871: Break up repeated tree crowns and soften the Seminary lot edge
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-22
 closed: null
-pr: null
+pr: 3250
 claimed_by: run 12/24/2026, 12:11:10 PM CT
 blocked_on: null
 needs_bake: false
