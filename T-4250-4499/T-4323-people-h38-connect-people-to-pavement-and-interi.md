@@ -1,7 +1,7 @@
 ---
 id: T-4323
 title: People H38 — Connect people to pavement and interiors
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/23/2026, 10:50:10 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-24T04:50:11.534Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -73,3 +73,5 @@ For the outdoor leg of the Palmer route above, follow the same walker on a sunli
 Merged into dev as kevinrhaas/chicago#3207. On the 1871 fire night, whole street figures now take the same fire glow as crowd figures (new figure-glow.js shared by crowd.js and humans.js), so a walker no longer darkens by up to 68% when the crowd hands them to a whole figure inside 28 m and brightens again past 40 m. Days and other nights are unchanged. Gated by test_figure_glow_h38. No memory added.
 
 Still open: contact shadows past 30 m and for the crowd (needs a new far contact-shadow element, a look decision that adds draws); goods carried by whole walkers still miss the glow; near teams and horses against their far cards; views in motion, the hair and hat hardware look and the photographic Palmer and 1871 routes.
+
+**Released 2026-12-24** (claim of run 12/23/2026, 10:50:10 PM CT): H38 fire glow merged into dev as #3207; far contact shadows and views remain
