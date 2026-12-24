@@ -1,7 +1,7 @@
 ---
 id: T-4294
 title: People H08 — Prove a close-up head and outfit together
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-15
 closed: null
-pr: null
+pr: 3256
 claimed_by: run 12/24/2026, 1:53:33 PM CT
 blocked_on: null
 needs_bake: true
@@ -55,3 +55,27 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 Not run here: the John and Mary pair has not been built.
 
 Open: Blender and code work, then a blind review.
+
+## H08 candidate · 2026-12-24 (web scene, behind `?closeup=h08`)
+
+PR [#3256](https://github.com/kevinrhaas/chicago/pull/3256) into dev. Cloud work: code, Node test and software-renderer (SwiftShader) pictures; no device run. [Evidence, rig outputs and blind pairs](https://github.com/kevinrhaas/chicago-evidence/tree/260a785b61b25e673cad9b5d550e08dbe325e681/evidence/T-4294).
+
+- **Built (John J. Glessner and Mary Reynolds, detail levels 0 and 1 only):** lash line and socket shade baked per vertex from the lid edges; hair roots speckled into the scalp; hair cap tinted to the strand cards (Mary's lighter cap read as dark bars); hairline and nape broken into strand ends; standing collars eased onto the neck and layered over the bodice (John's neck cut through his collar). Without the switch nothing changes; lower tiers and identities untouched.
+- **Rig:** `tools/closeup_pair_h08.mjs`: talking and turntable, 1.5 and 3 m, sun and shade, desktop and phone, plus ten blind A/B pairs (answer key in `answer/key.json`).
+- **Still open:** the owner's blind preference (8 of 10); the Blender side (no Blender in the cloud); moustache roots and shoulder edges; a run on a real graphics card and a phone in hand. At the town's 72 degree lens the change is subtle.
+
+**Before (top) and after (bottom), detail lens, 1.5 m, sun**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/260a785b61b25e673cad9b5d550e08dbe325e681/evidence/T-4294/md.png?raw=true" width=640>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/260a785b61b25e673cad9b5d550e08dbe325e681/evidence/T-4294/jd.png?raw=true" width=640>
+
+**Phone, town lens, sun**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/260a785b61b25e673cad9b5d550e08dbe325e681/evidence/T-4294/mp.png?raw=true" width=300> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/260a785b61b25e673cad9b5d550e08dbe325e681/evidence/T-4294/jp.png?raw=true" width=300>
+
+**Turntable and talking**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/260a785b61b25e673cad9b5d550e08dbe325e681/evidence/T-4294/mt.png?raw=true" width=820>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/260a785b61b25e673cad9b5d550e08dbe325e681/evidence/T-4294/jk.png?raw=true" width=820>
