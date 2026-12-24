@@ -245,6 +245,7 @@ T-4573 — 1933 South Side round 7: block interiors, alleys, front walks, storef
 T-4574 — 1933 fair landmarks round 7: North Entrance pylons, Chrysler, Sky Ride bases, Central Station, Hall of Science court
 T-4575 — 1933 fair life round 7: Midway bustle, vendors, 23rd St arrivals, lagoon boats, Midway lights at night, phone crowd
 T-4589 — 1933 vehicles round 8: lot cars close up on phones, drivers and passengers as people, glazed windows
+T-4590 — 1933 north approach round 8: North Entrance from the spawn, Central Station arcade, Grant Park trees, rail yards, viaducts
 T-4576 — 1893 fidelity sweep, round 3: ten areas of the fair in parallel
 T-4577 — 1871 stables, lofts and works furnished with drawn pieces (stalls, feed boxes, carriage, racks, work tables, furnace)
 T-4578 — 1871 house furniture drawn from the collection: beds, bureaus, washstands, tables, clock, range, sink
