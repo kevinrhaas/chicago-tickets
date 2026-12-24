@@ -1,7 +1,7 @@
 ---
 id: T-4320
 title: People H35 — Anticipate other people and transport
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/24/2026, 12:29:22 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-24T18:29:22.943Z
 decision: null
 decision_answer: null
 ---
