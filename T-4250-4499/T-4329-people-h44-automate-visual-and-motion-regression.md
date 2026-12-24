@@ -1,7 +1,7 @@
 ---
 id: T-4329
 title: People H44 — Automate visual and motion regression checks
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/24/2026, 12:21:21 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-24T06:21:22.109Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -68,3 +68,5 @@ Merged into dev as kevinrhaas/chicago#3215. Contact checks now cover carried pro
 Recorded in the baseline, not fixed (follow-up candidates): axe or hoe 4–13 cm inside the coat skirts on the first 3 frames; the maid's right little finger snapping 41° on the brush; her right forearm flipping 44–156° then stepping 8–11° with the shouldered broom; her right hand stepping 11° twice with the pail at 120 Hz.
 
 Still open: a real browser run of the classes with evidence, matched before/after views in motion.
+
+**Released 2026-12-24** (claim of run 12/24/2026, 12:21:21 AM CT): H44 prop and grip contact checks merged into dev as #3215; browser run with evidence remains
