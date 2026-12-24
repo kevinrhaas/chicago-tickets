@@ -1,7 +1,7 @@
 ---
 id: T-4589
 title: 1933 vehicles round 8: lot cars close up on phones, drivers and passengers as people, glazed windows
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-24
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/24/2026, 2:19:53 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-24T20:19:54.915Z
 decision: null
 decision_answer: null
 ---
