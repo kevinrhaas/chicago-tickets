@@ -58,3 +58,17 @@ Preserve the garment fit. Measure GPU time and upload reuse before changing the 
 **Still open:** share identical immutable geometry in `createHumanAssets` (index, uv, skinIndex, skinWeight). Decide whether the re-upload churn is acceptable on phones. Lower the driver and Bardwell LOD3 garments through a new admitted retention recipe that keeps the fit. Measure GPU time per level in a real browser. The ledger does not run the cloth, variation, hair or hat passes.
 
 **Released 2026-12-19** (claim of run 12/19/2026, 7:51:56 PM CT): Measurement half merged in PR #3090; geometry sharing, LOD3 garment reduction and in-browser GPU timing remain
+
+## H41 progress · 2026-12-24
+
+Merged into dev as #3216 (squash 40cb762c), after dev's own two reds (tour approach #3218, maid hand #3219) were fixed.
+
+- Figures' identical geometry streams (index, uv, skinIndex, skinWeight) are now shared across sources once a source is parsed and worked as cloth (`renderers/web/js/human-shared-geometry.js`). Positions, normals and morph targets stay per source. Every figure reads the same bytes as before.
+- `human-variation.js` is unchanged from dev (the historical photo-face library pins it). Varied copies are tracked in `human-shared-geometry.js` instead (`sourcesOf`, `noteVariedCopies`, `variedCopiesOf`, `forgetVariedCopies`).
+- Upload ledger, 35 figures, 10 laps, full tier: identical geometry held twice 2,768 / 15.07 MiB → 511 / 3.52 MiB; resident 201.52 → 189.96 MiB; uploads per lap 99.30 → 87.39 MiB. Balanced and light drop too (5.6 and 3.2 MiB). 0 stale bindings, 0 MiB resident after everyone is let go. The duplicates left are normals, a few positions and one morph set.
+- Passed locally on the final head: test_human_upload_ledger, test_human_preparation_memory, test_human_cloth_worker, test_photo_appearance, test_scene_persons_table, test_human_stalls, test_human_lod_park, qa_people_motion_cpu --check, qa_human_landing --check.
+
+Still open (Node evidence only, so not closed):
+- Whether the ~81 MiB per lap of re-upload churn after PARK_S is acceptable on phones (device measurement and an owner decision).
+- Lowering the driver and Bardwell LOD3 garments (needs a GLB rebuild and a fit review).
+- GPU time per level and 1871 phone/shared memory in a real browser; matched before and after views in motion.
