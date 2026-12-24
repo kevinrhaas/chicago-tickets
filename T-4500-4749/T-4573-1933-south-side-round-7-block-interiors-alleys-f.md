@@ -1,7 +1,7 @@
 ---
 id: T-4573
 title: 1933 South Side round 7: block interiors, alleys, front walks, storefronts, lit windows and street lamps, people
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3238
 claimed_by: run 12/24/2026, 11:50:29 AM CT
 blocked_on: null
 needs_bake: false
