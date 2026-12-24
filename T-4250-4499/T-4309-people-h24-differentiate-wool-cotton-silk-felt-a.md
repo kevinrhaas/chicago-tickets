@@ -68,3 +68,42 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 Not run here.
 
 Open: two people have to tell the swatches apart.
+
+## H24 progress · 2026-12-24 (leather, deerskin, silk)
+
+Draft PR [#3236](https://github.com/kevinrhaas/chicago/pull/3236) into dev. After #3164 leather was the weakest of the five: black boots drew as plastic with one white blob, brown shoes and moccasins as flat clay, silk had no lustre, and a garment a record calls deerskin or silk was drawn as its body's cloth.
+
+- fabric.js, same one cloth program: shoes, boots, belts and crossbelts take a hide (pebbled grain, creases where the foot bends placed by each shoe's own length, toe scuffs, polish from the material's roughness); moccasins and buckskin are matt with a nap; silk hats, neck and lapel silks, finery silks and dresses recorded as silk take a brighter highlight that moves with the light.
+- `wearCloths` reads the dress record, so "deerskin leggings" or a "silk dress" is drawn as that on any body. Aprons, blankets and breechcloths keep their own cloth.
+- Felt, straw, wool, linen and cotton draw as before. No new texture, geometry or program. Charles coat re-pinned.
+- test_fabric.mjs and test_fabric_swatches.mjs extended. QA tool: `tools/qa_fabric_t4309.mjs` (any recorded person, any part of their dress, any sun bearing, either tree).
+
+Before and after, desktop. Boots and shoes (1812 officer, 1904 gentleman, coachman on a dusty day, 1812 private):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1fff4bc444b30a9b3fedc95fec37c68048a755aa/evidence/T-4309/boots.png?raw=true" width=900>
+
+Moccasins and a settler's work shoes:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1fff4bc444b30a9b3fedc95fec37c68048a755aa/evidence/T-4309/mocc.png?raw=true" width=900>
+
+A voyageur whose record names deerskin:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1fff4bc444b30a9b3fedc95fec37c68048a755aa/evidence/T-4309/deer.png?raw=true" width=900>
+
+An 1835 black silk dress and two 1904 silks:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1fff4bc444b30a9b3fedc95fec37c68048a755aa/evidence/T-4309/silk.png?raw=true" width=900>
+
+Hats and lapels (felt and straw meant to stay as they were):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1fff4bc444b30a9b3fedc95fec37c68048a755aa/evidence/T-4309/hat.png?raw=true" width=900>
+
+The sun swung round the figure, matched views:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1fff4bc444b30a9b3fedc95fec37c68048a755aa/evidence/T-4309/sun.png?raw=true" width=900>
+
+Before and after, phone (390 wide, Light detail):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1fff4bc444b30a9b3fedc95fec37c68048a755aa/evidence/T-4309/ph.png?raw=true" width=700>
+
+**Still open (needs eyes or a device):** two reviewers telling four of five materials apart under moving light, and a look on a real GPU; these pictures are from the cloud's software renderer. Leftovers, not filed: T-4328's dry-day dust greys a coachman's black boots and silk hat; boot and shoe shapes are still low-polygon; silk is found only where a record says "silk dress" or "silk gown" or the finery says silk.
