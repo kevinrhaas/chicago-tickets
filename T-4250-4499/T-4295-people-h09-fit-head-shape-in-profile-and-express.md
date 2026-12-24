@@ -63,3 +63,27 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 Not run here.
 
 Open: head refits, missing profiles and the child-boy jaw seam need a GLB rebuild, then visual review.
+
+## H09 progress · 2026-12-24, head fits against their portraits
+
+In review as kevinrhaas/chicago#3255. Front heads with every visible held feature within 3 % of head width: 3 → 10 of 29.
+
+- Most large misses were marks, not shape. Fifteen marks sit on moustaches or beards and are now flagged `hidden_by`: reported, never held to the bar. Pike's lower-face marks sat one feature low; Shipman's, Shortall's, McKinlock's, Kimball's and Lowden's chin marks sat off the chin. All re-read, old values kept under `reread.was`.
+- The reader's subnasale was held to the lip's hollow, about 3 mm below the foot of the nose; `fit_portrait_face.py nose_foot()` holds it to the right vertex and all 25 hand-marked faces are refitted.
+- All 29 person-card stills redrawn with today's faces (25 on dev predated the photo faces).
+
+Portrait · card still before · card still after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/cd8629f3b24bc1460763217abec3722b78868762/evidence/T-4295/c1.png?raw=true" width=900 alt="Cards 1">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/cd8629f3b24bc1460763217abec3722b78868762/evidence/T-4295/c2.png?raw=true" width=900 alt="Cards 2">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/cd8629f3b24bc1460763217abec3722b78868762/evidence/T-4295/c3.png?raw=true" width=900 alt="Cards 3">
+
+Mrs Pullman's card, desktop and phone (before left, after right):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/cd8629f3b24bc1460763217abec3722b78868762/evidence/T-4295/qd.png?raw=true" width=640 alt="Pullman desktop">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/cd8629f3b24bc1460763217abec3722b78868762/evidence/T-4295/qp.png?raw=true" width=400 alt="Pullman phone">
+
+Still open: 25 heads have no profile picture; Frances Glessner, Clark, Field, Keith, Mrs Field Jr, Buckingham and Shipman not re-read; ear and cheek volume. The new stills also show today's photographed faces drawing pale and Buckingham's and Otis's beards reduced to a patch, which this ticket did not change. [Evidence](https://github.com/kevinrhaas/chicago-evidence/blob/cd8629f3b24bc1460763217abec3722b78868762/evidence/head-fit-T-4295-2026-12-24/pass2/README.md).
