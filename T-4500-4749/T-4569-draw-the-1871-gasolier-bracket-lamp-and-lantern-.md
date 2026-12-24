@@ -1,7 +1,7 @@
 ---
 id: T-4569
 title: Draw the 1871 gasolier, bracket lamp and lantern from the furniture collection's pieces
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-24
-closed: null
+closed: 2026-12-24
 pr: 3225
 claimed_by: run 12/24/2026, 11:24:22 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-24T19:12:18Z
 claimed_run: null
 claimed_at: 2026-12-24T17:24:23.901Z
 decision: null
