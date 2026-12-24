@@ -21,6 +21,29 @@ decision: null
 decision_answer: null
 ---
 
-Open the 1835 houses to walk into from the street and furnish them with drawn 1835 pieces.
+Kevin, 2026-12-24 18:18Z (thread "Assess Tripo and AI 3D for higher fidelity"): "Keep at it and work 10
+streams in parallel"; on the card "Run these ten furniture streams in parallel, each with its own ticket?"
+he chose **"Run all ten"** (one ticket per stream, own thread and PR). This is stream 7, the 1835 pieces,
+which first needs the 1835 houses opened to walk into: today only 1871 and 1904 rooms can be entered from
+the street (`main.js` `landmarkInteriors`). Brief: project files `ai3d-pilot-2026-12-17/ten-streams/BRIEF.md`.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Scope.**
+- Open the 1835 town's buildings to walk into from the street the way T-4440 opened 1904's Prairie
+  houses: each building's rooms planned on the worker from its drawn outside
+  (`interiors/exteriors/1835.json`, `interiors/lib/early.mjs` / `compound.mjs`, T-4099/T-4108) with the
+  1835 room library, placed where `buildings.js` draws its model, prepared on approach, entered by its
+  street door, furnished and dressed from the period kit.
+- Draw the 1835 furniture kinds the 1835 rooms place that are still procedural (models.json kinds),
+  museum photograph first, AI-drawn reference marked reconstructed otherwise; TRELLIS.2 on the L4;
+  wired as `<kind>_d1835` pieces, hosted on the media host, never in the site.
+- Phones and the Light tier keep the procedural pieces. AGENTS.md's 1835 / Indigenous-history
+  constraint applies.
+
+**Acceptance.**
+- On a computer at 1835, walking to a house's front door prepares it; Interact opens the door; the
+  visitor walks in, through its rooms and up its stair, and out again; no page error.
+- `?interiors=0` leaves 1835 as before; 1871 and 1904 entries unchanged (their tests pass).
+- The 1835 rooms seen inside hold drawn 1835 pieces where one exists; new pieces sized true, seats
+  facing the room (`test_interiors_models.mjs`).
+- Site stays inside its 798 MB budget; source index inside its budget.
+- Before/after pictures (desktop and phone) in the PR and the completion note.
