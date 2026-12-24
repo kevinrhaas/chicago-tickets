@@ -63,3 +63,27 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 No browser check exists for what is left.
 
 Open: the 1812 hairline edge needs Kevin's visual decision; backlight and edge crawl need a person.
+
+## H16 completion · 2026-12-24
+
+PR [#3253](https://github.com/kevinrhaas/chicago/pull/3253) into dev. The hair edge thins strand by strand (cards root at cap mask .3, blurred-mask thinning, own seed so facial roots stay put), the crown cover stays on top, bald fringes get the scalp undercoat inside the fringe line only, and photographed moustaches grow 0.7 mm tapered bristles. In each desktop picture the top row is dev, the bottom row is the PR (temple, side, back, backlit).
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a475e9fe78df9f62fa5109eb3b69eadba357fd83/evidence/T-4302/dj.png?raw=true" width=640>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a475e9fe78df9f62fa5109eb3b69eadba357fd83/evidence/T-4302/dk.png?raw=true" width=640>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a475e9fe78df9f62fa5109eb3b69eadba357fd83/evidence/T-4302/dp.png?raw=true" width=640>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a475e9fe78df9f62fa5109eb3b69eadba357fd83/evidence/T-4302/do.png?raw=true" width=640>
+
+Phone 390x780 (temple before/after, side before/after):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a475e9fe78df9f62fa5109eb3b69eadba357fd83/evidence/T-4302/pj.png?raw=true" width=640>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a475e9fe78df9f62fa5109eb3b69eadba357fd83/evidence/T-4302/pk.png?raw=true" width=640>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a475e9fe78df9f62fa5109eb3b69eadba357fd83/evidence/T-4302/pp.png?raw=true" width=640>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/a475e9fe78df9f62fa5109eb3b69eadba357fd83/evidence/T-4302/po.png?raw=true" width=640>
+
+Open: brows on photo faces need a per-photo brow mask in the photo library build (rebuild + re-pin); backlight and edge crawl in a 10 s pan need a device look.
