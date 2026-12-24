@@ -240,3 +240,4 @@ T-4535 — 1871: Check the August fire alarm revisions against the October stree
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
 T-4569 — Draw the 1871 gasolier, bracket lamp and lantern from the furniture collection's pieces
 T-4570 — 1893 Columbian Fountain: round the sea horses, rowers, heralds and dolphins
+T-4571 — 1933 surfaces round 7: wall streaks, plaza crack lines, lit-glass patchwork, ballast, giant wood grain, flat roads
