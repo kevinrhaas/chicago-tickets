@@ -38,3 +38,28 @@ Each drawn once as an AI reference (reconstructed, not evidence), made 3D on the
 - A table oil lamp stands on a surface in furnished 1871 rooms, never in mid-air; its glass burns with it.
 - The gas wall bracket is drawn on its wall. A room's light changes only where a lamp moved onto its table.
 - Interiors tests and the gate green; pictures before and after; phones keep the rods and globes.
+
+## Progress, 2026-12-24: first change, PR 3259
+
+Draft PR https://github.com/kevinrhaas/chicago/pull/3259 into `dev`. The ticket stays open for the second change.
+
+Done in it:
+- Table kerosene lamps burn and are drawn on the table, bureau or washstand the furnishing set them on (150 buildings probed: 725 on a surface, 253 by a wall on a small bracket). One lamp to every 0.6 m of a surface.
+- Found on the way and fixed: a lamp set beside a light probe made night views that saw its room 3.5 stops too bright. Test added.
+- From a check on a real graphics card: lit glass of the drawn lamps no longer a flat white disc, unlit glass pale, rods and hooks in the fitting's metal.
+- Liberty `L-1871-table-lamps-4586`.
+
+Still to do (second change): the drawn table lamp and gas wall bracket pieces. Their reference pictures are drawn and cut out; the 3D request waited two hours in the GitHub Actions queue and was withdrawn, to be sent again after PR 3259 is in.
+
+Left out: the hanging kerosene lamp. Its second drawing came out wrong (burner above the shade), and the lamp kit has no hanging kerosene kind, so no rule for it is sourced.
+
+Before on the left, after on the right (21:00, lamps burning).
+
+Kitchen, the lamp on its table:
+![kitchen](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4586/kitchen-ba.jpg?raw=true)
+
+Upper chamber, the lamp on the washstand:
+![chamber](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4586/chamber-ba.jpg?raw=true)
+
+Gasolier, lit glass:
+![gasolier](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4586/gasolier-ba.jpg?raw=true)
