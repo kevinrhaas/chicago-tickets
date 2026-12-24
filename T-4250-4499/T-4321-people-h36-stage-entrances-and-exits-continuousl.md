@@ -62,3 +62,9 @@ Merged into dev as [#3113](https://github.com/kevinrhaas/chicago/pull/3113) (squ
 - Cast preload timing is not measured on a real device; the 1871 memory ceilings were not measured on device.
 
 **Released 2026-12-21** (claim of run 12/20/2026, 5:05:48 PM CT): H36 merged into dev as #3113; progress recorded; visual and hardware review still open
+
+## H36 progress · 2026-12-24
+
+Merged into dev as kevinrhaas/chicago#3214. Bare-wall entrances in 1812 and 1835 (no drawn door leaf) now open a dark doorway in the wall while someone passes, so people walk through instead of vanishing at the wall or appearing on the step (house-doors.js bareDoors/bareEntrance; the quad sits 8 cm in front of the wall line, measured against 31 walls). Distant crowd walkers now go in and out through plain doorways, bare-wall doorways and level 1812 hung doors, waiting until the door is open. test_people_door_cycles covers both: on dev it finds 137 defects in the new scenes, on this branch none (44 entries, 47 exits, 14 kinds of door).
+
+Still open: 1904's two bare entrances (fronts inside geometry) and 1904 doors up steps keep the old fade; castmates first built at their mark in sight (H07); hands on the handle and the leaf's look; visual review of the bare-wall quad (Wolf Point's log bulge, something 1.5 m out at a Tremont House jamb) and a possible liberty record; device runs.
