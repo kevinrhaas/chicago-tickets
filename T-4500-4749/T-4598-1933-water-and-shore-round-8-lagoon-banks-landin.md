@@ -1,7 +1,7 @@
 ---
 id: T-4598
 title: 1933 water and shore round 8: lagoon banks, landings, reflections, Sky Ride, lake front
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-24
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/24/2026, 2:20:32 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-24T20:20:33.369Z
 decision: null
 decision_answer: null
 ---
