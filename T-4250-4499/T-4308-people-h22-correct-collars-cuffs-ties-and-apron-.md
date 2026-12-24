@@ -76,3 +76,18 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 **Visible fault.** At the 1812 fort the soldiers' white crossbelts are torn into jagged edges at the shoulder, with the coat showing through, on two men near the camera at Full. See pictures/route-1812-full.jpg.
 
 Open: needs code, with the creases already listed, then visual review.
+
+## H22 progress · 2026-12-24 (collar under the jaw, strap frills)
+
+PR [#3241](https://github.com/kevinrhaas/chicago/pull/3241) into dev, separate from the crossbelt PR #3228. Code: human-collar.js `clearJaw` and `offHead`, human-trim.js `evenWeights`.
+
+- John Glessner's standing shirt collar ran up into the underside of his jaw, tearing a jagged edge. The collar's top now stops 3 mm under the jaw round the sides and back (up to 21 mm lower at LOD0, 346 points); the front stays as cut so the tie knot stays covered. Turn creases 42 → 43 with the head's weight moved to the neck.
+- Mary's apron strap frills took uneven bodice weights from point to point and crumpled on a raised arm or a reach. The weights are now evened along the strip: creases 83 → 30 at LOD0 and 57 → 19 at LOD1, through-share under 2%.
+
+Before (top) and after (bottom), desktop then phone:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/17cf8988275bd2285782be62a86cf127db790e24/evidence/T-4308/jd.png?raw=true" width=400> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/17cf8988275bd2285782be62a86cf127db790e24/evidence/T-4308/jp.png?raw=true" width=200>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/17cf8988275bd2285782be62a86cf127db790e24/evidence/T-4308/md.png?raw=true" width=400> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/17cf8988275bd2285782be62a86cf127db790e24/evidence/T-4308/mp.png?raw=true" width=200>
+
+Still open: John's collar at the far side of a wide turn and under the chin front; Mary's bib through-share at LOD1 (6%) and lift at LOD2 (27%); Kate's bib at LOD2; the striped sleeves (need the Charles coat re-admitted); a person's review of matched views in motion.
