@@ -80,3 +80,10 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 `qa_human_tasks_t3553.mjs` drew every task for two bodies on Metal with no page errors (360 stills). No one has judged the pictures.
 
 Open: far-card basket (code), views in motion and a phone.
+
+## H32 far card · 2026-12-24
+
+PR [#3229](https://github.com/kevinrhaas/chicago/pull/3229) into dev. The far card is no longer one picture per body. A dress that leaves slots out (the maid's set-down basket and cloth, dressSlots flag 2) draws from its own atlas row, the same body baked with those slots discarded (bake `uGone`). test_crowd_basket part D gates it (fails on dev). Before/after on WebGL, desktop and phone: [evidence](https://github.com/kevinrhaas/chicago-evidence/tree/25a695b45f3163b906bd45b3bb7953772bd666fc/evidence/T-4317) (`tools/qa_crowd_card_basket.mjs`).
+
+Open: views in motion on real hardware and a phone. Pre-existing, not new: a dark red patch at the maid card's waist, before and after (her belt colour through the card mask, by the look of it).
+
