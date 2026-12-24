@@ -273,3 +273,4 @@ T-4605 — 1933 lake shore and Sky Ride round 9: beach, sea wall, lake side of t
 T-4606 — 1933 walks and Go to round 9: every named walk passable, every stand facing a front
 T-4607 — 1933 people round 9: the crowd reads as 1933, not 1900
 T-4608 — 1933 planting and grounds round 9: beds, hedges, lawns, trees and seats across the fair
+T-4609 — 1933 phone cost round 9: what rounds 7 and 8 added, measured and trimmed
