@@ -1,7 +1,7 @@
 ---
 id: T-4295
 title: People H09 — Fit head shape in profile and expression
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/21/2026, 9:03:49 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-22T03:03:50.158Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4295,T-4298,T-4303,T-4311
 ---
 
 ## H09 · Fit head shape in profile and expression
@@ -54,3 +53,5 @@ After H08, measure eyes, nose, mouth and chin in front and both profiles against
 Merged into dev as kevinrhaas/chicago#3161 (squash f122e9d5). New tools/head_fit_views.mjs measures every fitted head's eyes, nose, mouth and chin against its documented views as a share of head width and writes data/humans/studies/head_fit_views_h09.json; new gated test_head_expression_seams.mjs poses all 35 bodies and 29 fitted faces at blink, smile and jaw-open. Findings: 25 of 29 heads are front-only and none has both profiles; in front only the two Stirlings are within 3 % as drawn (worst Otis chin 15.0 %). At level 0, child_boy_1812, child_boy_1904 and potawatomi_boy_1812 open a 1.62 mm seam under the jaw; it is pinned in KNOWN_SEAMS and needs a GLB rebuild.
 
 Still open: refitting the outlier heads, missing profiles, the child-boy jaw seam (GLB rebuild), ear and cheek volume, and visual review against portraits in motion.
+
+**Released 2026-12-23** (claim of run 12/21/2026, 9:03:49 PM CT): H09 merged into dev as #3161; outlier refits, missing profiles and the jaw-seam GLB rebuild remain
