@@ -1,7 +1,7 @@
 ---
 id: T-4599
 title: Draw the 1871 churches' altars, pulpit, altar rail, font and organ case in place of plain blocks
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-24
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/24/2026, 5:05:06 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-24T23:05:07.337Z
 decision: null
 decision_answer: null
 ---
