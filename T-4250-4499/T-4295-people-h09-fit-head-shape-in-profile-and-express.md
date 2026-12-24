@@ -48,3 +48,9 @@ H09 has six-view intake and fitted blinks from PR [#2478](https://github.com/kev
 After H08, measure eyes, nose, mouth and chin in front and both profiles against documented views within 3% of head width. Flag missing views. Review ear and cheek volume, asymmetry and seams during blink, smile and jaw opening.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h09--t-4295) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H09 progress · 2026-12-24
+
+Merged into dev as kevinrhaas/chicago#3161 (squash f122e9d5). New tools/head_fit_views.mjs measures every fitted head's eyes, nose, mouth and chin against its documented views as a share of head width and writes data/humans/studies/head_fit_views_h09.json; new gated test_head_expression_seams.mjs poses all 35 bodies and 29 fitted faces at blink, smile and jaw-open. Findings: 25 of 29 heads are front-only and none has both profiles; in front only the two Stirlings are within 3 % as drawn (worst Otis chin 15.0 %). At level 0, child_boy_1812, child_boy_1904 and potawatomi_boy_1812 open a 1.62 mm seam under the jaw; it is pinned in KNOWN_SEAMS and needs a GLB rebuild.
+
+Still open: refitting the outlier heads, missing profiles, the child-boy jaw seam (GLB rebuild), ear and cheek volume, and visual review against portraits in motion.

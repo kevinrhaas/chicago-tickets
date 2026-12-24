@@ -50,3 +50,9 @@ The [coarse sidesaddle check](https://github.com/kevinrhaas/chicago-evidence/tre
 Verify physical seat error within 15 mm and foot support through sit, board, ride and alight. Use H21 grips. Check astride clothing coverage, riding habit and Brougham corners from inside and outside.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h26--t-4311) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H26 progress · 2026-12-24
+
+Merged into dev as kevinrhaas/chicago#3169 (squash f4c330a3). At the phone level (lod2) the side-saddle riding habit now covers the raised thigh: 0 px of bare leg from five views at every pace for every side-saddle woman (Mary Flynn showed 52 px before). New gated test_seated_fit skins all 35 seatings on the real horse and tack: hips stay within 4.5 mm of their seat through walk, trot, canter and gallop, and feet stay on their treads.
+
+Found, not fixed (needs the owner's eye): every rider sits 1.9–7.1 cm into the drawn saddle leather; the stirrup tread passes 1.9–5.7 cm into the sole; Mr. Glessner sits up to 17.4 cm under the cab cushion top. Also open: no rider figure is drawn while mounting or dismounting, the Brougham corners need a browser, and GPU, device and visual review.

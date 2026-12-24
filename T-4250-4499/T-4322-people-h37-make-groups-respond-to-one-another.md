@@ -61,3 +61,9 @@ Merged into dev as [#3125](https://github.com/kevinrhaas/chicago/pull/3125) (squ
 - No new liberty entry was written (the PR cites L-human-life-3402).
 
 **Released 2026-12-21** (claim of run 12/20/2026, 9:12:31 PM CT): H37 merged into dev as #3125; progress recorded; visual review and group walking pace still open
+
+## H37 progress · 2026-12-24
+
+Merged into dev as kevinrhaas/chicago#3171 (squash 46967645). Two people walking out together now keep one pace side by side (new group-pace.js): apart by more than 0.6 m for 4 s of a 137 s walk, was 96 s. In 1835 and 1871, people talking at their doors now stand in groups of three to six (new street-knots.js): 243 groups in 1835 at 20:15 and 268 in 1871 on 8 Oct at 14:30, where there were none. New gated test_group_pace_knots.
+
+Still open: the 1871 crowd parties walking together (only outings of two keep a shared pace), personal space unchanged, and the 60 s visual review.

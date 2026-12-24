@@ -48,3 +48,9 @@ H17 builds on PRs [#2371](https://github.com/kevinrhaas/chicago/pull/2371), [#25
 Coordinate with H16 and H05 before integration. Scale by projected size, smooth budget transfers, and verify measured root drift within 2 mm, hat, ear and collar clearance, pause recovery and tied restraint on actual heads. Tip offset is distinct from root drift.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h17--t-4303) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H17 progress · 2026-12-24
+
+Merged into dev as kevinrhaas/chicago#3166 (squash 6a41d25e). Hair layers entering or leaving the near budget now blend over 0.15–0.25 s instead of switching in one frame (largest density step 16.6 points per frame at 60 Hz, was 100), teleports and pauses no longer snap the tips, and a new human-hair-room.js limits each card's sway to its own room from skin, collars and hats, so on 8 real heads cards cross them 0 times (was hundreds). New gated test_human_hair_transfer.
+
+Still open: GPU pixel coverage and density, before/after views in motion, Ultra or detail switches still let go in one frame by H05's design, neck animation against the collar, hat-band crossings (reported only), and the room's build cost on a phone.

@@ -48,3 +48,9 @@ H12 inherits corneal shading and pupil work from PRs [#1763](https://github.com/
 After H09, verify physical lid contact, tear line, iris depth, clipping, leaks, shaded pupils and moving-light catchlights at both distances. Include spectacles, lashes and hats. Blink weights alone cannot prove visual closure.
 
 [Evidence and tests](https://github.com/kevinrhaas/chicago-evidence/blob/c87c0c31f6daeacd92b8a115425b0f486f95d544/evidence/people-8c-2026-12-16/README.md#h12--t-4298) · [Shared checks](../PEOPLE-REALISM.md#shared-checks)
+
+## H12 progress · 2026-12-24
+
+Merged into dev as kevinrhaas/chicago#3170 (squash d35f7c4a), with the three photo-face review libraries re-pinned to the new human-skin.js. Shut lids now overlap by 0.2 mm and sit outside each fitted eye globe, so no sample of the eye shows between shut lids from nine views at 1, 3, 8 and 12 m on any of the 74 near-level heads (was 839 samples). New gated test_human_eye_seat (152 figures). Lashes, spectacles and hats clear the eye in geometry.
+
+Still open: at full gaze the open margin overlaps the iris by up to 0.71 mm (needs the varied rest lids reshaped), up to 9 oblique samples show the folded lid's inner skin, pupils in shade, catchlights, tear line, and before/after views at 1 m and 3 m for human review.
