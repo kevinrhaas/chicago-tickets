@@ -270,3 +270,4 @@ T-4602 — 1933 central mainland halls round 9: General Exhibits, Illinois Host 
 T-4603 — 1933 south end round 9: Home Planning, Johns-Manville, Air Show, Chrysler pool, rail exhibit trains
 T-4604 — 1933 history group round 9: Fort Dearborn, the Lincoln group, Wigwam, Sinclair rock
 T-4605 — 1933 lake shore and Sky Ride round 9: beach, sea wall, lake side of the island, towers, stations, rocket cars
+T-4606 — 1933 walks and Go to round 9: every named walk passable, every stand facing a front
