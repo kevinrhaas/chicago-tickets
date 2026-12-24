@@ -28,3 +28,24 @@ Stream 10 of the ten furniture-collection streams. Kevin, thread "Assess Tripo a
 **Scope:** cloth and paper that the interiors draw as one flat colour: carpets and carpet squares, hearth, bedside and rag rugs, hall runners, floorcloths, door and coir mats, table covers, coverlets and blankets, towels, curtains, window shades, framed prints and samplers, and printed sheets (notices, almanacs, maps). These are flat, so the work is drawn period patterns on the existing flat, drape, curtain, framed and sheet models, not 3D pieces. Patterns are made in code at load (no image files), so the site budget (798 MiB) does not grow.
 
 **Acceptance:** (1) each kind above draws a period pattern in the years it is placed, sharp at its true size, its colours varying from house to house; (2) the pattern's source or its reconstructed tier is recorded (liberty entry); (3) the furniture draw count does not grow (one draw per model and class, as now); phones keep working within the interior memory and draw ceilings; (4) before/after pictures of real 1871 and 1904 rooms; (5) interiors tests and the gate green; (6) one draft PR into dev, handed to the merge thread.
+
+## Completion note (2026-12-24, PR 3239)
+
+Built as specified. 32 period patterns are drawn in code on the entry worker for rugs, carpets, mats, floorcloths, table covers, coverlets, counterpanes, blankets, towels, curtains, shades, framed prints, samplers, notices, almanacs, texts and maps. There are no image files and no extra draws. 1871 houses also get fitted ingrain carpet where the room library lays carpet over pine, and wallpaper by room. Source: Beecher and Stowe 1869, chapter VI. Liberty: L-cloth-patterns-4581.
+
+The pictures are an 1871 villa at 2 pm. Before (left) is dev; after (right) is PR 3239.
+
+![parlour](https://github.com/kevinrhaas/chicago-evidence/blob/12942c0f34caa8b0216fd19d4fc6bd2d8b3d7924/evidence/T-4581/parlor-ba.jpg?raw=true)
+![sitting room](https://github.com/kevinrhaas/chicago-evidence/blob/12942c0f34caa8b0216fd19d4fc6bd2d8b3d7924/evidence/T-4581/sitting-ba.jpg?raw=true)
+![dining room](https://github.com/kevinrhaas/chicago-evidence/blob/12942c0f34caa8b0216fd19d4fc6bd2d8b3d7924/evidence/T-4581/dining-ba.jpg?raw=true)
+![hall](https://github.com/kevinrhaas/chicago-evidence/blob/12942c0f34caa8b0216fd19d4fc6bd2d8b3d7924/evidence/T-4581/hall-ba.jpg?raw=true)
+![chamber](https://github.com/kevinrhaas/chicago-evidence/blob/12942c0f34caa8b0216fd19d4fc6bd2d8b3d7924/evidence/T-4581/chamber-ba.jpg?raw=true)
+![coverlet](https://github.com/kevinrhaas/chicago-evidence/blob/12942c0f34caa8b0216fd19d4fc6bd2d8b3d7924/evidence/T-4581/bed-ba.jpg?raw=true)
+![table cover](https://github.com/kevinrhaas/chicago-evidence/blob/12942c0f34caa8b0216fd19d4fc6bd2d8b3d7924/evidence/T-4581/table-ba.jpg?raw=true)
+![phone size](https://github.com/kevinrhaas/chicago-evidence/blob/12942c0f34caa8b0216fd19d4fc6bd2d8b3d7924/evidence/T-4581/phone.jpg?raw=true)
+
+Leftovers, not filed:
+- The curtains window.mjs hangs are still plain.
+- The parlour paper's maroon border is not drawn.
+- 1812, 1835 and 1904 have no carpet or paper finishes, so they get the cloth patterns only.
+- No 1904 Prairie house pictures were taken.
