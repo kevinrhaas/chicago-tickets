@@ -60,3 +60,11 @@ Inject phase slip, contact, pose jumps, page churn, visible substitutions and ti
 **Still open:** a real browser run of the classes with evidence attached. Shoe slip is measured only on CPU walks. Contact covers bodies only, not props. Matched before and after views in motion and the evidence write-up are not done. The ratchet gates counts, not frames. Integration depends on T-4294.
 
 **Released 2026-12-20** (claim of run 12/19/2026, 7:51:42 PM CT): Classifier, fixtures and CPU ratchet merged in PR #3088; a browser run with evidence remains
+
+## H44 progress · 2026-12-24
+
+Merged into dev as kevinrhaas/chicago#3215. Contact checks now cover carried props as well as bodies: people_motion_classify.mjs has `prop` (a carried thing through its carrier's body or clothing) and `grip` (the thing leaving the hand: 3 frames over 2 cm from the fist, or one frame over 5 cm; thresholds proposed, not measured). Injected-defect fixtures catch each at the right frame. qa_people_motion_cpu --check adds five carrying walks at 30 and 120 Hz (maid with pail, brush and shouldered broom; Glessner with an axe; the 1812 private with a hoe). humans.js now places tools after the skirt is solved, so an axe or hoe no longer dips 1–5 cm into coat skirts each stride. The 5 old baseline pose errors were already fixed on dev by T-4456.
+
+Recorded in the baseline, not fixed (follow-up candidates): axe or hoe 4–13 cm inside the coat skirts on the first 3 frames; the maid's right little finger snapping 41° on the brush; her right forearm flipping 44–156° then stepping 8–11° with the shouldered broom; her right hand stepping 11° twice with the pail at 120 Hz.
+
+Still open: a real browser run of the classes with evidence, matched before/after views in motion.
