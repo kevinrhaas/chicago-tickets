@@ -1,7 +1,7 @@
 ---
 id: T-4303
 title: People H17 — Preserve hair under motion and hats
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/21/2026, 9:03:49 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-22T03:03:50.169Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4303,T-4311
 ---
 
 ## H17 · Preserve hair under motion and hats
@@ -54,3 +53,5 @@ Coordinate with H16 and H05 before integration. Scale by projected size, smooth 
 Merged into dev as kevinrhaas/chicago#3166 (squash 6a41d25e). Hair layers entering or leaving the near budget now blend over 0.15–0.25 s instead of switching in one frame (largest density step 16.6 points per frame at 60 Hz, was 100), teleports and pauses no longer snap the tips, and a new human-hair-room.js limits each card's sway to its own room from skin, collars and hats, so on 8 real heads cards cross them 0 times (was hundreds). New gated test_human_hair_transfer.
 
 Still open: GPU pixel coverage and density, before/after views in motion, Ultra or detail switches still let go in one frame by H05's design, neck animation against the collar, hat-band crossings (reported only), and the room's build cost on a phone.
+
+**Released 2026-12-23** (claim of run 12/21/2026, 9:03:49 PM CT): H17 merged into dev as #3166; GPU coverage and visual review remain

@@ -19,7 +19,6 @@ claimed_run: null
 claimed_at: 2026-12-22T03:03:50.169Z
 decision: null
 decision_answer: null
-group: T-4303,T-4311
 ---
 
 ## H26 · Fit seated riders and passengers
