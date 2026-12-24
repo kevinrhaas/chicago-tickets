@@ -1,7 +1,7 @@
 ---
 id: T-4575
 title: 1933 fair life round 7: Midway bustle, vendors, 23rd St arrivals, lagoon boats, Midway lights at night, phone crowd
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3238
 claimed_by: run 12/24/2026, 11:50:37 AM CT
 blocked_on: null
 needs_bake: false
