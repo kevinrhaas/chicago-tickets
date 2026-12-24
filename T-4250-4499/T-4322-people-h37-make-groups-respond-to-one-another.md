@@ -1,7 +1,7 @@
 ---
 id: T-4322
 title: People H37 — Make groups respond to one another
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/21/2026, 11:29:52 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-22T05:29:52.902Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -67,3 +67,5 @@ Merged into dev as [#3125](https://github.com/kevinrhaas/chicago/pull/3125) (squ
 Merged into dev as kevinrhaas/chicago#3171 (squash 46967645). Two people walking out together now keep one pace side by side (new group-pace.js): apart by more than 0.6 m for 4 s of a 137 s walk, was 96 s. In 1835 and 1871, people talking at their doors now stand in groups of three to six (new street-knots.js): 243 groups in 1835 at 20:15 and 268 in 1871 on 8 Oct at 14:30, where there were none. New gated test_group_pace_knots.
 
 Still open: the 1871 crowd parties walking together (only outings of two keep a shared pace), personal space unchanged, and the 60 s visual review.
+
+**Released 2026-12-23** (claim of run 12/21/2026, 11:29:52 PM CT): H37 merged into dev as #3171; crowd parties walking together and visual review remain
