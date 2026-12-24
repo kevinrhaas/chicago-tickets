@@ -129,3 +129,9 @@ On one quiet reference run, attribute long frames to skeleton, variation, cloth,
 **Still open:** browser flame graphs on the reference route. The 3 ms people CPU p95 at 60 Hz is not met: the skeleton pass alone is about 8 ms for 40 people in Node. Zero people tasks over 50 ms after warmup on real routes is unproven. Splitting `dressSkin` (up to ~26 ms) and the height measure (up to ~20 ms) remains, as do the allocations left in `human-actions` `apply()`. The shared-GLTF mutation found here is filed as T-4455.
 
 **Released 2026-12-20** (claim of run 12/19/2026, 7:51:53 PM CT): Timing, pooling and budgeted build turns merged in PR #3091; 3 ms p95 on reference hardware and flame graphs remain
+
+## H40 progress · 2026-12-24
+
+Merged into dev as kevinrhaas/chicago#3209. On current dev the long steps were the height measure (up to 34 ms) and the hair cards with their ear and collar room (up to 80 ms), not dressSkin (now up to ~14 ms). New human-height.js measures height in 4096-vertex slices (~4x faster, bit-identical to Box3.setFromObject on all 144 body levels); human-hair-room.js runs in steps; dressSkin and the eye fit each get their own build step; repeated bone-chain walks and reach cloning removed in human-actions.js. On the 40-person Node street: longest build step after warmup 8–21 ms (none over 50 ms), build preparation ~985 → 750 ms, skeleton pass median ~8.2 → 7.1 ms. Poses, morphs, IDs, heights, boxes and hair cards are bit-identical to dev. test_human_stalls gates the sliced height, a build digest and a 50 ms step ceiling.
+
+Still open: the 3 ms p95 people CPU target (skeleton pass still ~6–7 ms, mostly matrix updates and three's internals); allocations in the walking-arm section; the once-per-parse source step in pinned human-skin.js; flame graphs on the reference route and real hardware.
