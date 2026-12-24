@@ -35,3 +35,22 @@ the hanging lamp, came out as a hanging bowl with no lamp in it and is left out.
 - Each of the three is drawn in 1871 rooms that burn its lamp kind, its glass lit when the lamp burns.
 - A room's light is unchanged (the bake reads the same lamps); a phone keeps the rods and globes.
 - Interiors tests and the gate green; pictures before and after.
+
+**Completion note (2026-12-24, PR #3225).** Three pieces drawn where their lamp burns: a four-globe brass
+gasolier in gas houses' parlours, sitting rooms and dining rooms; a kerosene bracket lamp on the wall of
+back stores and upper rooms; a tin lantern on a hook in lofts, stables, warehouses and works floors. Their
+glass burns with the lamp and the room's light is unchanged. In 150 buildings probed, 1,703 lamps take a
+drawn piece and 39 keep their rods. Before on the left, after on the right:
+
+![gasolier](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4569/gasolier-ba.jpg?raw=true)
+
+![dining](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4569/dining-ba.jpg?raw=true)
+
+![bracket lamp](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4569/bracket-ba.jpg?raw=true)
+
+![lantern](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4569/lantern-ba.jpg?raw=true)
+
+![gasolier by day](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4569/gasolier-day-ba.jpg?raw=true)
+
+Leftovers: the hanging lamp came out as a hanging bowl with no lamp and was left out. The table oil lamp
+and the gas wall bracket keep their rods and shade (stream 1 of Kevin's ten, 2026-12-24).
