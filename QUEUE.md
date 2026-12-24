@@ -238,7 +238,6 @@ T-4534 — 1871: Check for visible detail changes on a continuous walk from Stat
 # --- EPICS — owner promotion before implementation.
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
 T-4586 — Draw the 1871 table oil lamp, gas wall bracket and hanging lamp from collection pieces
-T-4570 — 1893 Columbian Fountain: round the sea horses, rowers, heralds and dolphins
 T-4571 — 1933 surfaces round 7: wall streaks, plaza crack lines, lit-glass patchwork, ballast, giant wood grain, flat roads
 T-4572 — 1933 round shapes round 7: cars close up, IC coaches, Travel and Transport drum, Victory Monument, merry-go-round
 T-4573 — 1933 South Side round 7: block interiors, alleys, front walks, storefronts, lit windows and street lamps, people
