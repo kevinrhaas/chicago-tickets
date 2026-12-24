@@ -64,3 +64,9 @@ Merged into dev as PR [#3118](https://github.com/kevinrhaas/chicago/pull/3118) (
 - Matched before and after views in motion on a real browser and phone.
 
 **Released 2026-12-20** (claim of run 12/20/2026, 5:05:44 PM CT): H35 partial: #3118 merged (anticipation, 100-crossing test gated); 7 crossings still over limits; visual review remains
+
+## H35 progress · 2026-12-24
+
+Merged into dev as kevinrhaas/chicago#3211. Three of the seven failing crossings are fixed in human-spacing.js: the sideways step looks half a second ahead (not a whole second), the applied step can go as far as the chosen way round, and a walker held by a passing wagon turns in place before stepping aside. test_people_anticipation's ceiling drops from 2 overlaps / 1 stand-off / 5 skates in 7 crossings to 1 / 0 / 4 in 4. A --from flag runs 100 other crossings ungated: on 200 others dev has 38 with an event, this branch 31.
+
+Still open: #63 (two walkers enter the barracks doorway from both sides; the test doesn't play the one-way door rule), #41 and #89 (a walker reverses a turn round a talking group), #96 (a corner at a run; the test doesn't brake for corners). Whether waiting 5 s or more for a slow wagon should count as a stand-off is the owner's call (asked Kevin). Views in motion on browser and phone.
