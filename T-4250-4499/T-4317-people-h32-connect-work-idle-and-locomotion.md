@@ -1,7 +1,7 @@
 ---
 id: T-4317
 title: People H32 — Connect work, idle and locomotion
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/23/2026, 10:50:04 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-24T04:50:05.489Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -70,3 +70,5 @@ Merged into dev as PR [#3115](https://github.com/kevinrhaas/chicago/pull/3115) (
 Merged into dev as kevinrhaas/chicago#3208. The basket leftover (T-3553 P6) turned out to be the 1904 Prairie Avenue maids drawn on the errand body with the basket hidden: in the middle crowd tier (28–110 m) all ten carried a skin-coloured basket that vanished as they came close, and up close each held an empty fist out. The basket and its cloth are now "carried" pieces with their own points in the shared crowd body, a hidden carried piece is not drawn in the middle tier, and a whole figure whose dress hides the basket no longer takes the basket hold. Gated by test_crowd_basket (bake, hand on handle, 80 maid-and-season cases, boundary crossings both ways). The errand body gains 8 shared points; nothing per figure.
 
 Still open: the far card still shows the basket past 110 m (about 3 px); the maid's arm swing comes from the baked walk clip; views in motion and device review.
+
+**Released 2026-12-24** (claim of run 12/23/2026, 10:50:04 PM CT): H32 crowd basket merged into dev as #3208; far card and views remain
