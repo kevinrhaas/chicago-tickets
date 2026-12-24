@@ -64,3 +64,9 @@ Merged into dev as PR [#3115](https://github.com/kevinrhaas/chicago/pull/3115) (
 - Matched before and after views in motion on a real browser and phone, which the acceptance asks for.
 
 **Released 2026-12-20** (claim of run 12/20/2026, 5:05:38 PM CT): H32 partial: #3115 merged (all spans assigned, interruption test, 5 fixes); basket set-down and visual review remain
+
+## H32 progress · 2026-12-24
+
+Merged into dev as kevinrhaas/chicago#3208. The basket leftover (T-3553 P6) turned out to be the 1904 Prairie Avenue maids drawn on the errand body with the basket hidden: in the middle crowd tier (28–110 m) all ten carried a skin-coloured basket that vanished as they came close, and up close each held an empty fist out. The basket and its cloth are now "carried" pieces with their own points in the shared crowd body, a hidden carried piece is not drawn in the middle tier, and a whole figure whose dress hides the basket no longer takes the basket hold. Gated by test_crowd_basket (bake, hand on handle, 80 maid-and-season cases, boundary crossings both ways). The errand body gains 8 shared points; nothing per figure.
+
+Still open: the far card still shows the basket past 110 m (about 3 px); the maid's arm swing comes from the baked walk clip; views in motion and device review.
