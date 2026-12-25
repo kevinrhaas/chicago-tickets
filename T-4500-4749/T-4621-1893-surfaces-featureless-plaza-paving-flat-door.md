@@ -55,3 +55,33 @@ Camera: e 4990, n -11815, eye height, bearings 340°, 300°, 20°, 160°, pitch 
 **Acceptance:** Plazas show their real surface (gravel, macadam or plank as the sources say) with wear where crowds walk. Doors have panels and hardware, windows show glazing bars and some depth, and no wall sparkles at arm's length.
 
 The rest of this audit's tickets: T-4611, T-4612, T-4613, T-4614, T-4615, T-4616, T-4617, T-4618, T-4619, T-4620, T-4622, T-4623, T-4624, T-4625, T-4626, T-4627, T-4628, T-4629, T-4630, T-4631, T-4632.
+
+## Completion (2026-12-25, PR 3292)
+
+https://github.com/kevinrhaas/chicago/pull/3292
+
+**93-12, walls at arm's length.** The photographed surfaces are 512-pixel scans laid at real size. Within about a metre one scan pixel covered many screen pixels and its relief broke into sparkling facets. Up close the scan is now read smoothly, its relief falls away, and a fine grain takes its place. The Leather Building's wall and an Intramural trestle post (93-14: on today's dev the posts were already dark timber, and their fault was this same sparkle, not a brick stripe):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/4aea6b746bf966166e5dd105dd6ad9c19812b9b5/evidence/T-4621/01-walls-close.jpg?raw=true" width=840>
+
+**93-11, windows and doors.** The halls already had panelled doors, glazing bars and reveals. The flat windows were on the hotels, university halls, stands and smaller pieces: each is now a sash with a meeting rail or a grid of lights, a reveal, and a blind or curtains behind some. The drab rectangles that read as bricked-up openings are windows with the blind drawn. The halls' doors gain brass pulls on plates and three hinges. Hotel Ingram and a door of the Manufactures Building:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/4aea6b746bf966166e5dd105dd6ad9c19812b9b5/evidence/T-4621/02-windows-doors.jpg?raw=true" width=840>
+
+**93-07, the ground.** Asphalt, macadam and gravel show their aggregate at its own size, and the ground is darker and smoother in drifts where the crowd is thickest. The Midway's roadway and the streets take the macadam's stones and the same tread. No joints were added, because the Court's walks were jointless (T-4417). The Court of Honor, then the Midway's roadway:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/4aea6b746bf966166e5dd105dd6ad9c19812b9b5/evidence/T-4621/03-ground.jpg?raw=true" width=840>
+
+**93-15, the sun and the clouds.** The clear gap kept round the sun is deliberate; its edge now follows the cloud field instead of being a circle (broken sky):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/4aea6b746bf966166e5dd105dd6ad9c19812b9b5/evidence/T-4621/04-sun-gap.jpg?raw=true" width=840>
+
+Phone size (390×780, light detail), after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/4aea6b746bf966166e5dd105dd6ad9c19812b9b5/evidence/T-4621/05-phone-390x780.jpg?raw=true" width=840>
+
+**Not done.** No interior shows behind any glass: a generic interior behind the halls' wall glass was tried and dropped, because it would have been invented and would not match the interiors that are modelled. The window sashes are full detail only, so on phones those windows stay flat glass. The change on the Court's asphalt is deliberately quiet.
+
+**Reconstructed.** L-1893-window-panes-4621, L-1893-door-hardware-4621, L-1893-paving-tread-4621, L-1893-close-grain-4621. No source fixes these windows pane by pane, the doors' hardware, the stone sizes or where the paving was worn.
+
+**Checks.** `node tools/test_surfaces_4621.mjs` passes; walked on a GPU at 1600×900 full and 390×780 light with no problems and no frame faults. The full gate could not run on the Mac, so CI on the PR is the proof.
