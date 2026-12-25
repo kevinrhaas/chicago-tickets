@@ -68,3 +68,47 @@ Camera: e 1130, n -125, eye height, bearings 0°, 90°, 180°, 270°, pitch 5°,
 **Acceptance:** Stone reads as stone and brick as brick at street distance. A side wall on a street has windows, a party-wall finish or a painted sign as photographs of that corner show. Wall and roof signs can be read from across the street. The Adams House is one building with one sign.
 
 The rest of this audit's tickets: T-4611, T-4612, T-4613, T-4614, T-4615, T-4616, T-4617, T-4618, T-4619, T-4620, T-4621, T-4622, T-4623, T-4624, T-4625, T-4627, T-4628, T-4629, T-4630, T-4631, T-4632.
+
+## Completion note (2026-12-25, PR #3273)
+
+Every finding was re-checked on dev (2123743d2) at the cameras above before any fix, and all reproduced. Each picture is the same stand before (left) and after (right).
+
+**71-03 Stone reads as stone and brick as brick.** The weathering shader laid storey-long streaks over the whole of every masonry wall. The soot now lies as a soft wash and a run shows only here and there. Frame houses keep their board streaks.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fbcea31b45e99779a8f39d003904a2d6fd93a76c/evidence/T-4626/s1.png?raw=true" width=840>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fbcea31b45e99779a8f39d003904a2d6fd93a76c/evidence/T-4626/t2.png?raw=true" width=840>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fbcea31b45e99779a8f39d003904a2d6fd93a76c/evidence/T-4626/p2.png?raw=true" width=840>
+
+**71-04 Corner buildings turn windows to the side street.** A corner's open side wall had windows only when the building stood within 100 m of a jaunt stop; past that it was one bare wall. Those sides now carry windows, sills, lintels and string courses.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fbcea31b45e99779a8f39d003904a2d6fd93a76c/evidence/T-4626/s2.png?raw=true" width=840>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fbcea31b45e99779a8f39d003904a2d6fd93a76c/evidence/T-4626/s3.png?raw=true" width=840>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fbcea31b45e99779a8f39d003904a2d6fd93a76c/evidence/T-4626/t1.png?raw=true" width=840>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fbcea31b45e99779a8f39d003904a2d6fd93a76c/evidence/T-4626/c1.png?raw=true" width=840>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fbcea31b45e99779a8f39d003904a2d6fd93a76c/evidence/T-4626/c2.png?raw=true" width=840>
+
+**71-08 Wall and roof signs read from across the street.** The sharp repaint of a sign stopped 22 m from the eye; its reach now grows with the board's height, to 150 m on Full.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fbcea31b45e99779a8f39d003904a2d6fd93a76c/evidence/T-4626/g1.png?raw=true" width=840>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fbcea31b45e99779a8f39d003904a2d6fd93a76c/evidence/T-4626/r1.png?raw=true" width=840>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fbcea31b45e99779a8f39d003904a2d6fd93a76c/evidence/T-4626/p1.png?raw=true" width=840>
+
+**71-22 The Adams House is one building with one sign.** Andreas's engraving (vol. 2, p. 504), the only picture of it, draws one house under one cornice with a pale corner, the longer front lightly hatched, and the name one letter to a pier across both. Those stay. The longer front is now cream common brick in place of red, the pale corner is warmed toward it, and the name is one dark paint, larger and bolder (L-1871-missing-buildings-4166).
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fbcea31b45e99779a8f39d003904a2d6fd93a76c/evidence/T-4626/a1.png?raw=true" width=840>
+
+**71-26 The tall block behind the shops opposite the Grand Pacific** now shows windows and no streaks. It is a rear building traced from the 1868-9 Sanborn sheet that keeps a generated five storeys; the sheet gives no storey count, so its height is unchanged.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/fbcea31b45e99779a8f39d003904a2d6fd93a76c/evidence/T-4626/g2.png?raw=true" width=840>
+
+**Left as they stand.** 71-24: the blank board is on the brick block west of Crosby's; Carbutt's stereograph cuts its name off at "...ROWS & SAGE" and the 1871 directory data does not give the firm, so it is not lettered. 71-25: Booksellers' Row keeps plain dark shop glass; landmark models have no goods in their windows yet, only the generic shop fronts do. Also seen: the Marine Bank's blank north wall at LaSalle faces an empty lot (a landmark's party wall).
+
+**Against the acceptance note.** Stone and brick read as such at street distance at all five stands. Side walls on a street carry windows. The Clothing House roof sign and the State Street wall signs read from across the street. The Adams House reads as one building with one name.
