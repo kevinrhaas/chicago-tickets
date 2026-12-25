@@ -65,6 +65,7 @@ PR [#3256](https://github.com/kevinrhaas/chicago/pull/3256) into dev. Cloud work
 - **Blind review, round 1 (owner, 2026-12-24):** six of ten pairs picked; candidate preferred in four (3, 6, 8, 10), today's in two (John at 3 m in shade, John's turntable); "the hair casts a shadow" on Mary's pairs. Below 8 of 10: the switch stays off by default.
 - **Round 3:** the scalp tint ends inside the hair's outline (no fall onto the brow or temple), and John's hat fringe no longer greys his cheek and ear. 
 - **Round 4 (owner on round 3: "This shadow still shows here", a faint band beside Mary's hairline):** no tint is laid on skin beside the hair at all; the cap keeps the strands' colour and its outline only thins. Pictures below and the fresh blind pairs are from this round.
+- **Blind review, round 2 (owner, 2026-12-25, round 4 pairs, seed 23):** "Generally A looks better", no pair-by-pair picks. A was the candidate in six pairs (1, 2, 4, 5, 6, 10) and today's in four (3, 7, 8, 9), so at best 6 of 10: still below 8. The switch stays off by default.
 - **Rig:** `tools/closeup_pair_h08.mjs`: talking and turntable, 1.5 and 3 m, sun and shade, desktop and phone, plus ten blind A/B pairs (answer key in `answer/key.json`).
 - **Still open:** the owner's blind preference (8 of 10); the Blender side (no Blender in the cloud); moustache roots and shoulder edges; a run on a real graphics card and a phone in hand. At the town's 72 degree lens the change is subtle.
 
