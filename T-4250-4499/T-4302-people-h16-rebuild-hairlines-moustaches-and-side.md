@@ -87,3 +87,36 @@ Phone 390x780 (temple before/after, side before/after):
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/a475e9fe78df9f62fa5109eb3b69eadba357fd83/evidence/T-4302/po.png?raw=true" width=640>
 
 Open: brows on photo faces need a per-photo brow mask in the photo library build (rebuild + re-pin); backlight and edge crawl in a 10 s pan need a device look.
+
+## H16 completion, second part · 2026-12-24: eyebrow hairs on photographed faces
+
+Same PR (#3253), second commit. Every photographed face keeps its own eyebrows in its picture, about eight pixels tall, a soft smear up close. `tools/photo_face_brows.py` now reads each face's brow band, colour and strength from its tile (411 faces, all read) into `brows.json`; `photo_face_runtime.mjs` carries it into `runtime.json`; `human-hair.js` (`photoBrowPiece`) grows fine hairs only inside that band at the two near levels. A black-and-white portrait's brow hairs take the person's hair colour (L-photo-brows-4302). No pinned input changed and no face was refitted.
+
+Also fixed from the first part: at phone detail one broad lock kept alone at the thinned edge lay on Otis Bardwell's forehead as a tuft.
+
+Desktop. Each picture: face before, after; brow close-up before, after.
+
+John Kinzie, 1812
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/04e2839d56d5ca59a4e63034d6d8fdc4802fd591/evidence/T-4302/bk.png?raw=true" width=640>
+
+Martha Glessner Williamson, 1904
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/04e2839d56d5ca59a4e63034d6d8fdc4802fd591/evidence/T-4302/bm.png?raw=true" width=640>
+
+Otis Bardwell, 1835
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/04e2839d56d5ca59a4e63034d6d8fdc4802fd591/evidence/T-4302/bo.png?raw=true" width=640>
+
+Private of Heald's company, 1812
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/04e2839d56d5ca59a4e63034d6d8fdc4802fd591/evidence/T-4302/bp.png?raw=true" width=640>
+
+Frances Glessner, 1904
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/04e2839d56d5ca59a4e63034d6d8fdc4802fd591/evidence/T-4302/bf.png?raw=true" width=640>
+
+John Glessner, 1904
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/04e2839d56d5ca59a4e63034d6d8fdc4802fd591/evidence/T-4302/bj.png?raw=true" width=640>
+
+Phone, 390×780. Pairs are dev, then the branch.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/04e2839d56d5ca59a4e63034d6d8fdc4802fd591/evidence/T-4302/ba.png?raw=true" width=640>
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/04e2839d56d5ca59a4e63034d6d8fdc4802fd591/evidence/T-4302/bb.png?raw=true" width=640>
+
+Left open, found by the T-4295 card stills and the same on dev: Buckingham's and F. R. Otis's full beards draw as a cheek patch (their reviewed beard outline covers the whole beard, but the built face tile keeps only the cheeks), and Kimball's photographed moustache record is narrow and dark where his portrait shows a large grey one. The fix is in the historical photo-face library build, after PR #3255 (which rebuilds that library) lands. Lashes on photographed faces are untouched; backlight and edge shimmer still want a look on a real device.
