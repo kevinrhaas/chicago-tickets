@@ -62,3 +62,41 @@ Camera: e 699, n -106, eye height, bearings 0°, 90°, 180°, 270°, pitch 5°, 
 **Acceptance:** Nobody passes through the camera: walkers steer round the visitor and no start point opens with a head in the lens. Figures appear whole, never as a checkerboard. Two identical figures do not stand side by side. Shown at these four spots, with a ten-second clip at the Grand Basin start.
 
 The rest of this audit's tickets: T-4611, T-4612, T-4613, T-4615, T-4616, T-4617, T-4618, T-4619, T-4620, T-4621, T-4622, T-4623, T-4624, T-4625, T-4626, T-4627, T-4628, T-4629, T-4630, T-4631, T-4632.
+
+## Completion (PR #3276, 2026-12-25)
+
+**Done, in review until PR #3276 merges.** (1) Passers-by plan their way round the visitor at arm's length (1.5 m, was a brush past at 0.82 m), and on arriving at a start point, a jaunt stop or a Go to, anyone not yet seen within 1.5 m is set aside before the first frame, so no start opens with a head in the lens. (2) At the 1893 fair nobody stands half-dissolved any more: people fade fully out or in over 0.6 s, and the fade is a pattern-free grain that changes every frame instead of a checkerboard. (3) The fair's deal no longer puts two people of the same build and dress within 4 m of each other or beside their own companion (103 such pairs of 1,021 before, none now).
+
+Measured at the Grand Basin start: nearest people on arrival 0.87 and 1.2 m before, 1.52 m after; over ten seconds standing still nobody came nearer than 1.44 m.
+
+Each board: before (dev) on top, after below, the four bearings across.
+
+**1. 1893 Grand Basin start**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7bae6b442c4c97f625afed4a5cd538cd4445388d/evidence/T-4614/b1.png?raw=true" width="840">
+
+Ten seconds there, after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7bae6b442c4c97f625afed4a5cd538cd4445388d/evidence/T-4614/c1.gif?raw=true" width="640">
+
+**2. 1893 Midway** (the checkerboard figures at mid-distance are gone)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7bae6b442c4c97f625afed4a5cd538cd4445388d/evidence/T-4614/m1.png?raw=true" width="840">
+
+Before, then after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7bae6b442c4c97f625afed4a5cd538cd4445388d/evidence/T-4614/mb.png?raw=true" width="415"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7bae6b442c4c97f625afed4a5cd538cd4445388d/evidence/T-4614/ma.png?raw=true" width="415">
+
+**3. 1933 Avenue of Flags**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7bae6b442c4c97f625afed4a5cd538cd4445388d/evidence/T-4614/f1.png?raw=true" width="840">
+
+**4. 1871 Tremont House**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7bae6b442c4c97f625afed4a5cd538cd4445388d/evidence/T-4614/t1.png?raw=true" width="840">
+
+**On a phone** (Grand Basin, then Tremont House)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7bae6b442c4c97f625afed4a5cd538cd4445388d/evidence/T-4614/p1.png?raw=true" width="415"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7bae6b442c4c97f625afed4a5cd538cd4445388d/evidence/T-4614/p2.png?raw=true" width="415">
+
+Left over, not done here: the bulging backs and arms held out in audit note 93-10 belong with the clothing work under T-3553. The fair still shows only its whole figures inside 14 to 23 m, so a person crossing that ring fades over 0.6 s. At the Avenue of Flags and the Tremont House nobody stood near enough in these shots for the pictures to differ; the rule there is held by tools/test_walker_bodies.mjs.
