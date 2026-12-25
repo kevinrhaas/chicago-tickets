@@ -517,3 +517,14 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 No garment check was run for H23. One clothing fault seen in passing, the torn crossbelts on the 1812 soldiers, is on H22, T-4308.
 
 Open: more accurate garments (code and assets), then visual review from front, side, back and seated, and a phone.
+
+## Camera views indoors · 2026-12-25 (PR 3314)
+
+Kevin, in a Lake Street shop in 1871: "he looks pretty white inside" and "i can also pivot outside a building". The visitor's own body kept the street's light while the eye opened up to the room; it now takes the room's light. The camera behind the visitor never asked about room walls; it now stays inside. Both are shared code, for every room and year with interiors. Checked in the 1871 shop (laptop and phone) and a 1904 house; 9,600 test views, none outside. Left: in about 1% of landmark views a column or machine can stand in front of the figure.
+
+| | Before | After |
+|---|---|---|
+| The shop, from behind | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/dcd25586960e1188afd051e1e835809efbc4193b/evidence/rooms-camera-2026-12-25/shop-back-before.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/dcd25586960e1188afd051e1e835809efbc4193b/evidence/rooms-camera-2026-12-25/shop-back-after.jpg) |
+| Turned round near a side wall | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/dcd25586960e1188afd051e1e835809efbc4193b/evidence/rooms-camera-2026-12-25/turned-before.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/dcd25586960e1188afd051e1e835809efbc4193b/evidence/rooms-camera-2026-12-25/turned-after.jpg) |
+| Beside the shop girl | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/dcd25586960e1188afd051e1e835809efbc4193b/evidence/rooms-camera-2026-12-25/beside-shop-girl-before.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/dcd25586960e1188afd051e1e835809efbc4193b/evidence/rooms-camera-2026-12-25/beside-shop-girl-after.jpg) |
+| Phone | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/dcd25586960e1188afd051e1e835809efbc4193b/evidence/rooms-camera-2026-12-25/phone-before.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/dcd25586960e1188afd051e1e835809efbc4193b/evidence/rooms-camera-2026-12-25/phone-after.jpg) |
