@@ -277,3 +277,4 @@ T-4613 — From the air in 1893 and 1871: flat slab roofs, palm-like trees, heav
 T-4614 — People walk through the camera at start points and stops, and fade in as checkerboard figures
 T-4615 — 1893 Court of Honor: Music Hall and Casino boxes, dark stone infill panels, the Manufactures south portal, annexes and the Terminal yard
 T-4616 — 1893 south grounds: La Rábida, the Cliff Dwellers, Krupp, Shoe and Leather and the elevated terminal are placeholders
+T-4617 — 1893 lagoons and north grounds: entrance canopies, Haiti, the west-row state buildings, the Fine Arts annexes and the lawn east of Government
