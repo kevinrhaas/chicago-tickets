@@ -1,7 +1,7 @@
 ---
 id: T-4642
 title: The horse-car rails stay on the deck of the 1871 Clark, Randolph and Madison street bridges
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-25
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/25/2026, 1:43:12 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-25T19:43:13.532Z
 decision: null
 decision_answer: null
 ---
