@@ -1,7 +1,7 @@
 ---
 id: T-4627
 title: 1871: lawn inside the downtown blocks, and working-class streets that look freshly painted
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3275
 claimed_by: 1871 lawns/doors thread 12/24/2026, 10:21:58 PM CT
 blocked_on: null
 needs_bake: false
