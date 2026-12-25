@@ -82,3 +82,50 @@ Phone:
 ### Not drawn (listed once, no tickets)
 
 Lances, shields, bustles, face paint; women and children of the camp; Cossacks, vaqueros, cavalry, Annie Oakley, the buffalo, Cody; the Deadwood coach stays parked; colours reconstructed from black and white photographs; pad saddle with stirrups though the programme says bareback; the body is the recoloured 1812 trade-cloth dress; faces are stand-ins.
+
+## Second round (2026-12-25, same PR 3277)
+
+The owner asked for the women and children, lances and face paint, Cody, Annie Oakley, the Cossacks and the buffalo. All are built on the same branch.
+
+- Seventeen riders: four Cossacks in red coats and fur caps on dun ponies, and a rider standing for Col. Cody, who rides in last through an opening in the line and halts before it.
+- The three riders in bonnets carry a feathered staff and two lances; the four racers wear four different red paint patterns.
+- Annie Oakley shoots glass balls a man tosses up, with a rifle and a gun table.
+- Four Lakota women and four children stand and sit among the tipis.
+- Twelve buffalo in a fenced pen south-east of the stand.
+- The two bare-chested racers keep their chest and arms: the skin under the shirt was left out when the body loaded, and is now drawn on those who leave the shirt off.
+
+Sources: `hornaday_1889_extermination_bison`, `morning_leader_cossacks_1892`, the Tribune and programme records extended. Liberty `L-1893-wild-west-company-4633` holds what no 1893 source gives: the paint patterns, the women's cloth colours, the herd's size, the Cossacks' coat colour, Annie Oakley's dress (from an undated poster), and the stand-in faces.
+
+### Before and after
+
+The line of the Salute: twelve riders before, seventeen with Cody in front after.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/line.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/co.png?raw=true" width=420>
+
+The camp: empty before, with women and children after.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/a-camp.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/wom.png?raw=true" width=420>
+
+### Cody, the Cossacks, lances and paint
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/cody.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/cos.png?raw=true" width=420>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/lan.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/pnt.png?raw=true" width=420>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/pnt2.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/wom2.png?raw=true" width=420>
+
+### Annie Oakley and the buffalo
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/oak.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/oakw.png?raw=true" width=420>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/buf.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/bufa.png?raw=true" width=420>
+
+### Phone and Light detail
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/mco.png?raw=true" width=200> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/mcody.png?raw=true" width=200> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/moak.png?raw=true" width=200> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/mbuf.png?raw=true" width=200>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/lco.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/055df3fe853fb50f69391e40cfdff34b123c8369/evidence/T-4633/lbuf.png?raw=true" width=420>
+
+### Not drawn after the second round (listed once, no tickets)
+
+Shields, bustles, vaqueros, gauchos and cavalry; only four of the twelve Cossacks, without swords; the Buffalo Hunt is not staged; Annie Oakley's act runs during the ride rather than as its own number; her skirt reaches the ground; whiskers are not drawn at Light detail.
