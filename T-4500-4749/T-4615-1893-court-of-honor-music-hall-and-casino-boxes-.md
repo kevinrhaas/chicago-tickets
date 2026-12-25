@@ -81,3 +81,64 @@ Camera: e 5030, n -12265, eye height, bearings 180°, 90°, 270°, 0°, pitch 4�
 **Acceptance:** Music Hall and Casino are built to their photographs. The great halls' lower walls and portals are white staff with their real doors, the annexes have their roofs, and the Terminal yard is cinders and ballast. Each change cites its picture; measured footprints and heights do not move.
 
 The rest of this audit's tickets: T-4611, T-4612, T-4613, T-4614, T-4616, T-4617, T-4618, T-4619, T-4620, T-4621, T-4622, T-4623, T-4624, T-4625, T-4626, T-4627, T-4628, T-4629, T-4630, T-4631, T-4632.
+
+## Completion (2026-12-25, PR 3280)
+
+Music Hall and the Casino now stand as their 1893 photographs show them: three storeys under giant columns, a four-column loggia facing the Court, arched windows, a balustrade with statues and obelisks, and a low roof with a lantern. The great halls' plaster walls no longer show patches of rough stone, boards or brick. Manufactures' side entrances have person-sized doors under a transom. The Terminal yard is cinders from track to track. The bridge before the Peristyle's arch has its white balustrade in place of a pipe rail.
+
+The two halls are read from the Presto halftone of Music Hall, a Field Museum print, and Official Views plates 16 and 27 of the Casino; the bridge's balustrade from plate 13. Each picture and what it was used for is in `docs/RESEARCH/worlds-fairs/1893/MUSIC-HALL.md`. Heights below the recorded parapet, the two unseen sides, the door division at Manufactures and the yard's cinders are reconstructions, recorded as `L-1893-music-hall-casino-4615`, `L-1893-court-staff-and-doors-4615` and `L-1893-terminal-yard-cinders-4615`. Traced footprints, recorded heights and the track fan do not move.
+
+In each picture the left half is before and the right half is after, from the same camera. Seen on dev 0eddacc with the branch (c04fc3f55d041f) laid over it, Apple M5 Max (Metal), 1600×900, detail full.
+
+**Music Hall from the north** (finding 93-20)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/9ee8db72029ec749f26c0c28cb0696004bde39ae/evidence/T-4615/01_music_hall_north.jpg?raw=true" width=840>
+
+**Music Hall's Court end** (93-20)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/9ee8db72029ec749f26c0c28cb0696004bde39ae/evidence/T-4615/02_music_hall_court_end.jpg?raw=true" width=840>
+
+**The Casino** (93-20)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/9ee8db72029ec749f26c0c28cb0696004bde39ae/evidence/T-4615/03_casino.jpg?raw=true" width=840>
+
+**Electricity's base** (93-22)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/9ee8db72029ec749f26c0c28cb0696004bde39ae/evidence/T-4615/04_electricity_base.jpg?raw=true" width=840>
+
+**The Stock Pavilion** (93-29)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/9ee8db72029ec749f26c0c28cb0696004bde39ae/evidence/T-4615/05_stock_pavilion.jpg?raw=true" width=840>
+
+**Mines' wall** (93-27)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/9ee8db72029ec749f26c0c28cb0696004bde39ae/evidence/T-4615/06_mines_wall.jpg?raw=true" width=840>
+
+**Manufactures' south portal: the pier and the side doors** (93-22, 93-23)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/9ee8db72029ec749f26c0c28cb0696004bde39ae/evidence/T-4615/07_manufactures_side_doors.jpg?raw=true" width=840>
+
+**The Terminal yard from the air** (93-25)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/9ee8db72029ec749f26c0c28cb0696004bde39ae/evidence/T-4615/08_terminal_yard_from_air.jpg?raw=true" width=840>
+
+**The Terminal yard from a platform** (93-25)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/9ee8db72029ec749f26c0c28cb0696004bde39ae/evidence/T-4615/09_terminal_yard_platform.jpg?raw=true" width=840>
+
+**The Peristyle bridge** (93-28)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/9ee8db72029ec749f26c0c28cb0696004bde39ae/evidence/T-4615/10_peristyle_bridge.jpg?raw=true" width=840>
+
+**Phone size, after** (390×780, detail light)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/9ee8db72029ec749f26c0c28cb0696004bde39ae/evidence/T-4615/11_phone_size_after.jpg?raw=true" width=840>
+
+Checked as well: no problems reported and no frame faults at desktop or phone size; 118 of the 120 node tests that load the changed modules pass, and the two that fail (`test_fair_districts`, `test_fair_approaches_1893`) fail the same way on unchanged dev on this Mac. `tools/check.sh` and the smoke could not run on this Mac; CI on the pull request is the proof.
+
+Left open:
+
+- The two annexes' roofs (93-24) are unchanged. No picture of the Machinery annex or the Agricultural Implements annex was found, and their grey look was shade on cream walls. The acceptance line "the annexes have their roofs" is not met.
+- The quay beside the Peristyle bridge is still pale paving beside lawn; its bounds are traced and no picture read here settles them.
+- Manufactures' great portal still has the plain dark panel behind its doors and its lamp as they were; only the side entrances changed.
+
