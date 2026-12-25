@@ -245,6 +245,7 @@ T-4619 — 1893 Midway rides and shows: the Ferris Wheel car, the Ice Railway, B
 T-4620 — 1893: the fair stands in an empty plain, with Hyde Park, Woodlawn and the blocks beside the Midway as bare grass
 T-4621 — 1893 surfaces: featureless plaza paving, flat doors and windows, stone that speckles close up
 T-4622 — 1893 after dark: hall roofs glow as slabs, the illumination is thin and Midway fronts stay daylit
+T-4639 — Night light darker in every year: unlit fronts and ground fall dark, lamps stand out
 T-4623 — 1933 South Side landmarks: Quinn Chapel, Olivet Baptist, the Coliseum and Michael Reese wings are untextured
 T-4624 — 1933 leftovers outside rounds 7 to 9: the west fence, the Italian and Edison banks, blank backs, the Leif Eriksen ring and the Florida house recess
 T-4625 — 1871: the blocks west of the river near Jackson and Canal Streets are flat grey slabs
