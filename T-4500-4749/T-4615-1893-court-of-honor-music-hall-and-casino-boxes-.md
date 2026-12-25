@@ -1,7 +1,7 @@
 ---
 id: T-4615
 title: 1893 Court of Honor: Music Hall and Casino boxes, dark stone infill panels, the Manufactures south portal, annexes and the Terminal yard
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-24
-closed: null
+closed: 2026-12-25
 pr: 3280
 claimed_by: run 12/25/2026, 12:26:05 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-25T20:58:20Z
 claimed_run: null
 claimed_at: 2026-12-25T06:26:06.587Z
 decision: null

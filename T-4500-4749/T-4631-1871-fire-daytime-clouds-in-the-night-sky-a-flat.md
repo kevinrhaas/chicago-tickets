@@ -1,7 +1,7 @@
 ---
 id: T-4631
 title: 1871 fire: daytime clouds in the night sky, a flat orange band from the air, ribbon smoke, walls that ignore the firelight and a clean burnt district
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-24
-closed: null
+closed: 2026-12-25
 pr: 3289
 claimed_by: run 12/24/2026, 10:21:49 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-25T20:58:20Z
 claimed_run: null
 claimed_at: 2026-12-25T04:21:51.054Z
 decision: null

@@ -1,7 +1,7 @@
 ---
 id: T-4295
 title: People H09 — Fit head shape in profile and expression
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-25
 pr: 3255
 claimed_by: run 12/24/2026, 2:29:13 PM CT
 blocked_on: null
 needs_bake: true
-closed_at: null
+closed_at: 2026-12-25T20:58:20Z
 claimed_run: null
 claimed_at: 2026-12-24T20:29:14.706Z
 decision: null

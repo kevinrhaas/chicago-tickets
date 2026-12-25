@@ -1,7 +1,7 @@
 ---
 id: T-4619
 title: 1893 Midway rides and shows: the Ferris Wheel car, the Ice Railway, Buffalo Bill's arena, the balloon park and the empty lots
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-24
-closed: null
+closed: 2026-12-25
 pr: 3291
 claimed_by: run 12/25/2026, 3:41:12 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-25T20:58:20Z
 claimed_run: null
 claimed_at: 2026-12-25T09:41:13.657Z
 decision: null

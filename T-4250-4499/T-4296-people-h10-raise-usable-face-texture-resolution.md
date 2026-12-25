@@ -1,7 +1,7 @@
 ---
 id: T-4296
 title: People H10 — Raise usable face texture resolution
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-25
 pr: 3251
 claimed_by: run 12/24/2026, 12:35:37 PM CT
 blocked_on: null
 needs_bake: true
-closed_at: null
+closed_at: 2026-12-25T20:58:20Z
 claimed_run: null
 claimed_at: 2026-12-24T18:35:39.310Z
 decision: null

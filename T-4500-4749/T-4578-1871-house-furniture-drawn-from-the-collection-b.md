@@ -1,7 +1,7 @@
 ---
 id: T-4578
 title: 1871 house furniture drawn from the collection: beds, bureaus, washstands, tables, clock, range, sink
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-24
-closed: null
+closed: 2026-12-25
 pr: 3282
 claimed_by: run 12/24/2026, 12:41:52 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-25T20:58:20Z
 claimed_run: null
 claimed_at: 2026-12-24T18:41:53.833Z
 decision: null

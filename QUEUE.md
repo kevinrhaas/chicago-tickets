@@ -153,8 +153,6 @@ T-4294 — People H08 — Prove a close-up head and outfit together
 T-4325 — People H40 — Reduce animation stalls on busy streets
 T-4326 — People H41 — Audit draw calls, mesh levels and memory
 # Faces, speech and hair
-T-4295 — People H09 — Fit head shape in profile and expression
-T-4296 — People H10 — Raise usable face texture resolution
 T-4297 — People H11 — Make skin respond to light as skin
 T-4298 — People H12 — Seat and light the eyes correctly
 T-4301 — People H15 — Drive lips from timed sounds
@@ -221,33 +219,10 @@ T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period pho
 
 # --- EPICS — owner promotion before implementation.
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
-T-4586 — Draw the 1871 table oil lamp, gas wall bracket and hanging lamp from collection pieces
-T-4577 — 1871 stables, lofts and works furnished with drawn pieces (stalls, feed boxes, carriage, racks, work tables, furnace)
-T-4578 — 1871 house furniture drawn from the collection: beds, bureaus, washstands, tables, clock, range, sink
 T-4599 — Draw the 1871 churches' altars, pulpit, altar rail, font and organ case in place of plain blocks
-T-4585 — Open the 1812 houses and fort quarters to walk into and furnish them with drawn 1812 pieces
-T-4611 — Shadows turn saturated blue on pale paving and near black on walls in 1893, 1933 and 1871
-T-4612 — 1893 water is a flat sheet with no reflections, ripples or wakes, and the lawn meets it in a hard line
-T-4613 — From the air in 1893 and 1871: flat slab roofs, palm-like trees, heavy haze and a patterned lake
-T-4615 — 1893 Court of Honor: Music Hall and Casino boxes, dark stone infill panels, the Manufactures south portal, annexes and the Terminal yard
-T-4616 — 1893 south grounds: La Rábida, the Cliff Dwellers, Krupp, Shoe and Leather and the elevated terminal are placeholders
-T-4617 — 1893 lagoons and north grounds: entrance canopies, Haiti, the west-row state buildings, the Fine Arts annexes and the lawn east of Government
-T-4618 — 1893 Midway buildings: the Illinois Central viaduct, Venice and Murano, blank navy panels, Street in Cairo and the castle block
-T-4619 — 1893 Midway rides and shows: the Ferris Wheel car, the Ice Railway, Buffalo Bill's arena, the balloon park and the empty lots
 T-4620 — 1893: the fair stands in an empty plain, with Hyde Park, Woodlawn and the blocks beside the Midway as bare grass
 T-4641 — 1893 Midway back lots: the wide lawns behind the board fences, checked lot by lot against the plan
-T-4621 — 1893 surfaces: featureless plaza paving, flat doors and windows, stone that speckles close up
-T-4622 — 1893 after dark: hall roofs glow as slabs, the illumination is thin and Midway fronts stay daylit
-T-4639 — Night light darker in every year: unlit fronts and ground fall dark, lamps stand out
-T-4623 — 1933 South Side landmarks: Quinn Chapel, Olivet Baptist, the Coliseum and Michael Reese wings are untextured
-T-4624 — 1933 leftovers outside rounds 7 to 9: the west fence, the Italian and Edison banks, blank backs, the Leif Eriksen ring and the Florida house recess
-T-4631 — 1871 fire: daytime clouds in the night sky, a flat orange band from the air, ribbon smoke, walls that ignore the firelight and a clean burnt district
 T-4633 — 1893 Buffalo Bill's Wild West matched to its 1893 sources: Native performers, cast, acts and camp
-T-4634 — 1933 motor row round 10: Chrysler pool, Travel and Transport dome, General Motors tower
-T-4635 — 1933 museum campus and north end round 10: Shedd Aquarium, Field Museum, Adler, the bridges, the lunch rooms
-T-4636 — 1933 life round 10: people in the village courts, at the beach, on the bridges and at the South Side landmarks' doors
-T-4637 — 1933 checks and phone round 10: the red 1933 tests green and gated, Light under its triangle figure
-T-4638 — 1933 after dark round 10: the villages, the fort, the trains, the shore and the drives at night
 T-4640 — Move the Glessner full model to the media bucket
 T-4643 — 1871 rear yards behind the business blocks: worn paths, wagon ruts and goods on bare ground
 T-4644 — Burn the 1871 river boats when the Great Fire reaches the banks
