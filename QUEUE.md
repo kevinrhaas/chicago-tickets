@@ -288,3 +288,4 @@ T-4624 — 1933 leftovers outside rounds 7 to 9: the west fence, the Italian and
 T-4625 — 1871: the blocks west of the river near Jackson and Canal Streets are flat grey slabs
 T-4626 — 1871 downtown fronts: barn-board streaks, windowless side walls, blurred wall signs and the Adams House
 T-4627 — 1871: lawn inside the downtown blocks, and working-class streets that look freshly painted
+T-4628 — 1871: the O'Leary cottage, barn and cows need proper models
