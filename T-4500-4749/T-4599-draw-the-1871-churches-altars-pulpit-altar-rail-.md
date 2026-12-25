@@ -50,25 +50,28 @@ altars, its pulpit, its altar rail and its font, and the two towers of the Secon
 organ case, are drawn from six 3D pieces made from AI-drawn references (marked reconstructed, liberty
 L-1871-church-fittings-4599) in place of the plain blocks. Each stands where its blocks stood and at their
 size; the organ towers stand 2.13 m out from the wall and hold the visitor off. Every niche is empty: no
-altar or pulpit carries a figure. Phones, the Light tier and `?generated=0` keep the blocks exactly as
+altar or pulpit carries a figure. Dev has since given the blocks a detailed altar and a pulpit with a stair and a
+sounding board (PR 3243): the drawn pulpit is the tub on its stem, and the blocks' stair, back board and
+sounding board stay around it. The pictures are taken on that dev. Phones, the Light tier and `?generated=0` keep the blocks exactly as
 before. The GLBs are hosted on R2 after the merge. Before on the left, after on the right:
 
-![St. Michael's high altar from the nave](https://github.com/kevinrhaas/chicago-evidence/blob/214b28b6ba6cf25f42659368321229c588be2d5a/evidence/T-4599/a1.png?raw=true)
+![St. Michael's high altar from the nave](https://github.com/kevinrhaas/chicago-evidence/blob/8373ddaa6f7d8cb8683fe5183e2ccd7395298175/evidence/T-4599/a1.png?raw=true)
 
-![St. Michael's high altar close up](https://github.com/kevinrhaas/chicago-evidence/blob/214b28b6ba6cf25f42659368321229c588be2d5a/evidence/T-4599/a2.png?raw=true)
+![St. Michael's high altar close up](https://github.com/kevinrhaas/chicago-evidence/blob/8373ddaa6f7d8cb8683fe5183e2ccd7395298175/evidence/T-4599/a2.png?raw=true)
 
-![St. Michael's side altar](https://github.com/kevinrhaas/chicago-evidence/blob/214b28b6ba6cf25f42659368321229c588be2d5a/evidence/T-4599/a3.png?raw=true)
+![St. Michael's side altar](https://github.com/kevinrhaas/chicago-evidence/blob/8373ddaa6f7d8cb8683fe5183e2ccd7395298175/evidence/T-4599/a3.png?raw=true)
 
-![St. Michael's pulpit](https://github.com/kevinrhaas/chicago-evidence/blob/214b28b6ba6cf25f42659368321229c588be2d5a/evidence/T-4599/p1.png?raw=true)
+![St. Michael's pulpit](https://github.com/kevinrhaas/chicago-evidence/blob/8373ddaa6f7d8cb8683fe5183e2ccd7395298175/evidence/T-4599/p1.png?raw=true)
 
-![St. Michael's font](https://github.com/kevinrhaas/chicago-evidence/blob/214b28b6ba6cf25f42659368321229c588be2d5a/evidence/T-4599/f1.png?raw=true)
+![St. Michael's font](https://github.com/kevinrhaas/chicago-evidence/blob/8373ddaa6f7d8cb8683fe5183e2ccd7395298175/evidence/T-4599/f1.png?raw=true)
 
-![St. Michael's altar rail](https://github.com/kevinrhaas/chicago-evidence/blob/214b28b6ba6cf25f42659368321229c588be2d5a/evidence/T-4599/r1.png?raw=true)
+![St. Michael's altar rail](https://github.com/kevinrhaas/chicago-evidence/blob/8373ddaa6f7d8cb8683fe5183e2ccd7395298175/evidence/T-4599/r1.png?raw=true)
 
-![Second Presbyterian organ from the gallery](https://github.com/kevinrhaas/chicago-evidence/blob/214b28b6ba6cf25f42659368321229c588be2d5a/evidence/T-4599/o1.png?raw=true)
+![Second Presbyterian organ from the gallery](https://github.com/kevinrhaas/chicago-evidence/blob/8373ddaa6f7d8cb8683fe5183e2ccd7395298175/evidence/T-4599/o1.png?raw=true)
 
-![Second Presbyterian organ from the floor](https://github.com/kevinrhaas/chicago-evidence/blob/214b28b6ba6cf25f42659368321229c588be2d5a/evidence/T-4599/o2.png?raw=true)
+![Second Presbyterian organ from the floor](https://github.com/kevinrhaas/chicago-evidence/blob/8373ddaa6f7d8cb8683fe5183e2ccd7395298175/evidence/T-4599/o2.png?raw=true)
 
-Leftovers, no tickets filed: the organ case came out near black beside the walnut gallery; the altars'
-steps are still plain slabs; the drawn pieces' backs are guessed. The pieces show on the dev preview only
+Leftovers, no tickets filed: the organ case came out near black beside the walnut gallery; the drawn
+pulpit's tub is stretched a quarter wider than its reference and is browner than the stair beside it; the
+drawn pieces' backs are guessed. The pieces show on the dev preview only
 after the furniture-host run that follows the merge.
