@@ -70,4 +70,35 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 
 Open: page turnover in a dense crowd needs code; speaker priority needs the three review libraries rebuilt; a phone must be shown to stay on one page.
 
-**Reopened 2026-12-25:** PR #3240 was closed without merging.
+**PR #3240 was closed because batch PR #3257 carried it.** #3257 merged into dev on 2026-12-25 (merge commit 0695bc6e5).
+
+## H06 done · 2026-12-25
+
+Landed on dev through batch PR #3257, which carries PR #3240 and the dense-crowd fix from draft #3226.
+
+- **Dense crowd:** a sharp face now keeps its page until a newcomer is clearly nearer (0.75 m). A face just past 6 m keeps its rank for one more metre. A head that is briefly out of view keeps its page for half a second. Prefetch only fills free room. `tools/test_photo_face_crowd.mjs` is in check.sh. In the model, repeat uploads on the 1871 fire route fall from 101-115 to 5-7 over three minutes.
+- **Speaker:** someone talking aloud within 8 m now ranks first for a sharp page. `humans.js` sets `chiSpeaking` and `human-skin.js` passes it to the cache. The three photo libraries were re-pinned by hand.
+- **Fade:** a face turning sharp now fades in over 0.25 s instead of snapping. This is on capable devices only; phones keep one page and their sampler count. Portrait paints don't fade.
+- **Mac (M5 Max, Metal):** standing and panning at the Court House, dev made 111 uploads (89 repeats) and the PR made 61-62 (46-47 repeats). Prairie and the Fort had 0 repeats. There were no page errors and the frame rate was the same. What is left is capacity: 16 pages are wanted and there are 4 slots. [Mac results](https://github.com/kevinrhaas/chicago-evidence/tree/79cc98f09b845a0c7f14894d5d0f13b99e9c9270/evidence/T-4292/mac)
+
+**Before → after, fire-route page uploads (model, desktop and phone width)**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/f150dcf24c1eb2ba749a7b08901ad5d5a9f7e187/evidence/T-4292/c1.png?raw=true" width=640>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/f150dcf24c1eb2ba749a7b08901ad5d5a9f7e187/evidence/T-4292/c2.png?raw=true" width=320>
+
+**Face fade (snap before, fade after)**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/f150dcf24c1eb2ba749a7b08901ad5d5a9f7e187/evidence/T-4292/f.png?raw=true" width=640>
+
+**Fire route, desktop and phone**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/f150dcf24c1eb2ba749a7b08901ad5d5a9f7e187/evidence/T-4292/d.png?raw=true" width=640>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/f150dcf24c1eb2ba749a7b08901ad5d5a9f7e187/evidence/T-4292/p.png?raw=true" width=320>
+
+**Portrait still sharp (no fade on paints)**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/f150dcf24c1eb2ba749a7b08901ad5d5a9f7e187/evidence/T-4292/pd.png?raw=true" width=400>
+
+Leftovers (not filed): a Mac film of faces in motion; packing faces that appear together onto one page (needs human-variation.js and the libraries rebuilt).
