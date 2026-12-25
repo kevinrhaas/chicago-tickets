@@ -1,7 +1,7 @@
 ---
 id: T-4577
 title: 1871 stables, lofts and works furnished with drawn pieces (stalls, feed boxes, carriage, racks, work tables, furnace)
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3268
 claimed_by: run 12/24/2026, 12:36:03 PM CT
 blocked_on: null
 needs_bake: false
