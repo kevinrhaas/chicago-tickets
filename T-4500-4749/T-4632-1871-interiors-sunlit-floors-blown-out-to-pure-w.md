@@ -1,7 +1,7 @@
 ---
 id: T-4632
 title: 1871 interiors: sunlit floors blown out to pure white, tilted door leaves and floating objects
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3279
 claimed_by: run 12/24/2026, 10:10:02 PM CT
 blocked_on: null
 needs_bake: false
