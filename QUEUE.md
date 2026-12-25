@@ -287,3 +287,4 @@ T-4623 — 1933 South Side landmarks: Quinn Chapel, Olivet Baptist, the Coliseum
 T-4624 — 1933 leftovers outside rounds 7 to 9: the west fence, the Italian and Edison banks, blank backs, the Leif Eriksen ring and the Florida house recess
 T-4625 — 1871: the blocks west of the river near Jackson and Canal Streets are flat grey slabs
 T-4626 — 1871 downtown fronts: barn-board streaks, windowless side walls, blurred wall signs and the Adams House
+T-4627 — 1871: lawn inside the downtown blocks, and working-class streets that look freshly painted
