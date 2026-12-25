@@ -62,3 +62,14 @@ Kevin asked to keep going on the leftovers. PR 3300 adds dotted muslin curtains 
 ![1904 phone](https://github.com/kevinrhaas/chicago-evidence/blob/2539f5408dfec633f060c5114d9d0e64b238aa41/evidence/T-4581/r2-1904-phone.jpg?raw=true)
 
 Still left, not filed: the holland blinds are plain, and 1812, 1835 and 1904 rooms have no carpet or paper finishes.
+
+## Readable notices note (2026-12-25, PR 3312)
+
+Kevin said a notice in an 1871 shop at Franklin and Lake "looks like alien language". PR 3312 sets the notices, almanacs, scripture cards and samplers of 1812, 1835, 1871 and 1904 in real words and period type. Notices quote rules of their own year.
+
+![1871 shop, before and after](https://github.com/kevinrhaas/chicago-evidence/blob/5ff6c7f566d57c350b4b74b52077131bb9a45302/evidence/readable-notices/1871-shop-notice.jpg?raw=true)
+![1871 phone, before and after](https://github.com/kevinrhaas/chicago-evidence/blob/5ff6c7f566d57c350b4b74b52077131bb9a45302/evidence/readable-notices/1871-phone-notice.jpg?raw=true)
+![1871 sampler, before and after](https://github.com/kevinrhaas/chicago-evidence/blob/5ff6c7f566d57c350b4b74b52077131bb9a45302/evidence/readable-notices/1871-sampler.jpg?raw=true)
+![1835 and 1904](https://github.com/kevinrhaas/chicago-evidence/blob/5ff6c7f566d57c350b4b74b52077131bb9a45302/evidence/readable-notices/1835-1904.jpg?raw=true)
+
+Left, not filed: hotel timetables, newspapers and outdoor bills still show grey bars for small print.
