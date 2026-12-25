@@ -1,7 +1,7 @@
 ---
 id: T-4626
 title: 1871 downtown fronts: barn-board streaks, windowless side walls, blurred wall signs and the Adams House
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3273
 claimed_by: downtown fronts thread 12/24/2026, 10:22:28 PM CT
 blocked_on: null
 needs_bake: false
