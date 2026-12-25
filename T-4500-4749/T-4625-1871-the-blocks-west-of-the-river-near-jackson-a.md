@@ -1,7 +1,7 @@
 ---
 id: T-4625
 title: 1871: the blocks west of the river near Jackson and Canal Streets are flat grey slabs
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-24
 closed: null
 pr: null
-claimed_by: null
+claimed_by: 1871 west blocks thread 12/24/2026, 10:13:53 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-25T04:13:54.951Z
 decision: null
 decision_answer: null
 ---
