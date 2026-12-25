@@ -1,7 +1,7 @@
 ---
 id: T-4611
 title: Shadows turn saturated blue on pale paving and near black on walls in 1893, 1933 and 1871
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3272
 claimed_by: run 12/24/2026, 10:10:16 PM CT
 blocked_on: null
 needs_bake: false
