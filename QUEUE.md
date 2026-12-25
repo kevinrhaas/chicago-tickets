@@ -270,3 +270,4 @@ T-4606 — 1933 walks and Go to round 9: every named walk passable, every stand 
 T-4607 — 1933 people round 9: the crowd reads as 1933, not 1900
 T-4608 — 1933 planting and grounds round 9: beds, hedges, lawns, trees and seats across the fair
 T-4609 — 1933 phone cost round 9: what rounds 7 and 8 added, measured and trimmed
+T-4610 — 1933 Lake Shore Drive: the lakefront drive as it stood in 1933, north of the Field Museum and beside the fair
