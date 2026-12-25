@@ -1,7 +1,7 @@
 ---
 id: T-4640
 title: Move the Glessner full model to the media bucket
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-25
 closed: null
-pr: null
+pr: 3299
 claimed_by: run 12/25/2026, 7:46:21 AM CT
 blocked_on: null
 needs_bake: false
