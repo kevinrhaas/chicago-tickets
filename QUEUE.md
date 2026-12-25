@@ -173,7 +173,6 @@ T-4330 — People H45 — Prove one complete street encounter
 T-4299 — People H13 — Move eyes, lids, head and shoulders together
 T-4303 — People H17 — Preserve hair under motion and hats
 T-3553 — Finish people's clothing: no breakthrough in motion, better collars and seats, the six-role wardrobe reviewed beside period photographs, coat tails that sway
-T-4310 — People H25 — Give skirts, aprons and tails weight
 T-4311 — People H26 — Fit seated riders and passengers
 # Terrain, tasks, distant movement and interactions
 T-4315 — People H30 — Plant feet independently on real ground
