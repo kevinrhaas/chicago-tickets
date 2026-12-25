@@ -1,7 +1,7 @@
 ---
 id: T-4597
 title: 1933 fair life round 8: crowds as photographed, rolling chairs in use, sellers from the sources, phone crowd
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-24
-closed: null
+closed: 2026-12-25
 pr: 3258
 claimed_by: run 12/24/2026, 2:20:27 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-25T07:27:15Z
 claimed_run: null
 claimed_at: 2026-12-24T20:20:28.844Z
 decision: null

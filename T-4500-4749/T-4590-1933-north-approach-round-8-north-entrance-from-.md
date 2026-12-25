@@ -1,7 +1,7 @@
 ---
 id: T-4590
 title: 1933 north approach round 8: North Entrance from the spawn, Central Station arcade, Grant Park trees, rail yards, viaducts
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-24
-closed: null
+closed: 2026-12-25
 pr: 3258
 claimed_by: run 12/24/2026, 2:19:57 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-25T07:27:15Z
 claimed_run: null
 claimed_at: 2026-12-24T20:19:58.959Z
 decision: null

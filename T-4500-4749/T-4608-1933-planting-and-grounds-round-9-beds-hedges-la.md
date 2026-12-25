@@ -1,7 +1,7 @@
 ---
 id: T-4608
 title: 1933 planting and grounds round 9: beds, hedges, lawns, trees and seats across the fair
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-24
-closed: null
+closed: 2026-12-25
 pr: 3258
 claimed_by: run 12/24/2026, 5:16:14 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-25T07:27:15Z
 claimed_run: null
 claimed_at: 2026-12-24T23:16:15.126Z
 decision: null

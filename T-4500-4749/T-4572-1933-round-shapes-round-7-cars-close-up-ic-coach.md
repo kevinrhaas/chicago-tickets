@@ -1,7 +1,7 @@
 ---
 id: T-4572
 title: 1933 round shapes round 7: cars close up, IC coaches, Travel and Transport drum, Victory Monument, merry-go-round
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-24
-closed: null
+closed: 2026-12-25
 pr: 3258
 claimed_by: run 12/24/2026, 11:50:25 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-25T07:27:15Z
 claimed_run: null
 claimed_at: 2026-12-24T17:50:26.335Z
 decision: null

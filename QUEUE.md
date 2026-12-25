@@ -226,21 +226,6 @@ T-4534 — 1871: Check for visible detail changes on a continuous walk from Stat
 # --- EPICS — owner promotion before implementation.
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
 T-4586 — Draw the 1871 table oil lamp, gas wall bracket and hanging lamp from collection pieces
-T-4571 — 1933 surfaces round 7: wall streaks, plaza crack lines, lit-glass patchwork, ballast, giant wood grain, flat roads
-T-4572 — 1933 round shapes round 7: cars close up, IC coaches, Travel and Transport drum, Victory Monument, merry-go-round
-T-4573 — 1933 South Side round 7: block interiors, alleys, front walks, storefronts, lit windows and street lamps, people
-T-4574 — 1933 fair landmarks round 7: North Entrance pylons, Chrysler, Sky Ride bases, Central Station, Hall of Science court
-T-4575 — 1933 fair life round 7: Midway bustle, vendors, 23rd St arrivals, lagoon boats, Midway lights at night, phone crowd
-T-4589 — 1933 vehicles round 8: lot cars close up on phones, drivers and passengers as people, glazed windows
-T-4590 — 1933 north approach round 8: North Entrance from the spawn, Central Station arcade, Grant Park trees, rail yards, viaducts
-T-4591 — 1933 museums and courts round 8: Field, Shedd, Adler, Soldier Field, Hall of Science court, planting
-T-4592 — 1933 Northerly Island round 8: Hollywood, Electrical group, Enchanted Island, island halls
-T-4593 — 1933 Midway and villages round 8: show fronts, rides, Paris, Belgian Village, lit signs
-T-4594 — 1933 south end and central halls round 8: Chrysler, General Motors, Travel and Transport, exhibit halls, pavilions
-T-4595 — 1933 light and air round 8: dusk at 7:45, moonlit night, haze
-T-4596 — 1933 South Side round 8: parkways, stoops, shop fronts, billboards, Light tier yards
-T-4597 — 1933 fair life round 8: crowds as photographed, rolling chairs in use, sellers from the sources, phone crowd
-T-4598 — 1933 water and shore round 8: lagoon banks, landings, reflections, Sky Ride, lake front
 T-4577 — 1871 stables, lofts and works furnished with drawn pieces (stalls, feed boxes, carriage, racks, work tables, furnace)
 T-4578 — 1871 house furniture drawn from the collection: beds, bureaus, washstands, tables, clock, range, sink
 T-4580 — Draw the 1871 churches', court's and halls' pews, pulpit, benches and long tables
@@ -250,17 +235,6 @@ T-4583 — Furnish the Glessner house rooms: open its main first-floor rooms and
 T-4585 — Open the 1812 houses and fort quarters to walk into and furnish them with drawn 1812 pieces
 T-4587 — 1871 shops and bars: drawn counters, back bar, show case, shelves, barber chair, scales (repeating bays for long runs)
 T-4588 — 1904 Prairie Avenue house furniture leftovers: centre table, settee, rocker, hall stand, nursery pieces, failed retries
-T-4600 — 1933 Midway villages round 9: Belgian Village and Moroccan Village on their Sanborn plots
-T-4601 — 1933 Northerly Island halls round 9: Foods and Agriculture, Dairy, States, Federal, Horticulture
-T-4602 — 1933 central mainland halls round 9: General Exhibits, Illinois Host House, Hall of Religion, American Radiator, Soldier Field
-T-4603 — 1933 south end round 9: Home Planning, Johns-Manville, Air Show, Chrysler pool, rail exhibit trains
-T-4604 — 1933 history group round 9: Fort Dearborn, the Lincoln group, Wigwam, Sinclair rock
-T-4605 — 1933 lake shore and Sky Ride round 9: beach, sea wall, lake side of the island, towers, stations, rocket cars
-T-4606 — 1933 walks and Go to round 9: every named walk passable, every stand facing a front
-T-4607 — 1933 people round 9: the crowd reads as 1933, not 1900
-T-4608 — 1933 planting and grounds round 9: beds, hedges, lawns, trees and seats across the fair
-T-4609 — 1933 phone cost round 9: what rounds 7 and 8 added, measured and trimmed
-T-4610 — 1933 Lake Shore Drive: the lakefront drive as it stood in 1933, north of the Field Museum and beside the fair
 T-4611 — Shadows turn saturated blue on pale paving and near black on walls in 1893, 1933 and 1871
 T-4612 — 1893 water is a flat sheet with no reflections, ripples or wakes, and the lawn meets it in a hard line
 T-4613 — From the air in 1893 and 1871: flat slab roofs, palm-like trees, heavy haze and a patterned lake
