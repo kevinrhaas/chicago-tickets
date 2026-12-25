@@ -87,3 +87,36 @@ Camera: e 616, n 1400, eye height, bearings 0°, 90°, 180°, 270°, pitch 5°, 
 **Acceptance:** Each named place matches a cited photograph, view or plan: the cathedral with its tower, the two works with their yards, stacks and smoke, the depot with its train shed, the cemetery as it stood in 1871. The Tribune start point puts the visitor on the street facing the building.
 
 The rest of this audit's tickets: T-4611, T-4612, T-4613, T-4614, T-4615, T-4616, T-4617, T-4618, T-4619, T-4620, T-4621, T-4622, T-4623, T-4624, T-4625, T-4626, T-4627, T-4628, T-4630, T-4631, T-4632.
+
+## Image gate
+- `cathedral_ss_peter_paul_1871`
+
+## Completion note (2026-12-25, PR #3290)
+
+Each finding was looked at again on dev before it was touched; all of them still showed as the audit found them. Pictures are desktop, Full, Sunday 8 October 1871, 16:00.
+
+**The cathedral had no tower.** The only picture found of SS. Peter and Paul before the fire, The Land Owner's engraving of September 1873, shows a rough stone church under one steep roof with a gabled stone bell-cote on the front gable. It is built from that engraving on its corner of Washington and Peoria and matched against it from the engraving's own camera. The acceptance line's "with its tower" is answered by the bell-cote.
+
+| | Before | After |
+|---|---|---|
+| SS. Peter and Paul (71-42) | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/c1.png?raw=true" width=300> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/c2.png?raw=true" width=300> |
+| McCormick reaper works (71-50), from sheet 13 of the 1868-9 insurance atlas | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/m1.png?raw=true" width=300> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/m2.png?raw=true" width=300> |
+| North Chicago Rolling Mill (71-50), moved to its site at Wabansia Avenue | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/r1.png?raw=true" width=300> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/r2.png?raw=true" width=300> |
+| Great Central Depot start point (71-23) | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/d1.png?raw=true" width=300> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/d2.png?raw=true" width=300> |
+| Tribune start point (71-21) | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/t1.png?raw=true" width=300> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/t2.png?raw=true" width=300> |
+| Old City Cemetery (71-51) | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/g1.png?raw=true" width=300> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/g2.png?raw=true" width=300> |
+| Washington Square (71-52) | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/w1.png?raw=true" width=300> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/w2.png?raw=true" width=300> |
+
+The engraving beside the model from the same camera, and the two works from the river with their smoke:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/e1.png?raw=true" width=600>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/m3.png?raw=true" width=400> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/ab6a89502f7eb734adf16779d4f543534f007646/evidence/T-4629/r3.png?raw=true" width=400>
+
+- The rolling mill's form is wholly reconstructed. Andreas and Edwards fix its site and name its departments (two mills, the puddling department, two blast furnaces, the blowing engines), but no plan or view of it before the fire was found. Liberty `L-1871-landmarks-4629` says so.
+- The depot building already had its stone front and train shed; the start point stood where neither showed, and was moved.
+- The cemetery's crown on the ground was a small oak whose head began at its foot. The oaks now stand on clear stems in dry rank grass.
+- Washington Square's low black walls were an older record's fence left across the middle of the square. Withdrawn.
+
+Left as found: Union Park's lake, bridges and drives (71-43); the grain elevators (71-32); Kirk's soap factory; and the LaSalle Street Primary School, which stands inside the cemetery ground east of Clark Street though its own record places it on the west side.
+
