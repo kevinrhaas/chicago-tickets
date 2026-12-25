@@ -74,3 +74,47 @@ Camera: e 2760, n -11105, eye height, bearings 270°, 0°, 180°, 90°, pitch 4�
 **Acceptance:** The viaduct has its girders, piers and abutments; Venice and Murano, Cairo and the castle block match their photographs; every blank panel carries its sign or is removed. Each cites its source.
 
 The rest of this audit's tickets: T-4611, T-4612, T-4613, T-4614, T-4615, T-4616, T-4617, T-4619, T-4620, T-4621, T-4622, T-4623, T-4624, T-4625, T-4626, T-4627, T-4628, T-4629, T-4630, T-4631, T-4632.
+
+## Completion (2026-12-25, PR 3288)
+
+Venice and Murano is now an Italian-Gothic hall in pale plaster with enamel round its windows, its name and a gilt winged lion. The railway bridge over the Midway has girders, floor beams, posts and bridge seats. The Street in Cairo is bare ground with its tall doors folded open. The navy panels round the model Eiffel Tower are gone: they were the Persian Palace's side windows, facing the wrong way, and that building now has windows on its west side and its back. The Vienna Café's end walls are timber.
+
+Sources: A Week at the Fair p. 240 and Flinn's guide p. 24 for Venice and Murano; Official Views plates 93, 98, 103 and 105 for the castle block, the two bridges, the Cairo arches and the café. They are listed in docs/RESEARCH/worlds-fairs/1893/MIDWAY-BUILDINGS.md, and what is guessed is in six LIBERTIES entries. No outline or height changes.
+
+Checked and left as it is: the Woodlawn Avenue viaduct (93-61) already follows plate 98, which shows slender white posts, a white fascia and white wing walls with two lettered stalls. Blarney Castle and the Irish Village gate (93-69) already follow plate 93.
+
+Not done: no photograph of Venice and Murano was found, so everything but its style, its enamel and its lion is a guess. The stepped edge of the bridge's shadow on its walls is the shadow map's grain and is still there. The bridge has posts only beside its walls, not the five bays plate 98 suggests, because the walks and the crowd use the whole width. The crowd in the Street in Cairo still keeps to the old paths.
+
+In each picture the left half is before and the right half is after, from the same camera. Seen on hosted dev with the branch (fff8ea6) laid over it, Apple M5 Max (Metal), 1600×900, detail full.
+
+**The railway bridge over the Midway, looking east** (finding 93-60)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2839ef3ca0911550767322166ae17979780f34a4/evidence/T-4618/01_railway_bridge_over_midway.jpg?raw=true" width=840>
+
+**Venice and Murano, from the Midway** (finding 93-62)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2839ef3ca0911550767322166ae17979780f34a4/evidence/T-4618/02_venice_and_murano.jpg?raw=true" width=840>
+
+**The Persian Palace's west wall, from beside the model Eiffel Tower** (finding 93-63)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2839ef3ca0911550767322166ae17979780f34a4/evidence/T-4618/03_persian_palace_west_wall.jpg?raw=true" width=840>
+
+**The Street in Cairo: the lane, the court and a doorway** (finding 93-64)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2839ef3ca0911550767322166ae17979780f34a4/evidence/T-4618/04_street_in_cairo.jpg?raw=true" width=840>
+
+**The Vienna Café's north end** (finding 93-71)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2839ef3ca0911550767322166ae17979780f34a4/evidence/T-4618/05_vienna_cafe.jpg?raw=true" width=840>
+
+**The Persian Palace's back from Cairo, and the panels that hung round the model Eiffel Tower** (findings 93-63, 93-64)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2839ef3ca0911550767322166ae17979780f34a4/evidence/T-4618/06_persian_palace_rear_and_west_lights.jpg?raw=true" width=840>
+
+**The Ice Railway's board from the platform side, after only**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2839ef3ca0911550767322166ae17979780f34a4/evidence/T-4618/07_ice_railway_board_after.jpg?raw=true" width=420>
+
+**At phone size (390×780, detail light), after only**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2839ef3ca0911550767322166ae17979780f34a4/evidence/T-4618/08_phone_390x780_after.jpg?raw=true" width=840>
