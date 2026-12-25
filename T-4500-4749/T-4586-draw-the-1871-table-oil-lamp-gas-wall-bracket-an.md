@@ -39,27 +39,41 @@ Each drawn once as an AI reference (reconstructed, not evidence), made 3D on the
 - The gas wall bracket is drawn on its wall. A room's light changes only where a lamp moved onto its table.
 - Interiors tests and the gate green; pictures before and after; phones keep the rods and globes.
 
-## Progress, 2026-12-24: first change, PR 3259
+## Done, 2026-12-25: PR 3259
 
-Draft PR https://github.com/kevinrhaas/chicago/pull/3259 into `dev`. The ticket stays open for the second change.
+Draft PR https://github.com/kevinrhaas/chicago/pull/3259 into `dev` (one change for the whole ticket).
 
-Done in it:
-- Table kerosene lamps burn and are drawn on the table, bureau or washstand the furnishing set them on (150 buildings probed: 725 on a surface, 253 by a wall on a small bracket). One lamp to every 0.6 m of a surface.
-- Found on the way and fixed: a lamp set beside a light probe made night views that saw its room 3.5 stops too bright. Test added.
-- From a check on a real graphics card: lit glass of the drawn lamps no longer a flat white disc, unlit glass pale, rods and hooks in the fitting's metal.
-- Liberty `L-1871-table-lamps-4586`.
+- **Table kerosene lamp.** A new collection piece (black foot, milk-glass font, brass burner, glass chimney, 0.5 m) stands on the table, bureau or washstand the furnishing set the lamp on, and its glass burns with it. One lamp to every 0.6 m of a surface; the rest stay by a wall with their rods and globe. In 150 buildings sampled across the town, 758 oil lamps take the piece and 280 stay by a wall.
+- **Gas wall bracket.** A new collection piece (round wall plate, scrolled arm, frosted shade, 0.3 m) is drawn with its plate flat on its wall for all 75 gas brackets in the sample.
+- **The light** changes only where a lamp moved onto its table. Found on the way and fixed: a lamp set beside a light probe made night views that saw its room 3.5 stops too bright. Test added.
+- **Phones** keep the rods and globes.
+- Both pieces are AI-drawn from an 1870s description and marked reconstructed, not evidence (liberties `L-1871-drawn-lamps-4586`, `L-1871-table-lamps-4586`). The table lamp's glass came back from the 3D service in shards, so the piece is turned again from its own outline; the bracket's wall plate came back tilted and ragged, so a round plate of the same width is turned in its place.
+- Checked three times on a real graphics card (Apple M5 Max), zero page errors: the burner reads as brass, the plate is a smooth dished disc, lit glass is a warm cream.
+- Interiors tests pass (light 21/21, models 13/13, furnish 7/7, door 14/14, dress 7/7, house 9/9). Local gate on the final head 7439e67b9: only the reds the cloud clone always shows (T-2331, T-1790, T-2804) and one dev's own people files carry (`test_human_collar.mjs`); page smoke for the change passes on phone and desktop.
 
-Still to do (second change): the drawn table lamp and gas wall bracket pieces. Their reference pictures are drawn and cut out; the 3D request waited two hours in the GitHub Actions queue and was withdrawn, to be sent again after PR 3259 is in.
+Left out: the hanging kerosene lamp. Its picture came out wrong twice (a bowl, then a burner above its shade), and the lamp kit has no hanging kerosene kind, so no rule for it is sourced.
 
-Left out: the hanging kerosene lamp. Its second drawing came out wrong (burner above the shade), and the lamp kit has no hanging kerosene kind, so no rule for it is sourced.
+Known and left: at night the undersides of the burner's rings on the side away from the room's light go fully black, and the bracket's shade has faint flat patches you have to look for.
 
-Before on the left, after on the right (21:00, lamps burning).
+Before on the left, after on the right (21:00, lamps burning, unless said).
+
+The two pieces close up, lit and by day:
+![close](https://github.com/kevinrhaas/chicago-evidence/blob/01e8d6bb79260d447e2c811eb8f76980632e9f07/evidence/T-4586/lamps-close.jpg?raw=true)
 
 Kitchen, the lamp on its table:
-![kitchen](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4586/kitchen-ba.jpg?raw=true)
+![kitchen](https://github.com/kevinrhaas/chicago-evidence/blob/01e8d6bb79260d447e2c811eb8f76980632e9f07/evidence/T-4586/table-lamp-kitchen-ba.jpg?raw=true)
+
+Kitchen by day:
+![kitchen by day](https://github.com/kevinrhaas/chicago-evidence/blob/01e8d6bb79260d447e2c811eb8f76980632e9f07/evidence/T-4586/table-lamp-kitchen-day-ba.jpg?raw=true)
 
 Upper chamber, the lamp on the washstand:
-![chamber](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4586/chamber-ba.jpg?raw=true)
+![chamber](https://github.com/kevinrhaas/chicago-evidence/blob/01e8d6bb79260d447e2c811eb8f76980632e9f07/evidence/T-4586/table-lamp-chamber-ba.jpg?raw=true)
 
-Gasolier, lit glass:
-![gasolier](https://github.com/kevinrhaas/chicago-evidence/blob/main/evidence/T-4586/gasolier-ba.jpg?raw=true)
+Stair hall, the gas bracket:
+![hall](https://github.com/kevinrhaas/chicago-evidence/blob/01e8d6bb79260d447e2c811eb8f76980632e9f07/evidence/T-4586/gas-bracket-hall-ba.jpg?raw=true)
+
+The table lamp as the 3D service made it, and turned again:
+![turned](https://github.com/kevinrhaas/chicago-evidence/blob/01e8d6bb79260d447e2c811eb8f76980632e9f07/evidence/T-4586/table-lamp-turned.jpg?raw=true)
+
+Gasolier, lit glass no longer a flat white disc:
+![gasolier](https://github.com/kevinrhaas/chicago-evidence/blob/01e8d6bb79260d447e2c811eb8f76980632e9f07/evidence/T-4586/gasolier-ba.jpg?raw=true)
