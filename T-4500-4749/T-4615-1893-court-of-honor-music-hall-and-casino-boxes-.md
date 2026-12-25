@@ -140,5 +140,5 @@ Left open:
 
 - The two annexes' roofs (93-24) are unchanged. No picture of the Machinery annex or the Agricultural Implements annex was found, and their grey look was shade on cream walls. The acceptance line "the annexes have their roofs" is not met.
 - The quay beside the Peristyle bridge is still pale paving beside lawn; its bounds are traced and no picture read here settles them.
-- Manufactures' great portal still has the plain dark panel behind its doors and its lamp as they were; only the side entrances changed.
+- At Manufactures' great portal only the side entrances and the piers changed. The flat shaded panel with its relief beside the arch, and the lamp, are as they were (the rest of 93-23).
 
