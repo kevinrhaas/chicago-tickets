@@ -281,3 +281,4 @@ T-4617 — 1893 lagoons and north grounds: entrance canopies, Haiti, the west-ro
 T-4618 — 1893 Midway buildings: the Illinois Central viaduct, Venice and Murano, blank navy panels, Street in Cairo and the castle block
 T-4619 — 1893 Midway rides and shows: the Ferris Wheel car, the Ice Railway, Buffalo Bill's arena, the balloon park and the empty lots
 T-4620 — 1893: the fair stands in an empty plain, with Hyde Park, Woodlawn and the blocks beside the Midway as bare grass
+T-4621 — 1893 surfaces: featureless plaza paving, flat doors and windows, stone that speckles close up
