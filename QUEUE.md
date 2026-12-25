@@ -221,7 +221,6 @@ T-4331 — People H46 — Roll out and certify all four scenes
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4407 — 1893 transport — finish Moving Sidewalk transfers and fare, steamship deck access and rider checks
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
-T-4534 — 1871: Check for visible detail changes on a continuous walk from State and Madison to the river
 
 # --- EPICS — owner promotion before implementation.
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
@@ -238,7 +237,6 @@ T-4588 — 1904 Prairie Avenue house furniture leftovers: centre table, settee, 
 T-4611 — Shadows turn saturated blue on pale paving and near black on walls in 1893, 1933 and 1871
 T-4612 — 1893 water is a flat sheet with no reflections, ripples or wakes, and the lawn meets it in a hard line
 T-4613 — From the air in 1893 and 1871: flat slab roofs, palm-like trees, heavy haze and a patterned lake
-T-4614 — People walk through the camera at start points and stops, and fade in as checkerboard figures
 T-4615 — 1893 Court of Honor: Music Hall and Casino boxes, dark stone infill panels, the Manufactures south portal, annexes and the Terminal yard
 T-4616 — 1893 south grounds: La Rábida, the Cliff Dwellers, Krupp, Shoe and Leather and the elevated terminal are placeholders
 T-4617 — 1893 lagoons and north grounds: entrance canopies, Haiti, the west-row state buildings, the Fine Arts annexes and the lawn east of Government
@@ -256,7 +254,6 @@ T-4628 — 1871: the O'Leary cottage, barn and cows need proper models
 T-4629 — 1871 landmarks: SS. Peter and Paul, the McCormick works, the rolling mill, the Great Central Depot, the old cemetery and the Tribune start point
 T-4630 — 1871 river and lake front: the ball grounds, the river-mouth warehouse and dock wall, the Lake Park shore and the Sands
 T-4631 — 1871 fire: daytime clouds in the night sky, a flat orange band from the air, ribbon smoke, walls that ignore the firelight and a clean burnt district
-T-4632 — 1871 interiors: sunlit floors blown out to pure white, tilted door leaves and floating objects
 T-4633 — 1893 Buffalo Bill's Wild West matched to its 1893 sources: Native performers, cast, acts and camp
 T-4634 — 1933 motor row round 10: Chrysler pool, Travel and Transport dome, General Motors tower
 T-4635 — 1933 museum campus and north end round 10: Shedd Aquarium, Field Museum, Adler, the bridges, the lunch rooms

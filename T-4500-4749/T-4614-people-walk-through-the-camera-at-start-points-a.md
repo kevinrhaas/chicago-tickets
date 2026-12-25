@@ -1,7 +1,7 @@
 ---
 id: T-4614
 title: People walk through the camera at start points and stops, and fade in as checkerboard figures
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-24
-closed: null
+closed: 2026-12-25
 pr: 3276
 claimed_by: run 12/24/2026, 10:10:10 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-25T09:19:44Z
 claimed_run: null
 claimed_at: 2026-12-25T04:10:11.901Z
 decision: null

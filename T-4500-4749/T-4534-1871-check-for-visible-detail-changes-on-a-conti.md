@@ -1,7 +1,7 @@
 ---
 id: T-4534
 title: 1871: Check for visible detail changes on a continuous walk from State and Madison to the river
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-22
-closed: null
+closed: 2026-12-25
 pr: 3262
 claimed_by: run 12/24/2026, 12:10:59 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-25T08:46:06Z
 claimed_run: null
 claimed_at: 2026-12-24T18:11:00.938Z
 decision: null
