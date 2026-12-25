@@ -32,3 +32,22 @@ decision_answer: null
 ## Scope and acceptance
 
 Stream 1 of ten in round 9. The Belgian and Moroccan villages stand on their plotted ground, to the plan and the pictures on file, in place of two bare plots; nothing is drawn that no source shows. The stream starts with its own short look at its district on a phone and a desktop, takes the worst things first, and lists what it leaves with the reason. Nothing is added that a photograph on file contradicts. Before and after pictures, at least half at phone size, go in the completion note.
+
+## Completion note (2026-12-25, PR #3258)
+
+- Where there was empty lawn, the Belgian Village now stands on its mapped plot: a cobbled square, stepped and scrolled gables, a church, a town hall, a round tower and the OLD BELGIUM arch on the drive.
+- Next to it is the Moroccan Village: a blue horseshoe gate lettered MOROCCO, white battlemented walls, a souk, kiosks, a restaurant and a sandy court. It has no minaret, because no picture shows one.
+- Roof lines and heights come from a panorama photograph and the square from the Guide. The plan on file draws no building on either plot, so the footprints and depths are reconstructed.
+- Both villages are in Go to.
+
+![Moroccan Village gate, phone](https://github.com/kevinrhaas/chicago-evidence/blob/db164c66b731f8cbe8f73ff0eaead68df2e70755/evidence/T-4600/s1.jpg?raw=true)
+
+![Belgian Village from Leif Eriksen Drive, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/db164c66b731f8cbe8f73ff0eaead68df2e70755/evidence/T-4600/s2.jpg?raw=true)
+
+![Belgian Village square, phone](https://github.com/kevinrhaas/chicago-evidence/blob/db164c66b731f8cbe8f73ff0eaead68df2e70755/evidence/T-4600/s3.jpg?raw=true)
+
+![Belgian Village from the air, phone](https://github.com/kevinrhaas/chicago-evidence/blob/db164c66b731f8cbe8f73ff0eaead68df2e70755/evidence/T-4600/s4.jpg?raw=true)
+
+**Left, with the reason:** The mill, the bridge, the French Line exhibit and the interiors are not built, and the houses along the drive are guesses for want of a picture. Few people stood in either court when these were taken, the square's floor is very dark at night, and the white west gate is in shade in the morning.
+
+Each picture is before on the left and after on the right.

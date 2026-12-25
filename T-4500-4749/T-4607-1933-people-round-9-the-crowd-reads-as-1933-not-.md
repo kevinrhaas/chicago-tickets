@@ -32,3 +32,20 @@ decision_answer: null
 ## Scope and acceptance
 
 Stream 8 of ten in round 9. Fair visitors are dressed as the 1933 pictures show them (hems, hats, suits, summer whites), on the shared people; nobody is a box and nobody wears another decade. The stream starts with its own short look at its district on a phone and a desktop, takes the worst things first, and lists what it leaves with the reason. Nothing is added that a photograph on file contradicts. Before and after pictures, at least half at phone size, go in the completion note.
+
+## Completion note (2026-12-25, PR #3258)
+
+- The crowd reads as 1933, not 1900. Every woman a few metres off had worn a wide 1904 hat; now a third wear a cloche and about two in five no hat, mostly with a one-piece calf-length frock.
+- Men keep their own boater, Panama or felt hat at a distance instead of all wearing a brown derby. There are lighter suits, some white trousers, shirtsleeves, and white, tan and oxblood shoes. Boys wear shirts and shorts.
+- On a phone, distant figures now get a separate head, with hat, face and collar, instead of one melted hood. The builder asked for this change and the coordinator applied it when the round was put together, so these pictures, taken earlier, do not show it.
+- The dress follows a photograph of the Midway street. The exact shares, shades, light suits and Panamas are reconstructed.
+
+![Crowd at the Lama Temple, phone](https://github.com/kevinrhaas/chicago-evidence/blob/db164c66b731f8cbe8f73ff0eaead68df2e70755/evidence/T-4607/s1.jpg?raw=true)
+
+![Crowd at the Streets of Paris, phone](https://github.com/kevinrhaas/chicago-evidence/blob/db164c66b731f8cbe8f73ff0eaead68df2e70755/evidence/T-4607/s2.jpg?raw=true)
+
+![Crowd at the Lama Temple, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/db164c66b731f8cbe8f73ff0eaead68df2e70755/evidence/T-4607/s3.jpg?raw=true)
+
+**Left, with the reason:** Three in four women share one body, so silhouettes repeat, and no woman wears the white trousers the photograph shows because no female body has trousers. Shirtsleeved men in felt hats still show no hat at a distance.
+
+Each picture is before on the left and after on the right.
