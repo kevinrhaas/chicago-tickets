@@ -1,7 +1,7 @@
 ---
 id: T-4623
 title: 1933 South Side landmarks: Quinn Chapel, Olivet Baptist, the Coliseum and Michael Reese wings are untextured
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3286
 claimed_by: run 12/24/2026, 10:13:14 PM CT
 blocked_on: null
 needs_bake: false
