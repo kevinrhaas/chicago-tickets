@@ -1,7 +1,7 @@
 ---
 id: T-4609
 title: 1933 phone cost round 9: what rounds 7 and 8 added, measured and trimmed
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3258
 claimed_by: run 12/24/2026, 5:16:17 PM CT
 blocked_on: null
 needs_bake: false
