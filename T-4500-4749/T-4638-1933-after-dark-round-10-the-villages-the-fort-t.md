@@ -1,7 +1,7 @@
 ---
 id: T-4638
 title: 1933 after dark round 10: the villages, the fort, the trains, the shore and the drives at night
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3286
 claimed_by: run 12/24/2026, 10:25:35 PM CT
 blocked_on: null
 needs_bake: false
