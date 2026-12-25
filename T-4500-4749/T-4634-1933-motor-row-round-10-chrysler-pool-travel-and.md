@@ -32,3 +32,23 @@ decision_answer: null
 ## Scope and acceptance
 
 Stream 6 of ten in round 10 (streams 1 to 5 work the walkthrough audit's T-4623 and T-4624). The Chrysler building has its pool, and the Travel and Transport dome and the General Motors tower are drawn to their pictures; round 9 left all three. The stream starts with its own short look on a phone and a desktop, takes the worst things first, and lists what it leaves with the reason. Nothing is added that a photograph on file contradicts. Before and after pictures, at least half at phone size, go in the completion note.
+
+## Completion note (2026-12-25, PR #3286)
+
+- Chrysler's fountain pool is built: stepped coping, moving water, four jets, benches, parasols and pale paving up to the edge. The walk to the bus loop now stops at the pool's east side.
+- Travel and Transport has its folded wall with ridges under the twelve towers, tower steel, roof cables and stays to ground blocks, as the stereographs show.
+- The General Motors tower is stepped, ribbed and blue-green, with wide GM initials. The cream it had contradicted the photographs. Two views also showed a finned main entrance that was missing; it is built, with PONTIAC beside it.
+
+![General Motors tower, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4634/s1.jpg?raw=true)
+
+![Chrysler's pool, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4634/s2.jpg?raw=true)
+
+![Travel and Transport, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4634/s3.jpg?raw=true)
+
+![Chrysler's pool, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4634/s4.jpg?raw=true)
+
+![Travel and Transport wall, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4634/s5.jpg?raw=true)
+
+**Left, with the reason:** The General Motors blue-green rests on a painting, and the two views of its entrance are undated, so they may show 1934. The castings on the pool's jets are left out because they could not be identified. Door positions, fold depths and stay positions are estimates. The pool was not looked at by night.
+
+Each picture is before on the left and after on the right.

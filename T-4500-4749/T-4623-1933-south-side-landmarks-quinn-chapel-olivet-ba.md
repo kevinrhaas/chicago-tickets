@@ -62,3 +62,29 @@ Camera: four sides of the building at eye height (e 1928, n -5001 looking 0°; e
 **Acceptance:** Each of the four reads as its photograph: stone or brick with real window openings, tracery or sash, and its roof. The dashed lines are gone or explained. Sources cited; footprints unchanged.
 
 The rest of this audit's tickets: T-4611, T-4612, T-4613, T-4614, T-4615, T-4616, T-4617, T-4618, T-4619, T-4620, T-4621, T-4622, T-4624, T-4625, T-4626, T-4627, T-4628, T-4629, T-4630, T-4631, T-4632.
+
+## Completion note (2026-12-25, PR #3286)
+
+- Quinn Chapel and Olivet Baptist (33-70) are rock-faced stone with belfries, lancets, traceried windows, porches and steps, where there were plain grey blocks. Olivet keeps its steeple: a 1942 newspaper photograph shows it still standing. Their south and east sides have no picture on file and are reconstructed.
+- The Coliseum (33-72) has stone towers, a stepped gable, arched doors and its COLISEUM board. The Eighth Regiment Armory, the Lakeside Press, the Overton building and the Chicago Bee got turrets, steel sash, terra cotta and shopfronts. The colours are estimated from black-and-white prints.
+- Michael Reese (33-73) has coursed brick, stone bands and glazed sash on all eight buildings. The main building follows its postcard and Sarah Morris its photograph; the other six have no picture, so their fronts are estimated. A generated house that had filled the entrance court is gone. Mercy Hospital and the Soldiers' Home are finished the same way.
+- The dashed lines in the sky (33-74) were the backs of window sills seen from inside one-sided walls. The walls are now closed on both sides.
+- Go to puts a visitor at the front of Quinn Chapel, Olivet and Michael Reese, and people stand at the landmarks' doors.
+
+![Quinn Chapel from the corner, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4623/s1.jpg?raw=true)
+
+![Olivet Baptist from the corner, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4623/s2.jpg?raw=true)
+
+![The Coliseum, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4623/s3.jpg?raw=true)
+
+![Lakeside Press, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4623/s4.jpg?raw=true)
+
+![Sarah Morris Hospital at Michael Reese, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4623/s5.jpg?raw=true)
+
+![Mercy Hospital, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4623/s6.jpg?raw=true)
+
+![Where the dashed lines hung over Michael Reese, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4623/s7.jpg?raw=true)
+
+**Left, with the reason:** Fronts that face west are still dark in the morning, which is the shadow ticket's (T-4611). The carved panels and capitals are a general pattern, not the real reliefs. The Coliseum's photo-match record still shows the old model. There is no path from the walk to Reese's porch, and no nurses' uniforms in the wardrobe.
+
+Each picture is before on the left and after on the right.

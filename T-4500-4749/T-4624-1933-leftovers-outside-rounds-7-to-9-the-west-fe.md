@@ -88,3 +88,29 @@ Camera: four sides of the building at eye height (e 2358, n -4860 looking 0°; e
 **Acceptance:** The west fence is the fence the photographs show. No lawn or base overhangs the water. Backs that faced a public walk carry the fair's colours or their service yards. The Leif Eriksen structure and the Florida house corner match a cited source or are corrected.
 
 The rest of this audit's tickets: T-4611, T-4612, T-4613, T-4614, T-4615, T-4616, T-4617, T-4618, T-4619, T-4620, T-4621, T-4622, T-4623, T-4625, T-4626, T-4627, T-4628, T-4629, T-4630, T-4631, T-4632.
+
+## Completion note (2026-12-25, PR #3286)
+
+- The west fence (33-08) is painted sheet steel in cream and grey-blue panels, as a panorama photograph shows, with its posts and stays on the fair's side. It had been black. The exact hue and the frame are reconstructed.
+- The Edison Memorial (33-32, 33-34) stands on a walled terrace that meets dry ground all round, with a lettered entrance, instead of hanging over the bank. The Italian lawn has shrubs and three trees.
+- Blank backs (33-33, 33-50, 33-53): the Czechoslovak and Swedish pavilions have lettering, windows and doors on their lagoon sides, and the Italian hall's dining room stands on the ground. The Streets of Paris outer walls are 20 house fronts; no picture of them was found, so they are reconstructed. The Midway show backs have windows, lean-tos and goods.
+- The ring of poles (33-42) is real: it is the Cactus Pergola, a steel horseshoe on the insurance plan. It is kept, now with a floor, a fountain and two stands.
+- The Egyptian pavilion (33-43) is rebuilt from a photograph in the Official Guide. The recess taken for the Florida house (33-52) belongs to the House of Tomorrow and is now a finished porch with chairs and a table.
+
+![West fence from outside, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4624/s1.jpg?raw=true)
+
+![Edison Memorial terrace, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4624/s2.jpg?raw=true)
+
+![Czechoslovak pavilion, lagoon side, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4624/s3.jpg?raw=true)
+
+![Streets of Paris outer wall, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4624/s4.jpg?raw=true)
+
+![Egyptian pavilion, back, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4624/s5.jpg?raw=true)
+
+![Cactus Pergola, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4624/s6.jpg?raw=true)
+
+![House of Tomorrow porch, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4624/s7.jpg?raw=true)
+
+**Left, with the reason:** The fence panels look dim in morning shade, and the cream reads grey. Egypt's statues, the wire fence by Firestone and the parasols south of the Czechoslovak hall are not built. The backs of the Midway washrooms and funhouse were not reached.
+
+Each picture is before on the left and after on the right.

@@ -32,3 +32,27 @@ decision_answer: null
 ## Scope and acceptance
 
 Stream 10 of ten in round 10 (streams 1 to 5 work the walkthrough audit's T-4623 and T-4624). What round 9 built reads right after dark: lit windows and lamps where pictures or the Guide support them, no black voids and no glowing slabs. The stream starts with its own short look on a phone and a desktop, takes the worst things first, and lists what it leaves with the reason. Nothing is added that a photograph on file contradicts. Before and after pictures, at least half at phone size, go in the completion note.
+
+## Completion note (2026-12-25, PR #3286)
+
+- The Belgian and Moroccan courts were black at night. They are lit by lanterns, 13 and 5 of them, with lit shops and windows.
+- Fort Dearborn and the Lincoln group have lanterns by the doors and lit rooms. The exhibited trains stand under shaded lamps, so the cars read in colour.
+- The Brown Derby, the Air Show name and forecourt and the Sky Ride entrances are lit.
+- Lamp posts on the lakefront drives throw pools of light, and moving cars have head and tail lamps.
+- No picture on file shows these places at night, so all of it is reconstructed and recorded as such.
+
+![Moroccan court at 9:30 pm, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4638/s1.jpg?raw=true)
+
+![Belgian square at 9:30 pm, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4638/s2.jpg?raw=true)
+
+![Fort Dearborn at 9:30 pm, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4638/s3.jpg?raw=true)
+
+![Exhibited trains at 9:30 pm, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4638/s4.jpg?raw=true)
+
+![Lakefront drive at 9:30 pm, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4638/s5.jpg?raw=true)
+
+![Air Show at 9:30 pm, phone](https://github.com/kevinrhaas/chicago-evidence/blob/9a19ce55d6f0dff04f1f29c100aaf6e64c2b6ea7/evidence/T-4638/s6.jpg?raw=true)
+
+**Left, with the reason:** Lawns and bare ground stay black at night, including a strip before the Moroccan gate. Grant Park's lamps throw no pools, and parked cars, buses and streetcars are dark.
+
+Each picture is before on the left and after on the right.
