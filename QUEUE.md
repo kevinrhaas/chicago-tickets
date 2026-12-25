@@ -285,3 +285,4 @@ T-4621 — 1893 surfaces: featureless plaza paving, flat doors and windows, ston
 T-4622 — 1893 after dark: hall roofs glow as slabs, the illumination is thin and Midway fronts stay daylit
 T-4623 — 1933 South Side landmarks: Quinn Chapel, Olivet Baptist, the Coliseum and Michael Reese wings are untextured
 T-4624 — 1933 leftovers outside rounds 7 to 9: the west fence, the Italian and Edison banks, blank backs, the Leif Eriksen ring and the Florida house recess
+T-4625 — 1871: the blocks west of the river near Jackson and Canal Streets are flat grey slabs
