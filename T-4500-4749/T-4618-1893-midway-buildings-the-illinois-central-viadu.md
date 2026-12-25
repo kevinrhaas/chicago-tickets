@@ -1,7 +1,7 @@
 ---
 id: T-4618
 title: 1893 Midway buildings: the Illinois Central viaduct, Venice and Murano, blank navy panels, Street in Cairo and the castle block
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3288
 claimed_by: run 12/25/2026, 3:07:20 AM CT
 blocked_on: null
 needs_bake: false
