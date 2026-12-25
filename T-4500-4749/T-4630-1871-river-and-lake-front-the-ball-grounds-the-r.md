@@ -1,7 +1,7 @@
 ---
 id: T-4630
 title: 1871 river and lake front: the ball grounds, the river-mouth warehouse and dock wall, the Lake Park shore and the Sands
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3284
 claimed_by: run 12/24/2026, 10:50:30 PM CT
 blocked_on: null
 needs_bake: false
