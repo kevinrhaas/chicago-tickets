@@ -1,7 +1,7 @@
 ---
 id: T-4639
 title: Night light darker in every year: unlit fronts and ground fall dark, lamps stand out
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-25
 closed: null
-pr: null
+pr: 3302
 claimed_by: run 12/25/2026, 7:19:13 AM CT
 blocked_on: null
 needs_bake: false
