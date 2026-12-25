@@ -129,3 +129,64 @@ The camp: empty before, with women and children after.
 ### Not drawn after the second round (listed once, no tickets)
 
 Shields, bustles, vaqueros, gauchos and cavalry; only four of the twelve Cossacks, without swords; the Buffalo Hunt is not staged; Annie Oakley's act runs during the ride rather than as its own number; her skirt reaches the ground; whiskers are not drawn at Light detail.
+
+## Third round (2026-12-25, same PR 3277)
+
+The owner asked for shields, bustles, vaqueros, cavalry, the Buffalo Hunt itself, and the twelve Cossacks. All are built on the same branch.
+
+- Thirty-three riders: seven Lakota riders, five cowboys, four Mexican vaqueros, twelve Cossacks, four troopers of the Sixth United States Cavalry and Cody. Each of the company's 43 figures has a face of his or her own.
+- The Buffalo Hunt, the programme's item 17: six buffalo wait in a yard behind the painted mountains, come out through the scenery's opening at a run, go twice round the arena's north half, the second time with Cody and the four young Lakota riders beside them, and go back the way they came. The loop is 132 seconds: Grand Review, race, hunt, Salute.
+- Three Lakota riders carry a painted rawhide shield with feathers; two of the racers wear an eagle-feather bustle.
+- The vaqueros wear short jackets, red sashes and wide sombreros, and each swings a lasso as he rides.
+- The troopers wear dark blue coats, sky-blue trousers, plumed helmets, belts and sabres, on iron-grey horses; the first carries the 44-star flag.
+- Twelve Cossacks, nine in red coats and three in dark ones, with cartridge rows, narrow belts and sabres in white scabbards, on dun ponies.
+
+Sources: four of the show's own lithographs (`wild_west_vaqueros_poster_1893`, `wild_west_cossacks_poster_1893`, `wild_west_close_call_poster_1893`, `wild_west_rough_riders_poster_1895`), and the 1893 programme's items 1, 9, 12 and 17. Liberty `L-1893-wild-west-hunt-4633` holds what no 1893 source gives: how many head ran and by which way, the yard, the shields' paint, the bustles (from an undated photograph), the troopers' dress (from the 1895 sheet) and the vaqueros' colours.
+
+### Before and after
+
+The Salute: seventeen riders before, thirty-three after.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/r3lb.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/r3la.png?raw=true" width=420>
+
+The arena at the hunt's moment: empty before, the herd and its riders after.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/r3hb.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/r3ha.png?raw=true" width=420>
+
+The Cossacks: four before, twelve after, with cartridge rows and sabres.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/r3cb.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/r3ca.png?raw=true" width=420>
+
+### The Buffalo Hunt
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/huw.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/ent.png?raw=true" width=420>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/yard.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/rev3.png?raw=true" width=420>
+
+### Shields and bustles
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/shd.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/shs.png?raw=true" width=420>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/bus.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/le.png?raw=true" width=420>
+
+### Vaqueros, Cossacks and cavalry
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/vaq.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/las.png?raw=true" width=420>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/cosc.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/coss.png?raw=true" width=420>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/cav.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/lw.png?raw=true" width=420>
+
+### Phone and Light detail
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/msh.png?raw=true" width=200> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/mvaq.png?raw=true" width=200> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/mcos.png?raw=true" width=200> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/mcav.png?raw=true" width=200>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/mhu.png?raw=true" width=200> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/mlas.png?raw=true" width=200> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/mle.png?raw=true" width=200>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/dlhu.png?raw=true" width=420> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/dllw.png?raw=true" width=420>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/mlcos.png?raw=true" width=200> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/mlhu.png?raw=true" width=200> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d4143f022642ed5a753a095d020de66f58d4830/evidence/T-4633/mlcav.png?raw=true" width=200>
+
+### Not drawn after the third round (listed once, no tickets)
+
+The Uhlans, Chasseurs, 12th Lancers, the Syrian and Arab horsemen and the gauchos; the Cossacks do no trick riding and carry no daggers; no shot is fired and no animal falls in the hunt; sabres are fixed at the hip; the race overlaps the tail of the review.
