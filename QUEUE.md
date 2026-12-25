@@ -182,7 +182,6 @@ T-4321 — People H36 — Stage entrances and exits continuously
 # Temporal quality and performance under load
 # Groups, weather and final certification
 T-4322 — People H37 — Make groups respond to one another
-T-4328 — People H43 — Add weather and wear by material
 T-4331 — People H46 — Roll out and certify all four scenes
 
 # --- 8D. PERIOD CARRIAGES AND WAGONS — the Glessner carriage ride first (owner, 2026-11-09), then the photographic vehicles (epic T-2791)
@@ -222,9 +221,6 @@ T-4331 — People H46 — Roll out and certify all four scenes
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4407 — 1893 transport — finish Moving Sidewalk transfers and fare, steamship deck access and rider checks
 T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
-T-4530 — 1871: Keep Lake Street shop signs clear of upper windows on phones
-T-4531 — 1871: Replace boxy cabs and the omnibus outside Great Central Depot
-T-4533 — 1871: Break up repeated tree crowns and soften the Seminary lot edge
 T-4534 — 1871: Check for visible detail changes on a continuous walk from State and Madison to the river
 
 # --- EPICS — owner promotion before implementation.
