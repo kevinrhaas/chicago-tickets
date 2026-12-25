@@ -90,3 +90,33 @@ and coat pegs as in every Prairie house; the shell cut boxes are rectangles, so 
 cut from some windows; kitchen wing, south wing, courtyard and bedrooms stay shut and the court door is a glazed
 opening; the entrance looks dim from the street; shell cut boxes of one landmark now cut together, which also
 applies to 1871 landmarks with parts.
+
+## Second pass (2026-12-25, PR #3304)
+
+Kevin chose "Fix the visible leftovers" (2026-12-24). The 1904 rooms now wear the finishes the room library names (oak parquet, oak panelling, an oak dado under paper, papered walls) in place of pine boards and white plaster, on every Prairie Avenue house as well as the Glessner House. The Glessner bow and bay windows look out: the shell cut now reaches the house's outer face. Before is dev at 0695bc6e5, after is PR #3304.
+
+Reception hall:
+
+![hall before and after](https://github.com/kevinrhaas/chicago-evidence/blob/da96228ab9ac7e4d9bbea0b4772a251b01e42e17/evidence/T-4583/p2_hall.jpg?raw=true)
+
+Dining room:
+
+![dining room before and after](https://github.com/kevinrhaas/chicago-evidence/blob/da96228ab9ac7e4d9bbea0b4772a251b01e42e17/evidence/T-4583/p2_dining.jpg?raw=true)
+
+Library:
+
+![library before and after](https://github.com/kevinrhaas/chicago-evidence/blob/da96228ab9ac7e4d9bbea0b4772a251b01e42e17/evidence/T-4583/p2_library.jpg?raw=true)
+
+![library desk before and after](https://github.com/kevinrhaas/chicago-evidence/blob/da96228ab9ac7e4d9bbea0b4772a251b01e42e17/evidence/T-4583/p2_desk.jpg?raw=true)
+
+Parlour:
+
+![parlour before and after](https://github.com/kevinrhaas/chicago-evidence/blob/da96228ab9ac7e4d9bbea0b4772a251b01e42e17/evidence/T-4583/p2_parlour.jpg?raw=true)
+
+Hall bow window:
+
+![bow window before and after](https://github.com/kevinrhaas/chicago-evidence/blob/da96228ab9ac7e4d9bbea0b4772a251b01e42e17/evidence/T-4583/p2_bow.jpg?raw=true)
+
+Nothing beyond the room library stands behind these finishes (liberty L-1904-room-finishes-4583); the Glessner House's own photographs were not used.
+
+Leftovers, not followed up: the papers are the 1871 drawn papers reused and the damask repeat is large; light bounce and the street-side stand-in rooms still read plaster and boards; casings stay pine and the 1904 rooms have no cornice.
