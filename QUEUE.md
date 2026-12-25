@@ -292,3 +292,4 @@ T-4634 — 1933 motor row round 10: Chrysler pool, Travel and Transport dome, Ge
 T-4635 — 1933 museum campus and north end round 10: Shedd Aquarium, Field Museum, Adler, the bridges, the lunch rooms
 T-4636 — 1933 life round 10: people in the village courts, at the beach, on the bridges and at the South Side landmarks' doors
 T-4637 — 1933 checks and phone round 10: the red 1933 tests green and gated, Light under its triangle figure
+T-4638 — 1933 after dark round 10: the villages, the fort, the trains, the shore and the drives at night
