@@ -47,3 +47,33 @@ the street (`main.js` `landmarkInteriors`). Brief: project files `ai3d-pilot-202
   facing the room (`test_interiors_models.mjs`).
 - Site stays inside its 798 MB budget; source index inside its budget.
 - Before/after pictures (desktop and phone) in the PR and the completion note.
+
+## Completion (2026-12-25, PR #3264)
+
+Every 1835 building with a street door can be walked into on a computer and a phone (747 plan): rooms
+planned from the drawn outside, placed on the model, furnished from the 1835 kit. Buildings of several
+parts are held and cut part by part; two fixes found on the way (dark rooms in plans with parts, yard
+ground drawn over floors). Eleven 1835 pieces draw a 3D model on computers: the Art Institute's Windsor
+side chair (1952.922, replacing the drawn Windsor) and ten drawn pieces (barrel, writing table, kitchen
+dresser, high stool, trestle table, settle, sideboard, plain table, water pail, wood box). Phones keep the
+procedural pieces. Liberty L-1835-walk-in-4579.
+
+**Walking in, before / after** (Washington at Dearborn, desktop)
+
+<img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/c063e343525987e38396c63f044b0d18a448553f/evidence/T-4579/walkin-before-street-desktop.jpg" width="49%"> <img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/c063e343525987e38396c63f044b0d18a448553f/evidence/T-4579/walkin-after-street-open-desktop.jpg" width="49%">
+
+<img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/c063e343525987e38396c63f044b0d18a448553f/evidence/T-4579/walkin-after-entry-desktop.jpg" width="49%"> <img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/c063e343525987e38396c63f044b0d18a448553f/evidence/T-4579/walkin-after-parlor-desktop.jpg" width="49%">
+
+**The pieces, before (procedural) / after**
+
+<img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/c063e343525987e38396c63f044b0d18a448553f/evidence/T-4579/compare-kitchen.jpg" width="100%">
+<img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/c063e343525987e38396c63f044b0d18a448553f/evidence/T-4579/compare-sitting-room.jpg" width="100%">
+<img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/c063e343525987e38396c63f044b0d18a448553f/evidence/T-4579/compare-tavern-dining.jpg" width="100%">
+
+**Phone (390x780)**
+
+<img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/c063e343525987e38396c63f044b0d18a448553f/evidence/T-4579/walkin-before-street-mobile.jpg" width="24%"> <img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/c063e343525987e38396c63f044b0d18a448553f/evidence/T-4579/walkin-after-street-open-mobile.jpg" width="24%"> <img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/c063e343525987e38396c63f044b0d18a448553f/evidence/T-4579/walkin-after-parlor-mobile.jpg" width="24%"> <img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/c063e343525987e38396c63f044b0d18a448553f/evidence/T-4579/pieces-after-kitchen-mobile.jpg" width="24%">
+
+**Leftovers (no follow-up tickets):** the Met chest of drawers (34.100.10) ran out of GPU memory on the
+L4 and stays procedural; people are not drawn indoors in 1835; the house-doors layer's dark doorway shows
+while an entry is held; stove, scales and shop counter pieces not drawn.
