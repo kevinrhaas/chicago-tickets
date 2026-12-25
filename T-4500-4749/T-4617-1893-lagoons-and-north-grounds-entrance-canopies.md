@@ -1,7 +1,7 @@
 ---
 id: T-4617
 title: 1893 lagoons and north grounds: entrance canopies, Haiti, the west-row state buildings, the Fine Arts annexes and the lawn east of Government
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3287
 claimed_by: run 12/25/2026, 2:24:13 AM CT
 blocked_on: null
 needs_bake: false
