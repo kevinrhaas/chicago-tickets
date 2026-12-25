@@ -74,3 +74,16 @@ sink bench, looking glass, spittoon, parlour organ. Still plain in 1904 and not 
 kettle, coffee mill, washboard, carriage, stable bucket, plate rack, towel rail, potted plant. Every
 generated piece made before this ticket is still shaded flat; the same tool would smooth them. The high
 chair is drawn at 0.83 of its size because its slot is 0.42 m wide.
+
+Second part, 2026-12-25 (PR #3301, after the ticket settled with #3257): our GPU failed the love seat
+and the wine bin again, and Kevin chose to make both through fal ("Make both through fal"). The love
+seat is now drawn: a tufted velvet piece on turned legs, its drawn fringe trimmed off where it came out
+as ragged strands. Before (the plain love seat dev shows) and after, Buckingham house parlour:
+
+![parlour: love seat, before and after](https://github.com/kevinrhaas/chicago-evidence/blob/a6b260fb3f14cd8d5778ebaf5e660d2358efc523/evidence/T-4588/lp.png?raw=true)
+
+![the love seat from four sides](https://github.com/kevinrhaas/chicago-evidence/blob/a6b260fb3f14cd8d5778ebaf5e660d2358efc523/evidence/T-4588/lb.png?raw=true)
+
+The wine bin's piece is not used: it came out as a nine-bottle rack a metre deep with pale guessed
+sides, and the cellar's bin is a wall of bins 2 m wide and 0.5 m deep, so it keeps the plain model.
+That and the cradle are the two pieces of this ticket still plain.
