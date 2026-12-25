@@ -288,3 +288,4 @@ T-4630 — 1871 river and lake front: the ball grounds, the river-mouth warehous
 T-4631 — 1871 fire: daytime clouds in the night sky, a flat orange band from the air, ribbon smoke, walls that ignore the firelight and a clean burnt district
 T-4632 — 1871 interiors: sunlit floors blown out to pure white, tilted door leaves and floating objects
 T-4633 — 1893 Buffalo Bill's Wild West matched to its 1893 sources: Native performers, cast, acts and camp
+T-4634 — 1933 motor row round 10: Chrysler pool, Travel and Transport dome, General Motors tower
