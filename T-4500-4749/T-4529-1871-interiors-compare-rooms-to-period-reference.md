@@ -117,3 +117,27 @@ Two leftovers of the ten streams are taken up in kevinrhaas/chicago#3260. Before
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/8b2579c778c242a6da9209f5533fbda4783f3f85/evidence/r2/sun1p.png?raw=true" width="560">
 
 Still listed, not started: no rotunda in the Chamber; boxy barber chairs, grey goblets and pale looking glasses in the hotels; millinery where Emerson sold hats; a street tree inside St. Michael's east aisle.
+
+## Progress, 2026-12-25: indoor white balance, glass goblets, Emerson's hat shop (PR 3263)
+
+Round three takes one item from each of three priorities above, in kevinrhaas/chicago#3263. Before on the left, after on the right.
+
+**Light and shadow: the eye's white balance.** A room lit only by the sky has blue light, so its white plaster read lavender. The eye now answers a fifth of each room's colour of light, eased in as you walk; sky light stays cool and gaslight warm. A fuller answer turned the same plaster pink and was dropped.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2cd2f19a79c87c5c1c7839ece8d5094f4cd3d60c/evidence/r3/bal1.png?raw=true" width="900">
+
+**Glass and metal: goblets that are glass.** Glass showed the floor under the table, so a goblet on a white cloth read as a brown cup; it now shows a pale stand lit as the glass is. The goblets at each place were painted cups and are now glass with a foot and an open bowl.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2cd2f19a79c87c5c1c7839ece8d5094f4cd3d60c/evidence/r3/gls1.png?raw=true" width="900">
+
+**Room identity: Emerson's is a hat shop.** Emerson sold hats and caps (Edwards' 1871 directory); his room in the Tremont was a milliner's workroom. It is now a hatter's sales room with a counter, a show case, hat stands, a looking glass and an open shop window.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2cd2f19a79c87c5c1c7839ece8d5094f4cd3d60c/evidence/r3/hat1.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2cd2f19a79c87c5c1c7839ece8d5094f4cd3d60c/evidence/r3/hat2.png?raw=true" width="900">
+
+**On the phone (390 x 780):**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2cd2f19a79c87c5c1c7839ece8d5094f4cd3d60c/evidence/r3/hat1p.png?raw=true" width="560">
+
+Still listed, not started: hotel plates read grey on the cloth and the goblets are grey rather than bright; no rotunda in the Chamber; boxy barber chairs and pale looking glasses in the hotels; Crosby's paired box columns and level parquet; a street tree inside St. Michael's east aisle.
