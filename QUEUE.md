@@ -158,14 +158,12 @@ T-4296 — People H10 — Raise usable face texture resolution
 T-4297 — People H11 — Make skin respond to light as skin
 T-4298 — People H12 — Seat and light the eyes correctly
 T-4301 — People H15 — Drive lips from timed sounds
-T-4302 — People H16 — Rebuild hairlines, moustaches and sideburns
 # Body, hands, costume materials and transitions
 T-4306 — People H20 — Improve shoulders, wrists and weight-bearing joints
 T-4308 — People H22 — Correct collars, cuffs, ties and apron edges
 T-4309 — People H24 — Differentiate wool, cotton, silk, felt and leather
 T-4313 — People H28 — Fix confirmed landing and release errors
 # Handoffs, lighting, regression tests and the Prairie encounter
-T-4323 — People H38 — Connect people to pavement and interiors
 T-4329 — People H44 — Automate visual and motion regression checks
 T-4330 — People H45 — Prove one complete street encounter
 # Extend the approved approach to the wider cast
@@ -175,7 +173,6 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 T-4311 — People H26 — Fit seated riders and passengers
 # Terrain, tasks, distant movement and interactions
 T-4315 — People H30 — Plant feet independently on real ground
-T-4317 — People H32 — Connect work, idle and locomotion
 T-4319 — People H34 — Smooth distant poses and card movement
 T-4320 — People H35 — Anticipate other people and transport
 T-4321 — People H36 — Stage entrances and exits continuously
@@ -227,13 +224,8 @@ T-4529 — 1871 interiors — compare rooms to period references and prioritize 
 T-4586 — Draw the 1871 table oil lamp, gas wall bracket and hanging lamp from collection pieces
 T-4577 — 1871 stables, lofts and works furnished with drawn pieces (stalls, feed boxes, carriage, racks, work tables, furnace)
 T-4578 — 1871 house furniture drawn from the collection: beds, bureaus, washstands, tables, clock, range, sink
-T-4580 — Draw the 1871 churches', court's and halls' pews, pulpit, benches and long tables
 T-4599 — Draw the 1871 churches' altars, pulpit, altar rail, font and organ case in place of plain blocks
-T-4581 — Draw period patterns on carpets, rugs, curtains, covers, coverlets, prints and shades
-T-4583 — Furnish the Glessner house rooms: open its main first-floor rooms and place the wing chair and partners desk
 T-4585 — Open the 1812 houses and fort quarters to walk into and furnish them with drawn 1812 pieces
-T-4587 — 1871 shops and bars: drawn counters, back bar, show case, shelves, barber chair, scales (repeating bays for long runs)
-T-4588 — 1904 Prairie Avenue house furniture leftovers: centre table, settee, rocker, hall stand, nursery pieces, failed retries
 T-4611 — Shadows turn saturated blue on pale paving and near black on walls in 1893, 1933 and 1871
 T-4612 — 1893 water is a flat sheet with no reflections, ripples or wakes, and the lawn meets it in a hard line
 T-4613 — From the air in 1893 and 1871: flat slab roofs, palm-like trees, heavy haze and a patterned lake

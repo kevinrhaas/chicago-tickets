@@ -1,7 +1,7 @@
 ---
 id: T-4292
 title: People H06 — Keep multiple nearby faces sharp
-state: review
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,13 +10,13 @@ legacy_id: null
 parent: null
 opened: 2026-12-15
 closed: null
-pr: 3240
-claimed_by: run 12/24/2026, 12:29:36 PM CT
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-24T18:29:37.713Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -69,3 +69,5 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 **Fails on the 1871 street.** On the fire route `api.photoFaces()` counted 112 page uploads, 91 of them repeats, over about three minutes. Resident pages stayed at 4 (22.4 MB) under the 28 MB cap. On Prairie and at the Fort there were 4 uploads and 0 repeats. The 20-swap four-person scene was not staged in the browser.
 
 Open: page turnover in a dense crowd needs code; speaker priority needs the three review libraries rebuilt; a phone must be shown to stay on one page.
+
+**Reopened 2026-12-25:** PR #3240 was closed without merging.

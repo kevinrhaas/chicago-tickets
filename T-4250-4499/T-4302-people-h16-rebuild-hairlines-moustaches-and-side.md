@@ -1,7 +1,7 @@
 ---
 id: T-4302
 title: People H16 — Rebuild hairlines, moustaches and sideburns
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-25
 pr: 3253
 claimed_by: run 12/24/2026, 1:11:26 PM CT
 blocked_on: null
 needs_bake: true
-closed_at: null
+closed_at: 2026-12-25T14:38:02Z
 claimed_run: null
 claimed_at: 2026-12-24T19:11:28.746Z
 decision: null

@@ -1,7 +1,7 @@
 ---
 id: T-4583
 title: Furnish the Glessner house rooms: open its main first-floor rooms and place the wing chair and partners desk
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-24
-closed: null
+closed: 2026-12-25
 pr: 3247
 claimed_by: run 12/24/2026, 12:48:09 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-25T14:38:02Z
 claimed_run: null
 claimed_at: 2026-12-24T18:48:10.904Z
 decision: null
