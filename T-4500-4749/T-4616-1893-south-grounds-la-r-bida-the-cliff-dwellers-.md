@@ -74,3 +74,45 @@ Camera: e 4373, n -11991, eye height, bearings 78°, 168°, 258°, 348°, pitch 
 **Acceptance:** La Rábida is the whitewashed convent with tile roofs and its cloister; the Cliff Dwellers is the rock mountain; Krupp and Shoe and Leather match their photographs. Each is built from a cited picture, with no measured footprint changed.
 
 The rest of this audit's tickets: T-4611, T-4612, T-4613, T-4614, T-4615, T-4617, T-4618, T-4619, T-4620, T-4621, T-4622, T-4623, T-4624, T-4625, T-4626, T-4627, T-4628, T-4629, T-4630, T-4631, T-4632.
+
+## Completion (2026-12-25, PR 3285)
+
+The Convent of La Rábida is now a whitewashed convent with tile roofs, a cloister court and its bell tower. Krupp has its castle front, the KRUPP tower and the DEUTSCHLAND gable. The Shoe and Leather Building has its pilasters, two storeys of windows and a clerestory. The Cliff Dwellers is a rock with a cave. The bare cylinder is now the broken Maya ruin casts and an arch. The "giant flat red plank deck" under the elevated terminal was the Transportation Annex's flat roof; it is now rows of gabled sheds. The blank red square was a flat board on each caravel's stern and is removed.
+
+Each is read from an 1893 picture or text: Official Views plates 84, 85, 86, 87 and 90, the Conkey halftone of the convent, the Werner Company's interior of the Leather hall, Flinn's guide pp. 56–57 and two photographs for the ruins, and A Week at the Fair for the Annex's sheds. They are listed in `docs/RESEARCH/worlds-fairs/1893/SOUTH-GROUNDS.md`. No recorded outline or height changed. What is guessed (every dimension, the unseen sides, the cloister's layout, the rock's surface, which cast stood where, the sheds' pitch) is in six liberties, `L-1893-la-rabida-4616` to `L-1893-transport-annex-4616`.
+
+Not done: Forestry and the villages by South Pond (93-81, 93-85) were not walked again closely; the villages looked right from a distance. Two of the guide's six ruin sections are not drawn because the plan has four outlines.
+
+In each picture the left half is before and the right half is after, from the same camera. Seen on hosted dev (60537c4) with the branch (50549df) laid over it, Apple M5 Max (Metal), 1600×900, detail full.
+
+**La Rábida from the pier** (finding 93-80; the red board on the caravel at the left is 93-87)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c6180be9bc7f4536bf0e74bf09760bbca7015f90/evidence/T-4616/01_la_rabida.jpg?raw=true" width=840>
+
+**Krupp from the north-west, as in plate 87** (93-84)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c6180be9bc7f4536bf0e74bf09760bbca7015f90/evidence/T-4616/02_krupp.jpg?raw=true" width=840>
+
+**Shoe and Leather, lake side** (93-84)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c6180be9bc7f4536bf0e74bf09760bbca7015f90/evidence/T-4616/03_shoe_and_leather.jpg?raw=true" width=840>
+
+**The Cliff Dwellers from the west, as in plate 90** (93-82)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c6180be9bc7f4536bf0e74bf09760bbca7015f90/evidence/T-4616/04_cliff_dwellers.jpg?raw=true" width=840>
+
+**The Ruins of Yucatan** (the bare cylinder)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c6180be9bc7f4536bf0e74bf09760bbca7015f90/evidence/T-4616/05_ruins_of_yucatan.jpg?raw=true" width=840>
+
+**The Transportation Annex from the air** (93-86)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c6180be9bc7f4536bf0e74bf09760bbca7015f90/evidence/T-4616/06_transportation_annex_roofs.jpg?raw=true" width=840>
+
+**The elevated terminal over the Annex** (93-86)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c6180be9bc7f4536bf0e74bf09760bbca7015f90/evidence/T-4616/07_elevated_terminal.jpg?raw=true" width=840>
+
+**The caravel's stern** (93-87)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c6180be9bc7f4536bf0e74bf09760bbca7015f90/evidence/T-4616/08_caravel_stern.jpg?raw=true" width=840>
