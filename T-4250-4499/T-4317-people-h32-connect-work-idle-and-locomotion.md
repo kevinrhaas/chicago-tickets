@@ -126,10 +126,16 @@ The owner: "Keep going". The three leftovers of the swing, measured frame by fra
 
 `test_human_task_interrupts` now also holds that the handle never slips more than 8 cm through the fist, the turn at 30 degrees a frame (was 40) and the hand within 0.16 m (was 0.26). Measured on the merged build over 240 interruptions: at most 18 degrees a frame (the maid 10 to 14; dev 116), hand 0.10 m, slip 0.05 m.
 
-The rake taken up again, phone window; the broom taken up again, desktop window (dev above, the PR below):
+### After two films on real hardware · 2026-12-25
 
-![rake, phone](https://github.com/kevinrhaas/chicago-evidence/blob/ba4fa8466f813985781a354128c0222b0b4ec028/evidence/T-4317/rp.png?raw=true)
+The swing was filmed on the owner's Mac (M5 Max, Metal, 30 Hz, every swing frame read, desktop and phone windows). The first film (d1b0371bc) showed faults the test passed: a man's fist jumping 12 to 18 cm as his hand went between two opposite holds, his broom through his head as he shouldered it and 14 to 22 cm inside his coat, a rake's head 15 cm under the ground, a rake's teeth 38 degrees round the handle in a frame, a broom's head flickering on an upright handle, her fist sliding to the rake's very end. Fixed in the same PR 3229: the hands keep one hold through the swing, the handle leans out to the carrying side and goes round his head, the head stays on the ground, its turn about the handle is carried along the swing the shorter way, and a carried tool's roll is steadied. The second film (9b1bbbcc3) found every one of those gone inside the man's swings and no flip anywhere. `test_human_task_interrupts` now holds the film's measures (ground, head, head roll, fist per frame); the earlier head fails them.
 
-![broom, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/ba4fa8466f813985781a354128c0222b0b4ec028/evidence/T-4317/bd.png?raw=true)
+The maid puts the rake by, phone window; Glessner puts the broom by, desktop window (dev above, the PR below):
+
+![rake, phone](https://github.com/kevinrhaas/chicago-evidence/blob/5fb1e8c1ea6167384cf40db25cb4ca8ddbcb00b7/evidence/T-4317/rp.png?raw=true)
+
+![Glessner's broom, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/5fb1e8c1ea6167384cf40db25cb4ca8ddbcb00b7/evidence/T-4317/gbd.png?raw=true)
+
+Left from the second film, no tickets: a carried tool jerks in the walk when a man's coat flares (12 to 27 degrees in a frame; dev does it too, the turn-out-of-the-cloth-at-once rule of T-3553); the maid holds the upright rake one-handed near its end for a few frames of each swing; the last 15 cm of her rake's handle is inside her apron as it comes level (hidden); the handle slides 20 cm and more through a man's fist in each swing, smoothly; his free hand hangs open beside the handle for about 8 frames.
 
 Still true, no tickets: at work the last 0.2 m of the rake's handle ends inside her waist behind her hands (keyed pose); the handle passes 0.2 m before her face at the upright; a man's carried tool tilts out for his coat for a second after he puts it by; this final build was filmed in the cloud only.
