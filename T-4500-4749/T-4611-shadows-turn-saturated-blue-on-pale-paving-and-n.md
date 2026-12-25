@@ -72,3 +72,35 @@ Camera: e 1600, n 60, eye height, bearings 0°, 90°, 180°, 270°, pitch 5°, 1
 **Acceptance:** A shaded patch of paving reads as a darker tone of the same material, not blue. A shaded brick or stone wall keeps its texture and colour. Shown from these cameras before and after in all three years, by day and in the late afternoon; the phone view stays within its budgets.
 
 The rest of this audit's tickets: T-4612, T-4613, T-4614, T-4615, T-4616, T-4617, T-4618, T-4619, T-4620, T-4621, T-4622, T-4623, T-4624, T-4625, T-4626, T-4627, T-4628, T-4629, T-4630, T-4631, T-4632.
+
+## Completion (2026-12-24, PR 3272)
+
+The blue was the fill light, not the materials. The sky's fill on an upward white card measured blue over red 4.2, bluer than any real daylight (the daylight scale ends near 2.8), so every shadow on pale paving drew teal and shaded walls in 1871 drew navy. The 1871, 1893 and 1933 scenes now draw that fill at the colour of 12,000 K daylight (blue over red 2.0) at the same brightness. The sky a visitor sees, the sun, the night and every surface colour are unchanged; 1812, 1835 and 1904 are untouched. The figure is a reconstruction, recorded as liberty L-skylight-colour-4611.
+
+In each picture the left of a pair is before and the right is after, from the same camera on the same build.
+
+**1893, 10:30** (Court of Honor plaza, the passage beside the Casino, the Electricity Building)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/065e55e936b64f60c022027a12724fc8dd2b418c/evidence/T-4611/1893_morning.jpg?raw=true" width=840>
+
+**1933, 10:30** (Avenue of Flags, its south end, the Midway)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/065e55e936b64f60c022027a12724fc8dd2b418c/evidence/T-4611/1933_morning.jpg?raw=true" width=840>
+
+**1871, 16:00** (La Salle Street tunnel, Court House, Tremont House, West Side)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/065e55e936b64f60c022027a12724fc8dd2b418c/evidence/T-4611/1871_1600.jpg?raw=true" width=840>
+
+**Late afternoon, 17:15**: 1893, then 1933
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/065e55e936b64f60c022027a12724fc8dd2b418c/evidence/T-4611/1893_1715.jpg?raw=true" width=840>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/065e55e936b64f60c022027a12724fc8dd2b418c/evidence/T-4611/1933_1715.jpg?raw=true" width=840>
+
+**Phone, 390x780, light detail**: 1893, then 1871. Triangles and draw calls are the same before and after (1893: 1,288,699 and 104; 1871: 1,008,936 and 766).
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/97ec1ab6341b74d548c6132b2bd9811fdc225670/evidence/T-4611/phone_1893.jpg?raw=true" width=840>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/97ec1ab6341b74d548c6132b2bd9811fdc225670/evidence/T-4611/phone_1871.jpg?raw=true" width=840>
+
+Still open, and carried by other tickets: a few 1871 walls stay near black in shade because their own textures are that dark (T-4626, T-4630). 1871 as a whole now reads warmer, most of all on its dirt streets, because that scene's sky supplies most of its light.
