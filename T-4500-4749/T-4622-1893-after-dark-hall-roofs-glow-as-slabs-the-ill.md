@@ -1,7 +1,7 @@
 ---
 id: T-4622
 title: 1893 after dark: hall roofs glow as slabs, the illumination is thin and Midway fronts stay daylit
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3293
 claimed_by: run 12/25/2026, 5:16:59 AM CT
 blocked_on: null
 needs_bake: false
