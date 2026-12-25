@@ -83,3 +83,51 @@ Camera: e 4215, n -10560, eye height, bearings 90°, 180°, 270°, 0°, pitch 4�
 **Acceptance:** Each named building matches a cited photograph or plan, the two entrances have their real porches, the lawn east of Government holds what the plan shows, and the red-brick blocks are identified and finished as their sources show.
 
 The rest of this audit's tickets: T-4611, T-4612, T-4613, T-4614, T-4615, T-4616, T-4618, T-4619, T-4620, T-4621, T-4622, T-4623, T-4624, T-4625, T-4626, T-4627, T-4628, T-4629, T-4630, T-4631, T-4632.
+
+## Completion (2026-12-25, PR 3287)
+
+The two red-brick blocks are now the Japanese Tea Garden (an open pavilion with striped awnings, a long hall and a two-storey tea house inside a bamboo fence) and the Puck Building (tinted plaster with white ornament, a portico of twisted columns and its bronze group). The Fine Arts annexes and links carry the palace's columns, pilasters and attic. Haiti is a boarded house, not stone and brick. The "dark green box canopies" at the Horticulture and Woman's Building entrances were the boat landings' fare board on a tall frame across the walk; the board now stands beside the walk. The ticket booths and gate sheds are glazed between posts under pale roofs.
+
+Each is read from an 1893 picture or text: Official Views plates 43, 45, 49, 50, 59 and 75, a photograph of the Puck Building reproduced in Appelbaum's photographic record, the Newberry lantern slide of the 60th Street entrance, and A Week at the Fair. They are listed in docs/RESEARCH/worlds-fairs/1893/NORTH-GROUNDS.md, and what is guessed is in six LIBERTIES entries. No outline or height changed.
+
+Checked and left as it is: the lawn east of the Government Building (93-44) is the open lawn and drill plaza the guide describes; the pond by 57th Street (93-47) is in the 1893 water mask from Drawing 489 and the Union News map, and the Intramural runs along its edge; the long red building seen from Horticulture is the Transportation Building, which was red.
+
+Not done: the Swedish Restaurant is still a plain gabled block, because no picture of it was found. Puck's wall colour is a guess, since its photograph is monochrome. The Tea Garden is looked into over its fence and cannot be walked.
+
+In each picture the left half is before and the right half is after, from the same camera. Seen on hosted dev with the branch (28884e8) laid over it, Apple M5 Max (Metal), 1600×900, detail full.
+
+**The Japanese Tea Garden, from over the walk to its west, as in plate 49** (finding 93-46)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/21262aeb65f5a41117a6157b8401f2b7e60784cb/evidence/T-4617/01_japanese_tea_garden.jpg?raw=true" width=840>
+
+**The Puck Building from the north-east** (93-46)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/21262aeb65f5a41117a6157b8401f2b7e60784cb/evidence/T-4617/02_puck_building.jpg?raw=true" width=840>
+
+**Haiti from the street, as in plate 75** (93-41)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/21262aeb65f5a41117a6157b8401f2b7e60784cb/evidence/T-4617/03_haiti.jpg?raw=true" width=840>
+
+**The Fine Arts west annex from the south** (93-42, 93-43)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/21262aeb65f5a41117a6157b8401f2b7e60784cb/evidence/T-4617/04_fine_arts_west_annex.jpg?raw=true" width=840>
+
+**The boat landing before Horticulture** (93-40)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/21262aeb65f5a41117a6157b8401f2b7e60784cb/evidence/T-4617/05_horticulture_boat_landing.jpg?raw=true" width=840>
+
+**The boat landing before the Woman's Building** (93-40)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/21262aeb65f5a41117a6157b8401f2b7e60784cb/evidence/T-4617/06_womans_building_boat_landing.jpg?raw=true" width=840>
+
+**Ticket booths outside the 57th Street gate** (93-48)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/21262aeb65f5a41117a6157b8401f2b7e60784cb/evidence/T-4617/07_ticket_booths_57th_street.jpg?raw=true" width=840>
+
+**The 57th Street gate from inside** (93-48)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/21262aeb65f5a41117a6157b8401f2b7e60784cb/evidence/T-4617/08_gate_57th_street.jpg?raw=true" width=840>
+
+**The Fine Arts link and annex along the North Pond** (93-43)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/21262aeb65f5a41117a6157b8401f2b7e60784cb/evidence/T-4617/09_fine_arts_links.jpg?raw=true" width=840>
