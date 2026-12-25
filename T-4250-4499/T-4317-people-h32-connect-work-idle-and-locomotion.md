@@ -97,20 +97,39 @@ Found: a broom, rake or hoe jumped between its carry and the work. Off a skirted
 
 The other six kinds (weeding, the axe, the wood haul, the pail, the pedlar's basket, the smith's tongs) showed no jump, sliding kneel, or tool left behind.
 
-Before (top) and after, a frame every tenth of a second. The rake, desktop window:
+Before (top) and after, the final build (see the leftovers round below). The rake put by, desktop window:
 
-![rake, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/cfff7bda3a45e811f4fe0d0cb30126d90ef47c23/evidence/T-4317/rd.png?raw=true)
+![rake, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/ba4fa8466f813985781a354128c0222b0b4ec028/evidence/T-4317/rd.png?raw=true)
 
-The broom, phone window:
+The broom put by, phone window:
 
-![broom, phone](https://github.com/kevinrhaas/chicago-evidence/blob/cfff7bda3a45e811f4fe0d0cb30126d90ef47c23/evidence/T-4317/bp.png?raw=true)
+![broom, phone](https://github.com/kevinrhaas/chicago-evidence/blob/ba4fa8466f813985781a354128c0222b0b4ec028/evidence/T-4317/bp.png?raw=true)
 
 The far card, before (left pair) and after, from the first part of the PR:
 
 ![far card, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/25a695b45f3163b906bd45b3bb7953772bd666fc/evidence/T-4317/fd.png?raw=true)
 
-Films, before and after side by side: [desktop](https://github.com/kevinrhaas/chicago-evidence/blob/cfff7bda3a45e811f4fe0d0cb30126d90ef47c23/evidence/T-4317/swing-desk.mp4), [phone](https://github.com/kevinrhaas/chicago-evidence/blob/cfff7bda3a45e811f4fe0d0cb30126d90ef47c23/evidence/T-4317/swing-phone.mp4).
+Films, before and after side by side: [desktop](https://github.com/kevinrhaas/chicago-evidence/blob/ba4fa8466f813985781a354128c0222b0b4ec028/evidence/T-4317/swing-desk.mp4), [phone](https://github.com/kevinrhaas/chicago-evidence/blob/ba4fa8466f813985781a354128c0222b0b4ec028/evidence/T-4317/swing-phone.mp4).
 
 Left as they are, no tickets: the swing is brisk (0.6 s inside the shared 0.7 s ease); the shouldered tool settles for a second after the swing; a skirted figure carries a trowel before her waist (the owner's earlier ruling); the kneeling maid's apron shows a dark triangle where the skirt comes through (clothing); the far card's dark red waist patch. A real phone in the hand is the owner's look.
 
 Run on real hardware too, the same day: an M5 Max on Metal, 30 Hz, desktop and phone windows, dev against the PR at 3cc062557. Before jumped in one frame at every join; after swung in the fist with no jump. The frames showed the turn bunched into the middle of the swing and the rake's handle close to her cheek: both fixed in the PR's last commit (the turn spread over the whole swing, 23 degrees a frame at most for the maid; the handle tipped a little out to the side). Left: for about a tenth of a second as the rake is lifted, its upper end passes close by her right hip.
+
+## H32 swing leftovers · 2026-12-24
+
+The owner: "Keep going". The three leftovers of the swing, measured frame by frame and fixed in the same PR 3229:
+
+- **The handle slipped through her hand.** Mid-swing the rake's fist went 0.4 m toward its head and the handle's end came out 0.3 m behind her for about seven frames. The fist now slides from the carry's hold to where it last held the tool at work; where the handle comes over level it is let through only as far as keeps its end out of her (`clearBehind`).
+- **Brisk.** Long tools take their own ease (`LINE_EASE_S`, 1.1 s); every other kind keeps 0.7 s.
+- **Settling late.** The turn out of the skirt is taken only next to the carry, at a hand's rate, and let go on the way to the work: no drift after shouldering. A man's upright broom leans out before him as it crosses (`SWING_LEAN`); it went through his chest and face.
+- **With the hands-on-tools change (T-4307, PR 3246)**, merged in: the fist's own line is read as the work's hold has it during the swing, and the tool laid on it flipped 80 to 176 degrees in a frame. The swing leaves from the keyed carry lie instead.
+
+`test_human_task_interrupts` now also holds that the handle never slips more than 8 cm through the fist, the turn at 30 degrees a frame (was 40) and the hand within 0.16 m (was 0.26). Measured on the merged build over 240 interruptions: at most 18 degrees a frame (the maid 10 to 14; dev 116), hand 0.10 m, slip 0.05 m.
+
+The rake taken up again, phone window; the broom taken up again, desktop window (dev above, the PR below):
+
+![rake, phone](https://github.com/kevinrhaas/chicago-evidence/blob/ba4fa8466f813985781a354128c0222b0b4ec028/evidence/T-4317/rp.png?raw=true)
+
+![broom, desktop](https://github.com/kevinrhaas/chicago-evidence/blob/ba4fa8466f813985781a354128c0222b0b4ec028/evidence/T-4317/bd.png?raw=true)
+
+Still true, no tickets: at work the last 0.2 m of the rake's handle ends inside her waist behind her hands (keyed pose); the handle passes 0.2 m before her face at the upright; a man's carried tool tilts out for his coat for a second after he puts it by; this final build was filmed in the cloud only.
