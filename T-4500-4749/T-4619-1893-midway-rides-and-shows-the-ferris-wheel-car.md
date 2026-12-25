@@ -23,4 +23,46 @@ decision_answer: null
 
 1893 Midway rides and shows: the Ferris Wheel car, the Ice Railway, Buffalo Bill's arena, the balloon park and the empty lots.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Found on the walkthrough audit of 2026-12-24: 1893, 1933 and 1871 walked for about an hour each, collecting what "is bad or off or need to be addressed to make it fully realistic recreations of each major site". Seen on dev c8e2522 (built locally), desktop, detail full, Apple M5 Max (Metal), 1600×900; the fairs at 10:30, 1871 on Sunday 8 October at 16:00 unless a scene says otherwise. Each picture is four views from one spot. Positions are local metres (e east, n north); bearing 0° is north. Numbers such as 93-20 are the finding numbers in the audit document.
+
+## What is wrong
+
+- **93-66:** the Ferris Wheel ride works, but the car has no interior: a gold-speckled post crosses the view and there are no seats, windows or fellow riders.
+- **93-65:** the Ice Railway shelter has brick texture on its roof and posts, the track is a flat blue ramp, and a rider's hat pokes out of the lawn. PR 3242 adds trestle bracing; check what is left.
+- **93-68:** Buffalo Bill's Wild West arena is empty: no riders, audience or camp.
+- **93-67:** wide empty lawns sit behind board fences on both sides of the Midway.
+- **93-70, 93-72:** at the Cottage Grove cable terminal the TICKETS sign wraps round the corner of each booth; the captive balloon's ground is an empty lawn with a pole and a shed.
+
+## Scenes
+
+### 1. Riding the Ferris Wheel: a speckled post across the view and no car interior
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7a4412b54dafaae3e2d643dba957afcc22688911/evidence/walk-audit-2026-12-24/1893_fr_ferris_ride.jpg?raw=true" width=840>
+
+### 2. Ice Railway: brick-textured roof, flat blue track
+
+Camera: e 3144, n -11168, eye height, bearings 180°, 90°, 270°, 0°, pitch 4°, 10:30.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7a4412b54dafaae3e2d643dba957afcc22688911/evidence/walk-audit-2026-12-24/1893_m16_ice_railway.jpg?raw=true" width=840>
+
+### 3. Buffalo Bill's arena: empty stands and ring
+
+Camera: e 4055, n -11762, eye height, bearings 0°, 90°, 180°, 270°, pitch 4°, 10:30.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7a4412b54dafaae3e2d643dba957afcc22688911/evidence/walk-audit-2026-12-24/1893_s14_wildwest.jpg?raw=true" width=840>
+
+### 4. Balloon park: a pole and a shed on a lawn
+
+Camera: e 2923, n -11069, eye height, bearings 0°, 90°, 180°, 270°, pitch 15°, 10:30.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7a4412b54dafaae3e2d643dba957afcc22688911/evidence/walk-audit-2026-12-24/1893_m14_balloon.jpg?raw=true" width=840>
+
+### 5. Cottage Grove cable terminal: TICKETS wraps round the booth corners
+
+Camera: e 2565, n -11130, eye height, bearings 0°, 90°, 180°, 270°, pitch 4°, 10:30.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7a4412b54dafaae3e2d643dba957afcc22688911/evidence/walk-audit-2026-12-24/1893_m19_cottage_cable.jpg?raw=true" width=840>
+
+**Acceptance:** A Ferris Wheel car has its seats, windows and riders, and the view out is clear. The Ice Railway reads as ice under a timber shelter. The Wild West arena has a show or a camp at the hours the sources give, and the lots behind the fences hold what the plan shows.
+
+The rest of this audit's tickets: T-4611, T-4612, T-4613, T-4614, T-4615, T-4616, T-4617, T-4618, T-4620, T-4621, T-4622, T-4623, T-4624, T-4625, T-4626, T-4627, T-4628, T-4629, T-4630, T-4631, T-4632.

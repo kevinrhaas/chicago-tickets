@@ -23,4 +23,52 @@ decision_answer: null
 
 Shadows turn saturated blue on pale paving and near black on walls in 1893, 1933 and 1871.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Found on the walkthrough audit of 2026-12-24: 1893, 1933 and 1871 walked for about an hour each, collecting what "is bad or off or need to be addressed to make it fully realistic recreations of each major site". Seen on dev c8e2522 (built locally), desktop, detail full, Apple M5 Max (Metal), 1600×900; the fairs at 10:30, 1871 on Sunday 8 October at 16:00 unless a scene says otherwise. Each picture is four views from one spot. Positions are local metres (e east, n north); bearing 0° is north. Numbers such as 93-20 are the finding numbers in the audit document.
+
+## What is wrong
+
+- **93-06, 33-10:** shadows on pale paving render a saturated teal blue. At building bases and in alleys they read as water or a missing material.
+- **71-02:** shaded walls turn deep navy or almost black, so half of every street loses its brick and stone. The Court House's north front, the corner blocks on LaSalle Street and the river warehouses all show it.
+- All three years share the fault, so it is probably one lighting or ambient term and not three art problems.
+
+## Scenes
+
+### 1. 1893, beside the Music Hall: the shadow on the paving is bright blue with a hard edge
+
+Camera: e 5150, n -11960, eye height, bearings 60°, 80°, 100°, 120°, pitch 8°, 10:30.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7a4412b54dafaae3e2d643dba957afcc22688911/evidence/walk-audit-2026-12-24/1893_x08_musichall.jpg?raw=true" width=840>
+
+### 2. 1893, the passage beside the Casino: the shaded ground reads as water
+
+Camera: e 5160, n -12140, eye height, bearings 60°, 80°, 100°, 120°, pitch 8°, 10:30.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7a4412b54dafaae3e2d643dba957afcc22688911/evidence/walk-audit-2026-12-24/1893_x09_casino.jpg?raw=true" width=840>
+
+### 3. 1933, Avenue of Flags: blue shadows at the foot of every wall
+
+Camera: e 1985, n -2330, eye height, bearings 180°, 90°, 270°, 0°, pitch 5°, 10:30.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7a4412b54dafaae3e2d643dba957afcc22688911/evidence/walk-audit-2026-12-24/1933_w02_avenue_flags_n.jpg?raw=true" width=840>
+
+### 4. 1871, LaSalle and Randolph: the shaded side wall is near black
+
+Camera: e 452, n -60, eye height, bearings 0°, 90°, 180°, 270°, pitch 5°, 16:00.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7a4412b54dafaae3e2d643dba957afcc22688911/evidence/walk-audit-2026-12-24/1871_x_lasalle_tunnel.jpg?raw=true" width=840>
+
+### 5. 1871, Court House square: shaded fronts go navy with black windows
+
+Camera: e 586, n -399, eye height, bearings 0°, 90°, 180°, 270°, pitch 5°, 16:00.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7a4412b54dafaae3e2d643dba957afcc22688911/evidence/walk-audit-2026-12-24/1871_d_court_house_front.jpg?raw=true" width=840>
+
+### 6. 1871, river mouth: a warehouse wall is pure black
+
+Camera: e 1600, n 60, eye height, bearings 0°, 90°, 180°, 270°, pitch 5°, 16:00.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7a4412b54dafaae3e2d643dba957afcc22688911/evidence/walk-audit-2026-12-24/1871_c33_start_river_mouth.jpg?raw=true" width=840>
+
+**Acceptance:** A shaded patch of paving reads as a darker tone of the same material, not blue. A shaded brick or stone wall keeps its texture and colour. Shown from these cameras before and after in all three years, by day and in the late afternoon; the phone view stays within its budgets.
+
+The rest of this audit's tickets: T-4612, T-4613, T-4614, T-4615, T-4616, T-4617, T-4618, T-4619, T-4620, T-4621, T-4622, T-4623, T-4624, T-4625, T-4626, T-4627, T-4628, T-4629, T-4630, T-4631, T-4632.
