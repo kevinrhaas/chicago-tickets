@@ -1,7 +1,7 @@
 ---
 id: T-4585
 title: Open the 1812 houses and fort quarters to walk into and furnish them with drawn 1812 pieces
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3266
 claimed_by: run 12/24/2026, 12:49:33 PM CT
 blocked_on: null
 needs_bake: false
