@@ -1,7 +1,7 @@
 ---
 id: T-4634
 title: 1933 motor row round 10: Chrysler pool, Travel and Transport dome, General Motors tower
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3286
 claimed_by: run 12/24/2026, 10:23:11 PM CT
 blocked_on: null
 needs_bake: false
