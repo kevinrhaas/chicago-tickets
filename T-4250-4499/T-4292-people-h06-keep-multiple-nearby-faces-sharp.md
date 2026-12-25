@@ -1,7 +1,7 @@
 ---
 id: T-4292
 title: People H06 — Keep multiple nearby faces sharp
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-25
 pr: 3257
 claimed_by: run 12/25/2026, 8:42:55 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-25T14:38:00Z
 claimed_run: null
 claimed_at: 2026-12-25T14:42:56.386Z
 decision: null

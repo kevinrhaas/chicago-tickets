@@ -146,7 +146,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 T-4287 — People H01 — Establish a reproducible high-end baseline
 T-4288 — People H02 — Build a reference and review set
 # High-end settings, streaming and the first portrait pair
-T-4292 — People H06 — Keep multiple nearby faces sharp
 T-4293 — People H07 — Prepare a person before the camera arrives
 T-4294 — People H08 — Prove a close-up head and outfit together
 # Measure cost, check provenance and build reference motions
