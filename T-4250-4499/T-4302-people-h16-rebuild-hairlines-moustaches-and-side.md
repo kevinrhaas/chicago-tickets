@@ -120,3 +120,34 @@ Phone, 390×780. Pairs are dev, then the branch.
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/04e2839d56d5ca59a4e63034d6d8fdc4802fd591/evidence/T-4302/bb.png?raw=true" width=640>
 
 Left open, found by the T-4295 card stills and the same on dev: Buckingham's and F. R. Otis's full beards draw as a cheek patch (their reviewed beard outline covers the whole beard, but the built face tile keeps only the cheeks), and Kimball's photographed moustache record is narrow and dark where his portrait shows a large grey one. The fix is in the historical photo-face library build, after PR #3255 (which rebuilds that library) lands. Lashes on photographed faces are untouched; backlight and edge shimmer still want a look on a real device.
+
+## Follow-up 2026-12-25: full beards and Kimball's moustache (PR 3305)
+
+Kevin, 2026-12-25: "fix this … the full beards for Buckingham and F. R. Otis and Kimball's moustache." Draft PR 3305 into dev.
+
+Cause: a face picture fades into the body's skin toward its edge, so the painted beard died away over the chin and jaw, and the hairs grown over it were too fine and short to carry a beard. Kimball's plate is taken from the side, so his moustache's outline landed on the face as two thin tufts, and his look called his hair brown-grey where the halftone prints it light.
+
+Fix: a named person's own look now says how full the photographed whiskers are worn. A beard is grown as worn locks over the whole reviewed outline and on along the jaw to the ear; a full moustache is longer and covers the lip from under the nose. Kimball's hair and moustache are re-read grey. Liberty L-photo-beards-4302.
+
+Desktop. Top row dev, bottom row the branch, beside the source portrait.
+
+Ebenezer Buckingham
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c21306eb18b08a1bed0bc83c9911bec9f14d48c3/evidence/T-4302/ua.png?raw=true" width=640>
+
+F. R. Otis
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c21306eb18b08a1bed0bc83c9911bec9f14d48c3/evidence/T-4302/ub.png?raw=true" width=640>
+
+William W. Kimball
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c21306eb18b08a1bed0bc83c9911bec9f14d48c3/evidence/T-4302/uc.png?raw=true" width=640>
+
+Phone, 390×780: before and after, front and side.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c21306eb18b08a1bed0bc83c9911bec9f14d48c3/evidence/T-4302/va.png?raw=true" width=640>
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c21306eb18b08a1bed0bc83c9911bec9f14d48c3/evidence/T-4302/vb.png?raw=true" width=640>
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c21306eb18b08a1bed0bc83c9911bec9f14d48c3/evidence/T-4302/vc.png?raw=true" width=640>
+
+The other men whose portraits show a full moustache (top dev, bottom the branch).
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c21306eb18b08a1bed0bc83c9911bec9f14d48c3/evidence/T-4302/wm.png?raw=true" width=640>
+
+Left: the person card stills of the three men are redrawn after PR 3255 (head shapes) lands, since it rebuilds the same face libraries; on the side of the jaw skin shows between the locks.
