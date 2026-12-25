@@ -87,3 +87,23 @@ Mrs Pullman's card, desktop and phone (before left, after right):
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/cd8629f3b24bc1460763217abec3722b78868762/evidence/T-4295/qp.png?raw=true" width=400 alt="Pullman phone">
 
 Still open: 25 heads have no profile picture; Frances Glessner, Clark, Field, Keith, Mrs Field Jr, Buckingham and Shipman not re-read; ear and cheek volume. The new stills also show today's photographed faces drawing pale and Buckingham's and Otis's beards reduced to a patch, which this ticket did not change. [Evidence](https://github.com/kevinrhaas/chicago-evidence/blob/cd8629f3b24bc1460763217abec3722b78868762/evidence/head-fit-T-4295-2026-12-24/pass2/README.md).
+
+## H09 progress · 2026-12-25, third pass: cheeks, jowls and jaws
+
+Marks on one front or three-quarter portrait cannot measure how full a face is, so every named man's cheeks, jowls and jaw sat at the base body's average. Thirteen portrait records now carry a `read_by_eye` block (as Frances Glessner's does, T-3493): Clark, Gorton, Walker, Pike, Lowden, Shortall, Shipman, Field, Kimball, Keith, Young, Buckingham and Martha Williamson. Refitted, photo faces and street faces rebuilt, card stills redrawn; liberty L-faces-read-by-eye-4295. Same PR 3255. The change is modest and reads closer on all thirteen; the mark study is unchanged (10 of 29 inside 3 %).
+
+Portrait · still before · still after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8e0d81a243ea9f284eeab96547b47043da8e1561/evidence/T-4295/f1.png?raw=true" width=900 alt="Buckingham, Clark, Field, Gorton, Keith, Kimball: portrait, before, after">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8e0d81a243ea9f284eeab96547b47043da8e1561/evidence/T-4295/f2.png?raw=true" width=900 alt="Lowden, Pike, Shipman, Shortall, Walker, Young: portrait, before, after">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8e0d81a243ea9f284eeab96547b47043da8e1561/evidence/T-4295/f3.png?raw=true" width=900 alt="Clark, Walker and Martha Williamson larger">
+
+John M. Clark's card in the app, desktop and phone, before and after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8e0d81a243ea9f284eeab96547b47043da8e1561/evidence/T-4295/kd.png?raw=true" width=800 alt="Clark card desktop before and after">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8e0d81a243ea9f284eeab96547b47043da8e1561/evidence/T-4295/kp.png?raw=true" width=500 alt="Clark card phone before and after">
+
+Still open: no profile pictures for 25 heads; John J. Glessner, McKinlock, Otis and the stand-in servants not read by eye.
