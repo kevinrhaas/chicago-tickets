@@ -1,7 +1,7 @@
 ---
 id: T-4631
 title: 1871 fire: daytime clouds in the night sky, a flat orange band from the air, ribbon smoke, walls that ignore the firelight and a clean burnt district
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3289
 claimed_by: run 12/24/2026, 10:21:49 PM CT
 blocked_on: null
 needs_bake: false
@@ -88,3 +88,31 @@ Camera: e 585, n -110, eye height, bearings 0°, 90°, 180°, 270°, pitch 5°, 
 **Acceptance:** At any fire hour the sky is night with smoke lit from below, from the ground and from the air, with no daytime cloud and no straight edge. Smoke rolls as a mass that leans with the wind. Every wall in reach of the fire takes its light. Burnt ground shows rubble, standing wall fragments, embers and smoke, with its lamps out. Gaslight is warm. The street-level scene is no weaker than now.
 
 The rest of this audit's tickets: T-4611, T-4612, T-4613, T-4614, T-4615, T-4616, T-4617, T-4618, T-4619, T-4620, T-4621, T-4622, T-4623, T-4624, T-4625, T-4626, T-4627, T-4628, T-4629, T-4630, T-4632.
+
+## Completion note (2026-12-25, PR #3289)
+
+Every fault reproduced on dev first. At any fire hour the sky is now night under a pall of smoke lit from below, from the street and from the air: the white clouds were moonlit clouds, and they lose the Moon's light as the city burns. The fire's glow is drawn as lit haze, with the same haze along the horizon from the air, so the straight edge is gone. Smoke goes up in broad banks that lean down the gale. The lit smoke overhead lights every wall and roof. Burnt lots keep charred heaps, lying timbers, standing posts, corner stubs of wall and red ember beds, bare burnt ground is cinders, and every lamp the fire has reached is out. 1871's gaslight is yellow on every night. The street-level fire in DeKoven Street is as strong as before, with heavier smoke. The pall, the light, the heaps and the lamp colour are reconstructed (liberty L-1871-fire-look-4631).
+
+Each picture is four bearings from one place. Desktop, Full:
+
+| | Before | After |
+|---|---|---|
+| Court House, 1:30 am | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/ch-b.png?raw=true" width=400> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/ch-a.png?raw=true" width=400> |
+| Water Works, 3:30 am | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/ww-b.png?raw=true" width=400> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/ww-a.png?raw=true" width=400> |
+| Over DeKoven Street, 9:45 pm | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/ad-b.png?raw=true" width=400> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/ad-a.png?raw=true" width=400> |
+| Over downtown, 1:30 am | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/dt-b.png?raw=true" width=400> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/dt-a.png?raw=true" width=400> |
+| Over the burnt West Side, 3:30 am | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/ba-b.png?raw=true" width=400> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/ba-a.png?raw=true" width=400> |
+| DeKoven Street, 3:30 am | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/bg-b.png?raw=true" width=400> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/bg-a.png?raw=true" width=400> |
+| DeKoven Street, 9:45 pm (the scene to keep) | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/ol-b.png?raw=true" width=400> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/ol-a.png?raw=true" width=400> |
+| Lake Street, an ordinary night | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/ln-b.png?raw=true" width=400> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/ln-a.png?raw=true" width=400> |
+
+Phone, 390x780, Light:
+
+| | Before | After |
+|---|---|---|
+| Court House, 1:30 am | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/mch-b.png?raw=true" width=200> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/mch-a.png?raw=true" width=200> |
+| Over DeKoven Street, 9:45 pm | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/mad-b.png?raw=true" width=200> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/mad-a.png?raw=true" width=200> |
+| DeKoven Street, 3:30 am | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/mbg-b.png?raw=true" width=200> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/mbg-a.png?raw=true" width=200> |
+| DeKoven Street, 9:45 pm | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/mol-b.png?raw=true" width=200> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/869b99b986b7092cd0458fe6a768f9db49468699/evidence/T-4631/mol-a.png?raw=true" width=200> |
+
+Checked in the cloud on a software renderer, with no page errors. Not yet seen on a real phone or a real graphics card. Left as they are, no tickets filed: beside the fire the lantern glass reads cream rather than amber; up the wind from the fire the sky away from it is clear night with dim grey cloud; at street level the heaps read by their ember beds and posts more than by their rubble; from the air flat roofs still take a strong red from the fire's existing glow light.
