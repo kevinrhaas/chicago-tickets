@@ -1,7 +1,7 @@
 ---
 id: T-4628
 title: 1871: the O'Leary cottage, barn and cows need proper models
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-24
-closed: null
+closed: 2026-12-25
 pr: 3283
 claimed_by: O'Leary cottage thread 12/24/2026, 10:21:06 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-25T18:47:17Z
 claimed_run: null
 claimed_at: 2026-12-25T04:21:07.289Z
 decision: null

@@ -240,12 +240,6 @@ T-4622 — 1893 after dark: hall roofs glow as slabs, the illumination is thin a
 T-4639 — Night light darker in every year: unlit fronts and ground fall dark, lamps stand out
 T-4623 — 1933 South Side landmarks: Quinn Chapel, Olivet Baptist, the Coliseum and Michael Reese wings are untextured
 T-4624 — 1933 leftovers outside rounds 7 to 9: the west fence, the Italian and Edison banks, blank backs, the Leif Eriksen ring and the Florida house recess
-T-4625 — 1871: the blocks west of the river near Jackson and Canal Streets are flat grey slabs
-T-4626 — 1871 downtown fronts: barn-board streaks, windowless side walls, blurred wall signs and the Adams House
-T-4627 — 1871: lawn inside the downtown blocks, and working-class streets that look freshly painted
-T-4628 — 1871: the O'Leary cottage, barn and cows need proper models
-T-4629 — 1871 landmarks: SS. Peter and Paul, the McCormick works, the rolling mill, the Great Central Depot, the old cemetery and the Tribune start point
-T-4630 — 1871 river and lake front: the ball grounds, the river-mouth warehouse and dock wall, the Lake Park shore and the Sands
 T-4631 — 1871 fire: daytime clouds in the night sky, a flat orange band from the air, ribbon smoke, walls that ignore the firelight and a clean burnt district
 T-4633 — 1893 Buffalo Bill's Wild West matched to its 1893 sources: Native performers, cast, acts and camp
 T-4634 — 1933 motor row round 10: Chrysler pool, Travel and Transport dome, General Motors tower
