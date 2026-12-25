@@ -289,3 +289,4 @@ T-4625 — 1871: the blocks west of the river near Jackson and Canal Streets are
 T-4626 — 1871 downtown fronts: barn-board streaks, windowless side walls, blurred wall signs and the Adams House
 T-4627 — 1871: lawn inside the downtown blocks, and working-class streets that look freshly painted
 T-4628 — 1871: the O'Leary cottage, barn and cows need proper models
+T-4629 — 1871 landmarks: SS. Peter and Paul, the McCormick works, the rolling mill, the Great Central Depot, the old cemetery and the Tribune start point
