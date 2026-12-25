@@ -287,3 +287,4 @@ T-4629 — 1871 landmarks: SS. Peter and Paul, the McCormick works, the rolling 
 T-4630 — 1871 river and lake front: the ball grounds, the river-mouth warehouse and dock wall, the Lake Park shore and the Sands
 T-4631 — 1871 fire: daytime clouds in the night sky, a flat orange band from the air, ribbon smoke, walls that ignore the firelight and a clean burnt district
 T-4632 — 1871 interiors: sunlit floors blown out to pure white, tilted door leaves and floating objects
+T-4633 — 1893 Buffalo Bill's Wild West matched to its 1893 sources: Native performers, cast, acts and camp
