@@ -274,3 +274,4 @@ T-4610 — 1933 Lake Shore Drive: the lakefront drive as it stood in 1933, north
 T-4611 — Shadows turn saturated blue on pale paving and near black on walls in 1893, 1933 and 1871
 T-4612 — 1893 water is a flat sheet with no reflections, ripples or wakes, and the lawn meets it in a hard line
 T-4613 — From the air in 1893 and 1871: flat slab roofs, palm-like trees, heavy haze and a patterned lake
+T-4614 — People walk through the camera at start points and stops, and fade in as checkerboard figures
