@@ -61,3 +61,37 @@ Camera: e 5350, n -12000, 150 m up, bearings 250°, 270°, 290°, 310°, pitch -
 **Acceptance:** The Grand Basin reflects the buildings around it and shows ripples; launches and gondolas leave a wake and cast a shadow that touches the hull. The Basin has the embankment, balustrades and landings its photographs show, and the lagoons have a bank. From the air the water keeps one colour family. Every source for the embankment is cited.
 
 The rest of this audit's tickets: T-4611, T-4613, T-4614, T-4615, T-4616, T-4617, T-4618, T-4619, T-4620, T-4621, T-4622, T-4623, T-4624, T-4625, T-4626, T-4627, T-4628, T-4629, T-4630, T-4631, T-4632.
+
+## Completion (2026-12-25, PR 3274)
+
+The 1893 water now mirrors the halls round it, launches and gondolas leave a wake, the water keeps one slate blue from the bank and from the air, and a boat's dark image joins its hull. The Grand Basin stands in a white masonry wall at the waterline, with a paved terrace behind its balustrades, a pedestal at each joint and a flight of landing steps in each of the three openings; a visitor walks the terrace and the steps. Along the lagoons' earth banks the bed shows through the shallows, so lawn and water no longer meet in one hard line.
+
+The wall follows three of William Henry Jackson's 1893 photographs ("Manufactures Building, from Casino", "North Front of Agricultural Building", "Water Gate and Peristyle, from Grand Basin"). Its height, the terrace's width and every dimension of the steps are reconstructed and recorded as liberties L-1893-basin-quay-4612 and L-1893-water-mirror-4612.
+
+In each picture the left of a pair is before and the right is after, from the same camera. Seen on dev 0eddacc with the branch laid over it, Apple M5 Max (Metal), 1600×900, detail full, 10:30.
+
+**The Basin mirrors the Court of Honor** (the ticket's first camera, bearings 110° and 20°)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/af2af33bf65a09e3c82fce6e26b2069586c50e08/evidence/T-4612/basin_reflections.jpg?raw=true" width=840>
+
+**The Basin's wall, terrace and landing steps** (the ticket's second camera; the Agricultural Building's north front from the water; the north bank from above)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/af2af33bf65a09e3c82fce6e26b2069586c50e08/evidence/T-4612/basin_embankment.jpg?raw=true" width=840>
+
+**Lagoon bank** (the ticket's third camera, and the same bank from 6 m up)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/af2af33bf65a09e3c82fce6e26b2069586c50e08/evidence/T-4612/lagoon_bank.jpg?raw=true" width=840>
+
+**From the air** (the ticket's fourth camera, and the Basin from 60 m)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/af2af33bf65a09e3c82fce6e26b2069586c50e08/evidence/T-4612/from_the_air.jpg?raw=true" width=840>
+
+**Launch and gondola**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/af2af33bf65a09e3c82fce6e26b2069586c50e08/evidence/T-4612/boats.jpg?raw=true" width=840>
+
+**Phone, 390×780, light detail** (before and after at the Basin, then at the Lagoon)
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/af2af33bf65a09e3c82fce6e26b2069586c50e08/evidence/T-4612/phone.jpg?raw=true" width=840>
+
+Left open, and said in the pull request: the photographs show a light rail and posts along the north bank's long stretches, low posts on the south wall and sculpture groups beside the landings, none of which is drawn; the canals keep sloped banks; after dark the water mirrors the halls as dark shapes without their lamps; ripples on open water are the reflection's ruffle and the wakes, not a moving swell.
