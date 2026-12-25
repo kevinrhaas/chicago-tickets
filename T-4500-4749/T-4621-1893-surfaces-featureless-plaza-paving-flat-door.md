@@ -85,3 +85,36 @@ Phone size (390×780, light detail), after:
 **Reconstructed.** L-1893-window-panes-4621, L-1893-door-hardware-4621, L-1893-paving-tread-4621, L-1893-close-grain-4621. No source fixes these windows pane by pane, the doors' hardware, the stone sizes or where the paving was worn.
 
 **Checks.** `node tools/test_surfaces_4621.mjs` passes; walked on a GPU at 1600×900 full and 390×780 light with no problems and no frame faults. The full gate could not run on the Mac, so CI on the PR is the proof.
+
+## Second round, 2026-12-25: the two things left undone (PR 3307)
+
+The owner, on the "Not done" paragraph above: "Fix this nothing shows behind glass, and phones keep flat windows." Both are done in [PR 3307](https://github.com/kevinrhaas/chicago/pull/3307), which lands after batch PR 3296. Each picture is before | after at 10:30.
+
+**A room behind each window.** The view through a pane now runs into a room: papered walls with a dado, a door and a picture, a ceiling with a gas pendant, a floor, one piece of furniture, and a plant just inside some windows. Hotel Ingram:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/65c4c1b63164cdcd6b91a74c2c3af6176ef2c5a9/evidence/T-4621/06-rooms-hotel-ingram.jpg?raw=true" width=840>
+
+The World's Inn:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/65c4c1b63164cdcd6b91a74c2c3af6176ef2c5a9/evidence/T-4621/07-rooms-worlds-inn.jpg?raw=true" width=840>
+
+**A hall behind the halls' glass.** Behind the exhibition halls' wall glass and the Administration Building's: far windows bay by bay, a skylight over trusses, a gallery front on columns.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/65c4c1b63164cdcd6b91a74c2c3af6176ef2c5a9/evidence/T-4621/08-hall-behind-glass.jpg?raw=true" width=840>
+
+**Stands, railway cars and cabins** show a shallow boarded space with the opposite window's daylight:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/65c4c1b63164cdcd6b91a74c2c3af6176ef2c5a9/evidence/T-4621/09-railway-cars.jpg?raw=true" width=840>
+
+**Phones draw the windows and the rooms.** Before above, after below (390×780, light detail):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/65c4c1b63164cdcd6b91a74c2c3af6176ef2c5a9/evidence/T-4621/10-phone-390x780.jpg?raw=true" width=840>
+
+**Cost on a phone.** 2.8 MB (8 bytes on each of 355,905 vertices) against 246 MB of vertex data in the 1893 scene; the same 1.52 million triangles drawn. Frame time on a real phone was not measured.
+
+**Reconstructed.** L-1893-rooms-behind-glass-4621 and L-1893-hall-behind-glass-4621. No source shows the inside of these hotels; the hall is one section for every building and does not match the five interiors modelled behind open doors.
+
+**Still as it was.** A lit hall's windows after dark glow as one cream sheet, which covers the view. Each window has a room of its own.
+
+**Checks.** `node tools/test_surfaces_4621.mjs` passes; walked on a GPU at 1600×900 full by day and at 22:00, and at 390×780 light, with no problems and no frame faults. The full gate could not run on the Mac, so CI on PR 3307 is the proof.
+
