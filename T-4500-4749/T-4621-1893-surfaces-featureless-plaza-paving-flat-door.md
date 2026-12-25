@@ -1,7 +1,7 @@
 ---
 id: T-4621
 title: 1893 surfaces: featureless plaza paving, flat doors and windows, stone that speckles close up
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3292
 claimed_by: run 12/25/2026, 4:21:33 AM CT
 blocked_on: null
 needs_bake: false
