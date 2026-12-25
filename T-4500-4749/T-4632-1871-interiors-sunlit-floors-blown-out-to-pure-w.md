@@ -87,3 +87,13 @@ Each item was traced in the two rooms the audit photographed, and each reproduce
 ### Phone
 
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b6892aa88cd27195b80c67a4d2e52664306223ea/evidence/T-4632/hall1p.png?raw=true" width=400> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/b6892aa88cd27195b80c67a4d2e52664306223ea/evidence/T-4632/kit1p.png?raw=true" width=400>
+
+### On the hosted dev site after the merge (2026-12-25, about 11:50 UTC)
+
+PR 3279 merged into dev as aa27a3316. Photographed on dev.chicago.polecat.live at 16:00: the hall (two views), the house's sitting room, its dining room looking to the kitchen, and the kitchen. The floors show their boards, the sun patches keep their grain, no neighbour's piece stands inside, and the kitchen window shows its sash with the curtains drawn back.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/58672d210b1e099404c39b5f082ce4d51242b2c2/evidence/T-4632/hosted-audit-rooms.jpg?raw=true" width=840>
+
+Three others there: the Lake Street shop, the stable, the brick house.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/58672d210b1e099404c39b5f082ce4d51242b2c2/evidence/T-4632/hosted-three-others.jpg?raw=true" width=840>
