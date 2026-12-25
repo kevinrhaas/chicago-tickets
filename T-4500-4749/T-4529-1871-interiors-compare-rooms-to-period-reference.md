@@ -95,3 +95,25 @@ Ten leftovers from `1871-INTERIORS-HANDOVER.md` were built in parallel and folde
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/gls2.png?raw=true" width="900">
 
 Still open from the handover after this round: boards repeat every two metres along their length; goblets read as grey cups and the looking glass as a pale plate; lamp shades take no finish; no rotunda under the Court House dome; Crosby's circles are straight, not a horseshoe. The full list is in the pull request.
+
+## Progress, 2026-12-25: board lengths and screened sunbeams (PR 3260)
+
+Two leftovers of the ten streams are taken up in kevinrhaas/chicago#3260. Before on the left, after on the right.
+
+**Floor boards cut to lengths.** A board ran the whole room and the scan came round on it every two metres. A plain floor's boards are now cut to lengths of 1.2 to 2 m with a butt joint between, each with its own grain; walls, ceilings, furniture, parquet and carpeted floors keep their boards whole. The lengths are shorter than a period floor's because the scan holds two metres of any board (`L-1871-surfaces-interiors`).
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8b2579c778c242a6da9209f5533fbda4783f3f85/evidence/r2/brd1.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8b2579c778c242a6da9209f5533fbda4783f3f85/evidence/r2/brd2.png?raw=true" width="900">
+
+**Sunbeams that no longer whiten a room.** Three windows' beams seen together turned the Chamber of Commerce's stair hall to milk. The beams are now part screened and grow from the glass, so they show against dark wood and shadow and stay soft over sunlit plaster.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8b2579c778c242a6da9209f5533fbda4783f3f85/evidence/r2/sun1.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8b2579c778c242a6da9209f5533fbda4783f3f85/evidence/r2/sun2.png?raw=true" width="900">
+
+**On the phone (390 x 780):**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8b2579c778c242a6da9209f5533fbda4783f3f85/evidence/r2/sun1p.png?raw=true" width="560">
+
+Still listed, not started: no rotunda in the Chamber; boxy barber chairs, grey goblets and pale looking glasses in the hotels; millinery where Emerson sold hats; a street tree inside St. Michael's east aisle.

@@ -94,3 +94,13 @@ The safe's finish, the books and the goods' colours are reconstructed (L-1871-ba
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/999ded43b9c38ff154f2dfd8bfcbba39c59ad228/evidence/ten/bnk1p.png?raw=true" width="560">
 
 Left over after this one round: the vault's open door is too pale, bolts can read as books from a distance, the counters keep their pine grain, and the second-floor offices have no books. Phone views are at 46 to 49 draws.
+
+## Follow-up, 2026-12-25: the vault door reads as iron (PR 3260)
+
+The vault's door stands open in the banking room's daylight, some stops brighter than the vault, so the safe's paint read there as pale blue-grey and its steel plate as white. In kevinrhaas/chicago#3260 it is repainted black japan with a dull steel plate (reconstructed, `L-1871-bank-vault-store-goods-4091`). Before on the left, after on the right.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8b2579c778c242a6da9209f5533fbda4783f3f85/evidence/r2/bnk1.png?raw=true" width="900">
+
+**On the phone (390 x 780):**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8b2579c778c242a6da9209f5533fbda4783f3f85/evidence/r2/bnk1p.png?raw=true" width="560">

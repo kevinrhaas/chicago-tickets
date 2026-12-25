@@ -79,3 +79,25 @@ The auditorium was compared with the 1866 engraving from the engraving's own sta
 - the parquet floor is level, not raked
 
 The tool's named `engraving` view is mirrored (stage on the left); the solved camera is `leslie` = [-4, -4, 9, 11, 0, 12]. Phone views hold 60 draws, and triangles peak at 148,606 of the 150,000 allowed.
+
+## Follow-up, 2026-12-25: the circles as a horseshoe (PR 3260)
+
+The first item of the verdict above is taken up in kevinrhaas/chicago#3260. The balcony, family circle and parquet circle now sweep round the back of the house on a curve: half an ellipse 18 m across and 5 m deep, in eight straight runs, set by eye against the engraving and measured from nothing (recorded under `L-1871-crosbys-auditorium-match-4086`). The parquet keeps the Tribune's 350 chairs, sixteen a side in eleven rows and fifteen in the twelfth. Before on the left, after on the right.
+
+**From the stage, looking back at the house:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8b2579c778c242a6da9209f5533fbda4783f3f85/evidence/r2/cro1.png?raw=true" width="900">
+
+**From the balcony:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8b2579c778c242a6da9209f5533fbda4783f3f85/evidence/r2/cro2.png?raw=true" width="900">
+
+**The engraving's view:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8b2579c778c242a6da9209f5533fbda4783f3f85/evidence/r2/cro3.png?raw=true" width="900">
+
+**On the phone (390 x 780), from the stage:**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8b2579c778c242a6da9209f5533fbda4783f3f85/evidence/r2/cro1p.png?raw=true" width="560">
+
+Still not done: the paired columns of the box stacks, the plain proscenium drapery and the level parquet. Phone views hold 60 draws; triangles peak at 149,352 of the 150,000 allowed.
