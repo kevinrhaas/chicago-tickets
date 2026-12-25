@@ -91,3 +91,23 @@ Desktop and phone, arms raising:
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/491cece0fa793eab85e393b4156875c83a649f16/evidence/T-4310/dk.png?raw=true" width=400> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/491cece0fa793eab85e393b4156875c83a649f16/evidence/T-4310/ph.png?raw=true" width=400>
 
 Still open: the grey wedge at the pit past about 70° (the coat folding over itself); no GPU or device run.
+
+## H25 round 2: skin under sleeves · 2026-12-25
+
+In review as kevinrhaas/chicago#3269. The same fault remained on other bodies: skin behind the armpit of Philip Peck's tailcoat from a walking arm swing, on the shoulders of the 1904 boys' jackets with arms forward, and at Mattie Williamson's shoulder standing still. The hidden-skin cull kept the skin of the arm and round the pit under a sleeve; it is now left out (`human-drape.js` `SHOULDER`), on every body and level. `test_human_drape.mjs` counts the upper arm's skin left under a sleeve: 28 to 130 triangles per arm before, none after.
+
+In each picture the top row is before and the bottom row after.
+
+Philip Peck, desktop and phone:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/19cfd4dcd92b8ec56e09d35de722cc5094ecf21d/evidence/T-4310/pd.png?raw=true" width=560> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/19cfd4dcd92b8ec56e09d35de722cc5094ecf21d/evidence/T-4310/pp.png?raw=true" width=360>
+
+The 1904 teen boy, desktop and phone:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/19cfd4dcd92b8ec56e09d35de722cc5094ecf21d/evidence/T-4310/bd.png?raw=true" width=560> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/19cfd4dcd92b8ec56e09d35de722cc5094ecf21d/evidence/T-4310/bp.png?raw=true" width=360>
+
+Mattie Williamson, the cook, desktop and phone:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/19cfd4dcd92b8ec56e09d35de722cc5094ecf21d/evidence/T-4310/md.png?raw=true" width=560> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/19cfd4dcd92b8ec56e09d35de722cc5094ecf21d/evidence/T-4310/mp.png?raw=true" width=360>
+
+Still open: the 1904 driver's shirt sleeve opens at the waistcoat's armhole on forward raises of 90° and more; Patrick Mahoney's shirt tears near the top of the shoulder at 135°; no GPU or device run.
