@@ -89,3 +89,30 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 Not run: the repo has no GPU pan or flicker check for the three edge switches, and this Mac has no 4K display.
 
 Open: a hardware pan tool (code), then Kevin's decision on turning the switches on.
+
+## H39 round 3 · 2026-12-25
+
+Merged to dev in [#3254](https://github.com/kevinrhaas/chicago/pull/3254) (squash f9a922419). Cloud work, drawn by SwiftShader with real 4x multisampling. [Evidence, settings and limits](https://github.com/kevinrhaas/chicago-evidence/blob/f63ff1501e06798c0159d224171c18d69ab573df/evidence/people-h39-pans-2026-12-24/README.md).
+
+- **Pan tool:** `tools/pan_edge_flicker.mjs` draws the real figure (`people_match_stage.html`) through identical pans at 1440p, 4K and phone screen sizes, against a reference at 64 samples a pixel. `--gpu --headed` runs it on the Mac.
+- **Results:** John and Frances Glessner at 1.5, 3 and 8 m. Excess flicker: rims −65 to −77 %, lace −48 to −69 %, hair −8 to −10 %, hat outline −2 to −5 %. The coat outline control moved −1 to −2 %. No pan got worse.
+- **On by default:** the filtered hair, rim and lace edges now draw on multisampled canvases. `?hairedge=sharpened`, `?rimedge=today` and `?laceedge=today` bring back the old edges.
+
+Desktop 4K, spectacles at 3 m (before | after | reference, with the shimmer map below):
+
+<img src="//github.com/kevinrhaas/chicago-evidence/raw/f63ff1501e06798c0159d224171c18d69ab573df/evidence/people-h39-pans-2026-12-24/desktop-4k-spectacles.jpg" width="900">
+
+Desktop 1440p, lace jabot at 3 m:
+
+<img src="//github.com/kevinrhaas/chicago-evidence/raw/f63ff1501e06798c0159d224171c18d69ab573df/evidence/people-h39-pans-2026-12-24/desktop-1440p-lace.jpg" width="900">
+
+Phone, spectacles at 3 m, and lace at 1.5 m:
+
+<img src="//github.com/kevinrhaas/chicago-evidence/raw/f63ff1501e06798c0159d224171c18d69ab573df/evidence/people-h39-pans-2026-12-24/phone-spectacles.jpg" width="900">
+
+<img src="//github.com/kevinrhaas/chicago-evidence/raw/f63ff1501e06798c0159d224171c18d69ab573df/evidence/people-h39-pans-2026-12-24/phone-lace.jpg" width="900">
+
+Still open, with no new tickets filed:
+- A real-GPU reading at 1440p and 4K: run the tool with `--gpu` on the Mac.
+- Hat brims and hair from 3 m out still show ordinary 4x edge stepping, which only a temporal resolve would cut further. Not attempted.
+- John's derby crown has a thin flickering seam line in its body GLB. It is an authored asset and was not touched.
