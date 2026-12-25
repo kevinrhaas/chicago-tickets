@@ -1,7 +1,7 @@
 ---
 id: T-4613
 title: From the air in 1893 and 1871: flat slab roofs, palm-like trees, heavy haze and a patterned lake
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3278
 claimed_by: run 12/24/2026, 11:37:05 PM CT
 blocked_on: null
 needs_bake: false
