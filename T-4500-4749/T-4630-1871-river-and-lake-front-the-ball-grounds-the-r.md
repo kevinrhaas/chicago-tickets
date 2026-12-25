@@ -61,3 +61,53 @@ Camera: e 1500, n -500, 200 m up, bearings 270°, 300°, 240°, 330°, pitch -22
 **Acceptance:** The ball grounds show a skinned diamond and base paths, with players at game hours. The warehouse has its brick and openings, the dock wall is timber cribbing or stone as photographs show, and the Lake Park shore and the Sands read as riprap and sand at true scale.
 
 The rest of this audit's tickets: T-4611, T-4612, T-4613, T-4614, T-4615, T-4616, T-4617, T-4618, T-4619, T-4620, T-4621, T-4622, T-4623, T-4624, T-4625, T-4626, T-4627, T-4628, T-4629, T-4631, T-4632.
+
+## Completion note (2026-12-25, PR #3284)
+
+All four findings still showed on dev and are fixed in PR #3284. Each picture is four views from one spot at 16:00 on Sunday 8 October 1871; before is dev, after is the PR.
+
+**71-30 Ball grounds.** The diamond is skinned darker than the grass, with trodden base paths, pitcher's and striker's ground, white bases and worn outfield spots. Sunday 8 October 1871 is not one of the sixteen home games in the record, so the field is rightly empty at the audit's hour; on a game day the nines play on it.
+
+Before, from the air:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/aa88cb236986c634492737f3a92f6e53808a5a4a/evidence/T-4630/fld-b.png?raw=true" width=800>
+
+After:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/aa88cb236986c634492737f3a92f6e53808a5a4a/evidence/T-4630/fld-a.png?raw=true" width=800>
+
+A game day (29 September 1871, 16:00):
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/aa88cb236986c634492737f3a92f6e53808a5a4a/evidence/T-4630/game.png?raw=true" width=800>
+
+**71-31 River mouth.** The dock wall's timber cribs now draw on every run; before, only their tie ends and piles drew, as rows of black squares on the raw stone bank. The warehouse (Illinois Central Elevator B) is brick with few windows by its record and still draws near black in shade; that is the shade lighting of T-4611 (PR #3272).
+
+Before, at the dock edge:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/aa88cb236986c634492737f3a92f6e53808a5a4a/evidence/T-4630/dock-b.png?raw=true" width=800>
+
+After, same spot, and the crib's face from the water side:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/aa88cb236986c634492737f3a92f6e53808a5a4a/evidence/T-4630/dock-a.png?raw=true" width=800>
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/aa88cb236986c634492737f3a92f6e53808a5a4a/evidence/T-4630/crib-a.png?raw=true" width=800>
+
+**71-33 Lake Park shore.** Stone at true size along the water with a wet course, and the basin's water reaches the basin's head.
+
+Before:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/aa88cb236986c634492737f3a92f6e53808a5a4a/evidence/T-4630/shr-b.png?raw=true" width=800>
+
+After:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/aa88cb236986c634492737f3a92f6e53808a5a4a/evidence/T-4630/shr-a.png?raw=true" width=800>
+
+Before and after from the air:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/aa88cb236986c634492737f3a92f6e53808a5a4a/evidence/T-4630/air-b.png?raw=true" width=800>
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/aa88cb236986c634492737f3a92f6e53808a5a4a/evidence/T-4630/air-a.png?raw=true" width=800>
+
+**71-34 The Sands.** Sand to the water, wet at the edge; the dark band beside the plank walk is gone and sand is banked against the walk.
+
+Before, at the foot of Erie Street:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/aa88cb236986c634492737f3a92f6e53808a5a4a/evidence/T-4630/erie-b.png?raw=true" width=800>
+
+After:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/aa88cb236986c634492737f3a92f6e53808a5a4a/evidence/T-4630/erie-a.png?raw=true" width=800>
+
+Before and after from the audit camera:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/aa88cb236986c634492737f3a92f6e53808a5a4a/evidence/T-4630/snd-b.png?raw=true" width=800>
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/aa88cb236986c634492737f3a92f6e53808a5a4a/evidence/T-4630/snd-a.png?raw=true" width=800>
+
+Left as it is: the road at Erie Street's end stops square on the sand; from the outfield the diamond is a thin band at eye height; Elevator B's shaded wall waits on T-4611.
