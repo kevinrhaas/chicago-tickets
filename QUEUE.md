@@ -278,3 +278,4 @@ T-4614 — People walk through the camera at start points and stops, and fade in
 T-4615 — 1893 Court of Honor: Music Hall and Casino boxes, dark stone infill panels, the Manufactures south portal, annexes and the Terminal yard
 T-4616 — 1893 south grounds: La Rábida, the Cliff Dwellers, Krupp, Shoe and Leather and the elevated terminal are placeholders
 T-4617 — 1893 lagoons and north grounds: entrance canopies, Haiti, the west-row state buildings, the Fine Arts annexes and the lawn east of Government
+T-4618 — 1893 Midway buildings: the Illinois Central viaduct, Venice and Murano, blank navy panels, Street in Cairo and the castle block
