@@ -1,7 +1,7 @@
 ---
 id: T-4091
 title: 1871 interiors — finish the bank vault, offices and Field, Leiter sales floors
-state: review
+state: done
 epic: TOWN
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-07
-closed: null
+closed: 2026-12-24
 pr: 3243
 claimed_by: run 12/24/2026, 2:55:11 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-24T23:50:02Z
 claimed_run: null
 claimed_at: 2026-12-24T20:55:12.737Z
 decision: null

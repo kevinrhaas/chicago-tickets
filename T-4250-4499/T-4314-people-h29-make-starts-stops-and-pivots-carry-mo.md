@@ -1,7 +1,7 @@
 ---
 id: T-4314
 title: People H29 — Make starts, stops and pivots carry momentum
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-24
 pr: 3244
 claimed_by: run 12/24/2026, 12:35:32 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-24T23:51:52Z
 claimed_run: null
 claimed_at: 2026-12-24T18:35:34.846Z
 decision: null
