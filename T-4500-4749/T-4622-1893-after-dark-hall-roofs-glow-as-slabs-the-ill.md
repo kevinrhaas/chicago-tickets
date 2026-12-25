@@ -55,3 +55,29 @@ Camera: e 3560, n -11078, eye height, bearings 90°, 270°, 0°, 180°, pitch 4�
 **Acceptance:** At night the Court of Honor is outlined in incandescent lamps as its night photographs show (cornices, dome ribs, the Basin edge), arc lamps light the ground beneath them, no roof glows and no front stays daylit.
 
 The rest of this audit's tickets: T-4611, T-4612, T-4613, T-4614, T-4615, T-4616, T-4617, T-4618, T-4619, T-4620, T-4621, T-4623, T-4624, T-4625, T-4626, T-4627, T-4628, T-4629, T-4630, T-4631, T-4632.
+
+## Completion (2026-12-25, PR 3293)
+
+Each picture is before | after at 22:00 on 8 July 1893. Three of the four findings were plain faults in the night layer, and are fixed.
+
+**93-90, the roofs glowing as flat cream slabs.** A lit hall's glass roof is now dark glass with a spot of light over each lamp, one to every 11 m (Barrett's 951 to 1,964 sq ft a light), and its glazing bars. Its mean glow is about a fifth of what it was.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7ba1a0dc5681ab5568ea1aae692d5323f13acdce/evidence/T-4622/01-court-from-the-air.jpg?raw=true" width=840>
+
+**93-91, the Basin edge and the pools.** The Basin's lamp line was laid across each balustrade instead of along it, so it read as a row of dashes; it is now one continuous line at the water's edge. The arc lamps' pools existed but were hidden under the paving; they now lie on the walks and reach about twice a post's height. The cornices and the Administration dome's ribs were already outlined and are unchanged.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7ba1a0dc5681ab5568ea1aae692d5323f13acdce/evidence/T-4622/02-basin-lamp-line.jpg?raw=true" width=840>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7ba1a0dc5681ab5568ea1aae692d5323f13acdce/evidence/T-4622/03-court-on-foot.jpg?raw=true" width=840>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7ba1a0dc5681ab5568ea1aae692d5323f13acdce/evidence/T-4622/04-midway.jpg?raw=true" width=840>
+
+Phone size (390×780, light detail), after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7ba1a0dc5681ab5568ea1aae692d5323f13acdce/evidence/T-4622/05-phone-390x780.jpg?raw=true" width=840>
+
+**Not done: 93-92 (pale fronts) and the rest of 93-93 (even blue ground).** The fronts that read as daylit are pale staff walls under the night's own key light, not broken materials, and the ground between lamps is lit by the same light. That light is shared by every year (world.js, time-of-day.js), is kept bright enough to walk by on a moonless night, and another open PR is editing those files, so it was left alone. Where lamps stand, their pools now break up the even ground. Darkening the night itself is a separate decision for the owner.
+
+**Reconstructed.** L-1893-night-glass-4622: the roof's levels, the lamps' square grid, the glazing bars, the windows' unevenness and the pools' reach and brightness. No night photograph of a hall's roof from above was found to match.
+
+**Checks.** `node tools/test_fair_illumination_1893.mjs` passes with new assertions; walked on a GPU at 1600×900 full and 390×780 light, at 22:00 and 13:00, with no problems and no frame faults (hosted dev aa27a3316 with the branch's JS over it). The full gate could not run on the Mac, so CI on the PR is the proof.
