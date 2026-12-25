@@ -1,7 +1,7 @@
 ---
 id: T-4607
 title: 1933 people round 9: the crowd reads as 1933, not 1900
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3258
 claimed_by: run 12/24/2026, 5:16:10 PM CT
 blocked_on: null
 needs_bake: false
