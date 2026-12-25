@@ -1,7 +1,7 @@
 ---
 id: T-4579
 title: Open the 1835 houses to walk into from the street and furnish them with drawn 1835 pieces
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-24
-closed: null
+closed: 2026-12-24
 pr: 3264
 claimed_by: run 12/24/2026, 12:47:20 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-25T03:26:17Z
 claimed_run: null
 claimed_at: 2026-12-24T18:47:21.357Z
 decision: null

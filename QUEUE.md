@@ -157,7 +157,6 @@ T-4295 — People H09 — Fit head shape in profile and expression
 T-4296 — People H10 — Raise usable face texture resolution
 T-4297 — People H11 — Make skin respond to light as skin
 T-4298 — People H12 — Seat and light the eyes correctly
-T-4300 — People H14 — Articulate speech and facial emotion
 T-4301 — People H15 — Drive lips from timed sounds
 T-4302 — People H16 — Rebuild hairlines, moustaches and sideburns
 # Body, hands, costume materials and transitions
@@ -176,13 +175,11 @@ T-3553 — Finish people's clothing: no breakthrough in motion, better collars a
 T-4311 — People H26 — Fit seated riders and passengers
 # Terrain, tasks, distant movement and interactions
 T-4315 — People H30 — Plant feet independently on real ground
-T-4316 — People H31 — Give movement individual weight and timing
 T-4317 — People H32 — Connect work, idle and locomotion
 T-4319 — People H34 — Smooth distant poses and card movement
 T-4320 — People H35 — Anticipate other people and transport
 T-4321 — People H36 — Stage entrances and exits continuously
 # Temporal quality and performance under load
-T-4324 — People H39 — Stabilize thin edges in motion
 # Groups, weather and final certification
 T-4322 — People H37 — Make groups respond to one another
 T-4328 — People H43 — Add weather and wear by material
@@ -248,10 +245,8 @@ T-4595 — 1933 light and air round 8: dusk at 7:45, moonlit night, haze
 T-4596 — 1933 South Side round 8: parkways, stoops, shop fronts, billboards, Light tier yards
 T-4597 — 1933 fair life round 8: crowds as photographed, rolling chairs in use, sellers from the sources, phone crowd
 T-4598 — 1933 water and shore round 8: lagoon banks, landings, reflections, Sky Ride, lake front
-T-4576 — 1893 fidelity sweep, round 3: ten areas of the fair in parallel
 T-4577 — 1871 stables, lofts and works furnished with drawn pieces (stalls, feed boxes, carriage, racks, work tables, furnace)
 T-4578 — 1871 house furniture drawn from the collection: beds, bureaus, washstands, tables, clock, range, sink
-T-4579 — Open the 1835 houses to walk into from the street and furnish them with drawn 1835 pieces
 T-4580 — Draw the 1871 churches', court's and halls' pews, pulpit, benches and long tables
 T-4599 — Draw the 1871 churches' altars, pulpit, altar rail, font and organ case in place of plain blocks
 T-4581 — Draw period patterns on carpets, rugs, curtains, covers, coverlets, prints and shades
