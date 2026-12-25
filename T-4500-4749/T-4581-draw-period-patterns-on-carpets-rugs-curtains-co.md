@@ -49,3 +49,16 @@ Leftovers, not filed:
 - The parlour paper's maroon border is not drawn.
 - 1812, 1835 and 1904 have no carpet or paper finishes, so they get the cloth patterns only.
 - No 1904 Prairie house pictures were taken.
+
+## Round 2 note (2026-12-25, PR 3300)
+
+Kevin asked to keep going on the leftovers. PR 3300 adds dotted muslin curtains with a coloured hem at 1871 house windows, the parlour paper's narrow maroon border, and a green border on the table cover that read as wood. It also carries 1904 pictures from the Kimball house.
+
+![curtains](https://github.com/kevinrhaas/chicago-evidence/blob/2539f5408dfec633f060c5114d9d0e64b238aa41/evidence/T-4581/r2-parlor-curtains.jpg?raw=true)
+![hem](https://github.com/kevinrhaas/chicago-evidence/blob/2539f5408dfec633f060c5114d9d0e64b238aa41/evidence/T-4581/r2-hem-close.jpg?raw=true)
+![border](https://github.com/kevinrhaas/chicago-evidence/blob/2539f5408dfec633f060c5114d9d0e64b238aa41/evidence/T-4581/r2-parlor-border.jpg?raw=true)
+![1904 dining](https://github.com/kevinrhaas/chicago-evidence/blob/2539f5408dfec633f060c5114d9d0e64b238aa41/evidence/T-4581/r2-1904-dining.jpg?raw=true)
+![1904 kitchen](https://github.com/kevinrhaas/chicago-evidence/blob/2539f5408dfec633f060c5114d9d0e64b238aa41/evidence/T-4581/r2-1904-kitchen.jpg?raw=true)
+![1904 phone](https://github.com/kevinrhaas/chicago-evidence/blob/2539f5408dfec633f060c5114d9d0e64b238aa41/evidence/T-4581/r2-1904-phone.jpg?raw=true)
+
+Still left, not filed: the holland blinds are plain, and 1812, 1835 and 1904 rooms have no carpet or paper finishes.
