@@ -83,3 +83,21 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 `qa_figure_light_t4030.mjs` ran clean on Metal for an 1835 night and the 1871 fire. The night light added no draws, and frame time with it on and off was 12.1 / 12.6 ms and 39.6 / 40.7 ms. No whole figure was in either view, so this does not cover hair, hats or hand-overs.
 
 Open: far contact shadows need a look decision and code; the sun-to-lamp and Palmer routes need a person and a phone.
+
+## Result (PR #3261, 2026-12-25)
+
+Every person drawn now stands on the ground: one instanced layer (one draw) lays a contact shade at each person's feet (in shade, by lamplight, indoors) and, where the body casts nothing into the sun's map (past 30 m, the crowd, phones' figures), a soft shadow of its own on sunlit ground. It draws past the roads' and walks' own depth offsets, which had swallowed it on a 1904 front walk.
+
+Fixed street, desktop, late afternoon (before | after): people past 30 m get their shadows.
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ea3e4a206ed20d8324bfd365c9b794e8afa4fc6d/evidence/T-4323/dl.png?raw=true" width=640>
+
+Desktop, noon, feet at 10 m:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ea3e4a206ed20d8324bfd365c9b794e8afa4fc6d/evidence/T-4323/dn.png?raw=true" width=480>
+
+Phone, late afternoon:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ea3e4a206ed20d8324bfd365c9b794e8afa4fc6d/evidence/T-4323/pl.png?raw=true" width=480>
+
+1904 town on a phone, midday, the person's own shade on the sidewalk:
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ea3e4a206ed20d8324bfd365c9b794e8afa4fc6d/evidence/T-4323/pw.png?raw=true" width=480>
+
+Leftovers: one shade per person (not one per shoe); under a full skirt only the halo shows; far shadows thin to dashes; the Moon's shadow too dim to picture.
