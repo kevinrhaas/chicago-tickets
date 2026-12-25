@@ -93,7 +93,7 @@ PR [#3256](https://github.com/kevinrhaas/chicago/pull/3256) into dev. Cloud work
 
 The owner chose "Turn it on" on the review card although his blind reviews preferred the look in at most 6 pairs of 10 (the ticket asked 8), and added: "This should not just be about those two this effort should be about people in general too". The acceptance is met by his ruling, not by the score (liberty L-closeup-h08-4294).
 
-PR [#3298](https://github.com/kevinrhaas/chicago/pull/3298) into dev (draft, on hold until batch #3257, which carries the prototype of #3256, lands). Cloud work: code, Node tests and software-renderer (SwiftShader) pictures; no device run.
+PR [#3298](https://github.com/kevinrhaas/chicago/pull/3298) into dev (draft, with dev and batch #3257 merged in; gate green on all four parts, smoke part 14 green on phone and desktop). Cloud work: code, Node tests and software-renderer (SwiftShader) pictures; no device run.
 
 - **Built:** the look is what every person wears at detail levels 0 and 1; `?closeup=today` shows the look before. Each piece is laid once on the body people already share, when the body is first loaded, so a person looks the same whoever was built before them and only the first person of a body pays for it.
 - **Tried on:** 21 people of 1812, 1835 and 1904 (men, women, children, hats, caps, beards), at a desktop's near level and a phone's. Nothing broke on a head, hairline or collar.
@@ -102,8 +102,8 @@ PR [#3298](https://github.com/kevinrhaas/chicago/pull/3298) into dev (draft, on 
 
 **Before and after, 18 people at 1.5 m. Each row: before and after on a desktop, then before and after on a phone.**
 
-<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8714af165fcbc17d29bcc7c099037172c4b40b6a/evidence/T-4294/everyone-1904.jpg?raw=true" width=760>
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1efe48640dc6988c2e16fea46e5110804f9b4a53/evidence/T-4294/everyone-1904.jpg?raw=true" width=760>
 
-<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8714af165fcbc17d29bcc7c099037172c4b40b6a/evidence/T-4294/everyone-1835.jpg?raw=true" width=760>
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1efe48640dc6988c2e16fea46e5110804f9b4a53/evidence/T-4294/everyone-1835.jpg?raw=true" width=760>
 
-<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8714af165fcbc17d29bcc7c099037172c4b40b6a/evidence/T-4294/everyone-1812.jpg?raw=true" width=760>
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1efe48640dc6988c2e16fea46e5110804f9b4a53/evidence/T-4294/everyone-1812.jpg?raw=true" width=760>
