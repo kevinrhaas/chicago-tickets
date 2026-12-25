@@ -1,7 +1,7 @@
 ---
 id: T-4612
 title: 1893 water is a flat sheet with no reflections, ripples or wakes, and the lawn meets it in a hard line
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-24
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/24/2026, 10:49:54 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-25T04:49:55.370Z
 decision: null
 decision_answer: null
 ---
