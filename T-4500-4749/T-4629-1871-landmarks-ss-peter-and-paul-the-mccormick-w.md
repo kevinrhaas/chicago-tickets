@@ -1,7 +1,7 @@
 ---
 id: T-4629
 title: 1871 landmarks: SS. Peter and Paul, the McCormick works, the rolling mill, the Great Central Depot, the old cemetery and the Tribune start point
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-24
 closed: null
-pr: null
+pr: 3290
 claimed_by: run 12/25/2026, 2:04:53 AM CT
 blocked_on: null
 needs_bake: false
