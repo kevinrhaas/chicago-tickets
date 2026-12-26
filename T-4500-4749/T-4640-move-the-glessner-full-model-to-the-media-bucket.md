@@ -37,3 +37,21 @@ The first file is Glessner House's as-built full model (34.0 MiB, the largest si
   the site, and the page says so in its problems list. Nothing else in the year changes.
 - A kept offline year still holds the full model.
 - Localhost, the gate and the smoke harnesses run without the bucket.
+
+## Done, 2026-12-26 (PR #3299, landed with batches #3303 and #3331)
+
+The model is served from the media bucket. On the live dev preview (build 2a2837b29) the site's own copy is a 404,
+and 1904 at Full detail drew the full house from the bucket with no errors. The deployed tree measured 761.27 of
+798 MiB on this change's branch, down from 795.29. Production switches at the next promotion.
+
+Before, the model from the site:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/53302be79bd94b174500bc1b2f11ab03b4487e8d/evidence/T-4640/a.png?raw=true" width=640>
+
+After, the model from the media bucket (the picture is meant to be the same):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/53302be79bd94b174500bc1b2f11ab03b4487e8d/evidence/T-4640/b.png?raw=true" width=640>
+
+If the bucket refuses, the Light model from the site:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/53302be79bd94b174500bc1b2f11ab03b4487e8d/evidence/T-4640/c.png?raw=true" width=640>
