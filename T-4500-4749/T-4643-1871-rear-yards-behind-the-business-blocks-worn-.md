@@ -1,7 +1,7 @@
 ---
 id: T-4643
 title: 1871 rear yards behind the business blocks: worn paths, wagon ruts and goods on bare ground
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-25
-closed: null
+closed: 2026-12-25
 pr: 3325
 claimed_by: run 12/25/2026, 1:52:43 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-26T03:06:22Z
 claimed_run: null
 claimed_at: 2026-12-25T19:52:44.851Z
 decision: null

@@ -218,6 +218,3 @@ T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period pho
 # --- EPICS — owner promotion before implementation.
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
 T-4641 — 1893 Midway back lots: the wide lawns behind the board fences, checked lot by lot against the plan
-T-4633 — 1893 Buffalo Bill's Wild West matched to its 1893 sources: Native performers, cast, acts and camp
-T-4640 — Move the Glessner full model to the media bucket
-T-4643 — 1871 rear yards behind the business blocks: worn paths, wagon ruts and goods on bare ground
