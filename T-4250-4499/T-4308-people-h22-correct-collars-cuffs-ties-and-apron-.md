@@ -1,7 +1,7 @@
 ---
 id: T-4308
 title: People H22 — Correct collars, cuffs, ties and apron edges
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/24/2026, 12:29:17 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-24T18:29:18.676Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -97,3 +97,5 @@ Still open: John's collar at the far side of a wide turn and under the chin fron
 Merged into dev in batch kevinrhaas/chicago#3335 (merge commit 2a3e2169c) as #3228. Live coat cloth within 12 mm of a skinned rider strap (human-layover.js riders) is held to the skeleton and eases free over 3 cm (human-garments.js RIDER_HOLD_M, RIDER_EASE_M). On the real 1812 private, idle and in a turning walk at lod0 and lod1, the coat's back under the crossbelts went from 3.2–4.2 mm out to 0. `tools/test_human_garment_riders.mjs` is in the gate. Node only.
 
 Still open: a Mac browser re-run of the near soldiers at Full to confirm the belts no longer look torn at the shoulder.
+
+**Released 2026-12-26** (claim of run 12/24/2026, 12:29:17 PM CT): H22 coats held under crossbelts merged into dev in batch #3335; Mac browser re-run remains
