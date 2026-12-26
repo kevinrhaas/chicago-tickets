@@ -1,7 +1,7 @@
 ---
 id: T-4655
 title: Restore the 1933 Hall of Religion raised east terrace and northern General Exhibits connection
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-26
 closed: null
-pr: null
+pr: 3348
 claimed_by: run 12/26/2026, 8:17:38 AM CT
 blocked_on: null
 needs_bake: false
