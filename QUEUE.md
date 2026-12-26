@@ -34,7 +34,6 @@ T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on th
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4390 — Animate 1933 fair ride attendants and lagoon crews at work
 T-4504 — People review: check six merged people changes by eye and on devices
-T-4642 — The horse-car rails stay on the deck of the 1871 Clark, Randolph and Madison street bridges
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
@@ -148,7 +147,6 @@ T-4287 — People H01 — Establish a reproducible high-end baseline
 T-4288 — People H02 — Build a reference and review set
 # High-end settings, streaming and the first portrait pair
 T-4293 — People H07 — Prepare a person before the camera arrives
-T-4294 — People H08 — Prove a close-up head and outfit together
 # Measure cost, check provenance and build reference motions
 T-4325 — People H40 — Reduce animation stalls on busy streets
 T-4326 — People H41 — Audit draw calls, mesh levels and memory
@@ -219,10 +217,7 @@ T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period pho
 
 # --- EPICS — owner promotion before implementation.
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
-T-4599 — Draw the 1871 churches' altars, pulpit, altar rail, font and organ case in place of plain blocks
-T-4620 — 1893: the fair stands in an empty plain, with Hyde Park, Woodlawn and the blocks beside the Midway as bare grass
 T-4641 — 1893 Midway back lots: the wide lawns behind the board fences, checked lot by lot against the plan
 T-4633 — 1893 Buffalo Bill's Wild West matched to its 1893 sources: Native performers, cast, acts and camp
 T-4640 — Move the Glessner full model to the media bucket
 T-4643 — 1871 rear yards behind the business blocks: worn paths, wagon ruts and goods on bare ground
-T-4644 — Burn the 1871 river boats when the Great Fire reaches the banks

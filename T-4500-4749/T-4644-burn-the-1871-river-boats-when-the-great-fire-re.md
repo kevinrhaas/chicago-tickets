@@ -1,7 +1,7 @@
 ---
 id: T-4644
 title: Burn the 1871 river boats when the Great Fire reaches the banks
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-25
-closed: null
+closed: 2026-12-25
 pr: 3323
 claimed_by: run 12/25/2026, 2:45:01 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-26T01:47:35Z
 claimed_run: null
 claimed_at: 2026-12-25T20:45:02.516Z
 decision: null
