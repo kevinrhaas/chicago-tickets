@@ -81,3 +81,11 @@ Merged into dev in batch kevinrhaas/chicago#3335 (merge commit 2a3e2169c) as #32
 Still open: a Mac browser re-run at 1871 to measure people coming in whole near the camera.
 
 **Released 2026-12-26** (claim of run 12/24/2026, 12:29:33 PM CT): H07 1871 walkers prepared ahead merged into dev in batch #3335; Mac browser re-run remains
+
+## H07 closed · 2026-12-26
+
+Closed on Kevin's decision (2026-12-26, "Yes" to closing merged people tickets and moving what is left to the device-check ticket). Merged into dev as #3104, #3200 and #3232. People are now queued and prepared as the camera approaches, on tours and in the 1871 crowd. In the Node model of the fire night, near walkers at the requested detail went from 11% to about 45%. The original 99% target was not shown to be met on a real device.
+
+No before and after pictures of this change were ever made: it was measured in Node only. They are on the list in T-4504.
+
+**Not done here, moved to [T-4504](../T-4500-4749/T-4504-people-review-check-six-merged-people-changes-by.md):** the checks by eye and on devices, and the small leftovers. The acceptance boxes above are not ticked for those.

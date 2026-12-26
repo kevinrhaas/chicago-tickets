@@ -88,3 +88,19 @@ SwiftShader 4K results at Full, Balanced and phone, before and after: 0 flips, 0
 Still open: the pan and follow on real 4K hardware; seated far people on the memory diet (phones), which would cost about 1 MiB; drivers seated by a clip; dark patches through a long skirt's lap on the seated middle body.
 
 **Released 2026-12-24** (hand-reopened after `done --pr`, as round 6 was): the real-hardware pan and the phone seats remain, so the merge must not settle the ticket done.
+
+## H34 closed · 2026-12-26
+
+Closed on Kevin's decision (2026-12-26, "Yes" to closing merged people tickets and moving what is left to the device-check ticket). Merged into dev as #3089, #3213 and #3248. Far seated people sit instead of standing in their benches on computers (not yet on phones), far loads stay drawn while they can be seen, and the 4K pan and follow showed no flips, strobes or freezes in the cloud's software renderer.
+
+Far seated people, before and after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d5b57d6f8e77bfdbc5f736a36365507a8330a88/evidence/T-4319/seat70.png?raw=true" width=900>
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d5b57d6f8e77bfdbc5f736a36365507a8330a88/evidence/T-4319/seat200.png?raw=true" width=900>
+
+On a phone, unchanged by this work (far sitters there are still on the T-4504 list):
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d5b57d6f8e77bfdbc5f736a36365507a8330a88/evidence/T-4319/phone.png?raw=true" width=700>
+
+**Not done here, moved to [T-4504](../T-4500-4749/T-4504-people-review-check-six-merged-people-changes-by.md):** the checks by eye and on devices, and the small leftovers. The acceptance boxes above are not ticked for those.

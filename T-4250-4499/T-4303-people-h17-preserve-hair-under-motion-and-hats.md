@@ -63,3 +63,11 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 No browser check exists for what is left.
 
 Open: visual review in motion, and a phone for build cost.
+
+## H17 closed · 2026-12-26
+
+Closed on Kevin's decision (2026-12-26, "Yes" to closing merged people tickets and moving what is left to the device-check ticket). Merged into dev as #3166. Hair blends as its detail changes instead of switching in one frame, and sway stays clear of skin, collars and hats on the 8 heads tested.
+
+No before and after pictures of this change were ever made: it was measured in Node only. They are on the list in T-4504.
+
+**Not done here, moved to [T-4504](../T-4500-4749/T-4504-people-review-check-six-merged-people-changes-by.md):** the checks by eye and on devices, and the small leftovers. The acceptance boxes above are not ticked for those.

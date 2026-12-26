@@ -1,6 +1,6 @@
 ---
 id: T-4504
-title: People review: check six merged people changes by eye and on devices
+title: People review: check eleven merged people changes by eye and on devices
 state: open
 epic: RENDERING
 requested_by: steward
@@ -21,7 +21,7 @@ decision: null
 decision_answer: null
 ---
 
-People review: check six merged people changes by eye and on devices.
+People review: check eleven merged people changes by eye and on devices.
 
 On Kevin's decision (2026-12-22, "Yes, close them"), these six people tickets were closed once their code was merged into dev. Each still needs the check listed here, which a cloud run could not do. Their own ticket files keep the full progress notes.
 
@@ -37,6 +37,18 @@ On Kevin's decision (2026-12-22, "Yes, close them"), these six people tickets we
   - **Mac check, 2026-12-24:** Not passed. In 1871 on the deployed dev site few near walkers become whole figures at all (0.3 against 14.3 coarse inside 20 m, seconds 20 to 40 after the fire at Clark and Washington), so most hand-overs could not be reviewed. The finding is on H07, T-4293. Left: that fix, then a person's review of the approach video.
 - **H42, T-4327 (#3122), shared detail stager:** real GPU frame times, vsync, display target and facial cadence on device with the full town (needs H01, T-4287, and H40 traces; record `api.motionGuard`); look at the upscaling label on a device.
   - **Mac check, 2026-12-24:** Partly done. Real frame times are on H01, T-4287. `api.motionGuard` read not upscaled on all four routes at fixed pacing, and its label said High sharpness, matching the full 2560×1440 buffer. Left: adaptive pacing under load, facial cadence, and the label when it does upscale.
+
+**Added 2026-12-26.** On Kevin's decision (2026-12-26, "Yes"), five more people tickets were closed once their code was merged into dev, and what they had left is listed here. Seven others he agreed to were not closed: an independent picture review the same day found faults or could not judge them, and they are being worked (T-4297, T-4298, T-4308, T-4309, T-4311, T-4322, T-4329).
+
+- **H07, T-4293 (#3104, #3200, #3232), people ready before the camera arrives:** re-run the 1871 fire walk at Clark and Washington in a Mac browser and count near walkers drawn whole at the requested detail (11% to about 45% in the Node model only; the ticket asked 99% inside 20 m on the warm 1904 walk). This also opens the H33 approach video above. Then: real speech timing and the timeout path in the world, memory held on a phone and a desktop, a weak PC, views in motion.
+  - Leftover: `probe_roam_people_1871.mjs` reported 0 whole figures because it did not count street walkers; confirm before trusting it.
+- **H13, T-4299 (#3168), eyes, lids, head and shoulders together:** a person watches a two-person talk, a passing visitor and a standing group for 30 s each, with before and after footage; then a phone and the lower detail levels. Repeat after the H12 eye fixes (T-4298) land, since the numbers predate them.
+- **H17, T-4303 (#3166), hair in motion and under hats:** a person watches turns and gusts before and after, with GPU pixel coverage and density; build cost of the hair room on a phone.
+  - Leftovers: changing Ultra or the detail level still swaps hair in one frame (by H05's design); neck movement against the collar; hair crossing the hat band is reported, not prevented.
+- **H28, T-4313 (#3114, #3201), clean foot landing and release:** slow replay of straight and corner walks in a real browser and on a phone (`node tools/qa_human_landing.mjs --out DIR` writes the replay links), with matched before and after clips.
+  - Leftover: only the 90 degree corner is gated; gentle bends and winding paths are partly weighed.
+- **H34, T-4319 (#3089, #3213, #3248), far people move smoothly:** the 4K pan and follow on real hardware with footage (`REAL_GPU=1` on `tools/qa_crowd_pan_follow.mjs`).
+  - Leftovers: far seated people still stand on phones and weak computers (about 1 MiB to fix); drivers seated by a clip; dark patches through a long skirt's lap on the seated middle body.
 
 **Acceptance:** each check above is done on a real browser or device, with its result written under that line here, and any defect it finds filed as its own ticket.
 

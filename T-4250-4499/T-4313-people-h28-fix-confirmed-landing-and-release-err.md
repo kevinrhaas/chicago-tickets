@@ -96,3 +96,11 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 `qa_human_landing.mjs --check` **passes** on current dev: 18 straight and 18 corner walks within 10 mm drift, 5 mm p95 penetration and 10 mm sweeps. This is a CPU check. The slow browser replay was not judged.
 
 Open: slow replay needs a person, and a phone.
+
+## H28 closed · 2026-12-26
+
+Closed on Kevin's decision (2026-12-26, "Yes" to closing merged people tickets and moving what is left to the device-check ticket). Merged into dev as #3114 and #3201. Straight and 90 degree corner walks land within the ticket's 10 mm drift and 5 mm penetration limits, held by a gate check.
+
+No before and after pictures of this change were ever made: it was measured in Node only. They are on the list in T-4504.
+
+**Not done here, moved to [T-4504](../T-4500-4749/T-4504-people-review-check-six-merged-people-changes-by.md):** the checks by eye and on devices, and the small leftovers. The acceptance boxes above are not ticked for those.
