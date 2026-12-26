@@ -63,3 +63,6 @@ Open: needs the skin calibration (code), then visual review.
 Merged into dev in batch #3346 (9cd753abe), from #3336. Skin now uses a calibrated surface (F0 0.028, roughness 0.45–0.70), an energy-bounded diffusion table and thin-skin transmission; human-skin oil 0.14→0.06 with a 0.45 roughness floor. Gated by test_skin_calibration: sky sheen 0.84/3.38 → 0.27/1.09, diffusion energy 1.129 → 1.000, backlit ear red 3.6–4.6%.
 
 Still open: visual light sweep (daylight, overcast, backlight, lamplight) judged by eye; build-server close-ups from #3351 are with an independent reviewer.
+
+
+Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): NOT FIXED by eye: lamplight shows striped moiré over face, hat and coat (skin/john-lamplight, isabella-lamplight); backlight looks like daylight, no rim or ear glow. Stripes may partly be the software renderer (shadow acne); needs a real-GPU look.

@@ -76,3 +76,6 @@ Open: align three voiced stops and wire the lips (code), then visual review.
 Merged into dev in batch #3346 (9cd753abe), from #3338. New tools/align_line.mjs aligns the timed sounds to the voice lines; test_lip_alignment with Flite fixtures: aligner median 8.9 ms, p95 64.2 ms; jaw never shut 27/54 → 9.2/53.4 ms. Lip wiring was already in from #3230, so nothing visible changes yet.
 
 Still open: owner decision on whether gate-passing timings may drive the lips without a person listening; then a listen-and-watch check.
+
+
+Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): Not reviewed by eye (lip timing needs sound and motion).

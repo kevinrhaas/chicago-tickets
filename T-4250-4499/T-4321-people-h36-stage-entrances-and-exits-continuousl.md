@@ -86,3 +86,6 @@ Open: the doorway look needs a person; 1904 step doors need code; a phone.
 Merged into dev in batch #3346 (9cd753abe), from #3340. Crowd members now climb steps to doors instead of fading; 129 crowd fades plus 2 bare entrances → 0; Glessner's 1.89 m stairs are climbed; Shortall-Gregory front entrance moved 0.10 m out.
 
 Still open: owner decision: Shortall-Gregory entrance on the bay or on the stoop; doorway frame strip judged by eye (#3351 review).
+
+
+Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): COULDN'T JUDGE: one clean entry (doorways/f01-f03), but the ticket needs 20 cycles, exits and blocked doors. Bain and Lillie jump back to their start between f07 and f08 (teleport or tool clock reset, unchecked).

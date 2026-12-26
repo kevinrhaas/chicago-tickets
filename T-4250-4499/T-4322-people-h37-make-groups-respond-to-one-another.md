@@ -85,3 +85,6 @@ Open: 1871 parties walking together needs code; the 60 s review needs a person.
 Merged into dev in batch #3346 (9cd753abe), from #3339, plus a party-aside limit (1.2 m) added after dev's crossing re-tune #3341 split some parties. 4461/5861 walk in company; out of place 32.8% → 0.1%; p95 spread 1.67 → 0.31 m; split after #3341 1.6% → 0.0%.
 
 Still open: 1871 street frame strip judged by eye (#3351 review), and a Mac browser re-run.
+
+
+Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): COULDN'T JUDGE: 1871 walkers pass in pairs but nobody converses (groups/f00-f07); no household, queue or play scenes. Also seen: a walker's rear leg kicked out ~40 cm with a parcel floating free (groups/f02); three near walkers share the same blue sweater and cap.

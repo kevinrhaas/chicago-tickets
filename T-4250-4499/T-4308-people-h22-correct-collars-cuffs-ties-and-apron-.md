@@ -107,3 +107,6 @@ Still open: a Mac browser re-run of the near soldiers at Full to confirm the bel
 Merged into dev in batch #3346 (9cd753abe), from #3344. CHIN_FRONT in human-trim and the bib now takes the apron skirt's weights. John's chin room 0.4–0.8 → 2.6–3.4 mm; Mary's bib lift LOD0 7.1 → 0, LOD1 12.5 → 0, LOD2 27.3 → 9.1%. The remaining bib 'through' readings are the sleeve crossing in front (arm across), not the bib.
 
 Still open: John's far-side neck clips up to 2.5 mm on a wide left turn; LOD2 bib lift 9.1%; close-up look (#3351 review).
+
+
+Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): NOT FIXED by eye: Kate's apron bib reads as a strapless rectangle and thin black rings float off the neckline (collars/kate-apron-bib-front); John's collar is jagged and the tie knot sticks out on a turn (collars/john-turn-f03, f06).

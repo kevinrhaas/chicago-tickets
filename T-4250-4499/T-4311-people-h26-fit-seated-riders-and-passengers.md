@@ -72,3 +72,6 @@ Open: saddle sink, stirrup and cab cushion need Kevin's eye, then code; the Brou
 Merged into dev in batch #3346 (9cd753abe), from #3349, on the owner's 'riders should not sink into saddles'. Riders press onto the saddle surface, soles sit on the stirrup tread, cab passengers sit on the cushion and cab door panels draw both sides. Saddles 19–71 mm deep → -0.3..+4.6 mm; soles 19–57 mm → ±3.5 mm; Glessner passenger 17.4 cm → 4 mm above; Brougham rays through panels 390/4000 → 0. Tolerance used: ≤10 mm into a seat, ≤15 mm above.
 
 Still open: side views at saddle height judged by eye (#3351 review); the Brougham interior now shows the outside paint colour; cab glass draws dark so the passenger can't be seen from outside.
+
+
+Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): COULDN'T JUDGE: riders drawn standing still; Brougham door glass draws solid black so the passenger is hidden, and a bright seam line crosses the cab body (riders/glessner-brougham-passenger-kerbside).

@@ -71,3 +71,6 @@ Open: open-lid iris overlap needs code; shaded pupils, catchlights and tear line
 Merged into dev in batch #3346 (9cd753abe), from #3343. The open lid margin now sits outside the globe and the eye draws back 0.5 mm in a blink; photo-face library hashes refreshed. Iris over lid: LOD0 0.57 → 0, LOD1 0.77 → 0.
 
 Still open: eye close-ups at 1 m and 3 m judged by eye (#3351 review), and a Mac browser re-run.
+
+
+Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): NOT FIXED by eye: at 1 m gaze-left the near iris goes flat black and a red sliver shows at the inner corner (eyes/1m-gaze-left). No full lid-closure frame was drawn.

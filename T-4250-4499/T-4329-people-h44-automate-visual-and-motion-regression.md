@@ -94,3 +94,6 @@ Still open: a Mac browser re-run with the lockstep recorder to confirm it repeat
 Merged into dev in batch #3346 (9cd753abe), from #3337. The maid's finger flip came from the eased finger state being cleared on a LOD switch; it now carries across. Largest finger step 32.7° → 16°, gated by test_people_finger_grip.
 
 Still open: hand close-up frame strip judged by eye (#3351 review), and a Mac browser re-run.
+
+
+Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): COULDN'T JUDGE the detector itself; the pictures show a contact fault it should catch: Mary's lower hand is open and the broom handle passes through her palm (finger/mary-sweep-hand-f00..07).
