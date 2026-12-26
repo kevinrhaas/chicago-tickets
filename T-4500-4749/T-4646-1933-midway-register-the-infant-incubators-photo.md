@@ -27,3 +27,13 @@ group: T-4645,T-4646,T-4647,T-4648,T-4649
 Piece 2 of 10 of **T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps**, split because the parent needed more than one run's demonstration to be done. The parent keeps the full ask and its links; this ticket owns one slice of it.
 
 **Acceptance:** Follow HANDOVER-1933 §01 for `loc-koss-incubators-1933`. Check the original and credit, test the photo links from Inspect for each linked place and publish a scene comparison with coordinates, source date, differences, uncertainties and the next check. Supply a safe From this spot view or explain the inaccessible camera in the app and verify a separately labelled visitor alternative. Keep the audit and construction distinct.
+
+## Ground comparison in [PR #3347](https://github.com/kevinrhaas/chicago/pull/3347)
+
+[Infant Incubators at Twenty-third Street Plaza](https://www.loc.gov/pictures/item/2007663371/) · [full image](https://kevinrhaas.github.io/chicago-images/fair-1933/files/loc-koss-incubators-1933.jpg) · 1933.
+
+Harry Koss, copyright claimant, Panorama of A Century of Progress Exposition, Chicago, 1933. Library of Congress, Prints and Photographs Division, ds.05672, via Wikimedia Commons. Detail. The linked copy matched the recorded SHA-256. I checked the Inspect card links and the separate **Compare from the ground** positions for dry footing, walker placement and a clear line to the subject. The [survey](https://github.com/kevinrhaas/chicago/blob/e2d91e6a9d4901dfd8518c50f55ad0ff70786ad6/chicago/4d/docs/RESEARCH/worlds-fairs/1933/PHOTO-WALKS.md) records the coordinates and uncertainties.
+
+The oblique plaza view shows both the projecting entrance and the side window over two circular signs. Moving a few metres north hides much of the side wall behind the entrance. The circles remain much sharper in the reconstruction than the crop warrants. Find a frontal print to settle the lettering and whether both signs carried the same text. In this frame a passing vehicle partly covers the lower signs.
+
+Scene views · [infant_incubators_1933](https://github.com/kevinrhaas/chicago-evidence/blob/83a95f90959ccf224bb179c5899c4b1952984230/evidence/T-4454-comparisons/infant_incubators_1933.jpg)
