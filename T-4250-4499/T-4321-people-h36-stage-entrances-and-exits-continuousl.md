@@ -100,3 +100,5 @@ Independent review · 2026-12-26 (build-server pictures, run 51998593361, softwa
 The pictures pose one figure at the old and the new door spot, same camera.
 
 - Left, by eye on a device (T-4504): doorways in motion.
+
+Owner answer · 2026-12-26 23:10Z (task thread): "On the stoop", then "I suppose the stoop but you have the photos so do what matches them". The period print (data/sources/assets/shortall_1638_photo_t2423/1638_prairie_front.jpg) shows the entrance as a double door under the tower's arched porch, up a flight of steps at the right; the bay has no door. The chicago project's draft PR #3363 moves 1638 Prairie's people to that porch double door and its steps, which matches both; the change is left to #3363.
