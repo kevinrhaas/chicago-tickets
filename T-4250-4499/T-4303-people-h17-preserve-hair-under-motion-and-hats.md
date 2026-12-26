@@ -1,7 +1,7 @@
 ---
 id: T-4303
 title: People H17 — Preserve hair under motion and hats
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-22
 pr: 3166
 claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-22T14:53:14Z
 claimed_run: null
 claimed_at: null
 decision: null

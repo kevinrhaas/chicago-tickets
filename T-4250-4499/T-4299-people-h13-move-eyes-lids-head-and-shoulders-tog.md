@@ -1,7 +1,7 @@
 ---
 id: T-4299
 title: People H13 — Move eyes, lids, head and shoulders together
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-21
 pr: 3168
 claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-22T05:15:50Z
 claimed_run: null
 claimed_at: null
 decision: null

@@ -146,7 +146,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 T-4287 — People H01 — Establish a reproducible high-end baseline
 T-4288 — People H02 — Build a reference and review set
 # High-end settings, streaming and the first portrait pair
-T-4293 — People H07 — Prepare a person before the camera arrives
 # Measure cost, check provenance and build reference motions
 T-4325 — People H40 — Reduce animation stalls on busy streets
 T-4326 — People H41 — Audit draw calls, mesh levels and memory
@@ -158,18 +157,14 @@ T-4301 — People H15 — Drive lips from timed sounds
 T-4306 — People H20 — Improve shoulders, wrists and weight-bearing joints
 T-4308 — People H22 — Correct collars, cuffs, ties and apron edges
 T-4309 — People H24 — Differentiate wool, cotton, silk, felt and leather
-T-4313 — People H28 — Fix confirmed landing and release errors
 # Handoffs, lighting, regression tests and the Prairie encounter
 T-4329 — People H44 — Automate visual and motion regression checks
 T-4330 — People H45 — Prove one complete street encounter
 # Extend the approved approach to the wider cast
-T-4299 — People H13 — Move eyes, lids, head and shoulders together
-T-4303 — People H17 — Preserve hair under motion and hats
 T-3553 — Finish people's clothing: no breakthrough in motion, better collars and seats, the six-role wardrobe reviewed beside period photographs, coat tails that sway
 T-4311 — People H26 — Fit seated riders and passengers
 # Terrain, tasks, distant movement and interactions
 T-4315 — People H30 — Plant feet independently on real ground
-T-4319 — People H34 — Smooth distant poses and card movement
 T-4320 — People H35 — Anticipate other people and transport
 T-4321 — People H36 — Stage entrances and exits continuously
 # Temporal quality and performance under load

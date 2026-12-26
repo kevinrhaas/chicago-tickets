@@ -1,7 +1,7 @@
 ---
 id: T-4313
 title: People H28 — Fix confirmed landing and release errors
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-24
 pr: 3201
 claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-24T14:48:37Z
 claimed_run: null
 claimed_at: null
 decision: null
