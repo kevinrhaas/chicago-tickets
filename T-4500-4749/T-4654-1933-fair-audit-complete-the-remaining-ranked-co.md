@@ -25,4 +25,4 @@ decision_answer: null
 
 Piece 10 of 10 of **T-4454 — Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps**, split because the parent needed more than one run's demonstration to be done. The parent keeps the full ask and its links; this ticket owns one slice of it.
 
-**Acceptance:** (state it before working — one demonstration, never weakened to pass)
+**Acceptance:** Retain the full T-4454 audit and acceptance. Finish the ranked comparisons across all seven priorities including the city, link the independent photo checks T-4645 through T-4653 and recheck the ranking. Give each site its source dates, camera positions, differences and next check. Separate repaired items from unresolved evidence. Construction follows separately.
