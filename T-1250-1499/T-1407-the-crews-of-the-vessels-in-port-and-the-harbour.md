@@ -1,7 +1,7 @@
 ---
 id: T-1407
 title: The crews of the vessels in port and the harbour-works gang seated, once a committed source gives a schooner her complement and the works their strength
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: T-1385
 opened: 2026-09-19
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/26/2026, 2:59:57 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-26T20:59:58.259Z
 decision: null
 decision_answer: null
 ---
