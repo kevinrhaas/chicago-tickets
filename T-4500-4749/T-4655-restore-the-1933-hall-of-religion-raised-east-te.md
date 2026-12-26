@@ -24,4 +24,4 @@ group: T-4655,T-4656,T-4657
 
 Restore the 1933 Hall of Religion raised east terrace and northern General Exhibits connection.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Restore both documented connections, keep mapped walks open and check slopes, stair treads and landings in both detail modes. Document inferred dimensions and July access.

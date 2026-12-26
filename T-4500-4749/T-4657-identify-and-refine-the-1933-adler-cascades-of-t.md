@@ -24,4 +24,4 @@ group: T-4655,T-4656,T-4657
 
 Identify and refine the 1933 Adler Cascades of the Months mosaics.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Identify the order and recover additional Adler patterns from dated historical views. Leave illegible designs unspecified and check pool views in both detail modes.

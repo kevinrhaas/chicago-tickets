@@ -24,4 +24,4 @@ group: T-4655,T-4656,T-4657
 
 Match the 1933 Federal Building night reflections across the lagoon.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Match the red and pale pylon reflections in the 1933 guide without duplicating shore lights. Verify daylight, dusk and nighttime behavior on both detail tiers.
