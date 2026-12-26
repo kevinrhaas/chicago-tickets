@@ -227,6 +227,3 @@ T-4654 — 1933 fair audit — complete the remaining ranked comparisons and cit
 # --- EPICS — owner promotion before implementation.
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
 T-4641 — 1893 Midway back lots: the wide lawns behind the board fences, checked lot by lot against the plan
-T-4655 — Restore the 1933 Hall of Religion raised east terrace and northern General Exhibits connection
-T-4656 — Match the 1933 Federal Building night reflections across the lagoon
-T-4657 — Identify and refine the 1933 Adler Cascades of the Months mosaics
