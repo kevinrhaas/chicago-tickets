@@ -64,3 +64,30 @@ PR 3295 (T-4620, the neighbourhoods round the fair) already put a file of trees 
 - Write the comparison up in `docs/RESEARCH/worlds-fairs/1893/` (a table: lot, what the plan shows, what the scene has, what was done, source).
 
 **Acceptance:** Every Midway lot and gap is listed against the plan with its source, and from the Midway walk at eye height and from the Ferris Wheel no concession's ground reads as empty mown park unless the plan and the views show it open. Nothing is added without a source or a LIBERTIES entry. Phone cost is measured and held. Before and after pictures from both scenes above are embedded in the completion note.
+
+## Comparison after #3295 · [PR #3347](https://github.com/kevinrhaas/chicago/pull/3347)
+
+The [lot register](https://github.com/kevinrhaas/chicago/blob/b6861111f1/chicago/4d/docs/RESEARCH/worlds-fairs/1893/MIDWAY-LOTS.md) covers all 33 concessions and the gaps. It compares the registered Union News and April Raymond and Whitcomb plans with the Heinze detail, guide accounts and period views. No official as-built plan was established. See [L-1893-midway-yards](https://github.com/kevinrhaas/chicago/blob/b6861111f1/chicago/4d/docs/LIBERTIES.md#l-1893-midway-yards--the-ground-behind-the-midway-fronts) for the estimated planting, wear and stalls.
+
+The two nursery plots have planting rows and aisles. Behind the fronts there are worn courts and work yards, with stalls where the views support them. Four small strips of turf protect the service pails at Cairo, Germany, Java and the Irish passage. The railway approaches and the lawns by the wheel retain open ground. The ground comparison found 22,834 m² more worn surface and the other six finishes unchanged. The context, edge, tree, liberties and source-use compilers ran again.
+
+**Matched eye-level views** from 1499f8ea5a on the left and the T-4641 changes in b6861111f1 on the right. Chromium with software rendering, Full, 1600 × 900, July 1 at 10:30, seed 4641. Each pair looks west, north, south and east from top to bottom at +4° pitch. Open each sheet for the larger version.
+
+**West end** · E2760 N−11105
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1a8ffa5e159f9fad1bd3adae60f685f70ced2f82/evidence/T-4641/west.jpg?raw=true" width=840 alt="West end before and after, looking west, north, south and east">
+
+**Railway approach** · E3950 N−11100
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1a8ffa5e159f9fad1bd3adae60f685f70ced2f82/evidence/T-4641/east.jpg?raw=true" width=840 alt="Railway approach before and after, looking west, north, south and east">
+
+**View east from the wheel rim** · E3211 N−11103, 79 m high, bearing 90°, pitch −28°. This extra frame looks past the cars.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/1a8ffa5e159f9fad1bd3adae60f685f70ced2f82/evidence/T-4641/wheel-east.jpg?raw=true" width=840 alt="After, east from the Ferris Wheel">
+
+**Phone geometry cost** · Light, 390 × 780, pixel ratio 1, the same date and seed. Measured from the renderer’s frame statistics in an emulated phone viewport. These counts do not measure device frame rate.
+
+| View | Before | After | Change | Draw calls |
+|---|---:|---:|---:|---:|
+| [Gate](https://github.com/kevinrhaas/chicago-evidence/blob/1a8ffa5e159f9fad1bd3adae60f685f70ced2f82/evidence/T-4641/phone-gate.jpg) · E4020 N−11105, 50 m, 270°, −27° | 1,493,430 | 1,496,304 | +2,874 (+0.19%) | 315 → 315 |
+| [Wheel](https://github.com/kevinrhaas/chicago-evidence/blob/1a8ffa5e159f9fad1bd3adae60f685f70ced2f82/evidence/T-4641/phone-wheel.jpg) · E3202 N−11110, 72 m, 90°, −24° | 2,365,093 | 2,367,939 | +2,846 (+0.12%) | 439 → 439 |
