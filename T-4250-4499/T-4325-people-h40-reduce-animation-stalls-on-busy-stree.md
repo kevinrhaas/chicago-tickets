@@ -153,3 +153,10 @@ Merged into dev in batch kevinrhaas/chicago#3335 (merge commit 2a3e2169c) as #32
 Still open: a Mac browser re-run at the Fort to confirm the stall is gone on Metal.
 
 **Released 2026-12-26** (claim of run 12/24/2026, 12:29:25 PM CT): H40 Fort skeleton pass merged into dev in batch #3335; Mac browser re-run remains
+
+## H40 progress · 2026-12-26 (people outside the picture)
+
+[PR #3363](https://github.com/kevinrhaas/chicago/pull/3363) (draft, into dev). A person outside the picture is posed 15 times a second instead of every frame. They are still drawn and moved every frame, and posed at once when they come back into view. Nothing in view changes, so there is no picture.
+
+- At the Fort, turning once round, in Node on a cloud machine: 49.7 to 27.3 people posed a frame, 9.9 to 4.7 ms of people work.
+- Left: 3 ms p95 on the reference Mac. Looking straight at the whole Fort crowd costs what it did before.

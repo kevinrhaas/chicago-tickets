@@ -100,3 +100,15 @@ PR [#3245](https://github.com/kevinrhaas/chicago/pull/3245) into dev: `human-joi
 Still open (unchanged): knees and hips in a kneel or sit (p05 0.71–0.73), the folded elbow crease, chest–arm skin in a lift, the crotch seam. These need pose-space correctives baked with the assets. No device/GPU run.
 
 **Released 2026-12-24** (claim of run 12/24/2026, 2:37:09 PM CT): shoulder-overhead pass in PR #3245 (merge thread lands it); knees/hips/elbow crease need asset correctives, left open
+
+## H20 progress · 2026-12-26 (knees, hips and elbows in a bend)
+
+[PR #3363](https://github.com/kevinrhaas/chicago/pull/3363) (draft, into dev). `human-joint-volume.js` gives a bent joint back half the thickness the bend took, in the shader, with no change to any asset. `?joints=thin` shows the old joints.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/e5b4c8d987f2ea1cad31dea68174c50aef33dfcb/evidence/T-4306/kn.png?raw=true" width="900" alt="A kneeling knee, before and after">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/e5b4c8d987f2ea1cad31dea68174c50aef33dfcb/evidence/T-4306/st.png?raw=true" width="900" alt="A seated figure, before and after">
+
+- 35 bodies at four levels, share of thickness kept (5th percentile): knee kneeling 0.71 to 0.86, hip sitting 0.73 to 0.86, elbow lifting 0.79 to 0.89.
+- Giving back all of it lengthened coat tails and tore stockings, so it stops at half.
+- Left, both need new weights in Blender: the groin seam in a kneel or sit, and the skin between chest and arm in a lift. No device run.

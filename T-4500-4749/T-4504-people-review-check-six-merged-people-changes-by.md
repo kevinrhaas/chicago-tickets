@@ -53,3 +53,10 @@ On Kevin's decision (2026-12-22, "Yes, close them"), these six people tickets we
 **Acceptance:** each check above is done on a real browser or device, with its result written under that line here, and any defect it finds filed as its own ticket.
 
 Mac check on a MacBook Pro M5 Max, Metal, dev 40cb762c6: [evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/10d79283fc5ba4e2a55c8062d9bc0ea47a6401ed/evidence/people-mac-2026-12-24). Findings went onto the tickets that own them (T-4292, T-4293, T-4308, T-4325, T-4329), so no new ticket was filed. Stays open.
+
+## Added 2026-12-26 from chicago#3363
+
+- **T-4301:** listen and watch several speakers in each year; `?lips=loudness` shows the old jaw.
+- **T-4315:** walk behind people coming down Kimball's stoop and a plank edge; the framing of the 1812 runner stop.
+- **T-4321:** watch 1638 Prairie's callers go in and out by the porch door, and doorways in motion generally.
+- **T-4306, T-4325:** kneeling and seated people close to; people's frame time at the Fort on the Mac and a phone.

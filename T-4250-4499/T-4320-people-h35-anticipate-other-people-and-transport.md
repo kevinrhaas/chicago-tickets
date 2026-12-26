@@ -88,3 +88,11 @@ PR kevinrhaas/chicago#3231 stays a draft. On today's dev, T-4614 (#3276) gives w
 **Released 2026-12-26** (claim of run 12/24/2026, 12:29:22 PM CT): H35 draft #3231 adds stand-offs on dev after T-4614; needs a fresh approach
 
 **Released 2026-12-26** (claim of people round 8 (task thread) 12/26/2026, 7:01:55 AM CT): Handed to the chicago channel's crossing re-tune on #3231; round 8's draft #3342 (gated 100: 0 overlaps, 0 stand-offs, 0 skates) is offered to it
+
+## H35 progress · 2026-12-26 (turning the way they go)
+
+[PR #3363](https://github.com/kevinrhaas/chicago/pull/3363) (draft, into dev). Someone pushed off the way they picked now turns to where the body goes. It changes how people turn as they walk, so there is no still picture.
+
+- 400 seeded crossings: sideways slides 18 to 13; overlaps (1) and stand-offs (26) unchanged. In the gated 100: 0 overlaps, 0 stand-offs, slides 3 to 2, and the gate's ceiling drops from 3 to 2.
+- This takes the turning half of draft #3342. Its other half (`laneShut`) was measured and left out: it pushed someone into a carriage in #71.
+- Left: crossings #23 and #99, people waiting out a slow wagon, views in motion on a device.

@@ -96,3 +96,13 @@ Open: Pullman's mark and the 1812 runner framing need in-app review; views in mo
 ## Finding from T-4316 · 2026-12-24
 
 Sweeping `qa_human_ground_trace.mjs` over walker ids (the instance id with `#0`-`#7` appended; 3 grown bodies × 4 fixtures, dev `8a8d672fc`): going down Kimball's stoop a planted heel can land inside the riser behind it, 146 mm for five frames at impact (private `#7` on dev; John Glessner `#2` and Mary Reynolds `#2` on the 1871 plank edge, 164 mm, with a 4 % step of their own). And a child's swinging shoe going down the stoop brushes a nosing for a frame by 20-46 mm on dev depending on id, up to 69 mm with a step moved 4 %. The gate passes because each body is traced at one pinned id. [Evidence](https://github.com/kevinrhaas/chicago-evidence/tree/ac97309d1361d63dbe997283d09f472887a575c9/evidence/people-gait-step-T-4316-2026-12-24) (Limits).
+
+## H30 progress · 2026-12-26 (stairs, and the groom's mark)
+
+[PR #3363](https://github.com/kevinrhaas/chicago/pull/3363) (draft, into dev). Coming down a step no heel lands inside the riser behind it (143 to 155 mm before), and a swinging shoe cuts a tread's edge by 29 mm at most (53 mm before): 512 walks, four bodies, sixteen gaits, a stoop and a plank edge, both ways.
+
+The Pullman groom's mark was on the conservatory floor, 2 m above the yard. He now comes through the middle of the yard's gate and stands in the yard.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/e5b4c8d987f2ea1cad31dea68174c50aef33dfcb/evidence/T-4315/gr.png?raw=true" width="900" alt="The Pullman groom, before on the conservatory floor and now in the yard">
+
+- Left, by eye on a device (T-4504): the 1812 runner stop's framing, and stairs in motion.

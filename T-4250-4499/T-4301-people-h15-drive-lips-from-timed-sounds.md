@@ -80,3 +80,15 @@ Still open: owner decision on whether gate-passing timings may drive the lips wi
 Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): Not reviewed by eye (lip timing needs sound and motion).
 
 **Released 2026-12-26** (claim of people round 8 (task thread) 12/26/2026, 7:01:55 AM CT): no reason given
+
+## H15 progress · 2026-12-26 (lips follow the words)
+
+[PR #3363](https://github.com/kevinrhaas/chicago/pull/3363) (draft, into dev). 644 of the 653 recorded lines carry timed sounds and their speakers' lips follow them. Before, the jaw moved with loudness alone.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/e5b4c8d987f2ea1cad31dea68174c50aef33dfcb/evidence/T-4301/tk.png?raw=true" width="900" alt="Mary Reynolds talking, before and after">
+
+[A nine-second clip with sound, before and after](https://github.com/kevinrhaas/chicago-evidence/blob/e5b4c8d987f2ea1cad31dea68174c50aef33dfcb/evidence/T-4301/talk.mp4?raw=true)
+
+- Word starts against an independent speech recogniser, 28,393 words: median 22 ms apart, 95% within 82 ms. This checks words, not lip closures, and is not a person's review: every file says `reviewed: false`.
+- Turning it on for unreviewed lines was the project coordinator's call, not an answer from the owner. Off switch: `?lips=loudness`, or `LIP_TIMING.on = false` in human-lip-timings.js.
+- Left: nine lines failed the builder's sound check and stay on loudness; a person listening and watching (T-4504).

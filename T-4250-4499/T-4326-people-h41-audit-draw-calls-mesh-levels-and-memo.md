@@ -82,3 +82,9 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 `human_fixture.mjs` **passes** on Metal: 288 GLBs opened at desktop and phone sizes. The ten-lap memory route and GPU time per level were not run in the browser.
 
 Open: a phone measurement and Kevin's decision on re-uploads; driver and Bardwell LOD3 need a GLB rebuild.
+
+## H41 phone memory · 2026-12-26
+
+Measured in the light (phone) tier, in Node on a cloud machine, not on a phone: 23.6 MiB of people data resident, and 7.23 MiB sent again over a 269 s lap. That is small, so `PARK_S` stays at 180 s and there is no choice for the owner to make on re-uploads.
+
+Left: a real phone, and the driver and Bardwell LOD3 rebuild.
