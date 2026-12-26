@@ -77,3 +77,24 @@ The table lamp as the 3D service made it, and turned again:
 
 Gasolier, lit glass no longer a flat white disc:
 ![gasolier](https://github.com/kevinrhaas/chicago-evidence/blob/01e8d6bb79260d447e2c811eb8f76980632e9f07/evidence/T-4586/gasolier-ba.jpg?raw=true)
+
+### Correction, 2026-12-25: some lamps still floated (PR 3333, draft)
+
+The chamber picture above does not show a lamp on the washstand. It hung 18 cm over the marble, at the height of the splash. Measured on 150 sampled 1871 buildings after the merge, 158 of 771 table lamps hung 3 to 25 cm over washstands, sideboards, sewing tables and standing desks. PR 3333 sets lamps, jugs and kettles on the drawn top: 0 of 771 lamps float, and small things more than 3 cm off fall from 923 to 131 of 2,200. Those 131 stand on dresser and rack shelves and are not fixed. Only 1871's pieces were measured.
+
+Before on the left, after on the right.
+
+Washstand:
+![Washstand](https://github.com/kevinrhaas/chicago-evidence/blob/8ec0b1794c5b32b6d7cd0316f28a39274ed3ffe1/evidence/T-4586/rests/washstand.jpg?raw=true)
+
+Sideboard:
+![Sideboard](https://github.com/kevinrhaas/chicago-evidence/blob/8ec0b1794c5b32b6d7cd0316f28a39274ed3ffe1/evidence/T-4586/rests/sideboard.jpg?raw=true)
+
+Sewing table:
+![Sewing table](https://github.com/kevinrhaas/chicago-evidence/blob/8ec0b1794c5b32b6d7cd0316f28a39274ed3ffe1/evidence/T-4586/rests/sewing_table.jpg?raw=true)
+
+Standing desk:
+![Standing desk](https://github.com/kevinrhaas/chicago-evidence/blob/8ec0b1794c5b32b6d7cd0316f28a39274ed3ffe1/evidence/T-4586/rests/standing_desk.jpg?raw=true)
+
+Cook stove, the kettle on the front hob:
+![Cook stove, the kettle on the front hob](https://github.com/kevinrhaas/chicago-evidence/blob/8ec0b1794c5b32b6d7cd0316f28a39274ed3ffe1/evidence/T-4586/rests/cook_stove.jpg?raw=true)
