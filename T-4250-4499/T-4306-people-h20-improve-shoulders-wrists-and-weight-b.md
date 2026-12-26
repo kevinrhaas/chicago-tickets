@@ -1,7 +1,7 @@
 ---
 id: T-4306
 title: People H20 — Improve shoulders, wrists and weight-bearing joints
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: people tickets thread (project-thread-hs9g9v) 12/26/2026, 2:54:32 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-26T20:54:33.316Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -112,3 +112,5 @@ Still open (unchanged): knees and hips in a kneel or sit (p05 0.71–0.73), the 
 - 35 bodies at four levels, share of thickness kept (5th percentile): knee kneeling 0.71 to 0.86, hip sitting 0.73 to 0.86, elbow lifting 0.79 to 0.89.
 - Giving back all of it lengthened coat tails and tore stockings, so it stops at half.
 - Left, both need new weights in Blender: the groin seam in a kneel or sit, and the skin between chest and arm in a lift. No device run.
+
+**Released 2026-12-26** (claim of people tickets thread (project-thread-hs9g9v) 12/26/2026, 2:54:32 PM CT): no reason given
