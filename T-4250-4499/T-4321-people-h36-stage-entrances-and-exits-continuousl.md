@@ -93,7 +93,7 @@ Independent review · 2026-12-26 (build-server pictures, run 51998593361, softwa
 
 ## H36 progress · 2026-12-26 (1638 Prairie)
 
-[PR #3363](https://github.com/kevinrhaas/chicago/pull/3363) (draft, into dev). People went in and out of the Shortall-Gregory house through its bay window. They now use the double door under the porch, up its steps. The owner was not asked: the double door is modelled there and no door is modelled in the bay.
+[PR #3363](https://github.com/kevinrhaas/chicago/pull/3363) (draft, into dev). People went in and out of the Shortall-Gregory house through its bay window. They now use the double door under the porch, up its steps. The owner was not asked: the photograph of the house on file shows its front door there, and the model already has it.
 
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/e5b4c8d987f2ea1cad31dea68174c50aef33dfcb/evidence/T-4321/dr.png?raw=true" width="900" alt="1638 Prairie, before at the bay window and now at the porch door">
 
