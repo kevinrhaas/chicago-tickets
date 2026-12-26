@@ -1,7 +1,7 @@
 ---
 id: T-4329
 title: People H44 — Automate visual and motion regression checks
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: people round 8 (task thread) 12/26/2026, 7:01:55 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-26T13:01:56.683Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -96,3 +96,5 @@ Still open: hand close-up frame strip judged by eye (#3351 review), and a Mac br
 
 
 Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): COULDN'T JUDGE the detector itself; the pictures show a contact fault it should catch: Mary's lower hand is open and the broom handle passes through her palm (finger/mary-sweep-hand-f00..07).
+
+**Released 2026-12-26** (claim of people round 8 (task thread) 12/26/2026, 7:01:55 AM CT): no reason given
