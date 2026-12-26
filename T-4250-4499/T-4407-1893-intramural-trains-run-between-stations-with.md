@@ -1,7 +1,7 @@
 ---
 id: T-4407
 title: 1893 transport — finish Moving Sidewalk transfers and fare, steamship deck access and rider checks
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-18
 closed: null
-pr: null
+pr: 3362
 claimed_by: run 12/26/2026, 2:50:31 PM CT
 blocked_on: null
 needs_bake: false
@@ -61,3 +61,44 @@ Kevin 2026-12-18 (thread "Assess what 1893 is still missing", screenshot of an I
 **Added 2026-12-18 15:03Z.** Kevin: "Yes make sure we have and add drive and ride the electric launches". The electric launches come first in this ticket: board at a landing, ride with the pilot on the lagoon circuit, or take the wheel.
 
 **Released 2026-12-22** (claim of run 12/18/2026, 9:04:02 AM CT): Expired December 18 claim. Boat and rail work merged in chicago PRs 3031 and 3041. Keep the remaining boarding and fare checks in this ticket.
+
+## Finished, December 26, 2026
+
+[Pull request 3362](https://github.com/kevinrhaas/chicago/pull/3362) covers the three remaining items.
+
+**Before and after**
+
+| Before | After |
+|---|---|
+| <img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/sidewalk-rail-before.jpg?raw=true" width="430" alt="Rail closed along the sidewalk"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/sidewalk-rail-after.jpg?raw=true" width="430" alt="Opening in the rail with hand posts"> |
+| <img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/gangway-before.jpg?raw=true" width="430" alt="Gangway stub behind a rail"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/gangway-after.jpg?raw=true" width="430" alt="Gangway run out to the open gate"> |
+| <img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/decks-before.jpg?raw=true" width="430" alt="Empty decks"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/decks-after.jpg?raw=true" width="430" alt="Passengers, stair openings and gangways"> |
+| <img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/phone-gangway-before.jpg?raw=true" width="230" alt="Phone, before"> | <img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/phone-gangway-after.jpg?raw=true" width="230" alt="Phone, after"> |
+
+**Moving Sidewalk.** Walked on at an opening in the rail, crossed from the slow strip (3 mph) to a bench on the fast one (6 mph), rode, and stepped off at the next opening onto the pier. The test pays one five-cent fare a boarding, none on crossing, none out of service. Service starts Monday, July 3, 1893. The Report of the President, p. 313, says only that it "was not operated until July", so the day is an assumption (L-1893-moving-sidewalk-4407). On July 1 it stands empty and Board answers "Not running yet".
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/sidewalk-slow-strip.jpg?raw=true" width="430" alt="On the slow strip"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/sidewalk-bench.jpg?raw=true" width="430" alt="On a bench">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/phone-sidewalk-slow-strip.jpg?raw=true" width="230" alt="Phone, slow strip"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/phone-closed-july-1.jpg?raw=true" width="230" alt="Phone, July 1">
+
+**Christopher Columbus.** Boarded by the gangway, walked the upper promenade to the pilot house, took the wheel, handed back to the captain, and (in the test) went ashore by the gangway. Free walking was checked apart from the ride: 2,190 places on the upper deck and 2,202 on the lower, with the stairs between. Handed back 68 m off, she was on her course again in 11 seconds.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/upper-promenade.jpg?raw=true" width="430" alt="Upper promenade"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/captain-at-wheel.jpg?raw=true" width="430" alt="Captain at the wheel">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/visitor-at-wheel.jpg?raw=true" width="430" alt="Visitor at the wheel"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/handed-back.jpg?raw=true" width="430" alt="Captain back at the wheel">
+
+**Stops, boarding and crews.** In the simulated service run:
+
+| Service | Result |
+|---|---|
+| Intramural | 8 trains, 22 station stairs; 1,175 riders off, 1,205 on |
+| Alley L | 2 trains in and out; 51 off, 43 on |
+| Illinois Central | 8 trains, 8 platforms to the perron; 243 down, 205 up |
+| Cable cars | 9 trains, 32 corners; 288 down, 262 up |
+| Columbus and Viking | 5 and 7 rounds an hour, never within 93 m of each other |
+
+On a 390 × 780 phone an Intramural train and an electric launch were boarded, driven and handed back. That turned up one fault, now fixed: the bar with Get off disappeared after any boat was handed back.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/phone-intramural-boarding.jpg?raw=true" width="230" alt="Phone, boarding the Intramural"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/phone-intramural-controls.jpg?raw=true" width="230" alt="Phone, at the controller"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/phone-launch-handed-back.jpg?raw=true" width="230" alt="Phone, launch handed back"> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/6ebe748cf8ada05c4a2a72ace10e3e9bc396043c/evidence/T-4407/phone-handed-back.jpg?raw=true" width="230" alt="Phone, Columbus handed back">
+
+**Phone budget.** Triangles on Light at the same spots, before and after: beside the sidewalk 2.84M and 2.83M, pier 2.62M and 2.76M, gangway 2.98M and 3.10M, above the ship 3.22M and 3.35M, Court of Honor 1.66M and 1.67M. The pier was over the 1.305M test figure before this work, mostly from the sidewalk's seated riders. A phone draws 16 of the 32 deck passengers.
+
+**Not drawn.** The Columbus's saloon inside (passed in a fade). Only the visitor steps on and off the sidewalk, and the steamer's passengers stay aboard.
