@@ -1,7 +1,7 @@
 ---
 id: T-4329
 title: People H44 — Automate visual and motion regression checks
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/24/2026, 12:29:29 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-24T18:29:30.368Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -84,3 +84,5 @@ Open: the browser recorder needs to be made repeatable (code), the maid's finger
 Merged into dev in batch kevinrhaas/chicago#3335 (merge commit 2a3e2169c) as #3227. The browser motion recorder runs in lockstep: a virtual clock, seeded chance, and every frame's bodies in before the next (`people_motion_lockstep.mjs`, `people_motion_recorder.mjs`). `tools/test_people_motion_lockstep.mjs` records the same street three times frame for frame, whenever its bodies arrive. Free-running, the same street does not repeat. Node only.
 
 Still open: a Mac browser re-run with the lockstep recorder to confirm it repeats on Metal, the maid's finger, and views in motion.
+
+**Released 2026-12-26** (claim of run 12/24/2026, 12:29:29 PM CT): H44 lockstep recorder merged into dev in batch #3335; Mac browser re-run remains
