@@ -1,7 +1,7 @@
 ---
 id: T-4645
 title: 1933 Midway panorama — register Flying Turns, Lindy Loop, Bozo and the Dance Ship against the southward photograph
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: T-4454
 opened: 2026-12-26
 closed: null
-pr: null
+pr: 3347
 claimed_by: Codex, 1933 Midway and lagoon 12/26/2026, 7:29:38 AM CT
 blocked_on: null
 needs_bake: false
