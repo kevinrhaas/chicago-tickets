@@ -93,3 +93,7 @@ The documentation is staged on `steward/1933-photo-audit-4454`. No runtime chang
 </details>
 
 **Released 2026-12-22** (claim of run 12/19/2026, 10:10:44 PM CT): Prior claim expired. The December 22 review separates merged 1933 work from the remaining checks. See the updated acceptance criteria above.
+
+## Audit complete December 26
+
+T-4654 finished the comparisons and rechecked the ranking: [RANKED-COMPARISONS.md](https://github.com/kevinrhaas/chicago/blob/2349fe20a/chicago/4d/docs/RESEARCH/worlds-fairs/1933/RANKED-COMPARISONS.md), in [PR #3366](https://github.com/kevinrhaas/chicago/pull/3366). It links the photo checks T-4645 through T-4653. The first item is now the two round panorama buildings missing from the Midway.
