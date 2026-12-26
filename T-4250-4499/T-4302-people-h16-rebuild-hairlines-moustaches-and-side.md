@@ -151,3 +151,19 @@ The other men whose portraits show a full moustache (top dev, bottom the branch)
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/c21306eb18b08a1bed0bc83c9911bec9f14d48c3/evidence/T-4302/wm.png?raw=true" width=640>
 
 Left: the person card stills of the three men are redrawn after PR 3255 (head shapes) lands, since it rebuilds the same face libraries; on the side of the jaw skin shows between the locks.
+
+## Finishing touches 2026-12-26 (draft PR 3332)
+
+The beards (PR 3305) are in batch PR 3331. Redrawing the person cards showed two faults, fixed in draft PR 3332: bald men's side hair ended in a hard square by the ear with the hat off (from PR 3253), and Kimball's moustache was still thin in the middle of his fitted lip. The cards are redrawn with the beards, full moustaches and brow hairs.
+
+Portrait, card before, card after: Buckingham, F. R. Otis, Kimball.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/9adeab1fb7ace260e44d0319323398157a8c0666/evidence/T-4302/ca.png?raw=true" width=640>
+
+John Glessner, Gorton, Shortall.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/9adeab1fb7ace260e44d0319323398157a8c0666/evidence/T-4302/cb.png?raw=true" width=640>
+
+Kimball walking about, desktop and phone level.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/9adeab1fb7ace260e44d0319323398157a8c0666/evidence/T-4302/kk.png?raw=true" width=640>
