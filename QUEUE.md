@@ -201,8 +201,6 @@ T-4331 — People H46 — Roll out and certify all four scenes
 # --- 8b. BLOCKED AND WAITING — every ticket that is not workable and not finished
 # Commented on purpose: visible to the owner, never claimable. `ticket.mjs block` writes these lines and `check`
 # refuses a blocked ticket that is missing from this band (T-1518, T-1541).
-# BLOCKED-TECH T-1407 (opened 2026-09-19, META) — The crews of the vessels in port and the harbour-works gang seated, once a committed source gives a schooner her comp…
-#     waits: a committed source giving an 1830s Great Lakes schooner her complement, and the Chief Engineer's 1835 harbour-works report. Neither is in the corpus.
 # BLOCKED-OWNER T-3957 (opened 2026-11-30, PIPELINE) — Sign and notarize the Mac preview with the owner's Apple Developer ID, so a downloaded app opens with a normal double-c…
 #     waits: The owner's Apple Developer Program membership and Developer ID certificate (his Apple ID)
 # BLOCKED-TECH T-3958 (opened 2026-11-30, PIPELINE) — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded besi…
@@ -212,3 +210,4 @@ T-4654 — 1933 fair audit — complete the remaining ranked comparisons and cit
 
 # --- EPICS — owner promotion before implementation.
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
+T-1407 — The crews of the vessels in port and the harbour-works gang seated, once a committed source gives a schooner her complement and the works their strength

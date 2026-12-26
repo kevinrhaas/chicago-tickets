@@ -1,7 +1,7 @@
 ---
 id: T-1407
 title: The crews of the vessels in port and the harbour-works gang seated, once a committed source gives a schooner her complement and the works their strength
-state: blocked-tech
+state: open
 epic: META
 requested_by: owner
 seen: true
@@ -12,10 +12,13 @@ opened: 2026-09-19
 closed: null
 pr: null
 claimed_by: null
-blocked_on: a committed source giving an 1830s Great Lakes schooner her complement (an enrolment or registry return, a shipping article, or a marine list that prints hands as well as hulls), and the Chief Engineer's 1835 annual report for the harbour works' strength — the project holds neither, and an invented crew or strength is the defect this ticket exists to refuse
+blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
 ---
 
 The crews of the vessels in port and the harbour-works gang seated, once a committed source gives a schooner her complement and the works their strength.
