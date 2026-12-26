@@ -1,7 +1,7 @@
 ---
 id: T-4311
 title: People H26 — Fit seated riders and passengers
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: people round 8 (task thread) 12/26/2026, 7:50:20 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-26T13:50:21.087Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -75,3 +75,5 @@ Still open: side views at saddle height judged by eye (#3351 review); the Brough
 
 
 Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): COULDN'T JUDGE: riders drawn standing still; Brougham door glass draws solid black so the passenger is hidden, and a bright seam line crosses the cab body (riders/glessner-brougham-passenger-kerbside).
+
+**Released 2026-12-26** (claim of people round 8 (task thread) 12/26/2026, 7:50:20 AM CT): no reason given
