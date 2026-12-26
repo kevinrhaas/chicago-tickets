@@ -1,7 +1,7 @@
 ---
 id: T-4321
 title: People H36 — Stage entrances and exits continuously
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: people round 8 (task thread) 12/26/2026, 7:01:55 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-26T13:01:56.683Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4321,T-4322,T-4329
 ---
 
 ## H36 · Stage entrances and exits continuously
@@ -89,3 +88,5 @@ Still open: owner decision: Shortall-Gregory entrance on the bay or on the stoop
 
 
 Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): COULDN'T JUDGE: one clean entry (doorways/f01-f03), but the ticket needs 20 cycles, exits and blocked doors. Bain and Lillie jump back to their start between f07 and f08 (teleport or tool clock reset, unchecked).
+
+**Released 2026-12-26** (claim of people round 8 (task thread) 12/26/2026, 7:01:55 AM CT): no reason given
