@@ -19,7 +19,6 @@ claimed_run: null
 claimed_at: 2026-12-26T13:01:56.683Z
 decision: null
 decision_answer: null
-group: T-4322,T-4329
 ---
 
 ## H44 · Automate visual and motion regression checks
