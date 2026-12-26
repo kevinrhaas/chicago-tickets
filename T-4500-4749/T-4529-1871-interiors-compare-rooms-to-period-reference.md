@@ -1,7 +1,7 @@
 ---
 id: T-4529
 title: 1871 interiors — compare rooms to period references and prioritize realism fixes
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-22
 closed: null
-pr: null
+pr: 3365
 claimed_by: run 12/24/2026, 6:15:35 PM CT
 blocked_on: null
 needs_bake: false
@@ -38,9 +38,9 @@ Start with the same views on [dev at b68fbe2409](https://github.com/kevinrhaas/c
 
 ### Acceptance and evidence
 
-- [ ] Record fixed views for all 14 landmarks plus generated shops, homes and workplaces. Include each building’s weakest view. Use existing evidence for paused Lake Street (T-4075). Keep the engraving comparison in T-4086 and bank and store details in T-4091.
+- [x] Record fixed views for all 14 landmarks plus generated shops, homes and workplaces. Include each building’s weakest view. Use existing evidence for paused Lake Street (T-4075). Keep the engraving comparison in T-4086 and bank and store details in T-4091.
 - [ ] Compare published mobile (390×780) and desktop (1280×800) frames at matched poses, times and settings. Save the build, reference, paired frames and a short moving route. Reuse `tools/shoot_landmark_interior_1871.mjs` and the [interior review protocol](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/docs/INTERIORS.md#judging-a-room-t-4061).
-- [ ] An independent reviewer scores all eight axes. Report each building and viewport separately. Require mean ≥8/10 and every axis ≥7, with a specific fix below 8. Keep the phone draw, triangle, memory and frame limits. Record unresolved gaps after four rounds.
+- [x] (scored, below the bar; gaps recorded in round four) An independent reviewer scores all eight axes. Report each building and viewport separately. Require mean ≥8/10 and every axis ≥7, with a specific fix below 8. Keep the phone draw, triangle, memory and frame limits. Record unresolved gaps after four rounds.
 
 This epic collects the evidence and work list. Extend the linked tickets before creating more. Implementation priority remains with the owner.
 
@@ -141,3 +141,69 @@ Round three takes one item from each of three priorities above, in kevinrhaas/ch
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/2cd2f19a79c87c5c1c7839ece8d5094f4cd3d60c/evidence/r3/hat1p.png?raw=true" width="560">
 
 Still listed, not started: hotel plates read grey on the cloth and the goblets are grey rather than bright; no rotunda in the Chamber; boxy barber chairs and pale looking glasses in the hotels; Crosby's paired box columns and level parquet; a street tree inside St. Michael's east aisle.
+
+## Round four, the last, 2026-12-26 (PR 3365)
+
+Built in kevinrhaas/chicago#3365. Before is on the left, after on the right.
+
+Hotel dining rooms are laid for a meal. Doors are panelled. Stove pipes reach the wall, worn floors and soot are soft marks, and nothing stands through a wall (688 of 4,156 sampled pieces did). 44 bracket lamps that floated in the rooms hang on walls, and window shades hang across their windows. The elevator's stairs are lit to the ceiling. The bright line at the foot of some walls is gone, and so is the street tree in St. Michael's nave.
+
+**Scores.** One independent critic scored all 14 landmarks, four generated buildings and the phone frames on the eight axes. No building meets the bar (mean 8, no axis under 7). These are the means before the last fixes from that review:
+
+Tremont 6.4 · Field & Leiter 6.4 · Chamber of Commerce 6.3 · Palmer 6.3 · Crosby's 6.0 · First National Bank 6.0 · Sherman 5.9 · St. Michael's 5.6 · Water Works 5.5 · Court House 5.3 · generated shop, workshop, factory and home 5.0 · Second Presbyterian 4.9 · phone frames 4.9 · O'Leary cottage 4.5 · O'Leary barn 4.5 · Galena elevator 4.1
+
+**Gaps that stay after four rounds:** large rooms with little in them (workshop and factory floors, the Second Presbyterian's session room, the Chamber's offices, Crosby's hall, Field & Leiter's counters, the barn); blank church walls, for which no interior view is known; sunlit floors that clip to white; hotel cloths that hang square, faceted tableware and grey glasses; a ragged edge to the sun's patch on parquet; Crosby's single box columns (Leslie's shows pairs) and level parquet; coats with no peg; the elevator engine house's rubble footing; plain kit furniture on phones. No moving route was filmed this round. The full table is in `chicago/4d/docs/INTERIORS.md`.
+
+**Palmer House dining room**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c385e739784dd9e4c1ec1f94dbd9d4eeeead2b9a/evidence/T-4529-r4/palmer-dining.png?raw=true" width="900">
+
+**Tremont House dining hall**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c385e739784dd9e4c1ec1f94dbd9d4eeeead2b9a/evidence/T-4529-r4/tremont-hall.png?raw=true" width="900">
+
+**Sherman House ladies' ordinary**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c385e739784dd9e4c1ec1f94dbd9d4eeeead2b9a/evidence/T-4529-r4/sherman-ladies-ordinary.png?raw=true" width="900">
+
+**Court House, city clerk: the stove's pipe goes to the wall, its soot is soft**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c385e739784dd9e4c1ec1f94dbd9d4eeeead2b9a/evidence/T-4529-r4/court-house-clerk.png?raw=true" width="900">
+
+**St. Michael's: the street door drew black**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c385e739784dd9e4c1ec1f94dbd9d4eeeead2b9a/evidence/T-4529-r4/st-michaels-door.png?raw=true" width="900">
+
+**Galena elevator: the stair's upper walls and ceiling had no light, its underside was plaster**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c385e739784dd9e4c1ec1f94dbd9d4eeeead2b9a/evidence/T-4529-r4/elevator-stair.png?raw=true" width="900">
+
+**Galena elevator engine house: the blinds hang across the windows**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c385e739784dd9e4c1ec1f94dbd9d4eeeead2b9a/evidence/T-4529-r4/elevator-engine-house.png?raw=true" width="900">
+
+**O'Leary kitchen: the lamp hangs on the wall**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c385e739784dd9e4c1ec1f94dbd9d4eeeead2b9a/evidence/T-4529-r4/oleary-kitchen.png?raw=true" width="900">
+
+**Second Presbyterian: the bright line at the wall's foot is gone**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c385e739784dd9e4c1ec1f94dbd9d4eeeead2b9a/evidence/T-4529-r4/second-presbyterian-session-room.png?raw=true" width="900">
+
+**A generated shop**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c385e739784dd9e4c1ec1f94dbd9d4eeeead2b9a/evidence/T-4529-r4/shop-sales.png?raw=true" width="900">
+
+**A generated home's kitchen**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c385e739784dd9e4c1ec1f94dbd9d4eeeead2b9a/evidence/T-4529-r4/home-back.png?raw=true" width="900">
+
+**On a phone (390×780)**
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c385e739784dd9e4c1ec1f94dbd9d4eeeead2b9a/evidence/T-4529-r4/palmer-dining-phone.png?raw=true" width="500">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c385e739784dd9e4c1ec1f94dbd9d4eeeead2b9a/evidence/T-4529-r4/court-house-clerk-phone.png?raw=true" width="500">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c385e739784dd9e4c1ec1f94dbd9d4eeeead2b9a/evidence/T-4529-r4/st-michaels-door-phone.png?raw=true" width="500">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c385e739784dd9e4c1ec1f94dbd9d4eeeead2b9a/evidence/T-4529-r4/oleary-kitchen-phone.png?raw=true" width="500">
