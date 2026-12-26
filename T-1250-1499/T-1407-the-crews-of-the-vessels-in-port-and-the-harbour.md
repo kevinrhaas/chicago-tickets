@@ -1,7 +1,7 @@
 ---
 id: T-1407
 title: The crews of the vessels in port and the harbour-works gang seated, once a committed source gives a schooner her complement and the works their strength
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: T-1385
 opened: 2026-09-19
 closed: null
-pr: null
+pr: 3364
 claimed_by: run 12/26/2026, 2:59:57 PM CT
 blocked_on: null
 needs_bake: false
@@ -45,3 +45,25 @@ already carry a gated `lodged_at[]` rung of `kind: vessel`. Only the number is m
 
 A run that finds either document unblocks this ticket and seats the people. A run that
 does not must leave both empty: the hulls are already waiting.
+
+## Completion (2026-12-26, PR #3364)
+
+The five schooners in port on 1 July 1835 carry crews and the federal harbour works have their gang: 72 men, each on a card of his own in `data/residents/transients/`.
+
+- **The crews are on a source.** Six to a schooner, from the *Comet*'s crew in the gale of November 1835 (Mansfield). Twenty to the steamboat, the floor of Blois's "from 20 to 30" (1839).
+- **The document this ticket waited for is found, and gives no strength.** The Chief Engineer's report for 1835 (American State Papers, Military Affairs V, p. 657) says workmen were hard to procure and never says how many there were. The gang of 29 is therefore a reconstruction: the men the same department priced for one pier at Dunkirk in October 1836. It is a floor, since two piers were building at Chicago. Liberty L-crews-gang-1835-1407 records it.
+- **On screen:** 25 named hands aboard the schooners and 28 men at work on the two piers from 6 to noon and 1 to 6, gone at night and in winter. Click a man for his card; Find leads to him.
+- **Left as it is:** the steamboat's 19 hands are in the records only, because no steamboat is modelled.
+
+**The north pier, before and after**
+
+<img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/d03fd3e727e518c227234079f454c7c9556dcb85/evidence/T-1407/compare-north-pier.jpg" width="100%">
+<img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/d03fd3e727e518c227234079f454c7c9556dcb85/evidence/T-1407/compare-pier-deck.jpg" width="100%">
+
+**The Hiram, before (anonymous hands) and after (her own five)**
+
+<img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/d03fd3e727e518c227234079f454c7c9556dcb85/evidence/T-1407/compare-hiram.jpg" width="100%">
+
+**Phone, before and after, and a man's card**
+
+<img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/d03fd3e727e518c227234079f454c7c9556dcb85/evidence/T-1407/compare-phone-pier.jpg" width="60%"> <img src="https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/d03fd3e727e518c227234079f454c7c9556dcb85/evidence/T-1407/phone-card.jpg" width="30%">
