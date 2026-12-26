@@ -113,4 +113,4 @@ Still open (unchanged): knees and hips in a kneel or sit (p05 0.71–0.73), the 
 - Giving back all of it lengthened coat tails and tore stockings, so it stops at half.
 - Left, both need new weights in Blender: the groin seam in a kneel or sit, and the skin between chest and arm in a lift. No device run.
 
-**Released 2026-12-26** (claim of people tickets thread (project-thread-hs9g9v) 12/26/2026, 2:54:32 PM CT): no reason given
+**Released 2026-12-26** (claim of people tickets thread (project-thread-hs9g9v) 12/26/2026, 2:54:32 PM CT): Joint thickness in draft chicago#3363; groin seam and chest-arm skin need new weights

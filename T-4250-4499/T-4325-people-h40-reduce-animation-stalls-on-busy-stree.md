@@ -161,4 +161,4 @@ Still open: a Mac browser re-run at the Fort to confirm the stall is gone on Met
 - At the Fort, turning once round, in Node on a cloud machine: 49.7 to 27.3 people posed a frame, 9.9 to 4.7 ms of people work.
 - Left: 3 ms p95 on the reference Mac. Looking straight at the whole Fort crowd costs what it did before.
 
-**Released 2026-12-26** (claim of people tickets thread (project-thread-hs9g9v) 12/26/2026, 2:54:42 PM CT): no reason given
+**Released 2026-12-26** (claim of people tickets thread (project-thread-hs9g9v) 12/26/2026, 2:54:42 PM CT): Unseen people posed 15 times a second in draft chicago#3363; 3 ms on the Mac remains

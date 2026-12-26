@@ -97,4 +97,4 @@ PR kevinrhaas/chicago#3231 stays a draft. On today's dev, T-4614 (#3276) gives w
 - This takes the turning half of draft #3342. Its other half (`laneShut`) was measured and left out: it pushed someone into a carriage in #71.
 - Left: crossings #23 and #99, people waiting out a slow wagon, views in motion on a device.
 
-**Released 2026-12-26** (claim of run 12/26/2026, 3:23:11 PM CT): no reason given
+**Released 2026-12-26** (claim of run 12/26/2026, 3:23:11 PM CT): Turning fix in draft chicago#3363; crossings #23 and #99 remain
