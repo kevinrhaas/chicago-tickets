@@ -1,7 +1,7 @@
 ---
 id: T-4653
 title: 1933 Shedd Aquarium — verify the September aerial against the July roof and portico
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: T-4454
 opened: 2026-12-26
 closed: null
-pr: null
+pr: 3347
 claimed_by: Codex, 1933 skyline and exhibition grounds 12/26/2026, 7:29:51 AM CT
 blocked_on: null
 needs_bake: false
