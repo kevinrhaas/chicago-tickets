@@ -1,7 +1,7 @@
 ---
 id: T-4320
 title: People H35 — Anticipate other people and transport
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: people round 8 (task thread) 12/26/2026, 7:01:55 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-26T13:01:56.683Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4297,T-4298,T-4301,T-4308,T-4320,T-4321,T-4322,T-4329
 ---
 
 ## H35 · Anticipate other people and transport
@@ -87,3 +86,5 @@ Open: needs code, Kevin's answer on waiting for slow wagons, and a phone.
 PR kevinrhaas/chicago#3231 stays a draft. On today's dev, T-4614 (#3276) gives walkers VISITOR_ROOM_M round the visitor, and against that this branch measures 1 overlap, 6 stand-offs and 2 skates in the gated 100 crossings. Dev alone measures 1, 0 and 5. Taking out the turn-back course-following (back=false) gives exactly dev's numbers, so that rule adds the stand-offs (#50 and #71 Prairie Ave, #75 garrison door 1835) and the branch's other changes now do nothing. The one overlap left, #23 (a walker into the carriage on Prairie Ave), is on dev too. Needs a fresh approach against T-4614, not a merge.
 
 **Released 2026-12-26** (claim of run 12/24/2026, 12:29:22 PM CT): H35 draft #3231 adds stand-offs on dev after T-4614; needs a fresh approach
+
+**Released 2026-12-26** (claim of people round 8 (task thread) 12/26/2026, 7:01:55 AM CT): Handed to the chicago channel's crossing re-tune on #3231; round 8's draft #3342 (gated 100: 0 overlaps, 0 stand-offs, 0 skates) is offered to it
