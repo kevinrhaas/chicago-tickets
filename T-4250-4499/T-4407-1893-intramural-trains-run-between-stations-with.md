@@ -1,7 +1,7 @@
 ---
 id: T-4407
 title: 1893 transport — finish Moving Sidewalk transfers and fare, steamship deck access and rider checks
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-18
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/26/2026, 2:50:31 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-26T20:50:32.025Z
 decision: null
 decision_answer: null
 ---
