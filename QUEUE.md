@@ -213,17 +213,7 @@ T-4331 — People H46 — Roll out and certify all four scenes
 # BLOCKED-TECH T-3958 (opened 2026-11-30, PIPELINE) — A Windows PC build of the Unreal preview: Google Cloud Windows build VM, cooked Win64 package, zipped and uploaded besi…
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 T-4407 — 1893 transport — finish Moving Sidewalk transfers and fare, steamship deck access and rider checks
-T-4645 — 1933 Midway panorama — register Flying Turns, Lindy Loop, Bozo and the Dance Ship against the southward photograph
-T-4646 — 1933 Midway — register the Infant Incubators photograph against the 23rd Street plaza
-T-4647 — 1933 lagoon — register the Kaufmann viaduct view of the entrance, Paris and Havoline
-T-4648 — 1933 lagoon — register the Electrical court and Radio group across the water
-T-4649 — 1933 Enchanted Island — separate the two guide views and check their sightlines
-T-4650 — 1933 north panorama — register Soldier Field, the Sky Ride and Field Museum from the rail approach
-T-4651 — 1933 South Entrance — register the aerial view of the rail platforms and Travel building
-T-4652 — 1933 Sinclair — compare the elevated dinosaur garden photograph with the visitor approach
-T-4653 — 1933 Shedd Aquarium — verify the September aerial against the July roof and portico
 T-4654 — 1933 fair audit — complete the remaining ranked comparisons and city approaches in T-4454 after the photo registrations
 
 # --- EPICS — owner promotion before implementation.
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
-T-4641 — 1893 Midway back lots: the wide lawns behind the board fences, checked lot by lot against the plan

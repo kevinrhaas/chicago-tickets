@@ -1,7 +1,7 @@
 ---
 id: T-4652
 title: 1933 Sinclair — compare the elevated dinosaur garden photograph with the visitor approach
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: T-4454
 opened: 2026-12-26
-closed: null
+closed: 2026-12-26
 pr: 3347
 claimed_by: Codex, 1933 skyline and exhibition grounds 12/26/2026, 7:29:51 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-26T16:41:18Z
 claimed_run: null
 claimed_at: 2026-12-26T13:29:54.673Z
 decision: null
