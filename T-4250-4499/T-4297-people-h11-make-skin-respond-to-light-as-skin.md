@@ -1,7 +1,7 @@
 ---
 id: T-4297
 title: People H11 — Make skin respond to light as skin
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: people round 8 (task thread) 12/26/2026, 7:01:55 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-26T13:01:56.680Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4297,T-4298,T-4301,T-4308,T-4321,T-4322,T-4329
 ---
 
 ## H11 · Make skin respond to light as skin
@@ -66,3 +65,5 @@ Still open: visual light sweep (daylight, overcast, backlight, lamplight) judged
 
 
 Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): NOT FIXED by eye: lamplight shows striped moiré over face, hat and coat (skin/john-lamplight, isabella-lamplight); backlight looks like daylight, no rim or ear glow. Stripes may partly be the software renderer (shadow acne); needs a real-GPU look.
+
+**Released 2026-12-26** (claim of people round 8 (task thread) 12/26/2026, 7:01:55 AM CT): no reason given
