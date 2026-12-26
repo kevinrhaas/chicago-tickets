@@ -1,7 +1,7 @@
 ---
 id: T-4454
 title: Audit the 1933 fairgrounds and surrounding Chicago against period photographs and rank the remaining gaps
-state: open
+state: split
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-19
-closed: null
+closed: 2026-12-26
 pr: null
 claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-26T13:29:13.135Z
 claimed_run: null
 claimed_at: null
 decision: null
