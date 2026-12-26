@@ -1,7 +1,7 @@
 ---
 id: T-4641
 title: 1893 Midway back lots: the wide lawns behind the board fences, checked lot by lot against the plan
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-25
 closed: null
 pr: null
-claimed_by: null
+claimed_by: Codex, Midway back lots 12/26/2026, 7:21:05 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-26T13:21:07.674Z
 decision: null
 decision_answer: null
 ---
