@@ -80,3 +80,7 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 **Fails acceptance.** `test_people_anticipation.mjs` on current dev: 1 overlap and 4 sideways skates in 4 of 100 crossings. It stays within its gate ceiling, but the acceptance is zero. The browser motion audit also counted 423 body contacts at one stop, water-for-the-garrison stop 1 in 1812. Whether those are real or men in close ranks needs a look.
 
 Open: needs code, Kevin's answer on waiting for slow wagons, and a phone.
+
+## H35 progress · 2026-12-26
+
+PR kevinrhaas/chicago#3231 stays a draft. On today's dev, T-4614 (#3276) gives walkers VISITOR_ROOM_M round the visitor, and against that this branch measures 1 overlap, 6 stand-offs and 2 skates in the gated 100 crossings. Dev alone measures 1, 0 and 5. Taking out the turn-back course-following (back=false) gives exactly dev's numbers, so that rule adds the stand-offs (#50 and #71 Prairie Ave, #75 garrison door 1835) and the branch's other changes now do nothing. The one overlap left, #23 (a walker into the carriage on Prairie Ave), is on dev too. Needs a fresh approach against T-4614, not a merge.

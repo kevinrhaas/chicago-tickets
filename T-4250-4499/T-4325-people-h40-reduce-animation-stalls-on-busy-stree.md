@@ -145,3 +145,9 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 **Fails.** People CPU p95 from `timingReport()` over 60 s at Full, against 3 ms: Prairie 5.3 ms, Fort 17.3 ms, 1871 fire 11.2 ms, Lake at Canal 0.1 ms. At the Fort the skeleton pass alone averaged 7.0 ms. The part that passes: no people build turn went over 50 ms on any route; the longest people frame was 35.4 ms. Flame graphs were not taken.
 
 Open: needs code.
+
+## H40 progress · 2026-12-26
+
+Merged into dev in batch kevinrhaas/chicago#3335 (merge commit 2a3e2169c) as #3233. The Fort's skeleton pass keeps each figure's world matrices and composes only what moved (human-world-matrices.js). Modelled skeleton pass 12.27 → 8.15 ms, with the pose digest identical to the bit. `tools/test_people_fort_skeleton.mjs` is in the gate. Node only.
+
+Still open: a Mac browser re-run at the Fort to confirm the stall is gone on Metal.

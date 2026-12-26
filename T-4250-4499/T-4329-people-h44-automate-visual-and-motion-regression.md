@@ -78,3 +78,9 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 **The browser run now exists, and it does not repeat.** 301 runs across 1812, 1835, 1871 and 1904 on Metal, no page errors. The classifier reported 861 pose, 469 contact, 15 timing and 1 churn error. Three identical runs of glessner-household-tour stops 1 and 2 gave 6, 1 and 1 pose errors at stop 1 and 0, 0 and 1 at stop 2, with different digests, so browser counts are not yet a stable measure. Likely real because it recurs at the same size across many people: the 1904 maids' right little finger stepping about 41° in one frame, 231 times in the saved 1904 runs. The CPU baseline already lists it and puts it down to the held brush's grip. The CPU ratchet and injected-defect tests pass.
 
 Open: the browser recorder needs to be made repeatable (code), the maid's finger fixed, and views in motion.
+
+## H44 progress · 2026-12-26
+
+Merged into dev in batch kevinrhaas/chicago#3335 (merge commit 2a3e2169c) as #3227. The browser motion recorder runs in lockstep: a virtual clock, seeded chance, and every frame's bodies in before the next (`people_motion_lockstep.mjs`, `people_motion_recorder.mjs`). `tools/test_people_motion_lockstep.mjs` records the same street three times frame for frame, whenever its bodies arrive. Free-running, the same street does not repeat. Node only.
+
+Still open: a Mac browser re-run with the lockstep recorder to confirm it repeats on Metal, the maid's finger, and views in motion.

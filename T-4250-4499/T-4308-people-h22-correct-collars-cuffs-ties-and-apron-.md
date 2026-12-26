@@ -91,3 +91,9 @@ Before (top) and after (bottom), desktop then phone:
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/17cf8988275bd2285782be62a86cf127db790e24/evidence/T-4308/md.png?raw=true" width=400> <img src="https://github.com/kevinrhaas/chicago-evidence/blob/17cf8988275bd2285782be62a86cf127db790e24/evidence/T-4308/mp.png?raw=true" width=200>
 
 Still open: John's collar at the far side of a wide turn and under the chin front; Mary's bib through-share at LOD1 (6%) and lift at LOD2 (27%); Kate's bib at LOD2; the striped sleeves (need the Charles coat re-admitted); a person's review of matched views in motion.
+
+## H22 progress · 2026-12-26
+
+Merged into dev in batch kevinrhaas/chicago#3335 (merge commit 2a3e2169c) as #3228. Live coat cloth within 12 mm of a skinned rider strap (human-layover.js riders) is held to the skeleton and eases free over 3 cm (human-garments.js RIDER_HOLD_M, RIDER_EASE_M). On the real 1812 private, idle and in a turning walk at lod0 and lod1, the coat's back under the crossbelts went from 3.2–4.2 mm out to 0. `tools/test_human_garment_riders.mjs` is in the gate. Node only.
+
+Still open: a Mac browser re-run of the near soldiers at Full to confirm the belts no longer look torn at the shoulder.
