@@ -78,3 +78,10 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 Not run here.
 
 Open: 1871 parties walking together needs code; the 60 s review needs a person.
+
+
+## H37 progress · 2026-12-26 (round 8)
+
+Merged into dev in batch #3346 (9cd753abe), from #3339, plus a party-aside limit (1.2 m) added after dev's crossing re-tune #3341 split some parties. 4461/5861 walk in company; out of place 32.8% → 0.1%; p95 spread 1.67 → 0.31 m; split after #3341 1.6% → 0.0%.
+
+Still open: 1871 street frame strip judged by eye (#3351 review), and a Mac browser re-run.

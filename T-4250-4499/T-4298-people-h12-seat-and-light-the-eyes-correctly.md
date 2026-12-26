@@ -64,3 +64,10 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 No browser check exists for what is left.
 
 Open: open-lid iris overlap needs code; shaded pupils, catchlights and tear line need a person to look.
+
+
+## H12 progress · 2026-12-26 (round 8)
+
+Merged into dev in batch #3346 (9cd753abe), from #3343. The open lid margin now sits outside the globe and the eye draws back 0.5 mm in a blink; photo-face library hashes refreshed. Iris over lid: LOD0 0.57 → 0, LOD1 0.77 → 0.
+
+Still open: eye close-ups at 1 m and 3 m judged by eye (#3351 review), and a Mac browser re-run.

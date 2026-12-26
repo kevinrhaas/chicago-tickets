@@ -69,3 +69,10 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 Not run here: no recorded line has phoneme timings yet.
 
 Open: align three voiced stops and wire the lips (code), then visual review.
+
+
+## H15 progress · 2026-12-26 (round 8)
+
+Merged into dev in batch #3346 (9cd753abe), from #3338. New tools/align_line.mjs aligns the timed sounds to the voice lines; test_lip_alignment with Flite fixtures: aligner median 8.9 ms, p95 64.2 ms; jaw never shut 27/54 → 9.2/53.4 ms. Lip wiring was already in from #3230, so nothing visible changes yet.
+
+Still open: owner decision on whether gate-passing timings may drive the lips without a person listening; then a listen-and-watch check.

@@ -87,3 +87,10 @@ Merged into dev in batch kevinrhaas/chicago#3335 (merge commit 2a3e2169c) as #32
 Still open: a Mac browser re-run with the lockstep recorder to confirm it repeats on Metal, the maid's finger, and views in motion.
 
 **Released 2026-12-26** (claim of run 12/24/2026, 12:29:29 PM CT): H44 lockstep recorder merged into dev in batch #3335; Mac browser re-run remains
+
+
+## H44 progress · 2026-12-26 (round 8)
+
+Merged into dev in batch #3346 (9cd753abe), from #3337. The maid's finger flip came from the eased finger state being cleared on a LOD switch; it now carries across. Largest finger step 32.7° → 16°, gated by test_people_finger_grip.
+
+Still open: hand close-up frame strip judged by eye (#3351 review), and a Mac browser re-run.

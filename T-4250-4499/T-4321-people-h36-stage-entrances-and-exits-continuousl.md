@@ -79,3 +79,10 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 `test_people_door_cycles.mjs` **passes** on current dev (Node). The door cycles were not recorded in the browser.
 
 Open: the doorway look needs a person; 1904 step doors need code; a phone.
+
+
+## H36 progress · 2026-12-26 (round 8)
+
+Merged into dev in batch #3346 (9cd753abe), from #3340. Crowd members now climb steps to doors instead of fading; 129 crowd fades plus 2 bare entrances → 0; Glessner's 1.89 m stairs are climbed; Shortall-Gregory front entrance moved 0.10 m out.
+
+Still open: owner decision: Shortall-Gregory entrance on the bay or on the stoop; doorway frame strip judged by eye (#3351 review).

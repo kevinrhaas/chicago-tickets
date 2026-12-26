@@ -65,3 +65,10 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 Not run here.
 
 Open: saddle sink, stirrup and cab cushion need Kevin's eye, then code; the Brougham corners need a look in the browser.
+
+
+## H26 progress · 2026-12-26 (round 8)
+
+Merged into dev in batch #3346 (9cd753abe), from #3349, on the owner's 'riders should not sink into saddles'. Riders press onto the saddle surface, soles sit on the stirrup tread, cab passengers sit on the cushion and cab door panels draw both sides. Saddles 19–71 mm deep → -0.3..+4.6 mm; soles 19–57 mm → ±3.5 mm; Glessner passenger 17.4 cm → 4 mm above; Brougham rays through panels 390/4000 → 0. Tolerance used: ≤10 mm into a seat, ≤15 mm above.
+
+Still open: side views at saddle height judged by eye (#3351 review); the Brougham interior now shows the outside paint colour; cab glass draws dark so the passenger can't be seen from outside.

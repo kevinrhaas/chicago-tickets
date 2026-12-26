@@ -56,3 +56,10 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 Not run here.
 
 Open: needs the skin calibration (code), then visual review.
+
+
+## H11 progress · 2026-12-26 (round 8)
+
+Merged into dev in batch #3346 (9cd753abe), from #3336. Skin now uses a calibrated surface (F0 0.028, roughness 0.45–0.70), an energy-bounded diffusion table and thin-skin transmission; human-skin oil 0.14→0.06 with a 0.45 roughness floor. Gated by test_skin_calibration: sky sheen 0.84/3.38 → 0.27/1.09, diffusion energy 1.129 → 1.000, backlit ear red 3.6–4.6%.
+
+Still open: visual light sweep (daylight, overcast, backlight, lamplight) judged by eye; build-server close-ups from #3351 are with an independent reviewer.
