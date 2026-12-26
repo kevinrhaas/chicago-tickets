@@ -1,7 +1,7 @@
 ---
 id: T-4325
 title: People H40 — Reduce animation stalls on busy streets
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/24/2026, 12:29:25 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-24T18:29:26.650Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -151,3 +151,5 @@ Open: needs code.
 Merged into dev in batch kevinrhaas/chicago#3335 (merge commit 2a3e2169c) as #3233. The Fort's skeleton pass keeps each figure's world matrices and composes only what moved (human-world-matrices.js). Modelled skeleton pass 12.27 → 8.15 ms, with the pose digest identical to the bit. `tools/test_people_fort_skeleton.mjs` is in the gate. Node only.
 
 Still open: a Mac browser re-run at the Fort to confirm the stall is gone on Metal.
+
+**Released 2026-12-26** (claim of run 12/24/2026, 12:29:25 PM CT): H40 Fort skeleton pass merged into dev in batch #3335; Mac browser re-run remains
