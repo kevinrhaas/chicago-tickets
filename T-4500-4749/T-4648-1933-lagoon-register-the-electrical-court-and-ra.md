@@ -1,7 +1,7 @@
 ---
 id: T-4648
 title: 1933 lagoon — register the Electrical court and Radio group across the water
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,14 +11,15 @@ parent: T-4454
 opened: 2026-12-26
 closed: null
 pr: null
-claimed_by: null
+claimed_by: Codex, 1933 Midway and lagoon 12/26/2026, 7:29:38 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-26T13:29:42.238Z
 decision: null
 decision_answer: null
+group: T-4645,T-4646,T-4647,T-4648,T-4649
 ---
 
 1933 lagoon — register the Electrical court and Radio group across the water.
