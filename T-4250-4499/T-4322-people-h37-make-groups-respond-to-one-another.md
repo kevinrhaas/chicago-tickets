@@ -1,7 +1,7 @@
 ---
 id: T-4322
 title: People H37 — Make groups respond to one another
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/27/2026, 7:43:34 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T13:43:35.336Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -136,3 +136,5 @@ Open: the Fields' spacing, the queue, children at play, and the towns not watche
 #3391 (in #3398): each household walk gets its own lane (1904 pairs under 0.6 m 2,205 → 0; the Fields' closest 0.01 → 0.90 m); the 1933 gate queues serve and close up (Node).
 
 Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. The Fields now stand apart, face each other and take turns gesturing (encounter f07–f09). Still visible: an 1871 State Street couple walking with bodies overlapping, a pack of look-alike walkers in step, and two walkers looking at the camera (groups/state-street-sunday-1871-*). No queue, household or children appear in the kit.
+
+**Released 2026-12-27** (claim of run 12/27/2026, 7:43:34 AM CT): no reason given
