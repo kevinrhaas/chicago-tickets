@@ -206,3 +206,4 @@ T-4331 — People H46 — Roll out and certify all four scenes
 
 # --- EPICS — owner promotion before implementation.
 T-4667 — Play the games at the fair with game operators
+T-4668 — Smooth branch and leaf transitions on Chicago trees and offer optional desktop high detail while retaining mobile models
