@@ -1,7 +1,7 @@
 ---
 id: T-1475
 title: Port map navigation and place inspection to the Unreal preview
-state: blocked-tech
+state: review
 epic: PIPELINE
 requested_by: owner
 seen: false
@@ -10,12 +10,15 @@ legacy_id: null
 parent: T-1356
 opened: 2026-09-20
 closed: null
-pr: null
+pr: 3383
 claimed_by: null
 blocked_on: Qualified Unreal executor and approved runtime provenance contract; use T-1473 placement and T-1360 street receipts for navigation routes
 needs_bake: false
 closed_at: null
 claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
 ---
 
 Owner request, 2026-09-20: bring navigation and the web application's interaction features into Unreal. Parent: T-1356. First bounded slice: map/search/place selection and source-aware inspection; remaining time/epoch and interaction features stay visible in the parity matrix.
