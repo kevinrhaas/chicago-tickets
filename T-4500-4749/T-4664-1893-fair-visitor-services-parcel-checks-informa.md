@@ -24,4 +24,4 @@ group: T-4664,T-4665
 
 1893 fair visitor services — parcel checks, information, rescue and pier access.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Improve visible parcel intake and visitor registration, the rescue boat at Woman’s Landing and pier access in the July 1 scene. Check sources and pictures for each, document limits, keep queues and routes passable, test the renderers and inspect walking views.
