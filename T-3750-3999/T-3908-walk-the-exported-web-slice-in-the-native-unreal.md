@@ -1,7 +1,7 @@
 ---
 id: T-3908
 title: Walk the exported web slice in the native Unreal app: the slice's ground, streets and buildings with collision, spawn at the web camera, packaged Mac build
-state: blocked-tech
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-11-30
 closed: null
-pr: null
+pr: 3389
 claimed_by: null
 blocked_on: Unreal on the owner's Mac only (UE 5.8.2, renderers/unreal/web_slice); worked from the Unreal thread, not by the remote web worker
 needs_bake: false
