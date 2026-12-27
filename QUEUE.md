@@ -33,6 +33,18 @@ T-4680 — Filter distant brick and shingle highlights in Chicago 1835
 T-4681 — Vary carriage varnish with wear on Prairie Avenue
 # Owner, 2026-12-12 (thread "List unfinished leftovers from past work": "file all these tickets ... put them in queue and start working them in parallel"): T-4163, T-4164, the speed and memory leftovers.
 
+T-4687 — Make worn board grain and highlights agree
+T-4688 — Compare neutral and filmic color on a Chicago street
+T-4689 — Hear the room around a passing horse
+T-4690 — Break up repeated grain on natural ground
+T-4691 — Carry upper body momentum through walking changes
+T-4692 — Reflect nearby architecture in exterior windows
+T-4693 — See current turn around river obstacles
+T-4694 — Give close trees a flared trunk base
+T-4695 — Soften Great Fire smoke intersections
+T-4696 — Bounce nearby facade color into street shade
+T-4697 — Vary daylight haze with distance and sun direction
+T-4698 — Share the work of avoiding other pedestrians
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4504 — People review: check eleven merged people changes by eye and on devices
