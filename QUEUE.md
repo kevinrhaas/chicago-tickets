@@ -203,6 +203,4 @@ T-4331 — People H46 — Roll out and certify all four scenes
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 
 # --- EPICS — owner promotion before implementation.
-T-4659 — 1893 fair visitor services, build the photographed orange cider and lemonade kiosk and check counter access
-T-4660 — 1933 fair visitor services, detail the Venetian Bridge counters and correct the Chrysler and Travel terrace starts
 T-4661 — 1933 south Midway and Travel and Transport Building: match them to the historic photographs
