@@ -31,9 +31,9 @@ Plan: "Server, cloud GPU and engine plan" (https://claude.ai/artifact/WVnQ7RSiUk
 
 Parts (a) to (c) are merged: 160 full-detail masters on Nanite, light from the scene's own hour, and Unreal surfaces for street, walk, curb, lawn and stone. The four web and Unreal pairs for part (d) are in [PR 3385](https://github.com/kevinrhaas/chicago/pull/3385). **What is left is the owner's judgement of those pairs.** Known gaps: window blinds, pinker granite, the stable door is shut, coarser elm bark.
 
-## Completion note (PR 3385)
+## State of the work on 2026-12-27 (PR 3385); not complete
 
-The owner's judgement of 2026-12-27, in the Unreal thread, in answer to the pictures below: "Unreal look as good or better than the web". That was the last open point, part (d).
+Parts (a) to (c) are merged. **Part (d) is open: the owner has not judged the pictures yet.** An earlier version of this note, up for a few minutes on 2026-12-27, wrongly took a message of the owner's as that judgement. It was the goal for this work: "Unreal look as good or better than the web", and "We want to maintain both".
 
 ### Before and after, both from packaged apps
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/242bebeb7493fe9b3c3431f37cf2323f1a2df404/evidence/unreal-2026-12-26/walk/1904-1-front-door-before-after.jpg?raw=true" width="900" alt="The Glessner House front door in Unreal, before and after">
@@ -48,4 +48,4 @@ The owner's judgement of 2026-12-27, in the Unreal thread, in answer to the pict
 
 **Small differences that remain:** window blinds are missing, the granite is pinker, the stable door is shut, the maid's apron has dark patches, and the elm bark is coarser.
 
-This judgement is about the 1904 Glessner block. The whole years (T-3910) still fall short of the web in places, such as dark tree crowns.
+The whole years (T-3910) fall short of the web in more places, such as dark tree crowns.
