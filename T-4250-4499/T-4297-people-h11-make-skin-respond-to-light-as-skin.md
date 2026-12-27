@@ -1,7 +1,7 @@
 ---
 id: T-4297
 title: People H11 — Make skin respond to light as skin
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/26/2026, 2:19:16 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-26T20:19:17.074Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -74,3 +74,5 @@ Independent review · 2026-12-26 (build-server pictures, run 51998593361, softwa
 #3353 (in batch #3361, merged into dev): figure shadows calibrated so lit faces no longer self-shadow (17–100% acne → 0%); jet bead cell fixed.
 
 Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. Striping and blotches are gone from every face. Still visible: a hard dark cut-off from chin to ear under lamplight (skin/john-lamplight), a light diagonal band in daylight (skin/john-daylight), and a red glow at the far eye corner under backlight (skin/potawatomi_woman-backlight).
+
+**Released 2026-12-26** (claim of run 12/26/2026, 2:19:16 PM CT): no reason given
