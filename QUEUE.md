@@ -203,5 +203,3 @@ T-4331 — People H46 — Roll out and certify all four scenes
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 
 # --- EPICS — owner promotion before implementation.
-T-4662 — 1893 fair audit — match Old Vienna and Terminal counters to the photographs and recover visitor services
-T-4663 — 1933 fair audit — restore the mainland coffee stop and visitor services using the guide and panoramas
