@@ -569,3 +569,27 @@ Open: the seated coat. Trouser patterns, the cartridge box and the shirt and bla
 Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. Seated, the coat tails and John's frock-coat skirt still disappear, leaving small flaps at the hips (clothing/six-roles-seated), so the Node lap measure doesn't match the drawn pose. Trouser patterns, the cartridge box and the shirt/blanket overlap need Blender.
 
 **Released 2026-12-27** (claim of run 12/27/2026, 7:43:52 AM CT): no reason given
+
+## Blender rebuild · 2026-12-27 (Mac, Blender 4.5.3)
+
+Merged to dev: https://github.com/kevinrhaas/chicago/pull/3403. Nothing went to production.
+
+| Piece | Change | Before and after |
+|---|---|---|
+| 1812 soldiers' trousers | Cut as trousers, not as the body pushed outward | [private](https://github.com/kevinrhaas/chicago-evidence/blob/a4419ea2a87ecadb10699db0eba10ecd39370ae8/evidence/people-blender-2026-12-27/ba-private.jpg?raw=true) |
+| Peck's trousers | Fuller, with pleats | [Peck](https://github.com/kevinrhaas/chicago-evidence/blob/a4419ea2a87ecadb10699db0eba10ecd39370ae8/evidence/people-blender-2026-12-27/ba-peck.jpg?raw=true) |
+| Mahoney's trousers | Cut as trousers, with knee folds | [Mahoney](https://github.com/kevinrhaas/chicago-evidence/blob/a4419ea2a87ecadb10699db0eba10ecd39370ae8/evidence/people-blender-2026-12-27/ba-mahoney.jpg?raw=true) |
+| 1812 cartridge box | A box with its own shape | [box](https://github.com/kevinrhaas/chicago-evidence/blob/a4419ea2a87ecadb10699db0eba10ecd39370ae8/evidence/people-blender-2026-12-27/ba-box.jpg?raw=true) |
+| Woman's shirt and blanket | Shirt showing through at the four levels fell from 644, 520, 104 and 528 mm² to 0-4 mm² | [woman](https://github.com/kevinrhaas/chicago-evidence/blob/a4419ea2a87ecadb10699db0eba10ecd39370ae8/evidence/people-blender-2026-12-27/ba-woman.jpg?raw=true) |
+
+Checked in drawn pictures standing, walking and sitting, and at the [far levels](https://github.com/kevinrhaas/chicago-evidence/blob/a4419ea2a87ecadb10699db0eba10ecd39370ae8/evidence/people-blender-2026-12-27/lods.jpg?raw=true) (that sheet predates Mahoney's last rebuild). In the [real town](https://github.com/kevinrhaas/chicago-evidence/blob/5b4479138986ab03e81a26f59a664a3bf3ecbe53/evidence/people-blender-2026-12-27/in-town-both-sizes.jpg?raw=true), the soldiers and Mahoney look right at 1280x800 and 390x780. The [blanket](https://github.com/kevinrhaas/chicago-evidence/blob/5b4479138986ab03e81a26f59a664a3bf3ecbe53/evidence/people-blender-2026-12-27/in-town-blanket-brightened.jpg?raw=true) was clear at 1280x800, but at 390x780 only against a dark wall. Peck was checked on the stage only.
+
+Left:
+
+- Seated coat tails and the seated skirt are unchanged (round 12).
+- A small dark nick shows at Peck's and the private's heels mid-stride at far levels, and Peck's strap reads as a white sliver by the shoe.
+- Three period-picture match verdicts are reset to `unreviewed`, because the figures were reshot.
+- Smoke part 4 fails on the Mac with a Pointer Lock error, the same as on dev before this change. Parts 1 and 5 pass at both sizes.
+- https://github.com/kevinrhaas/chicago/pull/3409 also moves the cartridge box, in the same lines of `human-regulars.js`. Its new lift was tuned on the old box, so look at it again on this one.
+
+This run did not hold the ticket's claim, so it leaves the claim with round 12.
