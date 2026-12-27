@@ -1,7 +1,7 @@
 ---
 id: T-4529
 title: 1871 interiors — compare rooms to period references and prioritize realism fixes
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-22
-closed: null
+closed: 2026-12-26
 pr: 3365
 claimed_by: run 12/24/2026, 6:15:35 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-27T02:23:53Z
 claimed_run: null
 claimed_at: 2026-12-25T00:15:36.857Z
 decision: null
