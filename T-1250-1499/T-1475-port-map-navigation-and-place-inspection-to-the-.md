@@ -31,3 +31,26 @@ Owner request, 2026-09-20: bring navigation and the web application's interactio
 5. Hand off one bounded successor for remaining compass/map/travel/pace controls, time/epoch switching and confidence/interaction parity in this same band. A single-date app with search is not complete web parity; keep T-1356 open until each inventory row has evidence or an explicit owner-accepted deferral.
 
 **Budget exception:** Owner explicitly requested navigation in addition to builds, placement and flora; this is a separately testable first UI slice.
+
+## Completion note (PR 3383)
+
+The Unreal preview has a map, a name search and place cards. The tests ran in packaged apps.
+
+### Before: the app had no map, and Esc quit it. After: M opens the map, E inspects, Esc pauses
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/242bebeb7493fe9b3c3431f37cf2323f1a2df404/evidence/unreal-2026-12-26/walk/1904-1-front-door-before-after.jpg?raw=true" width="900" alt="The start of the walk before and after; the help line now offers inspect, map and pause">
+
+### After
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/5c5f55ebf3adedbce4239b5a5aed10314a45f795/evidence/unreal-2026-12-26/map/1904-search-and-card.png?raw=true" width="900" alt="1904: a search and the card of the place it found">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/5c5f55ebf3adedbce4239b5a5aed10314a45f795/evidence/unreal-2026-12-26/map/1904-after-the-jump.png?raw=true" width="900" alt="1904: standing at the place after the jump">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/5c5f55ebf3adedbce4239b5a5aed10314a45f795/evidence/unreal-2026-12-26/map/1835-map-960x600.png?raw=true" width="700" alt="1835: the map at 960 by 600">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/5c5f55ebf3adedbce4239b5a5aed10314a45f795/evidence/unreal-2026-12-26/map/1835-card-960x600.png?raw=true" width="700" alt="1835: a place card at 960 by 600">
+
+| Asked for | Result |
+|---|---|
+| 1. Inventory of the web's flows | `docs/unreal/WEB-INTERACTION-INVENTORY.md` |
+| 2. Map, search, card with citations and review status | in the 1904 and 1835 apps |
+| 3. Focus and input | typing does not walk; Esc closes, then pauses, and never quits; checked at 960x600, 1280x720 and 1920x1080 |
+| 4. Find, walk a verified route, inspect, return, reset | all 12 map checks pass, and the route from the Glessner front door to the stable passes 10 of 10 stops, in the same packaged 1904 app |
+| 5. One successor | T-4666 |
+
+**Not native yet:** people, businesses, photos, routes, filters, the confidence view, year and time. `docs/unreal/PARITY.md` keeps them open under T-1356. Nobody has yet tried looking around with a real mouse after closing the map; the tests must not take the Mac's mouse.

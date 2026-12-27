@@ -30,3 +30,33 @@ Plan: "Server, cloud GPU and engine plan" (https://claude.ai/artifact/WVnQ7RSiUk
 ## Merged progress, December 2, 2026
 
 [PR #2584](https://github.com/kevinrhaas/chicago/pull/2584) merged the walkable slice builder and recorded a packaged Apple Silicon test that walked 39 m south along Prairie Avenue. The recorded two-minute Glessner front-door-to-stable walk and the receipt with the slice stamp and frame time on the Mac are still needed to close this ticket.
+
+## Completion note (PR 3389)
+
+The packaged 1904 Mac app walks from the Glessner House's front door, through the porte-cochere and courtyard and back, to the stable: 10 of 10 stops, 174 m in 134 s, on foot with the ordinary walking controls.
+
+**[Watch the walk, 2 minutes 33 seconds](https://github.com/kevinrhaas/chicago-evidence/blob/5eb1b78b7443f48ed3257e3d223825c7afc75ccb/evidence/unreal-2026-12-26/walk/1904-glessner-door-to-stable-film.mp4?raw=true)**
+
+### Before and after, both from packaged apps
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/242bebeb7493fe9b3c3431f37cf2323f1a2df404/evidence/unreal-2026-12-26/walk/1904-1-front-door-before-after.jpg?raw=true" width="900" alt="The Glessner House front door, before and after">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/242bebeb7493fe9b3c3431f37cf2323f1a2df404/evidence/unreal-2026-12-26/walk/1904-2-prairie-avenue-walk-before-after.jpg?raw=true" width="900" alt="The Prairie Avenue walk, before and after">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/242bebeb7493fe9b3c3431f37cf2323f1a2df404/evidence/unreal-2026-12-26/walk/1904-3-stable-before-after.jpg?raw=true" width="900" alt="The stable, before and after">
+
+### The final walk
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/5eb1b78b7443f48ed3257e3d223825c7afc75ccb/evidence/unreal-2026-12-26/walk/1904-film-sheet.jpg?raw=true" width="900" alt="Twelve moments of the final walk">
+
+| | Result |
+|---|---|
+| Source | dev `069294d936ca57d71859278dcff5c6435ede224a`, built and walked by `build_latest_app.py` |
+| Slice | 1904, 200 m each way from (1410.12, -3218.01), 160 buildings with full-detail models |
+| Frame time, quiet M5 Max with 48 GB, 1600x900 | 9.6 ms mean, 16.0 ms at the 95th percentile, 18.8 ms at the 99th, 38.6 ms worst |
+| Lawn, fixed 30, 60, 120 and 240 frames a second | 12 of 12 crossings pass; the earlier app got stuck in 7 of 12 |
+| Walls and coping | stop the walker where they did before; at the wall with vines, 2 cm closer |
+
+The film was made on the build of 05:41 from the pull request's own code, 25 minutes before it merged. The timings and the table are from the dev build.
+
+**Known faults**
+- About 2 frames in 100 take longer than 16.7 ms, so it is not a perfectly steady 60 frames a second.
+- Fences in the slice have no collision.
+- One run of an earlier app at a forced 240 frames a second crashed inside Unreal's renderer after 90 seconds (`UploadDataProxy == nullptr`). It has not been seen again or investigated.
+- A shrub near the end of 18th Street has leaves far too large.
