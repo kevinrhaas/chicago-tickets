@@ -1,7 +1,7 @@
 ---
 id: T-4683
 title: Refine Navigator and nearby action motion using LottieFiles guidance
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-27
 closed: null
 pr: null
-claimed_by: null
+claimed_by: Navigator motion 12/27/2026, 2:29:34 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-27T20:29:43.313Z
 decision: null
 decision_answer: null
 ---
