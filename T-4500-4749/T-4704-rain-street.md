@@ -1,7 +1,7 @@
 ---
 id: T-4704
 title: Give wet streets more convincing puddle reflections
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-27
 closed: null
-pr: null
+pr: 3422
 claimed_by: Chicago street detail 2026-12-27T23:23:57.367Z
 blocked_on: null
 needs_bake: false
@@ -27,3 +27,9 @@ Owner requested the next realism improvements in parallel with matched before-an
 **Acceptance**
 
 Improve wet-ground detail and the transition into puddles without changing dry streets. Compare the same rendered scene in wet and dry conditions. Include a reproducible check. Document the limits of controlled tests.
+
+## Review
+
+[PR #3422](https://github.com/kevinrhaas/chicago/pull/3422) · [Six matched comparisons](https://github.com/kevinrhaas/chicago-evidence/tree/b7cd90638ccb14de9dffa91a772e8d8ff83fd7e0/evidence/street-details-3422)
+
+Nine focused checks passed. Full gate and moving frames required for dev. Physical device performance remains unverified.
