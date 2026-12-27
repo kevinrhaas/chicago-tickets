@@ -1,7 +1,7 @@
 ---
 id: T-1472
 title: Build and publish the latest validated Mac preview on demand
-state: review
+state: done
 epic: PIPELINE
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: T-1356
 opened: 2026-09-20
-closed: null
+closed: 2026-12-27
 pr: 3400
 claimed_by: null
 blocked_on: Qualified Apple Silicon Mac with licensed Unreal 5.8.2, Xcode, GPU test access and scoped GitHub release access; no eligible remote web runner exists
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-27T18:39:37Z
 claimed_run: null
 claimed_at: null
 decision: null
