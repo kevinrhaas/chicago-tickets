@@ -1,7 +1,7 @@
 ---
 id: T-4297
 title: People H11 — Make skin respond to light as skin
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/26/2026, 8:54:36 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T02:54:38.556Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -83,3 +83,5 @@ Independent review · 2026-12-27 (people review run 52035194330 on dev with #336
 #3372 (in batch #3376, merged into dev): one normal across the jaw's texture seam (split 8–24° → 0.01–0.03°); light through skin stopped in front of the ears (red pixels in backlit faces 129 → 0).
 
 Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): NOT FIXED. The hard jaw edge is gone. Still visible: a pale dotted line along Isabella's hairline in all three lights, and her neck and shoulders pinker than her face (skin/isabella-*). The backlight shot reads as front-lit, so ear glow can't be judged.
+
+**Released 2026-12-26** (claim of run 12/26/2026, 8:54:36 PM CT): no reason given
