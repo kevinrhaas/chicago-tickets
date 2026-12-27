@@ -203,5 +203,4 @@ T-4331 — People H46 — Roll out and certify all four scenes
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 
 # --- EPICS — owner promotion before implementation.
-T-1407 — The crews of the vessels in port and the harbour-works gang seated, once a committed source gives a schooner her complement and the works their strength
 T-4658 — 1933 Midway: build the Panthéon de la Guerre and Battle of Gettysburg panorama buildings
