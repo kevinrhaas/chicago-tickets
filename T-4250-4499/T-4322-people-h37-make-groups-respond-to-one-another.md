@@ -1,7 +1,7 @@
 ---
 id: T-4322
 title: People H37 — Make groups respond to one another
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/26/2026, 8:54:58 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T02:54:59.150Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -105,3 +105,5 @@ Independent review · 2026-12-27 (people review run 52035194330 on dev with #336
 #3369 (in #3376): a look no longer breaks up a two-person chat; they greet each other in turn and part one at a time. Widest turn from each other 127° → 3°; frames John faces the camera 884 → 0; greetings aimed at each other 26 of 26.
 
 Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): COULDN'T JUDGE overall. In the encounter the two now keep facing each other, not the camera, and she gestures (encounter f05, f08, f09); no frame shows the parting. Needs about 60 s of a household conversation, a queue and children, in two years.
+
+**Released 2026-12-26** (claim of run 12/26/2026, 8:54:58 PM CT): no reason given
