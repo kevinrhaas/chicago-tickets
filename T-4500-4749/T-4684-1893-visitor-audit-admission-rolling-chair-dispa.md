@@ -1,7 +1,7 @@
 ---
 id: T-4684
 title: 1893 visitor audit — admission, rolling chair dispatch and Libbey Glass sales
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-27
 closed: null
-pr: null
+pr: 3412
 claimed_by: July fair visitor services 12/27/2026, 2:24:03 PM CT
 blocked_on: null
 needs_bake: false
