@@ -1,7 +1,7 @@
 ---
 id: T-1359
 title: Reproduce and fix black-bar static in the Chicago Pixel Streaming preview
-state: blocked-tech
+state: review
 epic: PIPELINE
 requested_by: owner
 seen: false
@@ -10,12 +10,15 @@ legacy_id: null
 parent: T-1356
 opened: 2026-09-18
 closed: null
-pr: null
+pr: 3384
 claimed_by: null
 blocked_on: Needs access to the affected Mac, Unreal project, running signalling server, and browser; remote web worker is ineligible
 needs_bake: false
 closed_at: null
 claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
 ---
 
 Owner reports frequent black-bar/static noise while playing the local Chicago Unreal stream. The earlier still-image success is not a fix. Parent: T-1356; [experiment/runbook](../docs/unreal/README.md).
@@ -36,3 +39,30 @@ Owner reports frequent black-bar/static noise while playing the local Chicago Un
 ## Ticket budget exception
 
 Owner explicitly requested this programme and its execution-separated tickets. One held epic, five bounded initial slices and reused T-0252 avoid a large speculative backlog.
+
+## Completion note (PR 3384)
+
+The black bars and static in the browser stream are reproduced, explained and fixed on the Mac that showed them.
+
+**Cause.** On a Mac, Epic's older Pixel Streaming plugin hands each frame to the video encoder before the graphics chip has finished copying it. Whatever is not copied yet is sent as black strips, speckles and tears.
+
+**Fix.** The launcher `renderers/unreal/streaming/run_stream.py` passes `-PixelStreamingCaptureUseFence`, so each frame waits for its copy. A stream started any other way needs the same switch.
+
+### Before: 15 spoiled frames from the original setup
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ae377ad8cda944a0327de27540390ce63b95a9f1/evidence/unreal-2026-12-26/streaming/before-15-spoiled-frames.png?raw=true" width="800" alt="Fifteen streamed frames with black bars, speckles and tears">
+
+### After: 20 frames of the same kind of walk, with the fix
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ae377ad8cda944a0327de27540390ce63b95a9f1/evidence/unreal-2026-12-26/streaming/after-20-frames-fence-on.png?raw=true" width="800" alt="Twenty clean streamed frames">
+
+### Where it starts: the engine's own frame and the stream at the same moment
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/ae377ad8cda944a0327de27540390ce63b95a9f1/evidence/unreal-2026-12-26/streaming/engine-vs-stream-same-moment.png?raw=true" width="800" alt="The engine's frame is clean while the streamed frame is spoiled">
+
+| | Frames checked | Spoiled |
+|---|--:|--:|
+| Setup that showed the bars, 7 runs | 22,440 | 177 |
+| The same with the fix, 7 runs | 15,888 | 0 |
+| 10 minutes at 1080p with a 60 fps cap: walking, fast turns, 52 page resizes, 12 reconnects | 37,084 | 0 |
+
+The 10-minute run held 60 fps (median; 59 at the 5th percentile), with no dropped frame, 0 of 4,813,256 packets lost, a round trip of 1 ms or less, and 38 ms from receiving a frame to having it decoded. One change at a time, the server version, map, frame cap, resolution and bit rate were ruled out as the cause.
+
+**Not tried:** other browsers, a visible game window, a packaged app, and a viewer on another machine. The delay from a key press to the picture is not measured. The full tables, versions and commands are in [docs/unreal/README.md](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/docs/unreal/README.md).
