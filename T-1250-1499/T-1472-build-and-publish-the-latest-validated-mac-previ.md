@@ -33,3 +33,14 @@ Owner request, 2026-09-20: after a round of updates, kick off a build using the 
 **Budget exception:** Owner explicitly requested these four independently verifiable follow-ups in the existing programme; reuse T-1360 for roads rather than duplicate it.
 
 **Owner, 2026-12-01 (Unreal thread):** the Mac and PC preview is downloaded by people let in from a waitlist (T-3956), so the publish destination is the private Google Cloud Storage bucket in chicago-stream with hour-long signed links, not a public GitHub release. Signing: T-3957. PC build: T-3958. Builds come from `renderers/unreal/web_slice/build_slice_app.py` (one walkable slice per year) until the whole-year build (T-3910).
+
+## Progress, 2026-12-27 (PR 3389)
+
+`renderers/unreal/web_slice/build_latest_app.py` picks the newest dev commit whose gate passed, builds it in a checkout of its own, walks it, and leaves the app, ZIP, checksum, receipt and notes. The full run on dev `069294d936ca57d71859278dcff5c6435ede224a` took 50 minutes, 21 of them waiting for other work on the Mac, and passed every step. Before that commit's gate had finished, the command refused it, as it should. ZIP SHA-256 `83f7a85100b205d68a1df6cd7319ba53409c6c644cacd1e4f6cc5d1d1ca21b2c`, 1,532,946,148 bytes, on the owner's Mac.
+
+**Still open**
+1. The upload. It was a dry run only: publishing to testers is the owner's decision.
+2. Before any upload, `tools/publish_preview.mjs` must send the tested ZIP. Today it zips the app again, so the uploaded file would have a different checksum from the one in the receipt.
+3. After an upload: a fresh download, checked against its checksum and opened.
+4. A person's look at the changed layers beside the web app; the receipt marks it as required.
+5. `test_build_latest_app.py` (22 tests) is not yet in `tools/check.sh`.

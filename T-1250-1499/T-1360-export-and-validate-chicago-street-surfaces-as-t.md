@@ -38,3 +38,15 @@ Owner explicitly requested this programme and its execution-separated tickets. O
 ## Owner update, 2026-09-20 — roads remain a named priority
 
 Reuse this ticket for the missing roads; do not mint a duplicate. Expand the corridor receipt to include its street surface, junction, applicable alley/frontage or plank walk, and a bridge/wharf approach where present. Confirm vertical fit against T-1473 building entrances and the same terrain snapshot. Record coverage for the rest of the town in the parity matrix and file the next bounded road-network slice before closing; a single corridor does not complete roads. Street collision is tested with normal walking, including slopes, crossings and building thresholds. Do not draw approximate decorative roads over an unrelated invisible floor.
+
+## Progress, 2026-12-27 (PRs 3380, 3382 and 3386)
+
+Market Street from the Sauganash to the South Branch bridge is in a packaged 1835 app. A walker covers 196 m of it on foot, 6 of 6 stops, onto and over the bridge.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/6fc3c983dd06540b1705e263f334408308018233/evidence/unreal-2026-12-26/ground/T-1360-web-and-unreal.jpg?raw=true" width="900" alt="Four places on the corridor, in the web and in Unreal">
+
+Frame time at 1600x900 on an M5 Max: 12.0 ms mean, 27.3 ms at the 95th percentile, 39.7 ms at the 99th. Memory 4.6 GB. Draw calls could not be measured in the packaged app.
+
+**Why this stays open:** the plank crossing at Lake Street flickers, which point 3 rules out. Also different from the web: reeds are solid slabs, tall grass is missing, trees are nearly black, streets are tan, and dark slivers show at street edges.
+
+**Next bounded slice, after the flicker is fixed:** Lake Street east from Market Street.

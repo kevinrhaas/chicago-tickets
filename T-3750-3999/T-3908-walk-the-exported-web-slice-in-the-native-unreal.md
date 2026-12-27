@@ -53,7 +53,7 @@ The packaged 1904 Mac app walks from the Glessner House's front door, through th
 | Lawn, fixed 30, 60, 120 and 240 frames a second | 12 of 12 crossings pass; the earlier app failed 7 of 12 |
 | Walls and coping | stop the walker where they did before; at the wall with vines, 2 cm closer |
 
-The film was made on the build of 05:41 from the pull request's own code. The timings and the table are from the dev build.
+The film, the lawn and the wall tests were made on the build of 05:41 from the pull request's own code. The route result and the timings are from the dev build.
 
 **Known faults**
 - About 2 frames in 100 take longer than 16.7 ms, so it is not a perfectly steady 60 frames a second.
