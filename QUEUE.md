@@ -210,3 +210,4 @@ T-4654 — 1933 fair audit — complete the remaining ranked comparisons and cit
 # --- EPICS — owner promotion before implementation.
 T-4529 — 1871 interiors — compare rooms to period references and prioritize realism fixes
 T-1407 — The crews of the vessels in port and the harbour-works gang seated, once a committed source gives a schooner her complement and the works their strength
+T-4658 — 1933 Midway: build the Panthéon de la Guerre and Battle of Gettysburg panorama buildings
