@@ -1,7 +1,7 @@
 ---
 id: T-4298
 title: People H12 — Seat and light the eyes correctly
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/26/2026, 2:19:19 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-26T20:19:20.184Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -82,3 +82,5 @@ Independent review · 2026-12-26 (build-server pictures, run 51998593361, softwa
 #3357 (in #3361): per-eye sideways limit (fitEyeYaw), both eyes held together.
 
 Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. Irises are centred and move together left and right. Still visible: red light at the eye corner under backlight. The shots have 3 of 9 gaze targets and no fully closed blink, so lid closure can't be judged.
+
+**Released 2026-12-26** (claim of run 12/26/2026, 2:19:19 PM CT): no reason given
