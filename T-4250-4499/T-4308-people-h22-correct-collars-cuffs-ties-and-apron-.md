@@ -1,7 +1,7 @@
 ---
 id: T-4308
 title: People H22 — Correct collars, cuffs, ties and apron edges
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/26/2026, 2:19:22 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-26T20:19:23.476Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -118,3 +118,5 @@ Independent review · 2026-12-26 (build-server pictures, run 51998593361, softwa
 #3356 (in #3361): neckband lies on the bodice, bib straps added, knot tucked under.
 
 Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. Mary's bib frill stands off the left shoulder (collars/mary-apron-bib-three-quarter); dark specks poke through Kate's straps (kate-apron-bib-front); John's collar edge is jagged at the neck (john-turn-f02, f04); the 1812 crossbelt ends stick out at the waist.
+
+**Released 2026-12-26** (claim of run 12/26/2026, 2:19:22 PM CT): no reason given
