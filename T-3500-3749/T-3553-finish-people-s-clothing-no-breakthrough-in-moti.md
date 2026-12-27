@@ -547,3 +547,15 @@ Independent review · 2026-12-27 (people review run 52035194330 on dev with #336
 Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): NOT FIXED. Seated, John's frock coat reads as a waist-length flap with thighs exposed, and Frances keeps her standing silhouette with the seat box beside her skirt (clothing/six-roles-seated). Phone and desktop shots in the real scenes aren't in the kit. Trouser patterns, the cartridge box and the shirt/blanket overlap need Blender.
 
 **Released 2026-12-26** (claim of run 12/26/2026, 8:55:01 PM CT): no reason given
+
+## Clothing Mac check · 2026-12-27 (before round 11)
+
+MacBook Pro M5 Max, headed Chromium 159, Metal, dev def443d47 (with #3376). [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27).
+
+**Not passed. The named fault is real**, and looks the same in Metal and in software drawing.
+
+- **Real: John's coat is too short when he sits.** Standing, it reaches the knee. Seated, it stops at the top of the thigh and flares out at the side.
+
+![John standing and seated](https://github.com/kevinrhaas/chicago-evidence/blob/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27/t3553-john-standing-seated.jpg?raw=true)
+
+Open: the seated coat. Trouser patterns, the cartridge box and the shirt and blanket overlap still need Blender.

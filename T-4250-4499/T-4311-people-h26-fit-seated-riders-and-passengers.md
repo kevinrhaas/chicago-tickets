@@ -96,3 +96,21 @@ Independent review · 2026-12-27 (people review run 52035194330 on dev with #336
 Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): NOT FIXED. The passenger is now visible from both sides and the riders sit and hold reins. Still visible: flat untextured grey slabs right behind him and a hard glass edge line past the window frame (riders/glessner-brougham-passenger-*). The 1904 horse floats above the road (a horse fault).
 
 **Released 2026-12-26** (claim of run 12/26/2026, 8:54:55 PM CT): no reason given
+
+## H26 Mac check · 2026-12-27 (before round 11)
+
+MacBook Pro M5 Max, headed Chromium 159, Metal, dev def443d47 (with #3376). [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27).
+
+**Not passed. The named fault is real, and there is a worse one: Mr. Glessner has no face.**
+
+- **Real: flat grey panels behind the passenger**, from the street and the kerb, with a bright hard line along the window's lower edge.
+- **New and serious: his skin is not drawn at all.** Only his eyes, hair, moustache and clothes show, and the street is visible through his head. Seen on the local dev build and on the hosted dev site.
+  - Cause: his skin shader fails to compile (`'_confidence' : redefinition`, `'vConfidence' : redefinition`). `pressOnCushion` in `cab-passenger.js` (added 26 December for this ticket) clones a skin material that the confidence view (`confidence.js`) has already patched. The clone is not on the confidence view's list of patched materials, so it is patched a second time.
+  - Proof: swapping in a clean copy of the same material brings his face back.
+  - Any cab passenger whose skin was patched before they sat down could be hit. Only this carriage was tested. It is the on-call one that the Glessner tour brings up.
+
+![No face: local dev left, hosted dev site right](https://github.com/kevinrhaas/chicago-evidence/blob/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27/h26-no-face-local-hosted.jpg?raw=true)
+![With a clean material the face is there](https://github.com/kevinrhaas/chicago-evidence/blob/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27/h26-face-with-clean-material.jpg?raw=true)
+![Grey panels, street and kerb](https://github.com/kevinrhaas/chicago-evidence/blob/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27/h26-panels.jpg?raw=true)
+
+Open: the face first, then the panels and the edge line. Seat contact and the reins were not measured here.

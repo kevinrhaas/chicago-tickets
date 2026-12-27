@@ -128,3 +128,18 @@ Independent review · 2026-12-27 (people review run 52035194330 on dev with #336
 Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): NOT FIXED. Felt is fine. Still visible: moiré bands across wool, cotton and silk at 960x600 (materials/*), possibly partly the software renderer's filtering; trousers carry the boots' leather grain; silk's black yoke reads as holes.
 
 **Released 2026-12-26** (claim of run 12/26/2026, 8:54:51 PM CT): no reason given
+
+## H24 Mac check · 2026-12-27 (before round 11)
+
+MacBook Pro M5 Max, headed Chromium 159, Metal, dev def443d47 (with #3376). [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27).
+
+**Not passed. One named fault is real, one is not.**
+
+- **Real: wavy bands on wool, cotton and silk, but the cause is not what the review guessed.** They are not the software renderer's filtering. The lines keep the same spacing on Metal at 1x, on Metal at 2x, in software drawing and with shadows off. That points to the drawn weave itself (`fabric.js`) being too coarse and too dark, not to screen moiré or shadow. More filtering will not remove it. The cause is inferred from those four comparisons; no weave setting was changed to prove it.
+- **Not real: boot leather grain on the trousers.** The picture shows the coachman's tall black boots. His white breeches start above them, at the knee.
+- Also real: the black beads on the silk yoke read as holes, and John's pinstripes zigzag on the lapels.
+
+![Rows: Metal 1x, software, Metal 2x, Metal with shadows off](https://github.com/kevinrhaas/chicago-evidence/blob/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27/h24-cloth-metal-software.jpg?raw=true)
+![The boots, and the same coachman in the town](https://github.com/kevinrhaas/chicago-evidence/blob/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27/h24-boots.jpg?raw=true)
+
+Open: the weave's size and strength; the slow-pan flicker test was not run.

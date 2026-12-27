@@ -130,3 +130,20 @@ Independent review · 2026-12-27 (people review run 52035194330 on dev with #336
 Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): NOT FIXED. Still visible: John's blotchy lapels, a tie cut off square and torn-looking shoulder creases (collars/john-turn-f00, f06); a jagged doubled edge where Kate's bib meets the skirt; Mary's frills still flare past the shoulders from the front; the soldier's lace shows through the crossbelt and its ends stop square.
 
 **Released 2026-12-26** (claim of run 12/26/2026, 8:54:48 PM CT): no reason given
+
+## H22 Mac check · 2026-12-27 (before round 11)
+
+MacBook Pro M5 Max, headed Chromium 159, Metal, dev def443d47 (with #3376). [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27).
+
+**Not passed. All the named faults are real.** John and Kate were compared in both and look the same in Metal and in software drawing.
+
+- **Real: John's lapels are blotchy**, with cloudy light and dark patches.
+- **Real: his tie is cut off square.** The shoulder and armhole seams also look torn when he turns.
+- **Real: rough edge where Kate's bib meets her skirt.** A jagged, doubled edge; the strap ends also overlap the bib top.
+- **Real: 1812 belts**, seen in the live town. The belt edges are ragged at the shoulder, the coat lace lies over the belt, and the belt turns into a square-ended band at the waist.
+- Also real: Mary's frills stand out past her shoulders from the front.
+
+![John, Kate and Mary](https://github.com/kevinrhaas/chicago-evidence/blob/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27/h22-john-kate-mary.jpg?raw=true)
+![1812 crossbelt in the live town](https://github.com/kevinrhaas/chicago-evidence/blob/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27/h22-belt-1812-live.jpg?raw=true)
+
+Open: all of the above.

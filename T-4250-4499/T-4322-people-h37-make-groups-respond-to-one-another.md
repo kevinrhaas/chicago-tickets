@@ -108,3 +108,23 @@ Independent review · 2026-12-27 (people review run 52035194330 on dev with #336
 Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): COULDN'T JUDGE overall. In the encounter the two now keep facing each other, not the camera, and she gestures (encounter f05, f08, f09); no frame shows the parting. Needs about 60 s of a household conversation, a queue and children, in two years.
 
 **Released 2026-12-26** (claim of run 12/26/2026, 8:54:58 PM CT): no reason given
+
+## H37 Mac check · 2026-12-27 (before round 11)
+
+MacBook Pro M5 Max, headed Chromium 159, Metal, dev def443d47 (with #3376). [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27).
+
+**Not passed.** Watched for 60 s each in the live town, one picture every 2 s, with people's places and head directions read 5 times a second.
+
+- **1812 soldiers talking: good.** They face each other, take turns to gesture, and one walks off while the others go on. No head stayed still for more than 7.2 s. The four did not gesture in step.
+- **Real fault, 1904 household: personal space.** Mr. and Mrs. Stanley Field stood or walked within half a metre of each other for about 19 of the 60 s, and came as close as 0.16 m, so their bodies overlap. They never turned to talk.
+- **Real fault, 1933 ticket queue: it never moves.** Seven people shift their weight and turn their heads, but in 60 s nobody is served, steps up, leaves or joins.
+- **Can't tell: children at play.** The 1812 children found were alone on errands or indoors, and none were caught playing.
+- **Not watched:** the 1835 and 1871 talk at doors, and the 1871 parties walking together.
+
+![1812 soldiers](https://github.com/kevinrhaas/chicago-evidence/blob/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27/h37-1812-soldiers-60s.jpg?raw=true)
+![The Fields, overlapping](https://github.com/kevinrhaas/chicago-evidence/blob/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27/h37-1904-fields-close.jpg?raw=true)
+![1933 ticket queue](https://github.com/kevinrhaas/chicago-evidence/blob/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27/h37-1933-queue-60s.jpg?raw=true)
+
+`test_group_talk` (833 checks) and `test_group_pace_knots` (11,454 checks) pass on this dev.
+
+Open: the Fields' spacing, the queue, children at play, and the towns not watched.

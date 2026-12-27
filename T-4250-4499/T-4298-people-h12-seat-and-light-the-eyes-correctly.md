@@ -94,3 +94,18 @@ Independent review · 2026-12-27 (people review run 52035194330 on dev with #336
 Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): NOT FIXED. Lids close fully and the irises move together. Still visible: a red-pink patch beside a stretched iris in the near eye in three-quarter (eyes/1m-gaze-left), irises barely drop on gaze down, a faint red tint at one outer corner (eyes/3m-open). 4 of 9 gaze targets are shot.
 
 **Released 2026-12-26** (claim of run 12/26/2026, 8:54:44 PM CT): no reason given
+
+## H12 Mac check · 2026-12-27 (before round 11)
+
+MacBook Pro M5 Max, headed Chromium 159, Metal, dev def443d47 (with #3376). [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27).
+
+**Not passed. Both named faults are real**, and look the same in Metal and in software drawing.
+
+- **Real: reddish patch.** A solid red wedge fills the inner corner between the near iris and the lid in the three-quarter view.
+- **Real: the eyes barely drop.** Looking down, the irises still sit in the middle of the opening. Judged by eye, not measured.
+- In the blink picture the lids meet except for a thin dark line at the middle of each eye. The capture is named mid-blink, so this does not show whether they close fully.
+
+![Gaze left and gaze down, Metal left and software right](https://github.com/kevinrhaas/chicago-evidence/blob/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27/h12-eyes-metal-software.jpg?raw=true)
+![3 m open, and the blink picture](https://github.com/kevinrhaas/chicago-evidence/blob/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27/h12-eyes-3m-blink.jpg?raw=true)
+
+Open: both faults; five of the nine gaze targets still have no picture.

@@ -86,3 +86,16 @@ Independent review · 2026-12-27 (people review run 52035194330 on dev with #336
 Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): NOT FIXED. The hard jaw edge is gone. Still visible: a pale dotted line along Isabella's hairline in all three lights, and her neck and shoulders pinker than her face (skin/isabella-*). The backlight shot reads as front-lit, so ear glow can't be judged.
 
 **Released 2026-12-26** (claim of run 12/26/2026, 8:54:36 PM CT): no reason given
+
+## H11 Mac check · 2026-12-27 (before round 11)
+
+MacBook Pro M5 Max, headed Chromium 159, Metal, dev def443d47 (with #3376). [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27).
+
+**Not passed. Both named faults are real**, and look the same in Metal (1x and 2x) and in software drawing.
+
+- **Real: pale dotted line along Isabella's hairline.** Seen in daylight and overcast.
+- **Real: her neck and shoulders are pinker than her face.** The chin is yellowish where it meets the neck.
+
+![Isabella on Metal 1x, Metal 2x and software drawing](https://github.com/kevinrhaas/chicago-evidence/blob/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27/h11-isabella-metal-1x-2x-software.jpg?raw=true)
+
+Open: both faults; approving several ages and complexions needs Kevin's eye.
