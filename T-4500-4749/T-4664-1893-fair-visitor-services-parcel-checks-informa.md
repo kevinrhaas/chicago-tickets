@@ -1,7 +1,7 @@
 ---
 id: T-4664
 title: 1893 fair visitor services — parcel checks, information, rescue and pier access
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-27
 closed: null
 pr: null
-claimed_by: null
+claimed_by: Chicago fairs visitor services 12/27/2026, 7:41:32 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-27T13:41:33.746Z
 decision: null
 decision_answer: null
+group: T-4664,T-4665
 ---
 
 1893 fair visitor services — parcel checks, information, rescue and pier access.
