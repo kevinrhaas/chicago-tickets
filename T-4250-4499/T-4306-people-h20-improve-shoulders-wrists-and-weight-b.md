@@ -114,3 +114,20 @@ Still open (unchanged): knees and hips in a kneel or sit (p05 0.71–0.73), the 
 - Left, both need new weights in Blender: the groin seam in a kneel or sit, and the skin between chest and arm in a lift. No device run.
 
 **Released 2026-12-26** (claim of people tickets thread (project-thread-hs9g9v) 12/26/2026, 2:54:32 PM CT): Joint thickness merged into dev as chicago#3363; groin seam and chest-arm skin need new weights
+
+## H20 · can Blender do the rest? · 2026-12-27 (Mac, Blender 4.5.3)
+
+Yes. The two leftovers come from the bodies' bone weights, and evening those weights out in Blender improves both. Tried on two bodies at LOD0 (`woman_working_1812`, `private_first_infantry_1812`); nothing was published.
+
+How far skin edges stretch, now and after relaxing the weights 20 times (1.0 is no stretch):
+
+| Pose | Body | 95th percentile | Worst edge |
+|---|---|---|---|
+| Groin, thighs raised 88° | woman | 1.93 to 1.57 | 8.6 to 2.5 |
+| Groin, thighs raised 88° | private | 2.15 to 1.71 | 13.9 to 3.9 |
+| Chest to arm, arms raised 80° | woman | 1.41 to 1.27 | 1.90 to 1.64 |
+| Chest to arm, arms raised 80° | private | 1.49 to 1.35 | 1.85 to 1.77 |
+
+Measured on the exported skin alone, without the browser's joint passes, so the drawn gain will differ. The folded elbow crease was not tried.
+
+The work: relax the weights in the shared body, export every figure's skin at four levels, carry the same weights to clothes that copy the skin's, re-measure `fixture.measure.json`, and check the browser's joint passes again. It touches every body, so it wants its own PR with no other people work open. `tools/human_graft_garments.py` (T-3553) replaces garments only; it does not replace a body.

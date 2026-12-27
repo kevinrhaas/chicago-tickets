@@ -88,3 +88,20 @@ Open: a phone measurement and Kevin's decision on re-uploads; driver and Bardwel
 Measured in the light (phone) tier, in Node on a cloud machine, not on a phone: 23.6 MiB of people data resident, and 7.23 MiB sent again over a 269 s lap. That is small, so `PARK_S` stays at 180 s and there is no choice for the owner to make on re-uploads.
 
 Left: a real phone, and the driver and Bardwell LOD3 rebuild.
+
+## H41 · can Blender do the rest? · 2026-12-27 (Mac, Blender 4.5.3)
+
+Yes, and the shirt alone is enough. LOD3 draws the full LOD0 shirt and trousers on the driver and Bardwell. Thinning them in Blender, measured against the full piece standing and seated (hips and knees at 88°); nothing was published:
+
+| Piece | Triangles | Standing, worst | Seated, worst |
+|---|---|---|---|
+| Bardwell's shirt | 5,896 to 1,648 | 2.6 mm | 5.2 mm |
+| Driver's shirt | 5,936 to 1,662 | 2.4 mm | 4.9 mm |
+| Bardwell's trousers | 2,717 to 1,629 | 2.3 mm | 15.1 mm |
+| Driver's trousers | 2,707 to 1,623 | 1.6 mm | 10.3 mm |
+
+Thin the shirts and leave the trousers: seated, the trousers move too far. LOD3 then costs about 9,430 triangles for Bardwell and 9,360 for the driver, against 12,509 and 12,348 at LOD2, so both exceptions in `lod-cost-exceptions.json` can go.
+
+The work: a new admitted recipe for `human_garment_retention.py` (its four outputs are pinned by digest with browser receipts), and a seated picture of each man.
+
+Still left after that: a real phone.
