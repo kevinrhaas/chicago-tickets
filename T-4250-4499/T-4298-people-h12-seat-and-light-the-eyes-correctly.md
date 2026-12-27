@@ -1,7 +1,7 @@
 ---
 id: T-4298
 title: People H12 — Seat and light the eyes correctly
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/27/2026, 7:43:38 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T13:43:38.880Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -117,3 +117,5 @@ Open: both faults; five of the nine gaze targets still have no picture.
 #3393 (in #3398): eye-socket lining no longer painted red (red pixels 166 → 0 in Node); a downward glance turns the eyes 6° → 25.6° with the upper lid following.
 
 Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. The eyes now move together and drop on the downward look, and the lids close fully. Still visible: a pink-red patch at the near eye's inner corner in three-quarter (eyes/1m-gaze-left) and upper lids covering half the iris at 3 m with no pupil or catchlight (eyes/3m-open).
+
+**Released 2026-12-27** (claim of run 12/27/2026, 7:43:38 AM CT): no reason given
