@@ -31,9 +31,9 @@ Plan: "Server, cloud GPU and engine plan" (https://claude.ai/artifact/WVnQ7RSiUk
 
 Parts (a) to (c) are merged: 160 full-detail masters on Nanite, light from the scene's own hour, and Unreal surfaces for street, walk, curb, lawn and stone. The four web and Unreal pairs for part (d) are in [PR 3385](https://github.com/kevinrhaas/chicago/pull/3385). **What is left is the owner's judgement of those pairs.** Known gaps: window blinds, pinker granite, the stable door is shut, coarser elm bark.
 
-## State of the work on 2026-12-27 (PR 3385); not complete
+## Completion note (PR 3385)
 
-Parts (a) to (c) are merged. **Part (d) is open: the owner has not judged the pictures yet.** An earlier version of this note, up for a few minutes on 2026-12-27, took a message of the owner's as that judgement: "Unreal look as good or better than the web". The next message was "We want to maintain both", so it may have been the goal for this work instead. The owner has not said which.
+Parts (a) to (c) are merged. Part (d), the owner's judgement: asked on 2026-12-27 whether the Glessner pictures below already look as good as or better than the web, or whether that is still the goal, Kevin answered: "They look good!"
 
 ### Before and after, both from packaged apps
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/242bebeb7493fe9b3c3431f37cf2323f1a2df404/evidence/unreal-2026-12-26/walk/1904-1-front-door-before-after.jpg?raw=true" width="900" alt="The Glessner House front door in Unreal, before and after">
