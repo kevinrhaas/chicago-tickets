@@ -1,7 +1,7 @@
 ---
 id: T-1473
 title: Correct sinking buildings and terrain contact in the Unreal preview
-state: review
+state: done
 epic: PIPELINE
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: T-1356
 opened: 2026-09-20
-closed: null
+closed: 2026-12-27
 pr: 3386
 claimed_by: null
 blocked_on: Current Unreal-capable executor and fixed source/terrain snapshot with web comparison; not claimable by the remote web worker
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-27T10:25:50Z
 claimed_run: null
 claimed_at: null
 decision: null
