@@ -1,7 +1,7 @@
 ---
 id: T-1359
 title: Reproduce and fix black-bar static in the Chicago Pixel Streaming preview
-state: review
+state: done
 epic: PIPELINE
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: T-1356
 opened: 2026-09-18
-closed: null
+closed: 2026-12-27
 pr: 3384
 claimed_by: null
 blocked_on: Needs access to the affected Mac, Unreal project, running signalling server, and browser; remote web worker is ineligible
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-27T09:46:19Z
 claimed_run: null
 claimed_at: null
 decision: null
