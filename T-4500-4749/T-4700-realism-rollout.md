@@ -1,7 +1,7 @@
 ---
 id: T-4700
 title: Roll out street realism on eligible computers
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-27
 closed: null
-pr: null
+pr: 3421
 claimed_by: Chicago 4D realism rollout 2026-12-27T23:09:57.598Z
 blocked_on: null
 needs_bake: false
@@ -27,3 +27,7 @@ Owner approved dev rollout of the street trials and a parallel round of improvem
 **Acceptance**
 
 Apply the reviewed effects on suitable Full-detail hardware. Preserve explicit comparisons, protected modes and lighter fallbacks. Test the selection matrix and document any effects held back.
+
+## Review
+
+[PR #3421](https://github.com/kevinrhaas/chicago/pull/3421) includes the rollout and measurements. See chicago/4d/docs/STREET-ROLLOUT.md for comparisons, fallback behavior and remaining device checks.

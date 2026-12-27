@@ -1,7 +1,7 @@
 ---
 id: T-4701
 title: Give walkers room at multi-way crossings
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-27
 closed: null
-pr: null
+pr: 3421
 claimed_by: Chicago 4D realism rollout 2026-12-27T23:09:57.598Z
 blocked_on: null
 needs_bake: false
@@ -27,3 +27,7 @@ Owner approved dev rollout of the street trials and a parallel round of improvem
 **Acceptance**
 
 Improve closest separation on the four-way regression from T-4698. Compare the eight fixtures and run the spacing checks.
+
+## Review
+
+[PR #3421](https://github.com/kevinrhaas/chicago/pull/3421) includes the rollout and measurements. See chicago/4d/docs/STREET-ROLLOUT.md for comparisons, fallback behavior and remaining device checks.
