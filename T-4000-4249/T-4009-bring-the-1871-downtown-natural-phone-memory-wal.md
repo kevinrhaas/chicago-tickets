@@ -153,3 +153,12 @@ Use the [eight published measurements](../evidence/T-4525/README.md) as the star
 Prioritize the opening turn at E834 N−77. Separate temporary backing storage from still-referenced arrays and GPU allocations between stops 2 and 3. Repeat the southern check at E−311 N−1962 and the return to E834 N−77. Keep diagnostics separate from the unchanged natural walk. Report all ten stops and every failed run. The 900 MiB requirement and the existing coverage checks stand.
 
 [Citywide review](../evidence/1871-photo-review-2026-12-22/README.md)
+
+**1871 stays up on Kevin's iPhone, 27 December 2026.** After [PR 3368](https://github.com/kevinrhaas/chicago/pull/3368) and [PR 3381](https://github.com/kevinrhaas/chicago/pull/3381) reached the dev preview, Kevin wrote: "1871 did not crash for me on iPhone in chrome or safari". Five black-box logs from 25 to 27 December, four of them placed at or near the Water Tower or downtown, had each ended within the visit. How long he stayed was not recorded.
+
+What changed, on phones only:
+
+- 3368: one set of drawing programs instead of two for the Great Fire's lights; shader sources, raw city files and a sky leftover let go once built.
+- 3381: background workers end after 12 s idle (about 75 MB in Safari's engine after a full collection), and the route planner lets its search arrays go 4 s after a route is found (64 MB of its 88 MB grid, which the tap on "Before the fire" builds).
+
+This does not meet the ticket's own test. The downtown walk under 900 MiB was not re-run on these changes, so the ticket stays open. A tapped before-and-after in the iPhone Simulator was planned and not done. The dev preview has these changes; the live site did not on 27 December.
