@@ -24,4 +24,4 @@ group: T-4662,T-4663
 
 1893 fair audit — match Old Vienna and Terminal counters to the photographs and recover visitor services.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Compare Old Vienna and the Terminal stand with Official Views, preserve distinct service openings, record uncertain placements and prices, verify public approaches and check both detail levels.

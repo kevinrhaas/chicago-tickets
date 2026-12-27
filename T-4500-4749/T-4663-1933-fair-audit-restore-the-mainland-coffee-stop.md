@@ -24,4 +24,4 @@ group: T-4662,T-4663
 
 1933 fair audit — restore the mainland coffee stop and visitor services using the guide and panoramas.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Locate the coffee stop relative to the bridge and Streets of Paris, recover guide-listed services at the crossing, document the inferred fittings and demonstrate clear approaches in both detail levels.
