@@ -1,7 +1,7 @@
 ---
 id: T-4308
 title: People H22 — Correct collars, cuffs, ties and apron edges
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: Mac people check before round 11 12/27/2026, 5:12:39 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T11:12:40.638Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4297,T-4298,T-4308,T-4309,T-3553,T-4311,T-4322
 ---
 
 ## H22 · Correct collars, cuffs, ties and apron edges
@@ -147,3 +146,5 @@ MacBook Pro M5 Max, headed Chromium 159, Metal, dev def443d47 (with #3376). [Evi
 ![1812 crossbelt in the live town](https://github.com/kevinrhaas/chicago-evidence/blob/83a78297e48305632f3a3c74c76f19461a9a0ca5/evidence/people-mac-2026-12-27/h22-belt-1812-live.jpg?raw=true)
 
 Open: all of the above.
+
+**Released 2026-12-27** (claim of Mac people check before round 11 12/27/2026, 5:12:39 AM CT): Mac check done 2026-12-27: named faults confirmed or cleared in the note; fixes are for round 11
