@@ -91,10 +91,10 @@ PR kevinrhaas/chicago#3231 stays a draft. On today's dev, T-4614 (#3276) gives w
 
 ## H35 progress · 2026-12-26 (turning the way they go)
 
-[PR #3363](https://github.com/kevinrhaas/chicago/pull/3363) (draft, into dev). Someone pushed off the way they picked now turns to where the body goes. It changes how people turn as they walk, so there is no still picture.
+[PR #3363](https://github.com/kevinrhaas/chicago/pull/3363) (merged into dev 2026-12-27). Someone pushed off the way they picked now turns to where the body goes. It changes how people turn as they walk, so there is no still picture.
 
 - 400 seeded crossings: sideways slides 18 to 13; overlaps (1) and stand-offs (26) unchanged. In the gated 100: 0 overlaps, 0 stand-offs, slides 3 to 2, and the gate's ceiling drops from 3 to 2.
 - This takes the turning half of draft #3342. Its other half (`laneShut`) was measured and left out: it pushed someone into a carriage in #71.
 - Left: crossings #23 and #99, people waiting out a slow wagon, views in motion on a device.
 
-**Released 2026-12-26** (claim of run 12/26/2026, 3:23:11 PM CT): Turning fix in draft chicago#3363; crossings #23 and #99 remain
+**Released 2026-12-26** (claim of run 12/26/2026, 3:23:11 PM CT): Turning fix merged into dev as chicago#3363; crossings #23 and #99 remain

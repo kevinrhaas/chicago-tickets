@@ -83,7 +83,7 @@ Independent review · 2026-12-26 (build-server pictures, run 51998593361, softwa
 
 ## H15 progress · 2026-12-26 (lips follow the words)
 
-[PR #3363](https://github.com/kevinrhaas/chicago/pull/3363) (draft, into dev). 644 of the 653 recorded lines carry timed sounds and their speakers' lips follow them. Before, the jaw moved with loudness alone.
+[PR #3363](https://github.com/kevinrhaas/chicago/pull/3363) (merged into dev 2026-12-27). 644 of the 653 recorded lines carry timed sounds and their speakers' lips follow them. Before, the jaw moved with loudness alone.
 
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/e5b4c8d987f2ea1cad31dea68174c50aef33dfcb/evidence/T-4301/tk.png?raw=true" width="900" alt="Mary Reynolds talking, before and after">
 

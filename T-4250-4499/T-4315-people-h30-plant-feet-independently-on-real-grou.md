@@ -99,7 +99,7 @@ Sweeping `qa_human_ground_trace.mjs` over walker ids (the instance id with `#0`-
 
 ## H30 progress · 2026-12-26 (stairs, and the groom's mark)
 
-[PR #3363](https://github.com/kevinrhaas/chicago/pull/3363) (draft, into dev). Coming down a step no heel lands inside the riser behind it (143 to 155 mm before), and a swinging shoe cuts a tread's edge by 29 mm at most (53 mm before): 512 walks, four bodies, sixteen gaits, a stoop and a plank edge, both ways.
+[PR #3363](https://github.com/kevinrhaas/chicago/pull/3363) (merged into dev 2026-12-27). Coming down a step no heel lands inside the riser behind it (143 to 155 mm before), and a swinging shoe cuts a tread's edge by 29 mm at most (53 mm before): 512 walks, four bodies, sixteen gaits, a stoop and a plank edge, both ways.
 
 The Pullman groom's mark was on the conservatory floor, 2 m above the yard. He now comes through the middle of the yard's gate and stands in the yard.
 
