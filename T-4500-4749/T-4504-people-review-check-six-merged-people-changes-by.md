@@ -1,7 +1,7 @@
 ---
 id: T-4504
 title: People review: check eleven merged people changes by eye and on devices
-state: claimed
+state: open
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-21
 closed: null
 pr: null
-claimed_by: Mac people check before round 11 12/27/2026, 5:30:48 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T11:30:49.454Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -60,3 +60,5 @@ Mac check on a MacBook Pro M5 Max, Metal, dev 40cb762c6: [evidence and limits](h
 - **T-4315:** walk behind people coming down Kimball's stoop and a plank edge; the framing of the 1812 runner stop.
 - **T-4321:** watch 1638 Prairie's callers go in and out by the porch door, and doorways in motion generally.
 - **T-4306, T-4325:** kneeling and seated people close to; people's frame time at the Fort on the Mac and a phone.
+
+**Released 2026-12-27** (claim of Mac people check before round 11 12/27/2026, 5:30:48 AM CT): Mac check done 2026-12-27: results in the note; none passes everything it asks for

@@ -1,7 +1,7 @@
 ---
 id: T-4329
 title: People H44 — Automate visual and motion regression checks
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: Mac people check before round 11 12/27/2026, 5:30:45 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T11:30:46.323Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -122,3 +122,5 @@ MacBook Pro M5 Max, Metal, headed Chromium 159, dev def443d47 (with #3376). [Evi
 [Errors by run, with the off-screen flag](https://github.com/kevinrhaas/chicago-evidence/blob/9df14781e112a031d3b7f4d2c303f858581d92c3/evidence/people-mac-2026-12-27/hardware/h44-errors.json).
 
 Open: a repeatable start in the browser, and the unseen-people rule in the classifier.
+
+**Released 2026-12-27** (claim of Mac people check before round 11 12/27/2026, 5:30:45 AM CT): Mac check done 2026-12-27: results in the note; none passes everything it asks for
