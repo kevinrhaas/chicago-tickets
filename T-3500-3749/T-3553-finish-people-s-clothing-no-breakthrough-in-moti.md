@@ -1,7 +1,7 @@
 ---
 id: T-3553
 title: Finish people's clothing: no breakthrough in motion, better collars and seats, the six-role wardrobe reviewed beside period photographs, coat tails that sway
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-11-12
 closed: null
 pr: null
-claimed_by: run 12/26/2026, 2:19:39 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-26T20:19:40.167Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -535,3 +535,5 @@ Kevin, in a Lake Street shop in 1871: "he looks pretty white inside" and "i can 
 #3358 (in #3361): trouser ease (Peck 102.5 → 80.4 mm), shirt through blanket 9708 → 2820 mm², cartridge box gap 30.9 → 9.9 mm.
 
 Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. Coat skirts and coat tails vanish when the six roles sit (clothing/six-roles-seated vs six-roles-side/back); strap poke-through on Kate. Desktop/phone before-and-after in the real scenes wasn't shot. Real trouser patterns, a modelled box and the exported shirt/blanket overlap need Blender.
+
+**Released 2026-12-26** (claim of run 12/26/2026, 2:19:39 PM CT): no reason given
