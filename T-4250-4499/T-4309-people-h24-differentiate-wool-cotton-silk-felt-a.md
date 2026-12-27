@@ -1,7 +1,7 @@
 ---
 id: T-4309
 title: People H24 — Differentiate wool, cotton, silk, felt and leather
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/26/2026, 2:19:25 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-26T20:19:26.630Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -116,3 +116,5 @@ Before and after, phone (390 wide, Light detail):
 #3353 (in #3361): shadow acne fix; jet as a fixed bead cell.
 
 Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. The five swatches now read differently. Still visible: moiré across the wool pinstripe and the silk, banding and flat faces on the felt crown, flat-faceted leather boot toes (materials/*).
+
+**Released 2026-12-26** (claim of run 12/26/2026, 2:19:25 PM CT): no reason given
