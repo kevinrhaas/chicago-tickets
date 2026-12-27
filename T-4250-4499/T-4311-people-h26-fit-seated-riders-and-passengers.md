@@ -77,3 +77,10 @@ Still open: side views at saddle height judged by eye (#3351 review); the Brough
 Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): COULDN'T JUDGE: riders drawn standing still; Brougham door glass draws solid black so the passenger is hidden, and a bright seam line crosses the cab body (riders/glessner-brougham-passenger-kerbside).
 
 **Released 2026-12-26** (claim of people round 8 (task thread) 12/26/2026, 7:50:20 AM CT): no reason given
+
+
+## H26 progress · 2026-12-27 (round 9)
+
+#3354 (in #3361): brougham quarter glazed, drab lining, waist cap split.
+
+Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. Horseback riders sit and hold the reins. The brougham passenger now shows from the kerb side, against a flat pale panel with a hard lower edge; from the street side the window is still solid black (riders/glessner-brougham-passenger-streetside).

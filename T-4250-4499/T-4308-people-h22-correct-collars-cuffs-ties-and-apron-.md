@@ -111,3 +111,10 @@ Still open: John's far-side neck clips up to 2.5 mm on a wide left turn; LOD2 bi
 Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): NOT FIXED by eye: Kate's apron bib reads as a strapless rectangle and thin black rings float off the neckline (collars/kate-apron-bib-front); John's collar is jagged and the tie knot sticks out on a turn (collars/john-turn-f03, f06).
 
 **Released 2026-12-26** (claim of people round 8 (task thread) 12/26/2026, 7:01:55 AM CT): no reason given
+
+
+## H22 progress · 2026-12-27 (round 9)
+
+#3356 (in #3361): neckband lies on the bodice, bib straps added, knot tucked under.
+
+Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. Mary's bib frill stands off the left shoulder (collars/mary-apron-bib-three-quarter); dark specks poke through Kate's straps (kate-apron-bib-front); John's collar edge is jagged at the neck (john-turn-f02, f04); the 1812 crossbelt ends stick out at the waist.

@@ -109,3 +109,10 @@ Before and after, phone (390 wide, Light detail):
 **Still open (needs eyes or a device):** two reviewers telling four of five materials apart under moving light, and a look on a real GPU; these pictures are from the cloud's software renderer. Leftovers, not filed: T-4328's dry-day dust greys a coachman's black boots and silk hat; boot and shoe shapes are still low-polygon; silk is found only where a record says "silk dress" or "silk gown" or the finery says silk.
 
 **Released 2026-12-24** (claim of run 12/24/2026, 12:34:43 PM CT): H24 leather, deerskin and silk merged into dev as #3236 (f71884cb4); remaining acceptance needs two reviewers and a real GPU
+
+
+## H24 progress · 2026-12-27 (round 9)
+
+#3353 (in #3361): shadow acne fix; jet as a fixed bead cell.
+
+Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. The five swatches now read differently. Still visible: moiré across the wool pinstripe and the silk, banding and flat faces on the felt crown, flat-faceted leather boot toes (materials/*).

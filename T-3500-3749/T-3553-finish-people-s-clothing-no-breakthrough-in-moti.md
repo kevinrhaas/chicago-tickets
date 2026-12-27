@@ -528,3 +528,10 @@ Kevin, in a Lake Street shop in 1871: "he looks pretty white inside" and "i can 
 | Turned round near a side wall | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/dcd25586960e1188afd051e1e835809efbc4193b/evidence/rooms-camera-2026-12-25/turned-before.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/dcd25586960e1188afd051e1e835809efbc4193b/evidence/rooms-camera-2026-12-25/turned-after.jpg) |
 | Beside the shop girl | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/dcd25586960e1188afd051e1e835809efbc4193b/evidence/rooms-camera-2026-12-25/beside-shop-girl-before.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/dcd25586960e1188afd051e1e835809efbc4193b/evidence/rooms-camera-2026-12-25/beside-shop-girl-after.jpg) |
 | Phone | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/dcd25586960e1188afd051e1e835809efbc4193b/evidence/rooms-camera-2026-12-25/phone-before.jpg) | ![](https://raw.githubusercontent.com/kevinrhaas/chicago-evidence/dcd25586960e1188afd051e1e835809efbc4193b/evidence/rooms-camera-2026-12-25/phone-after.jpg) |
+
+
+## clothing progress · 2026-12-27 (round 9)
+
+#3358 (in #3361): trouser ease (Peck 102.5 → 80.4 mm), shirt through blanket 9708 → 2820 mm², cartridge box gap 30.9 → 9.9 mm.
+
+Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. Coat skirts and coat tails vanish when the six roles sit (clothing/six-roles-seated vs six-roles-side/back); strap poke-through on Kate. Desktop/phone before-and-after in the real scenes wasn't shot. Real trouser patterns, a modelled box and the exported shirt/blanket overlap need Blender.

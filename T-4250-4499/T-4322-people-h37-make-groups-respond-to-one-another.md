@@ -89,3 +89,10 @@ Still open: 1871 street frame strip judged by eye (#3351 review), and a Mac brow
 Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): COULDN'T JUDGE: 1871 walkers pass in pairs but nobody converses (groups/f00-f07); no household, queue or play scenes. Also seen: a walker's rear leg kicked out ~40 cm with a parcel floating free (groups/f02); three near walkers share the same blue sweater and cap.
 
 **Released 2026-12-26** (claim of people round 8 (task thread) 12/26/2026, 7:01:55 AM CT): no reason given
+
+
+## H37 progress · 2026-12-27 (round 9)
+
+#3359 (in #3361): a push no longer reads as a run; tools follow spacing moves; LOD-swap feet fixed. Dev's #3360 keeps a walking crowd figure in place.
+
+Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. No running or duplicates seen. In the encounter John and Frances drift apart, she walks off and he tips his hat to the camera (encounter f06–f09); the 1871 groups are too far to read.

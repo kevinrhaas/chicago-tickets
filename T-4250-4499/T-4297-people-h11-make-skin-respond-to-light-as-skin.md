@@ -67,3 +67,10 @@ Still open: visual light sweep (daylight, overcast, backlight, lamplight) judged
 Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): NOT FIXED by eye: lamplight shows striped moiré over face, hat and coat (skin/john-lamplight, isabella-lamplight); backlight looks like daylight, no rim or ear glow. Stripes may partly be the software renderer (shadow acne); needs a real-GPU look.
 
 **Released 2026-12-26** (claim of people round 8 (task thread) 12/26/2026, 7:01:55 AM CT): no reason given
+
+
+## H11 progress · 2026-12-27 (round 9)
+
+#3353 (in batch #3361, merged into dev): figure shadows calibrated so lit faces no longer self-shadow (17–100% acne → 0%); jet bead cell fixed.
+
+Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. Striping and blotches are gone from every face. Still visible: a hard dark cut-off from chin to ear under lamplight (skin/john-lamplight), a light diagonal band in daylight (skin/john-daylight), and a red glow at the far eye corner under backlight (skin/potawatomi_woman-backlight).

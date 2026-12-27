@@ -75,3 +75,10 @@ Still open: eye close-ups at 1 m and 3 m judged by eye (#3351 review), and a Mac
 Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): NOT FIXED by eye: at 1 m gaze-left the near iris goes flat black and a red sliver shows at the inner corner (eyes/1m-gaze-left). No full lid-closure frame was drawn.
 
 **Released 2026-12-26** (claim of people round 8 (task thread) 12/26/2026, 7:01:55 AM CT): no reason given
+
+
+## H12 progress · 2026-12-27 (round 9)
+
+#3357 (in #3361): per-eye sideways limit (fitEyeYaw), both eyes held together.
+
+Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. Irises are centred and move together left and right. Still visible: red light at the eye corner under backlight. The shots have 3 of 9 gaze targets and no fully closed blink, so lid closure can't be judged.

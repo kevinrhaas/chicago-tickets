@@ -98,3 +98,10 @@ Still open: hand close-up frame strip judged by eye (#3351 review), and a Mac br
 Independent review · 2026-12-26 (build-server pictures, run 51998593361, software WebGL 960×600, dev 9cd753abe via #3351): COULDN'T JUDGE the detector itself; the pictures show a contact fault it should catch: Mary's lower hand is open and the broom handle passes through her palm (finger/mary-sweep-hand-f00..07).
 
 **Released 2026-12-26** (claim of people round 8 (task thread) 12/26/2026, 7:01:55 AM CT): no reason given
+
+
+## H44 progress · 2026-12-27 (round 9)
+
+#3355 (in #3361): fingers wrap the worked handle; palm checks in people_motion_classify.
+
+Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): Broom grip FIXED: both hands wrap the handle in all frames (finger/mary-sweep-hand-f00..f07, mary-sweep-left-hand). Only the grip was judged; the rest of the ticket's regression scope stays open.
