@@ -1,7 +1,7 @@
 ---
 id: T-4298
 title: People H12 — Seat and light the eyes correctly
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/26/2026, 8:54:44 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T02:54:45.288Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -91,3 +91,5 @@ Independent review · 2026-12-27 (people review run 52035194330 on dev with #336
 #3372 (in #3376): same skin-light fix; all 35 blinking face rigs close (at most 0.092 mm between the lids).
 
 Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): NOT FIXED. Lids close fully and the irises move together. Still visible: a red-pink patch beside a stretched iris in the near eye in three-quarter (eyes/1m-gaze-left), irises barely drop on gaze down, a faint red tint at one outer corner (eyes/3m-open). 4 of 9 gaze targets are shot.
+
+**Released 2026-12-26** (claim of run 12/26/2026, 8:54:44 PM CT): no reason given
