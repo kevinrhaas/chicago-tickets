@@ -1,7 +1,7 @@
 ---
 id: T-3907
 title: Make the Unreal Glessner block look better than the web: full-detail masters on Nanite, Lumen light and shade matched to the scene hour, real stone, brick, asphalt and grass surfaces
-state: review
+state: blocked-tech
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -12,7 +12,7 @@ opened: 2026-11-30
 closed: null
 pr: 3385
 claimed_by: null
-blocked_on: Unreal on the owner's Mac only (UE 5.8.2, renderers/unreal/web_slice); worked from the Unreal thread, not by the remote web worker
+blocked_on: the owner's judgement of the web and Unreal pairs in PR 3385 (part d); parts a to c are merged
 needs_bake: false
 closed_at: null
 claimed_run: null
