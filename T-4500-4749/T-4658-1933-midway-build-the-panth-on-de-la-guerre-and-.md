@@ -1,7 +1,7 @@
 ---
 id: T-4658
 title: 1933 Midway: build the Panthéon de la Guerre and Battle of Gettysburg panorama buildings
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-26
 closed: null
-pr: null
+pr: 3367
 claimed_by: run 12/26/2026, 7:33:13 PM CT
 blocked_on: null
 needs_bake: false
