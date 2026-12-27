@@ -1,7 +1,7 @@
 ---
 id: T-4662
 title: 1893 fair audit — match Old Vienna and Terminal counters to the photographs and recover visitor services
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-27
 closed: null
-pr: null
+pr: 3388
 claimed_by: Chicago fairs visitor services 12/27/2026, 5:22:33 AM CT
 blocked_on: null
 needs_bake: false
