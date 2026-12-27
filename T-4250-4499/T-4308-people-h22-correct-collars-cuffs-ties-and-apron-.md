@@ -1,7 +1,7 @@
 ---
 id: T-4308
 title: People H22 — Correct collars, cuffs, ties and apron edges
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/27/2026, 7:43:45 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T13:43:45.809Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -155,3 +155,5 @@ Open: all of the above.
 #3397 (in #3398): smoother lapel facing shading, tie tucked under the waistcoat opening, Kate's bib no longer through the waistband, Mary's frills 47 → 20–22 mm past the strap, 1812 lace under the belt at rest (Node).
 
 Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. Mary's bib edges are clean. Still visible: a pale blotchy patch on John's lapel and a ragged shoulder outline when he turns (collars/john-turn-f03, f05); the 1812 soldier's lace through the crossbelts at the front; the belt ends square at the back (Kevin's decision on the wider re-lay still open).
+
+**Released 2026-12-27** (claim of run 12/27/2026, 7:43:45 AM CT): no reason given
