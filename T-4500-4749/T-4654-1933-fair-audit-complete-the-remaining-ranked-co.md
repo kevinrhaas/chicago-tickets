@@ -1,7 +1,7 @@
 ---
 id: T-4654
 title: 1933 fair audit — complete the remaining ranked comparisons and city approaches in T-4454 after the photo registrations
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: T-4454
 opened: 2026-12-26
-closed: null
+closed: 2026-12-26
 pr: 3366
 claimed_by: run 12/26/2026, 2:50:23 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-27T01:23:46Z
 claimed_run: null
 claimed_at: 2026-12-26T20:50:24.616Z
 decision: null
