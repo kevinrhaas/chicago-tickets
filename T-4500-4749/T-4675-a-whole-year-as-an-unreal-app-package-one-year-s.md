@@ -23,4 +23,13 @@ decision_answer: null
 
 A whole year as an Unreal app: package one year's tiles as a Mac app, walk it, and set the method for all seven scenes.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Kevin, 2026-12-27: "All years including 1933 and 1893 should also be deployed in unreal also"
+
+So far only 400 m blocks of a year have been packaged (Mac preview 0.2.0 is one). This ticket packages one whole year first.
+
+**Acceptance:**
+- One year's whole tile level is packaged as a Mac app from a commit whose checks passed, with a receipt and a checksum.
+- Tiles load and unload on a walk of at least 800 m with no hole in the ground and no stop at a tile edge. Frame time and memory are recorded.
+- The app's size is written down, with what it means for a download.
+- The written method covers all seven scenes: 1812, 1835, 1871, 1893, downtown 1893, 1904 and 1933. One bounded ticket is filed for the others.
+- Nothing goes to testers without Kevin's word for that app.
