@@ -23,4 +23,4 @@ decision_answer: null
 
 1893 visitor audit — admission, rolling chair dispatch and Libbey Glass sales.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Use period photographs and accounts to improve gate sales and collection, chair dispatch and the Libbey sales frontage. Keep approaches clear, test both detail levels and identify inferred equipment and layouts.

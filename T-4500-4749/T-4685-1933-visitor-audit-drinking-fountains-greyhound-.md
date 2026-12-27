@@ -23,4 +23,4 @@ decision_answer: null
 
 1933 visitor audit — drinking fountains, Greyhound transfers and lagoon boarding.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Compare drinking fixtures, Greyhound transfers and five lagoon stops to period evidence. Refine visible equipment and verify circulation and service in both detail levels. Identify estimated details.
