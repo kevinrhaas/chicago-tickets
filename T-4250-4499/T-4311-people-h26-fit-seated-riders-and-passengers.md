@@ -1,7 +1,7 @@
 ---
 id: T-4311
 title: People H26 — Fit seated riders and passengers
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/27/2026, 7:43:30 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T13:43:31.465Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -122,3 +122,5 @@ Open: the face first, then the panels and the edge line. Seat contact and the re
 #3394 (in #3398): a material is no longer confidence-patched twice, so the cab passenger's skin shader compiles; cushion press and rider drape copy materials with cloneChained(); buttoned lining and cab light; white rear-window line 28/272 → 0 sun positions (Node).
 
 Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. Mr. Glessner's face is now drawn from both sides (the worst fault from the MacBook check is gone). Still visible: a bright line along the window's lower edge in both frames, and flat grey panels behind him kerbside (riders/glessner-brougham-passenger-*), so the lining and line fixes don't show in the drawn scene.
+
+**Released 2026-12-27** (claim of run 12/27/2026, 7:43:30 AM CT): no reason given
