@@ -1,7 +1,7 @@
 ---
 id: T-4309
 title: People H24 — Differentiate wool, cotton, silk, felt and leather
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/26/2026, 8:54:51 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T02:54:52.569Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -125,3 +125,5 @@ Independent review · 2026-12-27 (people review run 52035194330 on dev with #336
 #3371 (in #3376): weave waves fade by screen rate (left past half a cycle a pixel 0.42 → 0), stripes tent-filtered, wool sheen .22 → .25; felt and silk hats turned right way out; hats and shoe toes smoothed (61–68° → 32–37° between faces).
 
 Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): NOT FIXED. Felt is fine. Still visible: moiré bands across wool, cotton and silk at 960x600 (materials/*), possibly partly the software renderer's filtering; trousers carry the boots' leather grain; silk's black yoke reads as holes.
+
+**Released 2026-12-26** (claim of run 12/26/2026, 8:54:51 PM CT): no reason given
