@@ -92,3 +92,5 @@ Independent review · 2026-12-26 (build-server pictures, run 51998593361, softwa
 - Word starts against an independent speech recogniser, 28,393 words: median 22 ms apart, 95% within 82 ms. This checks words, not lip closures, and is not a person's review: every file says `reviewed: false`.
 - Turning it on for unreviewed lines was the project coordinator's call, not an answer from the owner. Off switch: `?lips=loudness`, or `LIP_TIMING.on = false` in human-lip-timings.js.
 - Left: nine lines failed the builder's sound check and stay on loudness; a person listening and watching (T-4504).
+
+**2026-12-26:** Kevin watched the before and after clip of Mary Reynolds and said "Looks ok to me". The timed lips stay on. He saw that one clip; the other lines have not been listened to (T-4504).
