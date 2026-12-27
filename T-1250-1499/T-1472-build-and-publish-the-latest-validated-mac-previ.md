@@ -69,5 +69,6 @@ The newest checked version of the 1904 slice was built with one command, walked,
 **Limits**
 - Signed on this Mac only. It is not notarized, so macOS may block the first start (T-3957).
 - Not tried on a second Mac.
+- Found after publishing: the stone blocks and piles along the lake (544,379 triangles, drawn by the web only within 110 m) are missing, and one of four stretches of ties and rails has only its simple far shape. `export_web_slice.mjs` takes what the web shows from one standing place. The next app comes from the whole-year tiles (T-4675), which are being corrected for this.
 - It is one 400 m block of 1904. Whole years as apps are T-4675.
 - The failing case shown is a commit whose checks had not finished: the command refused it.
