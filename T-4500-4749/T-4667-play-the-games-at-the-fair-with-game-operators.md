@@ -23,4 +23,4 @@ decision_answer: null
 
 Play the games at the fair with game operators.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Give every documented game bay a visible operator, an aimable game played at the actual counter, a result, replay and an exit back to the walk. Support keyboard and touch, verify onscreen and in tests, and limit games to evidence-backed sites.
