@@ -23,4 +23,4 @@ decision_answer: null
 
 1933 fair visitor services, detail the Venetian Bridge counters and correct the Chrysler and Travel terrace starts.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Make the two guide-listed bridge trades visible in both detail settings. Document the inferred bays and test counter sightlines and passage. Correct the two recorded terrace displacements, regenerate affected data and verify the routes with the walker facing the walls and away.

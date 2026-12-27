@@ -23,4 +23,4 @@ decision_answer: null
 
 1893 fair visitor services, build the photographed orange cider and lemonade kiosk and check counter access.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Reconstruct a separate selectable kiosk with the two photographed drink panels, counter, glazed band, brackets and roof in both detail settings. Test both angled approaches and preserve the Terminal stand and mapped routes. Identify which details, date and location are inferred. Distinguish paid and free water services without assigning undocumented positions.
