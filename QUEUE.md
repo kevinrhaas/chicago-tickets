@@ -207,3 +207,4 @@ T-4331 — People H46 — Roll out and certify all four scenes
 # --- EPICS — owner promotion before implementation.
 T-4668 — Smooth branch and leaf transitions on Chicago trees and offer optional desktop high detail while retaining mobile models
 T-4669 — Downtown Chicago of 1893 in Unreal: export the whole scene as 200 m tiles and import it, counted against the web
+T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 m tiles and import it, counted against the web
