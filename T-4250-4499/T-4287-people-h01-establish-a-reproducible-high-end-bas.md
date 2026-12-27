@@ -1,7 +1,7 @@
 ---
 id: T-4287
 title: People H01 — Establish a reproducible high-end baseline
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: null
+claimed_by: Mac people check before round 11 12/27/2026, 5:30:38 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-27T11:30:39.965Z
 decision: null
 decision_answer: null
 ---
