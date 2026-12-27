@@ -1,7 +1,7 @@
 ---
 id: T-4666
 title: Unreal navigation, second slice: compass and inset map, route travel and pace, year and time, confidence view
-state: open
+state: blocked-tech
 epic: PIPELINE
 requested_by: loop
 seen: false
@@ -12,7 +12,7 @@ opened: 2026-12-27
 closed: null
 pr: null
 claimed_by: null
-blocked_on: null
+blocked_on: Unreal on the owner's Mac only (UE 5.8.2, renderers/unreal/web_slice); worked from the Unreal thread, not by the remote web worker
 needs_bake: false
 closed_at: null
 claimed_run: null
