@@ -50,10 +50,10 @@ The packaged 1904 Mac app walks from the Glessner House's front door, through th
 | Source | dev `069294d936ca57d71859278dcff5c6435ede224a`, built and walked by `build_latest_app.py` |
 | Slice | 1904, 200 m each way from (1410.12, -3218.01), 160 buildings with full-detail models |
 | Frame time, quiet M5 Max with 48 GB, 1600x900 | 9.6 ms mean, 16.0 ms at the 95th percentile, 18.8 ms at the 99th, 38.6 ms worst |
-| Lawn, fixed 30, 60, 120 and 240 frames a second | 12 of 12 crossings pass; the earlier app got stuck in 7 of 12 |
+| Lawn, fixed 30, 60, 120 and 240 frames a second | 12 of 12 crossings pass; the earlier app failed 7 of 12 |
 | Walls and coping | stop the walker where they did before; at the wall with vines, 2 cm closer |
 
-The film was made on the build of 05:41 from the pull request's own code, 25 minutes before it merged. The timings and the table are from the dev build.
+The film was made on the build of 05:41 from the pull request's own code. The timings and the table are from the dev build.
 
 **Known faults**
 - About 2 frames in 100 take longer than 16.7 ms, so it is not a perfectly steady 60 frames a second.
