@@ -1,7 +1,7 @@
 ---
 id: T-1475
 title: Port map navigation and place inspection to the Unreal preview
-state: review
+state: done
 epic: PIPELINE
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: T-1356
 opened: 2026-09-20
-closed: null
+closed: 2026-12-27
 pr: 3383
 claimed_by: null
 blocked_on: Qualified Unreal executor and approved runtime provenance contract; use T-1473 placement and T-1360 street receipts for navigation routes
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-27T09:27:31Z
 claimed_run: null
 claimed_at: null
 decision: null
