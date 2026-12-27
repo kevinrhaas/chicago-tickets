@@ -204,3 +204,4 @@ T-4331 — People H46 — Roll out and certify all four scenes
 
 # --- EPICS — owner promotion before implementation.
 T-4659 — 1893 fair visitor services, build the photographed orange cider and lemonade kiosk and check counter access
+T-4660 — 1933 fair visitor services, detail the Venetian Bridge counters and correct the Chrysler and Travel terrace starts
