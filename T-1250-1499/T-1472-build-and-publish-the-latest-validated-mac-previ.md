@@ -1,7 +1,7 @@
 ---
 id: T-1472
 title: Build and publish the latest validated Mac preview on demand
-state: blocked-tech
+state: review
 epic: PIPELINE
 requested_by: owner
 seen: false
@@ -10,12 +10,15 @@ legacy_id: null
 parent: T-1356
 opened: 2026-09-20
 closed: null
-pr: null
+pr: 3400
 claimed_by: null
 blocked_on: Qualified Apple Silicon Mac with licensed Unreal 5.8.2, Xcode, GPU test access and scoped GitHub release access; no eligible remote web runner exists
 needs_bake: false
 closed_at: null
 claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
 ---
 
 Owner request, 2026-09-20: after a round of updates, kick off a build using the latest best source and make it downloadable. Parent: T-1356. [Current manual process](../docs/unreal/BUILD-AND-RELEASE.md).
@@ -44,3 +47,27 @@ Owner request, 2026-09-20: after a round of updates, kick off a build using the 
 3. After an upload: a fresh download, checked against its checksum and opened.
 4. A person's look at the changed layers beside the web app; the receipt marks it as required.
 5. `test_build_latest_app.py` (22 tests) is not yet in `tools/check.sh`.
+
+## Completion note (PR 3400)
+
+The newest checked version of the 1904 slice was built with one command, walked, and published on 2026-12-27 as Mac preview 0.2.0, after Kevin's "Yes you can publish the app". People who have been let in download it with **Download for Mac** at https://chicago.polecat.live/4d/#early-access.
+
+### Before and after, the same two spots
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2f526ff0cc8b83b56564fec06ac46a0dc494e06b/evidence/unreal-2026-12-26/walk/1904-preview-0.2.0-before-after.jpg?raw=true" width="900" alt="Prairie Avenue and the Glessner stable, in the app of 00:40 and in preview 0.2.0">
+
+### Eight moments of a walk in the published copy, downloaded again
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2f526ff0cc8b83b56564fec06ac46a0dc494e06b/evidence/unreal-2026-12-26/walk/1904-preview-0.2.0-walk.jpg?raw=true" width="900" alt="Eight moments of the walk in preview 0.2.0">
+
+| The five points that were open | Now |
+|---|---|
+| The upload | `mac/0.2.0` in the private preview bucket, 1,532,946,148 bytes, from dev `069294d936ca57d71859278dcff5c6435ede224a` |
+| Send the tested ZIP | `publish_preview.mjs --zip --zip-sha256` sends it unchanged and refuses a file with another checksum (PR 3400) |
+| A fresh download | same checksum `83f7a851…`, signature intact after unpacking, full walk passed: 10 of 10 stops, 10.1 ms a frame on average, 16.5 ms at the 95th percentile, on a Mac busy with other work |
+| A person's look | Kevin looked at web and Unreal pictures of this block (T-3907): "They look good!" They were made before this build, not from it |
+| `test_build_latest_app.py` in the gate | in `tools/check.sh` since PR 3399 |
+
+**Limits**
+- Signed on this Mac only. It is not notarized, so macOS may block the first start (T-3957).
+- Not tried on a second Mac.
+- It is one 400 m block of 1904. Whole years as apps are T-4675.
+- The failing case shown is a commit whose checks had not finished: the command refused it.
