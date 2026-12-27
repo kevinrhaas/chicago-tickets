@@ -23,4 +23,4 @@ decision_answer: null
 
 1933 visitor audit — garden dining, ticket windows, fair medical care and public viewing.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Compare garden dining and admission counters with period images. Improve the visitor approach to the Infant Incubators, record on-site medical care separately from nearby hospitals, and check visibility and circulation. Identify uncertain placements.

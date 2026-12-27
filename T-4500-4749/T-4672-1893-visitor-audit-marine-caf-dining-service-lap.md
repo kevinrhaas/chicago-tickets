@@ -23,4 +23,4 @@ decision_answer: null
 
 1893 visitor audit — Marine Café dining service, Lapland seating and Children’s Building reception.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Compare the Marine Café service edge and Lapland seating to period photographs. Improve the Children’s Building visitor approach from the historical account, preserve circulation, test the changes and distinguish estimates from documented details.
