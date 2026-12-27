@@ -1,7 +1,7 @@
 ---
 id: T-4297
 title: People H11 — Make skin respond to light as skin
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/27/2026, 7:43:41 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T13:43:42.405Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -107,3 +107,5 @@ Open: both faults; approving several ages and complexions needs Kevin's eye.
 #3393 (in batch #3398, merged into dev): the cap edge under the hair is one colour (edge brightness p90 0.451 → 0.147 in Node); Isabella's neck lightness 1.31× → 1.08× the face.
 
 Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. The pale dotted hairline is still visible across Isabella's forehead in all three lights (skin/isabella-*), so the Node measure doesn't match the drawn scene. John's neck and face now match. The backlight shot still reads as front-lit.
+
+**Released 2026-12-27** (claim of run 12/27/2026, 7:43:41 AM CT): no reason given
