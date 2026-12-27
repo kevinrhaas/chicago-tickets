@@ -1,7 +1,7 @@
 ---
 id: T-3553
 title: Finish people's clothing: no breakthrough in motion, better collars and seats, the six-role wardrobe reviewed beside period photographs, coat tails that sway
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-11-12
 closed: null
 pr: null
-claimed_by: run 12/26/2026, 8:55:01 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T02:55:02.404Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -544,3 +544,5 @@ Independent review · 2026-12-27 (people review run 52035194330 on dev with #336
 #3370 (in #3376): a seated figure gets a seat drape; coat points inside the seat (John 456, Peck 790, private 516) → 0; back area seen up ~35%.
 
 Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): NOT FIXED. Seated, John's frock coat reads as a waist-length flap with thighs exposed, and Frances keeps her standing silhouette with the seat box beside her skirt (clothing/six-roles-seated). Phone and desktop shots in the real scenes aren't in the kit. Trouser patterns, the cartridge box and the shirt/blanket overlap need Blender.
+
+**Released 2026-12-26** (claim of run 12/26/2026, 8:55:01 PM CT): no reason given
