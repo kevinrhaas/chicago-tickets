@@ -1,7 +1,7 @@
 ---
 id: T-4309
 title: People H24 — Differentiate wool, cotton, silk, felt and leather
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/27/2026, 7:43:48 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T13:43:49.587Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -151,3 +151,5 @@ Open: the weave's size and strength; the slow-pan flicker test was not run.
 #3392 (in #3398): weave about half as coarse (wool wale 1.7 → 0.71 mm), lower relief and colour weight, three-plane lay; stripes run along sleeves and lapel roll lines; jet beads get a lit crown (Node: false bands 7.13% → 0.12%).
 
 Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. The five swatches now read as different cloths. Still visible: a pale mottled wash on the wool lapels and pinstripes that kink across them (materials/wool.jpg); the silk reads as plastic (materials/silk.jpg). No brass is in the kit.
+
+**Released 2026-12-27** (claim of run 12/27/2026, 7:43:48 AM CT): no reason given
