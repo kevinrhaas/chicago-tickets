@@ -203,8 +203,6 @@ T-4331 — People H46 — Roll out and certify all four scenes
 #     waits: Unreal on Windows: the owner's Epic account linked to GitHub (EpicGames org invite) or his Epic launcher sign-in on the build VM; Mac/Unreal thread
 # BLOCKED-TECH T-4666 (opened 2026-12-27, PIPELINE) — Unreal navigation, second slice: compass and inset map, route travel and pace, year and time, confidence view
 #     waits: Unreal on the owner's Mac only (UE 5.8.2, renderers/unreal/web_slice); worked from the Unreal thread, not by the remote web worker
-# BLOCKED-TECH T-3907 (opened 2026-11-30, RENDERING) — Make the Unreal Glessner block look better than the web: full-detail masters on Nanite, Lumen light and shade matched t…
-#     waits: the owner's judgement of the web and Unreal pairs in PR 3385 (part d); parts a to c are merged
 
 # --- EPICS — owner promotion before implementation.
 T-4668 — Smooth branch and leaf transitions on Chicago trees and offer optional desktop high detail while retaining mobile models
