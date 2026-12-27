@@ -1,0 +1,29 @@
+---
+id: T-4703
+title: Check which wall faces the sun for reflected light
+state: claimed
+epic: RENDERING
+requested_by: owner
+seen: false
+effort: S
+legacy_id: null
+parent: null
+opened: 2026-12-27
+closed: null
+pr: null
+claimed_by: Chicago 4D realism rollout 2026-12-27T23:09:57.598Z
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: 2026-12-27T23:09:57.598Z
+group: T-4700,T-4701,T-4702,T-4703
+decision: null
+decision_answer: null
+---
+
+Owner approved dev rollout of the street trials and a parallel round of improvements on 27 December 2026.
+
+**Acceptance**
+
+Keep backlit facades from falsely warming street shade. Compare lit and unlit cases and keep the probe texture budget.

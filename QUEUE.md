@@ -45,6 +45,10 @@ T-4695 — Soften Great Fire smoke intersections
 T-4696 — Bounce nearby facade color into street shade
 T-4697 — Vary daylight haze with distance and sun direction
 T-4698 — Share the work of avoiding other pedestrians
+T-4700 — Roll out street realism on eligible computers
+T-4701 — Give walkers room at multi-way crossings
+T-4702 — Recover road texture contrast without a repeating pattern
+T-4703 — Check which wall faces the sun for reflected light
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4504 — People review: check eleven merged people changes by eye and on devices
