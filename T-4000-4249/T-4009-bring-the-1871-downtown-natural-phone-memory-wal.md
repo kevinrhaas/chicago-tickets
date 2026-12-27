@@ -154,7 +154,7 @@ Prioritize the opening turn at E834 N−77. Separate temporary backing storage f
 
 [Citywide review](../evidence/1871-photo-review-2026-12-22/README.md)
 
-**1871 stays up on Kevin's iPhone, 27 December 2026.** After [PR 3368](https://github.com/kevinrhaas/chicago/pull/3368) and [PR 3381](https://github.com/kevinrhaas/chicago/pull/3381) reached the dev preview, Kevin wrote: "1871 did not crash for me on iPhone in chrome or safari". Five black-box logs from 25 to 27 December, four of them placed at or near the Water Tower or downtown, had each ended within the visit. How long he stayed was not recorded.
+**1871 stays up on Kevin's iPhone, 27 December 2026.** After [PR 3368](https://github.com/kevinrhaas/chicago/pull/3368) and [PR 3381](https://github.com/kevinrhaas/chicago/pull/3381) reached the dev preview, Kevin wrote: "1871 did not crash for me on iPhone in chrome or safari". Five black-box logs from 25 to 27 December, two downtown and three near the Water Tower, had each ended during the visit. How long he stayed was not recorded.
 
 What changed, on phones only:
 
