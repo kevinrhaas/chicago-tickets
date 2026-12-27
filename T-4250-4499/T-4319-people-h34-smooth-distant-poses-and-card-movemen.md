@@ -104,3 +104,17 @@ On a phone, unchanged by this work (far sitters there are still on the T-4504 li
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/7d5b57d6f8e77bfdbc5f736a36365507a8330a88/evidence/T-4319/phone.png?raw=true" width=700>
 
 **Not done here, moved to [T-4504](../T-4500-4749/T-4504-people-review-check-six-merged-people-changes-by.md):** the checks by eye and on devices, and the small leftovers. The acceptance boxes above are not ticked for those.
+
+## H34 Mac check · 2026-12-27 (before round 11)
+
+MacBook Pro M5 Max, Metal, headed Chromium 159, dev def443d47 (with #3376). [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/9df14781e112a031d3b7f4d2c303f858581d92c3/evidence/people-mac-2026-12-27).
+
+**The measured checks pass at 4K size; watching it move is still to do.** `REAL_GPU=1 qa_crowd_pan_follow.mjs`, 3840×2160 buffer, 300 frames each of pan and follow, on the check's own test ground, not in a town.
+
+- No freezes, no heading flips, no backwards or jumping strides, and every bundle and board drawn from 30 to 350 m. Far seated people stay seated at Full.
+- Crowd update cost p95 0.2 ms; the longest was 13.3 ms. Average height on screen was 92 px at 30 m, 58 at 50, 42 at 70 and 27 at 110.
+- Stills were looked at, not footage, and this Mac has no 4K display.
+
+![Pan and follow, cropped](https://github.com/kevinrhaas/chicago-evidence/blob/9df14781e112a031d3b7f4d2c303f858581d92c3/evidence/people-mac-2026-12-27/hardware/h34-pan-4k.jpg?raw=true)
+
+This ticket stays closed; what is left is on [T-4504](../T-4500-4749/T-4504-people-review-check-six-merged-people-changes-by.md).

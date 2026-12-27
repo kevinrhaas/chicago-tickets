@@ -89,3 +89,15 @@ Closed on Kevin's decision (2026-12-26, "Yes" to closing merged people tickets a
 No before and after pictures of this change were ever made: it was measured in Node only. They are on the list in T-4504.
 
 **Not done here, moved to [T-4504](../T-4500-4749/T-4504-people-review-check-six-merged-people-changes-by.md):** the checks by eye and on devices, and the small leftovers. The acceptance boxes above are not ticked for those.
+
+## H07 Mac check · 2026-12-27 (before round 11)
+
+MacBook Pro M5 Max, Metal, headed Chromium 159, dev def443d47 (with #3376). [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/9df14781e112a031d3b7f4d2c303f858581d92c3/evidence/people-mac-2026-12-27).
+
+**Prairie: close, one 62 s run. 1871: still far short.** This ticket stays closed; what is left is on [T-4504](../T-4500-4749/T-4504-people-review-check-six-merged-people-changes-by.md).
+
+- **Prairie 1904:** 239 person-seconds inside 20 m were ready, 1 coarse, 3 stand-in and 2 waiting. All six of those fell in the first 5 s. Everyone was first ready at 3 s; queue p95 was 9.
+- **1871 after the fire, Clark and Washington:** in seconds 20 to 40, 16.1 of about 41 people inside 20 m were whole figures at the requested detail, 39%. Another 2.6 were whole at a lower detail and 22.4 were still coarse. In the first 10 s it was 14%. The Node model said about 45%.
+- **Correction to the 24 December note above:** "0.3 whole street walkers against 14.3 coarse" was wrong. It read `crowd.sample()`, which lists only people still drawn by the crowd, so a walker drawn whole drops out of the count. `probe_roam_people_1871.mjs` now counts them properly, and its picture shows them.
+
+![1871 after the fire](https://github.com/kevinrhaas/chicago-evidence/blob/9df14781e112a031d3b7f4d2c303f858581d92c3/evidence/people-mac-2026-12-27/hardware/h07-1871.jpg?raw=true)

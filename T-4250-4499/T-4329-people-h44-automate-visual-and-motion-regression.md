@@ -107,3 +107,18 @@ Independent review · 2026-12-26 (build-server pictures, run 51998593361, softwa
 Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): Broom grip FIXED: both hands wrap the handle in all frames (finger/mary-sweep-hand-f00..f07, mary-sweep-left-hand). Only the grip was judged; the rest of the ticket's regression scope stays open.
 
 **Released 2026-12-26** (claim of run 12/26/2026, 2:19:36 PM CT): no reason given
+
+## H44 Mac check · 2026-12-27 (before round 11)
+
+MacBook Pro M5 Max, Metal, headed Chromium 159, dev def443d47 (with #3376). [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/9df14781e112a031d3b7f4d2c303f858581d92c3/evidence/people-mac-2026-12-27).
+
+**Not passed. The lockstep recorder does not repeat on Metal, and it now raises false alarms.**
+
+- **Three identical runs still differ.** The Glessner tour's stops 1 and 2 gave 35, 35 and 37 pose errors, then 18, 17 and 17. The counts are now close, but all the digests differ and no error falls on the same frame in all three. Some of this is a late start: run 3's stop 2 matches 17 of run 1's 18 errors when shifted by 6 frames. The rest is not explained.
+- **Every pose error is on someone outside the picture.** A fourth run also logged each person's `unseen` flag: 52 of 52 errors were on people off screen. #3363 poses them 15 times a second on purpose, so at 30 frames a second their toes and feet hold for a frame and then step 30 to 45°. Nobody can see it. The classifier needs to skip unseen people, or judge them at 15 a second.
+- **Passes:** the injected-defect test, the Node lockstep test and the CPU ratchet (18 walks at or under baseline). No page errors.
+- The recorder's own events repeated in kind each run and are worth a look: Minnie Flum and Mary Reynolds each flagged as inside something, Marie Annie Hoff turning 40° in one frame, and Minnie Flum popping out at about 31 m. They were not checked by eye or for being on screen.
+
+[Errors by run, with the off-screen flag](https://github.com/kevinrhaas/chicago-evidence/blob/9df14781e112a031d3b7f4d2c303f858581d92c3/evidence/people-mac-2026-12-27/hardware/h44-errors.json).
+
+Open: a repeatable start in the browser, and the unseen-people rule in the classifier.

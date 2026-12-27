@@ -162,3 +162,25 @@ Still open: a Mac browser re-run at the Fort to confirm the stall is gone on Met
 - Left: 3 ms p95 on the reference Mac. Looking straight at the whole Fort crowd costs what it did before.
 
 **Released 2026-12-26** (claim of people tickets thread (project-thread-hs9g9v) 12/26/2026, 2:54:42 PM CT): Unseen people posed 15 times a second merged into dev as chicago#3363; 3 ms on the Mac remains
+
+## H40 Mac check · 2026-12-27 (before round 11)
+
+MacBook Pro M5 Max, Metal, headed Chromium 159, dev def443d47 (with #3376). [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/9df14781e112a031d3b7f4d2c303f858581d92c3/evidence/people-mac-2026-12-27).
+
+**Fails.** People CPU p95 from `timingReport()` over 60 s, against 3 ms:
+
+| Route | Full | Ultra | 24 December, Full |
+|---|---|---|---|
+| Fort 1812 | 14.8 ms | 14.9 ms | 17.3 ms |
+| After the fire 1871 | 11.3 ms | 12.0 ms | 11.2 ms |
+| Prairie 1904 | 6.3 ms | 2.8 ms | 5.3 ms |
+| Lake at Canal 1835 | 0.1 ms | 0.1 ms | 0.1 ms |
+
+- **The Fort's skeleton pass did get cheaper:** 7.0 ms a frame on 24 December, 3.1 ms now. The Fort as a whole is still about five times over.
+- **1871 is a different problem.** Its skeleton pass is only 1.0 ms. In the first pass today most of its people time was variation (3.1 ms a frame) and preparation (1.4 ms).
+- **Passes:** no people frame reached 50 ms on any route. The longest was 38.2 ms.
+- Prairie at Ultra ran after Full in the same page, so its lower figure may only mean its people were already built.
+
+Flame graphs were not taken.
+
+Open: needs code.

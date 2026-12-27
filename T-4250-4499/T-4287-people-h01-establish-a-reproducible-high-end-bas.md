@@ -81,3 +81,20 @@ MacBook Pro M5 Max, Metal, Chromium 159, dev 40cb762c6. [Evidence and limits](ht
 **Fails.** One 60 s pass per route, 2560×1440 buffer at 120 Hz, fixed pacing. Submission interval p95 / p99 in ms, Full then Ultra: Prairie 17.0 / 25.0, 24.8 / 25.1; Lake at Canal 16.7 / 17.6, 16.8 / 17.6; Fort 50.0 / 58.3, 56.7 / 66.7; 1871 fire at the Court House 50.0 / 66.6, 50.0 / 58.4. No route meets 9 / 12.5. Only one pass each, since the target is missed by a wide margin.
 
 Open: needs faster frames (code), then three passes per route, a quiet machine and a 4K60 display.
+
+## H01 Mac check · 2026-12-27 (before round 11)
+
+MacBook Pro M5 Max, Metal, headed Chromium 159, dev def443d47 (with #3376). [Evidence and limits](https://github.com/kevinrhaas/chicago-evidence/tree/9df14781e112a031d3b7f4d2c303f858581d92c3/evidence/people-mac-2026-12-27).
+
+**Fails. No route meets 9 / 12.5 ms, and nothing has moved since 24 December.** One 60 s pass per route and setting on the 120 Hz built-in screen, 2560×1440 buffer, other heavy work on the Mac held back. Frame interval p95 / p99 in ms:
+
+| Route | Full | Ultra | 24 December, Full |
+|---|---|---|---|
+| Prairie 1904 | 17.2 / 25.0 | 17.1 / 25.0 | 17.0 / 25.0 |
+| Lake at Canal 1835 | 16.7 / 17.5 | 16.8 / 17.5 | 16.7 / 17.6 |
+| Fort 1812 | 50.0 / 58.4 | 58.3 / 66.7 | 50.0 / 58.3 |
+| After-fire Court House route 1871 | 50.1 / 66.8 | 50.1 / 66.6 | 50.0 / 66.6 |
+
+A first pass on an external 100 Hz screen also failed on every route. It is kept apart in the evidence, because 9 ms cannot be recorded at 100 Hz. Only one pass each, since the target is missed by a wide margin.
+
+Open: needs code, the Fort and 1871 first. 3840×2160 at 60 Hz needs a 4K display; this Mac has none.
