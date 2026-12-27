@@ -98,3 +98,10 @@ Independent review · 2026-12-26 (build-server pictures, run 51998593361, softwa
 Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. No running or duplicates seen. In the encounter John and Frances drift apart, she walks off and he tips his hat to the camera (encounter f06–f09); the 1871 groups are too far to read.
 
 **Released 2026-12-26** (claim of run 12/26/2026, 2:19:32 PM CT): no reason given
+
+
+## H37 progress · 2026-12-27 (round 10)
+
+#3369 (in #3376): a look no longer breaks up a two-person chat; they greet each other in turn and part one at a time. Widest turn from each other 127° → 3°; frames John faces the camera 884 → 0; greetings aimed at each other 26 of 26.
+
+Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): COULDN'T JUDGE overall. In the encounter the two now keep facing each other, not the camera, and she gestures (encounter f05, f08, f09); no frame shows the parting. Needs about 60 s of a household conversation, a queue and children, in two years.

@@ -118,3 +118,10 @@ Before and after, phone (390 wide, Light detail):
 Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. The five swatches now read differently. Still visible: moiré across the wool pinstripe and the silk, banding and flat faces on the felt crown, flat-faceted leather boot toes (materials/*).
 
 **Released 2026-12-26** (claim of run 12/26/2026, 2:19:25 PM CT): no reason given
+
+
+## H24 progress · 2026-12-27 (round 10)
+
+#3371 (in #3376): weave waves fade by screen rate (left past half a cycle a pixel 0.42 → 0), stripes tent-filtered, wool sheen .22 → .25; felt and silk hats turned right way out; hats and shoe toes smoothed (61–68° → 32–37° between faces).
+
+Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): NOT FIXED. Felt is fine. Still visible: moiré bands across wool, cotton and silk at 960x600 (materials/*), possibly partly the software renderer's filtering; trousers carry the boots' leather grain; silk's black yoke reads as holes.

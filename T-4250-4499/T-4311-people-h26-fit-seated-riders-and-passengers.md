@@ -86,3 +86,10 @@ Independent review · 2026-12-26 (build-server pictures, run 51998593361, softwa
 Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. Horseback riders sit and hold the reins. The brougham passenger now shows from the kerb side, against a flat pale panel with a hard lower edge; from the street side the window is still solid black (riders/glessner-brougham-passenger-streetside).
 
 **Released 2026-12-26** (claim of run 12/26/2026, 2:19:29 PM CT): no reason given
+
+
+## H26 progress · 2026-12-27 (round 10)
+
+#3373 (in #3376): the parked-coach timer no longer swaps the occupied brougham for its empty twin mid-visit; rear windows get outside-only glass. Sight lines through glass kerb 421/504, street 368/504.
+
+Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): NOT FIXED. The passenger is now visible from both sides and the riders sit and hold reins. Still visible: flat untextured grey slabs right behind him and a hard glass edge line past the window frame (riders/glessner-brougham-passenger-*). The 1904 horse floats above the road (a horse fault).

@@ -84,3 +84,10 @@ Independent review · 2026-12-26 (build-server pictures, run 51998593361, softwa
 Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. Irises are centred and move together left and right. Still visible: red light at the eye corner under backlight. The shots have 3 of 9 gaze targets and no fully closed blink, so lid closure can't be judged.
 
 **Released 2026-12-26** (claim of run 12/26/2026, 2:19:19 PM CT): no reason given
+
+
+## H12 progress · 2026-12-27 (round 10)
+
+#3372 (in #3376): same skin-light fix; all 35 blinking face rigs close (at most 0.092 mm between the lids).
+
+Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): NOT FIXED. Lids close fully and the irises move together. Still visible: a red-pink patch beside a stretched iris in the near eye in three-quarter (eyes/1m-gaze-left), irises barely drop on gaze down, a faint red tint at one outer corner (eyes/3m-open). 4 of 9 gaze targets are shot.

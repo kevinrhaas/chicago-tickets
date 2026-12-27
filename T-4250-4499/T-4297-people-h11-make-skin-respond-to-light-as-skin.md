@@ -76,3 +76,10 @@ Independent review · 2026-12-26 (build-server pictures, run 51998593361, softwa
 Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. Striping and blotches are gone from every face. Still visible: a hard dark cut-off from chin to ear under lamplight (skin/john-lamplight), a light diagonal band in daylight (skin/john-daylight), and a red glow at the far eye corner under backlight (skin/potawatomi_woman-backlight).
 
 **Released 2026-12-26** (claim of run 12/26/2026, 2:19:16 PM CT): no reason given
+
+
+## H11 progress · 2026-12-27 (round 10)
+
+#3372 (in batch #3376, merged into dev): one normal across the jaw's texture seam (split 8–24° → 0.01–0.03°); light through skin stopped in front of the ears (red pixels in backlit faces 129 → 0).
+
+Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): NOT FIXED. The hard jaw edge is gone. Still visible: a pale dotted line along Isabella's hairline in all three lights, and her neck and shoulders pinker than her face (skin/isabella-*). The backlight shot reads as front-lit, so ear glow can't be judged.

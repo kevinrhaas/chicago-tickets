@@ -537,3 +537,10 @@ Kevin, in a Lake Street shop in 1871: "he looks pretty white inside" and "i can 
 Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. Coat skirts and coat tails vanish when the six roles sit (clothing/six-roles-seated vs six-roles-side/back); strap poke-through on Kate. Desktop/phone before-and-after in the real scenes wasn't shot. Real trouser patterns, a modelled box and the exported shirt/blanket overlap need Blender.
 
 **Released 2026-12-26** (claim of run 12/26/2026, 2:19:39 PM CT): no reason given
+
+
+## clothing progress · 2026-12-27 (round 10)
+
+#3370 (in #3376): a seated figure gets a seat drape; coat points inside the seat (John 456, Peck 790, private 516) → 0; back area seen up ~35%.
+
+Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): NOT FIXED. Seated, John's frock coat reads as a waist-length flap with thighs exposed, and Frances keeps her standing silhouette with the seat box beside her skirt (clothing/six-roles-seated). Phone and desktop shots in the real scenes aren't in the kit. Trouser patterns, the cartridge box and the shirt/blanket overlap need Blender.

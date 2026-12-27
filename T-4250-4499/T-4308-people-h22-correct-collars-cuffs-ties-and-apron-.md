@@ -120,3 +120,10 @@ Independent review · 2026-12-26 (build-server pictures, run 51998593361, softwa
 Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. Mary's bib frill stands off the left shoulder (collars/mary-apron-bib-three-quarter); dark specks poke through Kate's straps (kate-apron-bib-front); John's collar edge is jagged at the neck (john-turn-f02, f04); the 1812 crossbelt ends stick out at the waist.
 
 **Released 2026-12-26** (claim of run 12/26/2026, 2:19:22 PM CT): no reason given
+
+
+## H22 progress · 2026-12-27 (round 10)
+
+#3375 (in #3376): collar edge reads only points near the neck (346 points drawn down → 0); Kate's straps follow the dress on five lines (2.1 → 0.3 mm); Mary's frills built 4 mm out instead of 12. The 1812 crossbelt ends need a coordinated fix (sign error in fairOuterSteps moves every carried trim).
+
+Independent review · 2026-12-27 (people review run 52060776579 on dev with #3376): NOT FIXED. Still visible: John's blotchy lapels, a tie cut off square and torn-looking shoulder creases (collars/john-turn-f00, f06); a jagged doubled edge where Kate's bib meets the skirt; Mary's frills still flare past the shoulders from the front; the soldier's lace shows through the crossbelt and its ends stop square.
