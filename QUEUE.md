@@ -49,6 +49,9 @@ T-4700 — Roll out street realism on eligible computers
 T-4701 — Give walkers room at multi-way crossings
 T-4702 — Recover road texture contrast without a repeating pattern
 T-4703 — Check which wall faces the sun for reflected light
+T-4704 — Give wet streets more convincing puddle reflections
+T-4705 — Give the sunlit crown of a tree depth and variation
+T-4706 — Give close faces more lifelike light and material response
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4504 — People review: check eleven merged people changes by eye and on devices

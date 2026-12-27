@@ -1,0 +1,29 @@
+---
+id: T-4705
+title: Give the sunlit crown of a tree depth and variation
+state: claimed
+epic: RENDERING
+requested_by: owner
+seen: false
+effort: S
+legacy_id: null
+parent: null
+opened: 2026-12-27
+closed: null
+pr: null
+claimed_by: Chicago street detail 2026-12-27T23:23:57.367Z
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: 2026-12-27T23:23:57.367Z
+group: T-4704,T-4705,T-4706
+decision: null
+decision_answer: null
+---
+
+Owner requested the next realism improvements in parallel with matched before-and-after comparisons and merge to dev when green.
+
+**Acceptance**
+
+Improve how light reads through a tree without changing species or planting. Show a matched view of the same real tree template and check the cheaper path. Include a reproducible check. Document the limits of controlled tests.
