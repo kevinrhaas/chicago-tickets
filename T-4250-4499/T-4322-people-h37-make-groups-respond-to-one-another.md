@@ -1,7 +1,7 @@
 ---
 id: T-4322
 title: People H37 — Make groups respond to one another
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/26/2026, 2:19:32 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-26T20:19:33.014Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -96,3 +96,5 @@ Independent review · 2026-12-26 (build-server pictures, run 51998593361, softwa
 #3359 (in #3361): a push no longer reads as a run; tools follow spacing moves; LOD-swap feet fixed. Dev's #3360 keeps a walking crowd figure in place.
 
 Independent review · 2026-12-27 (people review run 52035194330 on dev with #3361): NOT FIXED. No running or duplicates seen. In the encounter John and Frances drift apart, she walks off and he tips his hat to the camera (encounter f06–f09); the 1871 groups are too far to read.
+
+**Released 2026-12-26** (claim of run 12/26/2026, 2:19:32 PM CT): no reason given
