@@ -115,3 +115,10 @@ MacBook Pro M5 Max, headed Chromium 159, Metal, dev def443d47 (with #3376). [Evi
 Open: the face first, then the panels and the edge line. Seat contact and the reins were not measured here.
 
 **Released 2026-12-27** (claim of Mac people check before round 11 12/27/2026, 5:12:39 AM CT): Mac check done 2026-12-27: named faults confirmed or cleared in the note; fixes are for round 11
+
+
+## H26 progress · 2026-12-27 (round 11)
+
+#3394 (in #3398): a material is no longer confidence-patched twice, so the cab passenger's skin shader compiles; cushion press and rider drape copy materials with cloneChained(); buttoned lining and cab light; white rear-window line 28/272 → 0 sun positions (Node).
+
+Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. Mr. Glessner's face is now drawn from both sides (the worst fault from the MacBook check is gone). Still visible: a bright line along the window's lower edge in both frames, and flat grey panels behind him kerbside (riders/glessner-brougham-passenger-*), so the lining and line fixes don't show in the drawn scene.

@@ -100,3 +100,10 @@ MacBook Pro M5 Max, headed Chromium 159, Metal, dev def443d47 (with #3376). [Evi
 Open: both faults; approving several ages and complexions needs Kevin's eye.
 
 **Released 2026-12-27** (claim of Mac people check before round 11 12/27/2026, 5:12:39 AM CT): Mac check done 2026-12-27: named faults confirmed or cleared in the note; fixes are for round 11
+
+
+## H11 progress · 2026-12-27 (round 11)
+
+#3393 (in batch #3398, merged into dev): the cap edge under the hair is one colour (edge brightness p90 0.451 → 0.147 in Node); Isabella's neck lightness 1.31× → 1.08× the face.
+
+Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. The pale dotted hairline is still visible across Isabella's forehead in all three lights (skin/isabella-*), so the Node measure doesn't match the drawn scene. John's neck and face now match. The backlight shot still reads as front-lit.

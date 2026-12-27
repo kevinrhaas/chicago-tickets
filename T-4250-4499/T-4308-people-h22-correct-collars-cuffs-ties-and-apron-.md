@@ -148,3 +148,10 @@ MacBook Pro M5 Max, headed Chromium 159, Metal, dev def443d47 (with #3376). [Evi
 Open: all of the above.
 
 **Released 2026-12-27** (claim of Mac people check before round 11 12/27/2026, 5:12:39 AM CT): Mac check done 2026-12-27: named faults confirmed or cleared in the note; fixes are for round 11
+
+
+## H22 progress · 2026-12-27 (round 11)
+
+#3397 (in #3398): smoother lapel facing shading, tie tucked under the waistcoat opening, Kate's bib no longer through the waistband, Mary's frills 47 → 20–22 mm past the strap, 1812 lace under the belt at rest (Node).
+
+Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. Mary's bib edges are clean. Still visible: a pale blotchy patch on John's lapel and a ragged shoulder outline when he turns (collars/john-turn-f03, f05); the 1812 soldier's lace through the crossbelts at the front; the belt ends square at the back (Kevin's decision on the wider re-lay still open).

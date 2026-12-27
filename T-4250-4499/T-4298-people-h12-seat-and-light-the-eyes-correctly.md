@@ -110,3 +110,10 @@ MacBook Pro M5 Max, headed Chromium 159, Metal, dev def443d47 (with #3376). [Evi
 Open: both faults; five of the nine gaze targets still have no picture.
 
 **Released 2026-12-27** (claim of Mac people check before round 11 12/27/2026, 5:12:39 AM CT): Mac check done 2026-12-27: named faults confirmed or cleared in the note; fixes are for round 11
+
+
+## H12 progress · 2026-12-27 (round 11)
+
+#3393 (in #3398): eye-socket lining no longer painted red (red pixels 166 → 0 in Node); a downward glance turns the eyes 6° → 25.6° with the upper lid following.
+
+Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. The eyes now move together and drop on the downward look, and the lids close fully. Still visible: a pink-red patch at the near eye's inner corner in three-quarter (eyes/1m-gaze-left) and upper lids covering half the iris at 3 m with no pupil or catchlight (eyes/3m-open).

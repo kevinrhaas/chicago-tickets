@@ -129,3 +129,10 @@ MacBook Pro M5 Max, headed Chromium 159, Metal, dev def443d47 (with #3376). [Evi
 Open: the Fields' spacing, the queue, children at play, and the towns not watched.
 
 **Released 2026-12-27** (claim of Mac people check before round 11 12/27/2026, 5:12:39 AM CT): Mac check done 2026-12-27: named faults confirmed or cleared in the note; fixes are for round 11
+
+
+## H37 progress · 2026-12-27 (round 11)
+
+#3391 (in #3398): each household walk gets its own lane (1904 pairs under 0.6 m 2,205 → 0; the Fields' closest 0.01 → 0.90 m); the 1933 gate queues serve and close up (Node).
+
+Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. The Fields now stand apart, face each other and take turns gesturing (encounter f07–f09). Still visible: an 1871 State Street couple walking with bodies overlapping, a pack of look-alike walkers in step, and two walkers looking at the camera (groups/state-street-sunday-1871-*). No queue, household or children appear in the kit.

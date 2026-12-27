@@ -560,3 +560,10 @@ MacBook Pro M5 Max, headed Chromium 159, Metal, dev def443d47 (with #3376). [Evi
 Open: the seated coat. Trouser patterns, the cartridge box and the shirt and blanket overlap still need Blender.
 
 **Released 2026-12-27** (claim of Mac people check before round 11 12/27/2026, 5:12:39 AM CT): Mac check done 2026-12-27: named faults confirmed or cleared in the note; fixes are for round 11
+
+
+## clothing progress · 2026-12-27 (round 11)
+
+#3395 (in #3398): seated coat and skirt laps lowered onto the thighs (John 49 → 5 mm above the thigh, 100% covered, in Node).
+
+Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. Seated, the coat tails and John's frock-coat skirt still disappear, leaving small flaps at the hips (clothing/six-roles-seated), so the Node lap measure doesn't match the drawn pose. Trouser patterns, the cartridge box and the shirt/blanket overlap need Blender.
