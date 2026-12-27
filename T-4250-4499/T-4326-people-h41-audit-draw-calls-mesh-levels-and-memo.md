@@ -1,7 +1,7 @@
 ---
 id: T-4326
 title: People H41 — Audit draw calls, mesh levels and memory
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/27/2026, 12:17:59 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T18:18:00.006Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -105,3 +105,5 @@ Thin the shirts and leave the trousers: seated, the trousers move too far. LOD3 
 The work: a new admitted recipe for `human_garment_retention.py` (its four outputs are pinned by digest with browser receipts), and a seated picture of each man.
 
 Still left after that: a real phone.
+
+**Released 2026-12-27** (claim of run 12/27/2026, 12:17:59 PM CT): Blender trials done: both are feasible; weights and the driver/Bardwell shirt rebuild are left

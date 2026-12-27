@@ -1,7 +1,7 @@
 ---
 id: T-4306
 title: People H20 — Improve shoulders, wrists and weight-bearing joints
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/27/2026, 12:17:55 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T18:17:56.693Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -131,3 +131,5 @@ How far skin edges stretch, now and after relaxing the weights 20 times (1.0 is 
 Measured on the exported skin alone, without the browser's joint passes, so the drawn gain will differ. The folded elbow crease was not tried.
 
 The work: relax the weights in the shared body, export every figure's skin at four levels, carry the same weights to clothes that copy the skin's, re-measure `fixture.measure.json`, and check the browser's joint passes again. It touches every body, so it wants its own PR with no other people work open. `tools/human_graft_garments.py` (T-3553) replaces garments only; it does not replace a body.
+
+**Released 2026-12-27** (claim of run 12/27/2026, 12:17:55 PM CT): Blender trials done: both are feasible; weights and the driver/Bardwell shirt rebuild are left
