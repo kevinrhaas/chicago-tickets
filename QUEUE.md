@@ -151,7 +151,6 @@ T-4326 — People H41 — Audit draw calls, mesh levels and memory
 # Faces, speech and hair
 T-4297 — People H11 — Make skin respond to light as skin
 T-4298 — People H12 — Seat and light the eyes correctly
-T-4301 — People H15 — Drive lips from timed sounds
 # Body, hands, costume materials and transitions
 T-4306 — People H20 — Improve shoulders, wrists and weight-bearing joints
 T-4308 — People H22 — Correct collars, cuffs, ties and apron edges
@@ -163,9 +162,7 @@ T-4330 — People H45 — Prove one complete street encounter
 T-3553 — Finish people's clothing: no breakthrough in motion, better collars and seats, the six-role wardrobe reviewed beside period photographs, coat tails that sway
 T-4311 — People H26 — Fit seated riders and passengers
 # Terrain, tasks, distant movement and interactions
-T-4315 — People H30 — Plant feet independently on real ground
 T-4320 — People H35 — Anticipate other people and transport
-T-4321 — People H36 — Stage entrances and exits continuously
 # Temporal quality and performance under load
 # Groups, weather and final certification
 T-4322 — People H37 — Make groups respond to one another

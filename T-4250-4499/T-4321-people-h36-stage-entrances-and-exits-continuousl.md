@@ -1,7 +1,7 @@
 ---
 id: T-4321
 title: People H36 — Stage entrances and exits continuously
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-26
 pr: 3363
 claimed_by: people tickets thread (project-thread-hs9g9v) 12/26/2026, 2:54:39 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-27T02:07:17Z
 claimed_run: null
 claimed_at: 2026-12-26T20:54:40.349Z
 decision: null
