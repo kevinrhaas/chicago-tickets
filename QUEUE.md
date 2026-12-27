@@ -205,6 +205,4 @@ T-4331 — People H46 — Roll out and certify all four scenes
 #     waits: Unreal on the owner's Mac only (UE 5.8.2, renderers/unreal/web_slice); worked from the Unreal thread, not by the remote web worker
 
 # --- EPICS — owner promotion before implementation.
-T-4664 — 1893 fair visitor services — parcel checks, information, rescue and pier access
-T-4665 — 1933 fair visitor services — public information, telephone access and Midway game counters
 T-4667 — Play the games at the fair with game operators
