@@ -593,3 +593,5 @@ Left:
 - https://github.com/kevinrhaas/chicago/pull/3409 also moves the cartridge box, in the same lines of `human-regulars.js`. Its new lift was tuned on the old box, so look at it again on this one.
 
 This run did not hold the ticket's claim, so it leaves the claim with round 12.
+
+**For round 12's batch, 2026-12-27:** https://github.com/kevinrhaas/chicago/pull/3414 now conflicts with dev in two files after this merge. `changelog.d/T-3553.json`: both sides add it, so keep both sets of items. `human-regulars.js`: the box-hanging lines; keep the new box's handling with the batch's belt-end lift, then look at the box in a picture.
