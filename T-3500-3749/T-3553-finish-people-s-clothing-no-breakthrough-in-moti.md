@@ -1,7 +1,7 @@
 ---
 id: T-3553
 title: Finish people's clothing: no breakthrough in motion, better collars and seats, the six-role wardrobe reviewed beside period photographs, coat tails that sway
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-11-12
 closed: null
 pr: null
-claimed_by: run 12/27/2026, 7:43:52 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T13:43:53.012Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -567,3 +567,5 @@ Open: the seated coat. Trouser patterns, the cartridge box and the shirt and bla
 #3395 (in #3398): seated coat and skirt laps lowered onto the thighs (John 49 → 5 mm above the thigh, 100% covered, in Node).
 
 Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. Seated, the coat tails and John's frock-coat skirt still disappear, leaving small flaps at the hips (clothing/six-roles-seated), so the Node lap measure doesn't match the drawn pose. Trouser patterns, the cartridge box and the shirt/blanket overlap need Blender.
+
+**Released 2026-12-27** (claim of run 12/27/2026, 7:43:52 AM CT): no reason given
