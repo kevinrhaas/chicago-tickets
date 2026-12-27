@@ -1,7 +1,7 @@
 ---
 id: T-4504
 title: People review: check eleven merged people changes by eye and on devices
-state: open
+state: claimed
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-21
 closed: null
 pr: null
-claimed_by: null
+claimed_by: Mac people check before round 11 12/27/2026, 5:30:48 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-27T11:30:49.454Z
 decision: null
 decision_answer: null
 ---
