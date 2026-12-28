@@ -154,6 +154,7 @@ T-4326 — People H41 — Audit draw calls, mesh levels and memory
 T-4297 — People H11 — Make skin respond to light as skin
 T-4722 — People H11 follow-up: pale dotted line along Isabella's hairline and a light band across the forehead
 T-4723 — People H11 follow-up: backlit faces read as front-lit, with no rim or ear glow
+T-4724 — People H11 follow-up: Isabella's neck and shoulders pinker than her face
 T-4298 — People H12 — Seat and light the eyes correctly
 # Body, hands, costume materials and transitions
 T-4306 — People H20 — Improve shoulders, wrists and weight-bearing joints
