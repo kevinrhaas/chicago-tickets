@@ -177,6 +177,7 @@ T-4330 — People H45 — Prove one complete street encounter
 T-3553 — Finish people's clothing: no breakthrough in motion, better collars and seats, the six-role wardrobe reviewed beside period photographs, coat tails that sway
 T-4311 — People H26 — Fit seated riders and passengers
 T-4735 — People H26 follow-up: recheck seat contact, stirrups, reins and the side-saddle habit on riders in motion
+T-4736 — People H26 follow-up: brougham from inside: corners, lining and clear glass
 # Terrain, tasks, distant movement and interactions
 T-4320 — People H35 — Anticipate other people and transport
 # Temporal quality and performance under load
