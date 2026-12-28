@@ -165,6 +165,7 @@ T-4727 — People H22 follow-up: nick at John Glessner's armhole and a ragged sh
 T-4728 — People H22 follow-up: Mary's apron strap frill corner stands out past her shoulder from the front
 T-4729 — People H22 follow-up: 1812 crossbelts ragged at the shoulder and ending square at the waist and back
 T-4730 — People H22 follow-up: confirm Kate's bib-to-skirt join, her strap ends, and John's tie on pictures
+T-4731 — People H22 follow-up: add bow ties, ascots, wing and turned-down collars and diagonal tie stripes
 T-4309 — People H24 — Differentiate wool, cotton, silk, felt and leather
 # Handoffs, lighting, regression tests and the Prairie encounter
 T-4329 — People H44 — Automate visual and motion regression checks
