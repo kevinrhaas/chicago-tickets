@@ -1,7 +1,7 @@
 ---
 id: T-4308
 title: People H22 — Correct collars, cuffs, ties and apron edges
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/27/2026, 9:03:29 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-28T03:03:29.911Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -173,3 +173,5 @@ Independent review · 2026-12-27 (people review run 52173947603, batch #3414 bef
 #3428 (in #3436, merged into dev 240545c744): lapel facing normals from the poses, shoulder seams stop at the armhole, a narrower frill over the shoulder (human-pits.js, human-trim.js).
 
 Independent review · 2026-12-28 (people review run 52230681633 on the batch before two take-backs; recheck run 52249944322 on the merged head): NOT FIXED. The pale patch on Mr. Glessner's lapel is gone (collars/john-turn-*). Still visible: the nick at the armhole and the frill corner.
+
+**Released 2026-12-28** (claim of run 12/27/2026, 9:03:29 PM CT): no reason given
