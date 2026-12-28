@@ -1,7 +1,7 @@
 ---
 id: T-3911
 title: A Linux x86-64 Unreal build runner for Pixel Streaming on the Stage 2 L4: Google Cloud build VM, engine from source, cooked Linux build staged in chicago-stream
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-30
-closed: null
+closed: 2026-12-28
 pr: 3377
 claimed_by: run 12/28/2026, 1:25:46 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-28T08:46:47Z
 claimed_run: null
 claimed_at: 2026-12-28T07:25:47.346Z
 decision: null
