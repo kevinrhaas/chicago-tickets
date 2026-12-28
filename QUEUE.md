@@ -218,3 +218,4 @@ T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Mid
 T-4716 — 1893 visitor audit — postal counter, Public Comfort telephone and fire hose equipment
 T-4717 — 1933 visitor audit — children’s reading room, picnic lawn and restricted fair bank
 T-4718 — People: seated women on 1933 fair benches, knees and hands break through their skirts (owner iPad, dev, 2026-12-28)
+T-4719 — 1933 fair walks: a second walk surface shows through the paving as you walk (owner iPad, dev, 2026-12-28)
