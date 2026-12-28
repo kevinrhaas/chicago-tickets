@@ -167,6 +167,7 @@ T-4729 — People H22 follow-up: 1812 crossbelts ragged at the shoulder and endi
 T-4730 — People H22 follow-up: confirm Kate's bib-to-skirt join, her strap ends, and John's tie on pictures
 T-4731 — People H22 follow-up: add bow ties, ascots, wing and turned-down collars and diagonal tie stripes
 T-4309 — People H24 — Differentiate wool, cotton, silk, felt and leather
+T-4732 — People H24 follow-up: pinstripes jog at the lapel notch; new sleeve seam sits a little low
 # Handoffs, lighting, regression tests and the Prairie encounter
 T-4329 — People H44 — Automate visual and motion regression checks
 T-4330 — People H45 — Prove one complete street encounter
