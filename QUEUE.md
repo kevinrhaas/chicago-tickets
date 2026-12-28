@@ -162,6 +162,7 @@ T-4726 — People H12 follow-up: check all nine gaze targets at 1 m and 3 m, tea
 T-4306 — People H20 — Improve shoulders, wrists and weight-bearing joints
 T-4308 — People H22 — Correct collars, cuffs, ties and apron edges
 T-4727 — People H22 follow-up: nick at John Glessner's armhole and a ragged shoulder outline when he turns
+T-4728 — People H22 follow-up: Mary's apron strap frill corner stands out past her shoulder from the front
 T-4309 — People H24 — Differentiate wool, cotton, silk, felt and leather
 # Handoffs, lighting, regression tests and the Prairie encounter
 T-4329 — People H44 — Automate visual and motion regression checks
