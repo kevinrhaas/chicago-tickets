@@ -1,7 +1,7 @@
 ---
 id: T-4311
 title: People H26 — Fit seated riders and passengers
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/27/2026, 12:15:11 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T18:15:14.120Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -131,3 +131,5 @@ Independent review · 2026-12-27 (people review run 52130575776 on dev with #339
 #3413 (in #3414, merged into dev 85fb79edcb): the brougham's lining is left out of the Interact use outline, which drew the bright line along each window's lower edge. Clear cab glass is in cab-door.js but off by default (cab_inside.clear_glass): it added an orange reflection band over the street-side lights.
 
 Independent review · 2026-12-27 (people review run 52173947603, batch #3414 before two take-backs; recheck run 52185195268 on the batch head): NOT FIXED. The bright window line is fixed. The flat grey behind Mr. Glessner is a house front seen through the far window and is unchanged. The recheck still shows a white edge on the seat back on the street side (riders/glessner-brougham-passenger-streetside); its cause is not confirmed.
+
+**Released 2026-12-27** (claim of run 12/27/2026, 12:15:11 PM CT): no reason given
