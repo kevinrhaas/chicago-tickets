@@ -151,22 +151,18 @@ T-4288 — People H02 — Build a reference and review set
 T-4325 — People H40 — Reduce animation stalls on busy streets
 T-4326 — People H41 — Audit draw calls, mesh levels and memory
 # Faces, speech and hair
-T-4297 — People H11 — Make skin respond to light as skin
 T-4722 — People H11 follow-up: pale dotted line along Isabella's hairline and a light band across the forehead
 T-4723 — People H11 follow-up: backlit faces read as front-lit, with no rim or ear glow
 T-4724 — People H11 follow-up: Isabella's neck and shoulders pinker than her face
-T-4298 — People H12 — Seat and light the eyes correctly
 T-4725 — People H12 follow-up: at 3 m upper lids cover 40-50% of the eye, no catchlight, iris reads as a slot
 T-4726 — People H12 follow-up: check all nine gaze targets at 1 m and 3 m, tear line, shaded pupils, moving catchlights
 # Body, hands, costume materials and transitions
 T-4306 — People H20 — Improve shoulders, wrists and weight-bearing joints
-T-4308 — People H22 — Correct collars, cuffs, ties and apron edges
 T-4727 — People H22 follow-up: nick at John Glessner's armhole and a ragged shoulder outline when he turns
 T-4728 — People H22 follow-up: Mary's apron strap frill corner stands out past her shoulder from the front
 T-4729 — People H22 follow-up: 1812 crossbelts ragged at the shoulder and ending square at the waist and back
 T-4730 — People H22 follow-up: confirm Kate's bib-to-skirt join, her strap ends, and John's tie on pictures
 T-4731 — People H22 follow-up: add bow ties, ascots, wing and turned-down collars and diagonal tie stripes
-T-4309 — People H24 — Differentiate wool, cotton, silk, felt and leather
 T-4732 — People H24 follow-up: pinstripes jog at the lapel notch; new sleeve seam sits a little low
 T-4733 — People H24 follow-up: two-reviewer swatch test under moving light and slow-pan flicker on a real GPU
 T-4734 — People H24 follow-up: low-poly boots and shoes, dust greying black boots and silk hat, narrow silk rule
@@ -182,7 +178,6 @@ T-4746 — People H23 follow-up: re-review the six catalogue roles beside dated 
 T-4747 — People H23 follow-up: Potawatomi breechcloth and leggings, sleeve trim, 1835 women's garments (P10)
 T-4748 — People H23 follow-up: desktop and phone before/after pairs in the real scenes, and phone memory
 T-4749 — People H23 follow-up: 1812 battle: other warriors unpainted; signal and magazine cannons have no gun
-T-4311 — People H26 — Fit seated riders and passengers
 T-4735 — People H26 follow-up: recheck seat contact, stirrups, reins and the side-saddle habit on riders in motion
 T-4736 — People H26 follow-up: brougham from inside: corners, lining and clear glass
 T-4737 — People H26 follow-up: riders are never drawn mounting or dismounting
@@ -192,7 +187,6 @@ T-4739 — People H26 follow-up: the 1904 ridden horse floats above the road
 T-4320 — People H35 — Anticipate other people and transport
 # Temporal quality and performance under load
 # Groups, weather and final certification
-T-4322 — People H37 — Make groups respond to one another
 T-4740 — People H37 follow-up: look-alike walkers in a pack and an overlapping couple on 1871 State Street
 T-4741 — People H37 follow-up: staring can't be judged because the State Street camera sits inside a building
 T-4742 — People H37 follow-up: 60 s reviews of children at play, queue being served, 1835/1871 door talk and parties

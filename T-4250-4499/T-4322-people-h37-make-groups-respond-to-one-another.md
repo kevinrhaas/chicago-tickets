@@ -1,7 +1,7 @@
 ---
 id: T-4322
 title: People H37 — Make groups respond to one another
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-15
-closed: null
+closed: 2026-12-28
 pr: 3436
 claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-28T08:58:39Z
 claimed_run: null
 claimed_at: null
 decision: null
