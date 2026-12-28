@@ -1,7 +1,7 @@
 ---
 id: T-4711
 title: 1893 fair visitor audit — terminal waiting room, public telegraph counters and rescue equipment
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-27
 closed: null
-pr: null
+pr: 3438
 claimed_by: Fair visitor equipment 12/27/2026, 11:17:33 PM CT
 blocked_on: null
 needs_bake: false
