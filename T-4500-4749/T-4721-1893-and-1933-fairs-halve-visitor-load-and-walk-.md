@@ -1,7 +1,7 @@
 ---
 id: T-4721
 title: 1893 and 1933 fairs: halve visitor load and walk in loose parties with varied courses and spacing
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-28
 closed: null
-pr: null
+pr: 3445
 claimed_by: run 12/28/2026, 8:42:47 AM CT
 blocked_on: null
 needs_bake: false
