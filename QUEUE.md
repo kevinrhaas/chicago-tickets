@@ -30,9 +30,6 @@
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 # Owner, 2026-12-12 (thread "List unfinished leftovers from past work": "file all these tickets ... put them in queue and start working them in parallel"): T-4163, T-4164, the speed and memory leftovers.
 
-T-4708 — Give tree bark depth at walking distance
-T-4709 — Break up repeating highlights on the 1871 river
-T-4710 — Give the sky more natural light and depth
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4504 — People review: check eleven merged people changes by eye and on devices
@@ -214,6 +211,4 @@ T-4669 — Downtown Chicago of 1893 in Unreal: export the whole scene as 200 m t
 T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 m tiles and import it, counted against the web
 T-4675 — A whole year as an Unreal app: package one year's tiles as a Mac app, walk it, and set the method for all seven scenes
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
-T-4711 — 1893 fair visitor audit — terminal waiting room, public telegraph counters and rescue equipment
-T-4712 — 1933 fair visitor audit — chair hire, public telephones and street fire protection
 T-3911 — A Linux x86-64 Unreal build runner for Pixel Streaming on the Stage 2 L4: Google Cloud build VM, engine from source, cooked Linux build staged in chicago-stream
