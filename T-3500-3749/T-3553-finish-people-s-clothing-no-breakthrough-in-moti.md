@@ -1,7 +1,7 @@
 ---
 id: T-3553
 title: Finish people's clothing: no breakthrough in motion, better collars and seats, the six-role wardrobe reviewed beside period photographs, coat tails that sway
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-11-12
 closed: null
 pr: null
-claimed_by: run 12/27/2026, 12:15:46 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T18:15:46.695Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -602,3 +602,5 @@ This run did not hold the ticket's claim, so it leaves the claim with round 12.
 #3404 (in #3414, merged into dev 85fb79edcb): the seated drape reaches less (0.31 to 0.28) and lies pressed flat; points standing past the seat back edge: John 58 to 16, Frances 70 to 10, Mary 59 to 16, Peck 125 to 16. The trousers, cartridge box and shirt and blanket overlap are with the Blender session on Kevin's MacBook (#3403 is in dev; tools/test_human_fit_layers.mjs still fails on dev for potawatomi_woman_1812, calico shirt through the blanket).
 
 Independent review · 2026-12-27 (people review run 52173947603, batch #3414 before two take-backs; recheck run 52185195268 on the batch head): NOT FIXED. The coat tails and John's skirt now sit as seated, with no hip flaps. Frances's front silhouette still shows.
+
+**Released 2026-12-27** (claim of run 12/27/2026, 12:15:46 PM CT): no reason given
