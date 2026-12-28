@@ -214,3 +214,4 @@ T-4675 — A whole year as an Unreal app: package one year's tiles as a Mac app,
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
 T-4719 — 1933 fair walks: a second walk surface shows through the paving as you walk (owner iPad, dev, 2026-12-28)
 T-4720 — 1933 fair walks: other ground surfaces still flip against the walks (bridge feet, flower beds, pageant apron, rail track bed, south-side sidewalks)
+T-4721 — 1893 and 1933 fairs: halve visitor load and walk in loose parties with varied courses and spacing
