@@ -217,3 +217,4 @@ T-4675 — A whole year as an Unreal app: package one year's tiles as a Mac app,
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
 T-4716 — 1893 visitor audit — postal counter, Public Comfort telephone and fire hose equipment
 T-4717 — 1933 visitor audit — children’s reading room, picnic lawn and restricted fair bank
+T-4718 — People: seated women on 1933 fair benches, knees and hands break through their skirts (owner iPad, dev, 2026-12-28)
