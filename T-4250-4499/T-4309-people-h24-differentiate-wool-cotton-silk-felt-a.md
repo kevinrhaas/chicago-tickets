@@ -162,3 +162,10 @@ Independent review · 2026-12-27 (people review run 52130575776 on dev with #339
 Independent review · 2026-12-27 (people review run 52173947603, batch #3414 before two take-backs; recheck run 52185195268 on the batch head): NOT FIXED. The wool wash is fixed. Stripe kinks still show; the silk still reads as plastic; brass does not read as metal. The swatches are still distinct.
 
 **Released 2026-12-27** (claim of run 12/27/2026, 12:15:30 PM CT): no reason given
+
+
+## H24 progress · 2026-12-28 (round 13)
+
+#3429 (in #3436, merged into dev 240545c744): dress-silk sheen, domed metal buttons, a seam where a patterned sleeve meets the body (fabric.js); Charles coat admission re-pinned.
+
+Independent review · 2026-12-28 (people review run 52230681633 on the batch before two take-backs; recheck run 52249944322 on the merged head): NOT FIXED. Silk no longer reads as plastic and brass reads as metal (materials/silk*, brass-r13-close-*). The new sleeve seam on the pinstripe reads as a real set-in seam, a little low. Still visible: the stripe jog at the lapel notch.

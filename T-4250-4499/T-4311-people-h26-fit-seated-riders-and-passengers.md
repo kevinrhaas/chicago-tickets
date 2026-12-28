@@ -133,3 +133,10 @@ Independent review · 2026-12-27 (people review run 52130575776 on dev with #339
 Independent review · 2026-12-27 (people review run 52173947603, batch #3414 before two take-backs; recheck run 52185195268 on the batch head): NOT FIXED. The bright window line is fixed. The flat grey behind Mr. Glessner is a house front seen through the far window and is unchanged. The recheck still shows a white edge on the seat back on the street side (riders/glessner-brougham-passenger-streetside); its cause is not confirmed.
 
 **Released 2026-12-27** (claim of run 12/27/2026, 12:15:11 PM CT): no reason given
+
+
+## H26 progress · 2026-12-28 (round 13)
+
+#3427 (in #3436, merged into dev 240545c744): the Interact use outline leaves the brougham's seat upholstery alone (cab-door.js no_outline_of), which drew the white edge on the seat back.
+
+Independent review · 2026-12-28 (people review run 52230681633 on the batch before two take-backs; recheck run 52249944322 on the merged head): the white seat-back edge is gone (riders/glessner-brougham-passenger-streetside); window glass no hazier than dev. The grey behind Mr. Glessner is the stone house front seen through the far window and is correct as drawn. Left open until the whole ticket's riders are rechecked together; a Matrix4.fromArray error in the passenger shot's log (frames still drawn) needs a look.

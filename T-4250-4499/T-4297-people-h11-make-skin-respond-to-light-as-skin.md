@@ -118,3 +118,10 @@ Independent review · 2026-12-27 (people review run 52130575776 on dev with #339
 Independent review · 2026-12-27 (people review run 52173947603, batch #3414 before two take-backs; recheck run 52185195268 on the batch head): NOT FIXED. The hairline, the forehead band and the backlight still look as before.
 
 **Released 2026-12-27** (claim of run 12/27/2026, 12:15:24 PM CT): no reason given
+
+
+## H11 progress · 2026-12-28 (round 13)
+
+#3433 (in #3436, merged into dev 240545c744): a child's solid hair cap gets a smoother outline (CAP_EDGE bias), and skin lit from behind glows at its silhouette (BACK_FUZZ rim), human-skin.js; Node test test_skin_eye_hair_r13.mjs.
+
+Independent review · 2026-12-28 (people review run 52230681633 on the batch before two take-backs; recheck run 52249944322 on the merged head): NOT FIXED. The hairline row, the band across the forehead and the backlit look still read as before on the pictures (hair/*, skin/*).

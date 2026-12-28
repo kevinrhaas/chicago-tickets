@@ -128,3 +128,10 @@ Independent review · 2026-12-27 (people review run 52130575776 on dev with #339
 Independent review · 2026-12-27 (people review run 52173947603, batch #3414 before two take-backs; recheck run 52185195268 on the batch head): NOT FIXED. The pink eye corner is fixed. At 3 m the lids still cover 40 to 50 % of the eye (half a pupil now shows, still no catchlight), and the iris still reads as a slot. The checks that must hold still hold.
 
 **Released 2026-12-27** (claim of run 12/27/2026, 12:15:20 PM CT): no reason given
+
+
+## H12 progress · 2026-12-28 (round 13)
+
+#3433's eye change (lids open further at 3 m glancing down, head pitch catching the glance, human-life.js) was taken back in #3436 before merge: on the batch pictures it tipped heads down (hair/peck-walk-*, eyes/3m-open). Nothing for H12 is in dev from this round.
+
+Independent review · 2026-12-28 (people review run 52230681633 on the batch before two take-backs; recheck run 52249944322 on the merged head): NOT FIXED. Lids at 3 m, the catchlight and the narrow downward iris are as in round 12 (eyes/*).

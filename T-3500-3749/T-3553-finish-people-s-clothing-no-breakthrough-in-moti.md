@@ -604,3 +604,10 @@ This run did not hold the ticket's claim, so it leaves the claim with round 12.
 Independent review · 2026-12-27 (people review run 52173947603, batch #3414 before two take-backs; recheck run 52185195268 on the batch head): NOT FIXED. The coat tails and John's skirt now sit as seated, with no hip flaps. Frances's front silhouette still shows.
 
 **Released 2026-12-27** (claim of run 12/27/2026, 12:15:46 PM CT): no reason given
+
+
+## Progress · 2026-12-28 (round 13)
+
+#3435 (in #3436, merged into dev 240545c744): heels tucked inside pattern-cut trouser legs through the town's gait and ankle range (human-pits.js), with gate qa_human_heel_hems.mjs.
+
+Independent review · 2026-12-28 (people review run 52230681633 on the batch before two take-backs; recheck run 52249944322 on the merged head): NOT FIXED. The 1812 private's heels stay inside his hems in most frames; small nicks remain at heels-walk-f05. Still visible: Peck's heel line, his strap patch and Frances's seated front.

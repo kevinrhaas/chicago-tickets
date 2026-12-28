@@ -147,3 +147,10 @@ Independent review · 2026-12-27 (people review run 52130575776 on dev with #339
 Independent review · 2026-12-27 (people review run 52173947603, batch #3414 before two take-backs; recheck run 52185195268 on the batch head): NOT FIXED. The overlap and the staring can't be told from the pictures; the look-alike pack still shows. The queue forms a line well and the encounter holds.
 
 **Released 2026-12-27** (claim of run 12/27/2026, 12:15:17 PM CT): no reason given
+
+
+## H37 progress · 2026-12-28 (round 13)
+
+#3434's town-1871.js part (in #3436, merged into dev 240545c744): 1871 walk ends that ran past a block spread before its corner instead of piling at it (Node: corner pile gone). Its crowd.js part (same-way strangers keep behind one another) was taken back before merge: on the batch pictures it held the 1904 household walk out of view.
+
+Independent review · 2026-12-28 (people review run 52230681633 on the batch before two take-backs; recheck run 52249944322 on the merged head): NOT FIXED. A knot of look-alike walkers and overlap still show on 1871 State Street (groups/state-street-*); staring can't be judged because the state-street-passing-1871 camera sits inside a building.
