@@ -179,6 +179,7 @@ T-4743 — People H23 follow-up: Frances Glessner keeps her standing front silho
 T-4744 — People H23 follow-up: Peck's heel line and white strap sliver; small nicks at the 1812 private's heel
 T-4745 — People H23 follow-up: Potawatomi woman's calico shirt still through her blanket in the fit-layer test
 T-4746 — People H23 follow-up: re-review the six catalogue roles beside dated plates, front, side, back and seated
+T-4747 — People H23 follow-up: Potawatomi breechcloth and leggings, sleeve trim, 1835 women's garments (P10)
 T-4311 — People H26 — Fit seated riders and passengers
 T-4735 — People H26 follow-up: recheck seat contact, stirrups, reins and the side-saddle habit on riders in motion
 T-4736 — People H26 follow-up: brougham from inside: corners, lining and clear glass
