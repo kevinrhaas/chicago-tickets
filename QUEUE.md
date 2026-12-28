@@ -156,6 +156,7 @@ T-4722 — People H11 follow-up: pale dotted line along Isabella's hairline and 
 T-4723 — People H11 follow-up: backlit faces read as front-lit, with no rim or ear glow
 T-4724 — People H11 follow-up: Isabella's neck and shoulders pinker than her face
 T-4298 — People H12 — Seat and light the eyes correctly
+T-4725 — People H12 follow-up: at 3 m upper lids cover 40-50% of the eye, no catchlight, iris reads as a slot
 # Body, hands, costume materials and transitions
 T-4306 — People H20 — Improve shoulders, wrists and weight-bearing joints
 T-4308 — People H22 — Correct collars, cuffs, ties and apron edges
