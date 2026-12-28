@@ -1,7 +1,7 @@
 ---
 id: T-4718
 title: People: seated women on 1933 fair benches, knees and hands break through their skirts (owner iPad, dev, 2026-12-28)
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-28
 closed: null
-pr: null
+pr: 3443
 claimed_by: run 12/28/2026, 5:39:06 AM CT
 blocked_on: null
 needs_bake: false
