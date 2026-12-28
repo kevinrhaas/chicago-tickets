@@ -215,6 +215,5 @@ T-4669 — Downtown Chicago of 1893 in Unreal: export the whole scene as 200 m t
 T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 m tiles and import it, counted against the web
 T-4675 — A whole year as an Unreal app: package one year's tiles as a Mac app, walk it, and set the method for all seven scenes
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
-T-4718 — People: seated women on 1933 fair benches, knees and hands break through their skirts (owner iPad, dev, 2026-12-28)
 T-4719 — 1933 fair walks: a second walk surface shows through the paving as you walk (owner iPad, dev, 2026-12-28)
 T-4720 — 1933 fair walks: other ground surfaces still flip against the walks (bridge feet, flower beds, pageant apron, rail track bed, south-side sidewalks)
