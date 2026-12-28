@@ -55,7 +55,6 @@ T-4706 — Give close faces more lifelike light and material response
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4504 — People review: check eleven merged people changes by eye and on devices
-T-4686 — 1835's board roofs are drawn black on the web: boards run the shingles' shader
 T-4699 — Carry the ground plants of 1835 and 1812 into the whole Unreal years
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 

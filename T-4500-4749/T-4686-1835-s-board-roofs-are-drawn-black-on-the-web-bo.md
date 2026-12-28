@@ -1,7 +1,7 @@
 ---
 id: T-4686
 title: 1835's board roofs are drawn black on the web: boards run the shingles' shader
-state: review
+state: done
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-27
-closed: null
+closed: 2026-12-27
 pr: 3419
 claimed_by: run 12/27/2026, 4:13:56 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-28T00:03:24Z
 claimed_run: null
 claimed_at: 2026-12-27T22:13:57.006Z
 decision: null
