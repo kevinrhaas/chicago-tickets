@@ -28,9 +28,6 @@
 # Owner, 2026-11-05 re-rank: dev's red content-build smoke and the phone's shadow-caster cut, moved up from 8b's foot and band 7.
 # Owner, 2026-12-11 (thread "Cut low-end PC memory and 1871 load time": "Yes"): T-4107, T-4009, T-4010 up from the queue's foot, T-4107 first; the 1871 low-end load time and freezes folded into T-4107.
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
-T-4679 — Cluster nearby gaslights on 1871 architecture at night
-T-4680 — Filter distant brick and shingle highlights in Chicago 1835
-T-4681 — Vary carriage varnish with wear on Prairie Avenue
 # Owner, 2026-12-12 (thread "List unfinished leftovers from past work": "file all these tickets ... put them in queue and start working them in parallel"): T-4163, T-4164, the speed and memory leftovers.
 
 T-4687 — Make worn board grain and highlights agree

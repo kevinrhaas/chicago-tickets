@@ -1,7 +1,7 @@
 ---
 id: T-4680
 title: Filter distant brick and shingle highlights in Chicago 1835
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-27
-closed: null
+closed: 2026-12-27
 pr: 3407
 claimed_by: Chicago materials and lamps review 12/27/2026, 2:08:37 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-28T01:33:23Z
 claimed_run: null
 claimed_at: 2026-12-27T20:08:41.154Z
 decision: null
