@@ -1,7 +1,7 @@
 ---
 id: T-3553
 title: Finish people's clothing: no breakthrough in motion, better collars and seats, the six-role wardrobe reviewed beside period photographs, coat tails that sway
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-11-12
-closed: null
+closed: 2026-12-28
 pr: 3436
 claimed_by: null
 blocked_on: null
 needs_bake: true
-closed_at: null
+closed_at: 2026-12-28T08:58:39Z
 claimed_run: null
 claimed_at: null
 decision: null

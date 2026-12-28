@@ -170,7 +170,6 @@ T-4734 — People H24 follow-up: low-poly boots and shoes, dust greying black bo
 T-4329 — People H44 — Automate visual and motion regression checks
 T-4330 — People H45 — Prove one complete street encounter
 # Extend the approved approach to the wider cast
-T-3553 — Finish people's clothing: no breakthrough in motion, better collars and seats, the six-role wardrobe reviewed beside period photographs, coat tails that sway
 T-4743 — People H23 follow-up: Frances Glessner keeps her standing front silhouette when seated
 T-4744 — People H23 follow-up: Peck's heel line and white strap sliver; small nicks at the 1812 private's heel
 T-4745 — People H23 follow-up: Potawatomi woman's calico shirt still through her blanket in the fit-layer test
