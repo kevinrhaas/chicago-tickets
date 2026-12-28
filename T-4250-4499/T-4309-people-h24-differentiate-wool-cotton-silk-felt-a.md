@@ -1,7 +1,7 @@
 ---
 id: T-4309
 title: People H24 — Differentiate wool, cotton, silk, felt and leather
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/27/2026, 12:15:30 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-27T18:15:31.442Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -160,3 +160,5 @@ Independent review · 2026-12-27 (people review run 52130575776 on dev with #339
 #3405 (in #3414, merged into dev 85fb79edcb): a sack coat's lapel facing drawn in its coat's wool; the stripe lay runs on across the lapel notch. The silk highlight's tint and drawn-out lobe were taken back after the pictures (SILK_LOOK tint 0, along and athwart 1): they drew Mrs. Armour's silk with stronger streaks and Mr. Glessner's black lapel as a broad pale wash. The recheck run shows both gone.
 
 Independent review · 2026-12-27 (people review run 52173947603, batch #3414 before two take-backs; recheck run 52185195268 on the batch head): NOT FIXED. The wool wash is fixed. Stripe kinks still show; the silk still reads as plastic; brass does not read as metal. The swatches are still distinct.
+
+**Released 2026-12-27** (claim of run 12/27/2026, 12:15:30 PM CT): no reason given
