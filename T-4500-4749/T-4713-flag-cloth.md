@@ -1,7 +1,7 @@
 ---
 id: T-4713
 title: Make flags drape and flutter with the wind
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,17 +9,17 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-28
-closed: null
+closed: 2026-12-28
 pr: 3440
 claimed_by: Chicago street light and motion 2026-12-28T11:32:37.749Z
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-28T14:28:10Z
 claimed_run: null
 claimed_at: 2026-12-28T11:32:37.749Z
-group: T-4713,T-4714,T-4715
 decision: null
 decision_answer: null
+group: T-4713,T-4714,T-4715
 ---
 
 Owner requested the next realism improvements in parallel, matched comparisons and a merge into dev when green.
