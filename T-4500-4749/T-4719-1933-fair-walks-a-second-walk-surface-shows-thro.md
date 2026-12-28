@@ -1,7 +1,7 @@
 ---
 id: T-4719
 title: 1933 fair walks: a second walk surface shows through the paving as you walk (owner iPad, dev, 2026-12-28)
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: run 12/28/2026, 5:39:12 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-28T11:39:12.890Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -32,3 +32,4 @@ decision_answer: null
 - Node: lanes showing through Leif Eriksen 8229 → 0 m²; apron 49 → 0 m²; all fair-walk flips 728 → 679 m² (gate 700). 1933 phone memory unchanged.
 - Pictures: build server runs 52292516081 (fix) and 52292570034 (dev before). Independent reviewer: the locomotive walk is clean tan in every frame, the apron still drawn: fixed. On Leif Eriksen the reviewer saw the grey lanes now drawn over the tan everywhere, ending in a hard diagonal edge near the viewer; my own look at the same frames is that this is the lanes' real edge, drawn steadily where the buses run, with no flicker frame to frame. The owner should judge whether the grey lane surface itself is right.
 
+**Released 2026-12-28** (claim of run 12/28/2026, 5:39:12 AM CT): no reason given
