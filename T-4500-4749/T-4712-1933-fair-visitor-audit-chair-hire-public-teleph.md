@@ -23,4 +23,4 @@ decision_answer: null
 
 1933 fair visitor audit — chair hire, public telephones and street fire protection.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Use period views and period accounts to model chair hire, telephone and fire safety equipment. Verify placement evidence, viewing and walking clearance in Full and Light. Identify estimated fittings and unresolved locations.

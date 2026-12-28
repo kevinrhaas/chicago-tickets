@@ -23,4 +23,4 @@ decision_answer: null
 
 1893 fair visitor audit — terminal waiting room, public telegraph counters and rescue equipment.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Use period views and dated sources to improve public comfort at Terminal Station, the Western Union filing service and visible water rescue equipment. Check sightlines, access and both detail levels. Record uncertainty about layouts, operations and locations.
