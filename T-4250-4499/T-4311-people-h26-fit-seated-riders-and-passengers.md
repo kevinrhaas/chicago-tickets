@@ -1,7 +1,7 @@
 ---
 id: T-4311
 title: People H26 — Fit seated riders and passengers
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/27/2026, 9:03:35 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: true
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-28T03:03:36.390Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -140,3 +140,5 @@ Independent review · 2026-12-27 (people review run 52173947603, batch #3414 bef
 #3427 (in #3436, merged into dev 240545c744): the Interact use outline leaves the brougham's seat upholstery alone (cab-door.js no_outline_of), which drew the white edge on the seat back.
 
 Independent review · 2026-12-28 (people review run 52230681633 on the batch before two take-backs; recheck run 52249944322 on the merged head): the white seat-back edge is gone (riders/glessner-brougham-passenger-streetside); window glass no hazier than dev. The grey behind Mr. Glessner is the stone house front seen through the far window and is correct as drawn. Left open until the whole ticket's riders are rechecked together; a Matrix4.fromArray error in the passenger shot's log (frames still drawn) needs a look.
+
+**Released 2026-12-28** (claim of run 12/27/2026, 9:03:35 PM CT): no reason given
