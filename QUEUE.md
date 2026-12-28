@@ -186,6 +186,7 @@ T-4320 — People H35 — Anticipate other people and transport
 # Temporal quality and performance under load
 # Groups, weather and final certification
 T-4322 — People H37 — Make groups respond to one another
+T-4740 — People H37 follow-up: look-alike walkers in a pack and an overlapping couple on 1871 State Street
 T-4331 — People H46 — Roll out and certify all four scenes
 
 # --- 8D. PERIOD CARRIAGES AND WAGONS — the Glessner carriage ride first (owner, 2026-11-09), then the photographic vehicles (epic T-2791)
