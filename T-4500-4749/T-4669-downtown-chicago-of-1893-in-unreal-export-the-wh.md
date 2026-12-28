@@ -34,3 +34,13 @@ Kevin, 2026-12-27: "All years including 1933 and 1893 should also be deployed in
 - What moves on the web (rides, wheels, boats, trains, fountains) stands still in one stated position. People and animals are left out, and listed as missing.
 
 **Not included:** the packaged app (T-4675), people, animals and motion.
+
+## Progress, 2026-12-27 (PR 3430)
+
+**Done:** the whole scene is exported as 200 m tiles for 8 July 1893 and imported into its own level. Counted against the web's records and code: 18 kinds, 8,333,548 triangles, no unexplained difference. The walk passed 4 of 4 stops (243 m). 10.9 ms a frame standing, 9.6 ms walking, 7,954 MB at the peak.
+
+**Missing:** a second import that changes nothing is not proven. The street and shaded brick are lighter and warmer than on the web. 73 people are left out.
+
+Frame times: editor binary, 1920x1080, not a packaged app.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/4e7525d23a7d619c847f921e6239b56298193e63/evidence/unreal-2026-12-26/years-fairs-2026-12-27/downtown.jpg?raw=true" width="900" alt="Downtown 1893: web on the left, Unreal on the right">

@@ -34,3 +34,13 @@ Kevin, 2026-12-27: "All years including 1933 and 1893 should also be deployed in
 - What moves on the web (rides, wheels, boats, trains, fountains) stands still in one stated position. People and animals are left out, and listed as missing.
 
 **Not included:** the packaged app (T-4675), people, animals and motion.
+
+## Progress, 2026-12-27 (PR 3430)
+
+**Done:** the whole fair is exported (406 tiles) and imported into its own level. Counted against the web: 95,658,348 triangles, no unexplained difference; 172 of 172 fair buildings are whole as the web draws them. The walk passed 8 of 8 stops (186 m), before the last surface update. 18.0 ms a frame standing, 16.9 ms walking, 8,812 MB at the peak, with one background process of the Mac running.
+
+**Missing:** flower pots, beds and climbing plants stand in both their near and their far form, and 22 pots and 12 beds have only the far one; the count did not catch it. Doors, blinds and cornices of the plain houses need a new import. The paving has no joints. The Sky Ride's distant cables look dashed. A second unchanged import was not tested. The scene keeps the web's clock (Central daylight time), while the scene file says local mean solar time. People and animals are left out, among them 14 greyhound drivers and riders, 35 alligators and 2 chair attendants.
+
+Frame times: editor binary, 1920x1080, not a packaged app.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/c0043baa9137e5c8329e0c2894ae6a6f94a0975c/evidence/unreal-2026-12-26/years-fairs-2026-12-27/1933-fair.jpg?raw=true" width="900" alt="The 1933 fair: web on the left, Unreal on the right. The orange ornament is a flaw of the picture tool; in the scene it is red">
