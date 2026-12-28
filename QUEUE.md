@@ -215,3 +215,4 @@ T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 
 T-4675 — A whole year as an Unreal app: package one year's tiles as a Mac app, walk it, and set the method for all seven scenes
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
 T-4711 — 1893 fair visitor audit — terminal waiting room, public telegraph counters and rescue equipment
+T-4712 — 1933 fair visitor audit — chair hire, public telephones and street fire protection
