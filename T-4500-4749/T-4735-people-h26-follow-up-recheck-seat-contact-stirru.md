@@ -23,4 +23,9 @@ decision_answer: null
 
 People H26 follow-up: recheck seat contact, stirrups, reins and the side-saddle habit on riders in motion.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Split out of T-4311 (owner, 2026-12-28: "move leftover faults to new tickets so finished work can close").
+
+#3349 (round 8, on Kevin's 'riders should not sink into saddles') pressed riders onto the saddle and soles onto the treads in Node (saddles -0.3 to +4.6 mm; soles within 3.5 mm), and #3169 covered the side-saddle thigh at LOD2 in Node.
+Round 8 review could not judge (riders drawn standing still); the Mac check of 12/27 did not measure seat contact or reins; round 13 left this open 'until the whole ticket's riders are rechecked together'.
+
+**Acceptance:** side views at saddle height through walk, trot and canter, on build-server and Mac pictures, show hips on the saddle (within 15 mm), soles on the treads, hands closed on the reins, and the habit covering the legs at the phone level.

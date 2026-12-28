@@ -137,3 +137,17 @@ Independent review · 2026-12-27 (people review run 52173947603, batch #3414 bef
 Independent review · 2026-12-28 (people review run 52230681633 on the batch before two take-backs; recheck run 52249944322 on the merged head): NOT FIXED. Lids at 3 m, the catchlight and the narrow downward iris are as in round 12 (eyes/*).
 
 **Released 2026-12-28** (claim of run 12/27/2026, 9:03:25 PM CT): no reason given
+
+## Split and close · 2026-12-28
+
+Owner, 2026-12-28: "move leftover faults to new tickets so finished work can close." This ticket closes on the part fixed and confirmed on drawn pictures; everything still wrong moved to its own ticket.
+
+Fixed and confirmed on pictures:
+- Irises not moving together / not centred when looking sideways (#3357, #3361; H12 progress round 9: review run 52035194330, 'Irises are centred and move together left and right')
+- Lids not closing fully in a blink (#3372, #3376; H12 progress round 10 (review 52060776579 'Lids close fully') and round 11 (review 52130575776 'the lids close fully'))
+- Eyes barely drop on a downward look (#3393, #3398; H12 progress round 11: review run 52130575776, 'the eyes now move together and drop on the downward look')
+- Red/pink wedge at the near eye's inner corner in three-quarter view (#3411, #3414; H12 progress round 12: review run 52173947603 / recheck 52185195268, 'The pink eye corner is fixed')
+
+Moved to new tickets:
+- T-4725: People H12 follow-up: at 3 m upper lids cover 40-50% of the eye, no catchlight, iris reads as a slot
+- T-4726: People H12 follow-up: check all nine gaze targets at 1 m and 3 m, tear line, shaded pupils, moving catchlights

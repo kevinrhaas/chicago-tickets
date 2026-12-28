@@ -23,4 +23,10 @@ decision_answer: null
 
 People H22 follow-up: nick at John Glessner's armhole and a ragged shoulder outline when he turns.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Split out of T-4308 (owner, 2026-12-28: "move leftover faults to new tickets so finished work can close").
+
+Seen in reviews rounds 10-13 (collars/john-turn-f00, f03, f05, f06) and confirmed real in the Mac check of 12/27 (shoulder and armhole seams look torn on a turn).
+Tried: #3409 cut seam edges 437 -> 103; #3428 stopped the shoulder seams at the armhole; the nick at the armhole is still listed in round 13.
+Also open from Node: his far-side neck clips up to 2.5 mm on a wide left turn (round 8); recheck the collar edge at the neck that looked jagged in round 9 (john-turn-f02, f04).
+
+**Acceptance:** collars/john-turn-* frames and a Mac Metal render through a wide turn show a smooth shoulder outline and no nick at the armhole.

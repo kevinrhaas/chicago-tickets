@@ -171,3 +171,19 @@ Independent review · 2026-12-27 (people review run 52173947603, batch #3414 bef
 Independent review · 2026-12-28 (people review run 52230681633 on the batch before two take-backs; recheck run 52249944322 on the merged head): NOT FIXED. Silk no longer reads as plastic and brass reads as metal (materials/silk*, brass-r13-close-*). The new sleeve seam on the pinstripe reads as a real set-in seam, a little low. Still visible: the stripe jog at the lapel notch.
 
 **Released 2026-12-28** (claim of run 12/27/2026, 9:03:32 PM CT): no reason given
+
+## Split and close · 2026-12-28
+
+Owner, 2026-12-28: "move leftover faults to new tickets so finished work can close." This ticket closes on the part fixed and confirmed on drawn pictures; everything still wrong moved to its own ticket.
+
+Fixed and confirmed on pictures:
+- Five swatches (wool, cotton, silk, felt, leather) not reading as different cloths (#3392, #3398; H24 progress round 11: review run 52130575776, 'The five swatches now read as different cloths'; round 12 'The swatches are still distinct')
+- Banding and flat faces on the felt crown (#3371, #3376; H24 progress round 10: review run 52060776579, 'Felt is fine')
+- Pale mottled wash on the wool lapels (#3405, #3414; H24 progress round 12: review run 52173947603 / recheck 52185195268, 'The wool wash is fixed')
+- Silk reading as plastic; brass buttons not reading as metal (#3429, #3436; H24 progress round 13: review run 52230681633 / recheck 52249944322, 'Silk no longer reads as plastic and brass reads as metal')
+- Wavy weave bands on wool, cotton and silk (weave too coarse) (#3392, #3398; Mac 12/27 confirmed the bands; round 11 review no longer lists bands and calls the swatches distinct (implicit, not stated outright))
+
+Moved to new tickets:
+- T-4732: People H24 follow-up: pinstripes jog at the lapel notch; new sleeve seam sits a little low
+- T-4733: People H24 follow-up: two-reviewer swatch test under moving light and slow-pan flicker on a real GPU
+- T-4734: People H24 follow-up: low-poly boots and shoes, dust greying black boots and silk hat, narrow silk rule

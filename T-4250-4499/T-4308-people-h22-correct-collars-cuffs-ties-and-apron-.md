@@ -175,3 +175,22 @@ Independent review · 2026-12-27 (people review run 52173947603, batch #3414 bef
 Independent review · 2026-12-28 (people review run 52230681633 on the batch before two take-backs; recheck run 52249944322 on the merged head): NOT FIXED. The pale patch on Mr. Glessner's lapel is gone (collars/john-turn-*). Still visible: the nick at the armhole and the frill corner.
 
 **Released 2026-12-28** (claim of run 12/27/2026, 9:03:29 PM CT): no reason given
+
+## Split and close · 2026-12-28
+
+Owner, 2026-12-28: "move leftover faults to new tickets so finished work can close." This ticket closes on the part fixed and confirmed on drawn pictures; everything still wrong moved to its own ticket.
+
+Fixed and confirmed on pictures:
+- Mary's apron bib edges (lift and frayed edges) (#3344, #3346, #3397, #3398; H22 progress round 11: review run 52130575776, 'Mary's bib edges are clean')
+- 1812 soldier's coat lace showing through the crossbelts (#3409, #3414; H22 progress round 12: review run 52173947603 / recheck 52185195268, 'Lace through the belts is fixed')
+- Pale blotchy patch on John Glessner's lapel (#3405, #3414, #3428, #3436; H22 progress round 13: review run 52230681633 / recheck 52249944322, 'The pale patch on Mr. Glessner's lapel is gone')
+
+Moved to new tickets:
+- T-4727: People H22 follow-up: nick at John Glessner's armhole and a ragged shoulder outline when he turns
+- T-4728: People H22 follow-up: Mary's apron strap frill corner stands out past her shoulder from the front
+- T-4729: People H22 follow-up: 1812 crossbelts ragged at the shoulder and ending square at the waist and back
+- T-4730: People H22 follow-up: confirm Kate's bib-to-skirt join, her strap ends, and John's tie on pictures
+- T-4731: People H22 follow-up: add bow ties, ascots, wing and turned-down collars and diagonal tie stripes
+
+Still the owner's to decide (carried in the notes, not work):
+- Wider re-lay of the 1812 crossbelt ends (H22 round 11: 'Kevin's decision on the wider re-lay still open').

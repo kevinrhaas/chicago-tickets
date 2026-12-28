@@ -127,3 +127,20 @@ Independent review · 2026-12-27 (people review run 52173947603, batch #3414 bef
 Independent review · 2026-12-28 (people review run 52230681633 on the batch before two take-backs; recheck run 52249944322 on the merged head): NOT FIXED. The hairline row, the band across the forehead and the backlit look still read as before on the pictures (hair/*, skin/*).
 
 **Released 2026-12-28** (claim of run 12/27/2026, 9:03:21 PM CT): no reason given
+
+## Split and close · 2026-12-28
+
+Owner, 2026-12-28: "move leftover faults to new tickets so finished work can close." This ticket closes on the part fixed and confirmed on drawn pictures; everything still wrong moved to its own ticket.
+
+Fixed and confirmed on pictures:
+- Striped moire and blotches over faces under lamplight (shadow acne on figures) (#3353, #3361; H11 progress round 9: independent review run 52035194330 on dev with #3361, 'Striping and blotches are gone from every face')
+- Hard dark cut-off from chin to ear under lamplight (jaw texture seam) (#3372, #3376; H11 progress round 10: independent review run 52060776579 on dev with #3376, 'The hard jaw edge is gone')
+- John's neck tone not matching his face (#3393, #3398; H11 progress round 11: independent review run 52130575776 on dev with #3398, 'John's neck and face now match')
+
+Moved to new tickets:
+- T-4722: People H11 follow-up: pale dotted line along Isabella's hairline and a light band across the forehead
+- T-4723: People H11 follow-up: backlit faces read as front-lit, with no rim or ear glow
+- T-4724: People H11 follow-up: Isabella's neck and shoulders pinker than her face
+
+Still the owner's to decide (carried in the notes, not work):
+- Approving the skin across several ages and complexions needs Kevin's eye (H11 Mac check 12/27); H11 acceptance also asks for cost measured against H05.

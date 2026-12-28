@@ -23,4 +23,9 @@ decision_answer: null
 
 People H26 follow-up: Matrix4.fromArray error in the brougham passenger shot's log.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Split out of T-4311 (owner, 2026-12-28: "move leftover faults to new tickets so finished work can close").
+
+Round 13 review (run 52230681633, recheck 52249944322) logged a Matrix4.fromArray error in the passenger shot; frames were still drawn.
+Not yet looked at; the round 13 note asks for it.
+
+**Acceptance:** the riders/glessner-brougham-passenger-* shots run with no console errors, and the cause is named.

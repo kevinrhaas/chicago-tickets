@@ -23,4 +23,10 @@ decision_answer: null
 
 People H37 follow-up: look-alike walkers in a pack and an overlapping couple on 1871 State Street.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Split out of T-4322 (owner, 2026-12-28: "move leftover faults to new tickets so finished work can close").
+
+Reviews rounds 11-13 (groups/state-street-sunday-1871-*, groups/state-street-*) still show a knot of look-alike walkers and a couple walking with bodies overlapping.
+Tried: #3406 removed the same body twice in one party (340 -> 0) and look-alikes in step (236 -> 0) in Node; #3434's crowd.js change (same-way strangers keep behind one another) was taken back in #3436 because it hid the 1904 household walk on the batch pictures.
+Also open: two newspaper-corner workers end their walks 0.73 m apart (Node, round 12); #3434's town-1871.js part spread walk ends before the corner (Node only).
+
+**Acceptance:** State Street 1871 review frames show no visibly identical walkers together and no overlapping bodies, and the 1904 household walk stays in view.

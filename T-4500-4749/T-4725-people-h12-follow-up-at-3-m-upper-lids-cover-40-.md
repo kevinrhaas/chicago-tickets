@@ -23,4 +23,9 @@ decision_answer: null
 
 People H12 follow-up: at 3 m upper lids cover 40-50% of the eye, no catchlight, iris reads as a slot.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Split out of T-4298 (owner, 2026-12-28: "move leftover faults to new tickets so finished work can close").
+
+Seen in reviews rounds 11-13 (eyes/3m-open): half a pupil shows since round 12, still no catchlight, and the iris reads as a narrow slot on a downward glance.
+Tried: #3433's eye change (lids open further at 3 m glancing down, head pitch following, human-life.js) was taken back in #3436 before merge because on the batch pictures it tipped heads down (hair/peck-walk-*, eyes/3m-open). Nothing for H12 landed in round 13.
+
+**Acceptance:** eyes/3m-open shows a full round pupil and iris with a catchlight, and heads stay level in hair/peck-walk-*, on build-server and Mac pictures.

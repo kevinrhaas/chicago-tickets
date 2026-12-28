@@ -142,3 +142,21 @@ Independent review · 2026-12-27 (people review run 52173947603, batch #3414 bef
 Independent review · 2026-12-28 (people review run 52230681633 on the batch before two take-backs; recheck run 52249944322 on the merged head): the white seat-back edge is gone (riders/glessner-brougham-passenger-streetside); window glass no hazier than dev. The grey behind Mr. Glessner is the stone house front seen through the far window and is correct as drawn. Left open until the whole ticket's riders are rechecked together; a Matrix4.fromArray error in the passenger shot's log (frames still drawn) needs a look.
 
 **Released 2026-12-28** (claim of run 12/27/2026, 9:03:35 PM CT): no reason given
+
+## Split and close · 2026-12-28
+
+Owner, 2026-12-28: "move leftover faults to new tickets so finished work can close." This ticket closes on the part fixed and confirmed on drawn pictures; everything still wrong moved to its own ticket.
+
+Fixed and confirmed on pictures:
+- Horseback riders not sitting and holding the reins (#3349, #3346; H26 progress round 9 (review 52035194330 'Horseback riders sit and hold the reins') and round 10 (review 52060776579))
+- Brougham passenger hidden behind solid black glass (#3354, #3361, #3373, #3376; H26 progress round 10: review 52060776579, 'The passenger is now visible from both sides')
+- Mr. Glessner drawn with no face in the carriage (skin shader patched twice) (#3394, #3398; H26 progress round 11: review 52130575776, 'Mr. Glessner's face is now drawn from both sides')
+- Bright line along the brougham window's lower edge (#3413, #3414; H26 progress round 12: review 52173947603 / recheck 52185195268, 'The bright window line is fixed')
+- White edge on the brougham seat back, street side (#3427, #3436; H26 progress round 13: review 52230681633 / recheck 52249944322, 'the white seat-back edge is gone'; the grey behind him judged correct (stone house front))
+
+Moved to new tickets:
+- T-4735: People H26 follow-up: recheck seat contact, stirrups, reins and the side-saddle habit on riders in motion
+- T-4736: People H26 follow-up: brougham from inside: corners, lining and clear glass
+- T-4737: People H26 follow-up: riders are never drawn mounting or dismounting
+- T-4738: People H26 follow-up: Matrix4.fromArray error in the brougham passenger shot's log
+- T-4739: People H26 follow-up: the 1904 ridden horse floats above the road

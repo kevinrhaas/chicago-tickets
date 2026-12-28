@@ -23,4 +23,9 @@ decision_answer: null
 
 People H26 follow-up: riders are never drawn mounting or dismounting.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Split out of T-4311 (owner, 2026-12-28: "move leftover faults to new tickets so finished work can close").
+
+Noted open in the H26 12/24 note: no rider figure is drawn while mounting or dismounting (#3169).
+No later round or Mac check mentions it; the visitor's own boarding walk (T-3553, PR 2860) is a separate thing.
+
+**Acceptance:** a mounting and a dismounting rider are drawn through the whole move in a picture strip, with feet on the stirrup and hands on the saddle or reins.

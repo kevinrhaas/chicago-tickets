@@ -23,4 +23,10 @@ decision_answer: null
 
 People H22 follow-up: Mary's apron strap frill corner stands out past her shoulder from the front.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Split out of T-4308 (owner, 2026-12-28: "move leftover faults to new tickets so finished work can close").
+
+Seen in reviews rounds 9-13 (collars/mary-apron-bib-three-quarter and front views) and confirmed real in the Mac check of 12/27.
+Tried: #3375 built the frills 4 mm out instead of 12; #3397 brought them from 47 to 20-22 mm past the strap; #3428 narrowed the frill over the shoulder; the corner still shows in round 13.
+Also open from Node: bib lift at LOD2 still 9.1% (round 8).
+
+**Acceptance:** front and three-quarter review shots of Mary, and a Mac render with her arm raised, show the frill lying along the strap with no corner past the shoulder line.

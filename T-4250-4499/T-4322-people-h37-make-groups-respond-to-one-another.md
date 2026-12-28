@@ -156,3 +156,19 @@ Independent review · 2026-12-27 (people review run 52173947603, batch #3414 bef
 Independent review · 2026-12-28 (people review run 52230681633 on the batch before two take-backs; recheck run 52249944322 on the merged head): NOT FIXED. A knot of look-alike walkers and overlap still show on 1871 State Street (groups/state-street-*); staring can't be judged because the state-street-passing-1871 camera sits inside a building.
 
 **Released 2026-12-28** (claim of run 12/27/2026, 9:03:39 PM CT): no reason given
+
+## Split and close · 2026-12-28
+
+Owner, 2026-12-28: "move leftover faults to new tickets so finished work can close." This ticket closes on the part fixed and confirmed on drawn pictures; everything still wrong moved to its own ticket.
+
+Fixed and confirmed on pictures:
+- Walkers reading as running after a push; duplicate figures (#3359, #3361; H37 progress round 9: review 52035194330, 'No running or duplicates seen')
+- Two-person encounter: John faces the camera, the pair drift apart (#3369, #3376; H37 progress round 10: review 52060776579, 'the two now keep facing each other, not the camera, and she gestures')
+- 1904 household (the Stanley Fields) standing and walking inside each other's space (#3391, #3398; H37 progress round 11: review 52130575776, 'The Fields now stand apart, face each other and take turns gesturing')
+- 1933 ticket queue not forming a line (#3391, #3398, #3406, #3414; H37 progress round 12: review 52173947603, 'The queue forms a line well and the encounter holds')
+- 1812 soldiers' talk: turns, gestures, no stares or synced gesture (#3125, #3171; H37 Mac check 12/27: 60 s watched in the live town, '1812 soldiers talking: good')
+
+Moved to new tickets:
+- T-4740: People H37 follow-up: look-alike walkers in a pack and an overlapping couple on 1871 State Street
+- T-4741: People H37 follow-up: staring can't be judged because the State Street camera sits inside a building
+- T-4742: People H37 follow-up: 60 s reviews of children at play, queue being served, 1835/1871 door talk and parties

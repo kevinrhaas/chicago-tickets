@@ -613,3 +613,25 @@ Independent review · 2026-12-27 (people review run 52173947603, batch #3414 bef
 Independent review · 2026-12-28 (people review run 52230681633 on the batch before two take-backs; recheck run 52249944322 on the merged head): NOT FIXED. The 1812 private's heels stay inside his hems in most frames; small nicks remain at heels-walk-f05. Still visible: Peck's heel line, his strap patch and Frances's seated front.
 
 **Released 2026-12-28** (claim of run 12/27/2026, 9:03:46 PM CT): no reason given
+
+## Split and close · 2026-12-28
+
+Owner, 2026-12-28: "move leftover faults to new tickets so finished work can close." This ticket closes on the part fixed and confirmed on drawn pictures; everything still wrong moved to its own ticket.
+
+Fixed and confirmed on pictures:
+- Trousers cut as trousers for the 1812 soldiers, Peck and Mahoney; a modelled 1812 cartridge box; the 1812 woman's shirt through her blanket (#3403; 'Blender rebuild 2026-12-27' section: checked in drawn pictures standing, walking and sitting and at far levels on the Mac; in the real town the soldiers and Mahoney look right at 1280x800 and 390x780)
+- Seated coat tails and John's frock-coat skirt vanishing, leaving hip flaps (#3404, #3414; 'Clothing progress round 12': review 52173947603 / recheck 52185195268, 'The coat tails and John's skirt now sit as seated, with no hip flaps')
+- 1812 private's heels breaking through his trouser hems mid-stride (mostly fixed) (#3435, #3436; 'Progress round 13': review 52230681633 / recheck 52249944322, 'heels stay inside his hems in most frames' (small nicks remain, carried as a leftover))
+- Earlier acceptance boxes: no breakthrough in motion, collars, seats, coat tails sway, six roles reviewed (#1979, #2133, #2165, #2171; 'What is left' acceptance boxes already ticked, with before/after pictures in the November progress notes)
+
+Moved to new tickets:
+- T-4743: People H23 follow-up: Frances Glessner keeps her standing front silhouette when seated
+- T-4744: People H23 follow-up: Peck's heel line and white strap sliver; small nicks at the 1812 private's heel
+- T-4745: People H23 follow-up: Potawatomi woman's calico shirt still through her blanket in the fit-layer test
+- T-4746: People H23 follow-up: re-review the six catalogue roles beside dated plates, front, side, back and seated
+- T-4747: People H23 follow-up: Potawatomi breechcloth and leggings, sleeve trim, 1835 women's garments (P10)
+- T-4748: People H23 follow-up: desktop and phone before/after pairs in the real scenes, and phone memory
+- T-4749: People H23 follow-up: 1812 battle: other warriors unpainted; signal and magazine cannons have no gun
+
+Still the owner's to decide (carried in the notes, not work):
+- The first figure of each catalogue role in the period-picture match is the owner's call (PR #2165 note); three verdicts were reset to 'unreviewed' by #3403.

@@ -23,4 +23,9 @@ decision_answer: null
 
 People H11 follow-up: Isabella's neck and shoulders pinker than her face.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Split out of T-4297 (owner, 2026-12-28: "move leftover faults to new tickets so finished work can close").
+
+Found in round 10 review (skin/isabella-*), confirmed real in the Mac check of 12/27: neck and shoulders pinker than the face, chin yellowish where it meets the neck.
+Tried: #3393 brought her neck lightness from 1.31x to 1.08x the face in Node; the round 11 review confirmed only John's neck, not Isabella's.
+
+**Acceptance:** in skin/isabella-* under all three lights, neck, shoulders and face read as one tone with no yellow line at the chin.
