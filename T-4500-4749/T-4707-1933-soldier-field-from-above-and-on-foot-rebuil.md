@@ -23,4 +23,4 @@ decision_answer: null
 
 1933 Soldier Field from above and on foot, rebuild roofs, stands, stairs, field and neighboring pavilions.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** Match the 1933 open horseshoe, close the diagonal gaps in both roofs, show stepped seating, landings, field and running oval in both detail tiers. Walk up and down from field to colonnades. Check adjacent exhibition roofs and yard trains against period evidence. Compare the westward phone view with the original, test the geometry and document estimates.
