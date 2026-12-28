@@ -109,3 +109,10 @@ Open: both faults; approving several ages and complexions needs Kevin's eye.
 Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. The pale dotted hairline is still visible across Isabella's forehead in all three lights (skin/isabella-*), so the Node measure doesn't match the drawn scene. John's neck and face now match. The backlight shot still reads as front-lit.
 
 **Released 2026-12-27** (claim of run 12/27/2026, 7:43:41 AM CT): no reason given
+
+
+## H11 progress · 2026-12-27 (round 12)
+
+#3411 (in #3414, merged into dev 85fb79edcb): skin and hair changes in human-life.js and human-skin.js, with test_skin_eye_hair_r12.mjs.
+
+Independent review · 2026-12-27 (people review run 52173947603, batch #3414 before two take-backs; recheck run 52185195268 on the batch head): NOT FIXED. The hairline, the forehead band and the backlight still look as before.

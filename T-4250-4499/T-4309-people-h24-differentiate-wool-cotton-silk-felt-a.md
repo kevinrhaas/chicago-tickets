@@ -153,3 +153,10 @@ Open: the weave's size and strength; the slow-pan flicker test was not run.
 Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. The five swatches now read as different cloths. Still visible: a pale mottled wash on the wool lapels and pinstripes that kink across them (materials/wool.jpg); the silk reads as plastic (materials/silk.jpg). No brass is in the kit.
 
 **Released 2026-12-27** (claim of run 12/27/2026, 7:43:48 AM CT): no reason given
+
+
+## H24 progress · 2026-12-27 (round 12)
+
+#3405 (in #3414, merged into dev 85fb79edcb): a sack coat's lapel facing drawn in its coat's wool; the stripe lay runs on across the lapel notch. The silk highlight's tint and drawn-out lobe were taken back after the pictures (SILK_LOOK tint 0, along and athwart 1): they drew Mrs. Armour's silk with stronger streaks and Mr. Glessner's black lapel as a broad pale wash. The recheck run shows both gone.
+
+Independent review · 2026-12-27 (people review run 52173947603, batch #3414 before two take-backs; recheck run 52185195268 on the batch head): NOT FIXED. The wool wash is fixed. Stripe kinks still show; the silk still reads as plastic; brass does not read as metal. The swatches are still distinct.

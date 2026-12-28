@@ -138,3 +138,10 @@ Open: the Fields' spacing, the queue, children at play, and the towns not watche
 Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. The Fields now stand apart, face each other and take turns gesturing (encounter f07–f09). Still visible: an 1871 State Street couple walking with bodies overlapping, a pack of look-alike walkers in step, and two walkers looking at the camera (groups/state-street-sunday-1871-*). No queue, household or children appear in the kit.
 
 **Released 2026-12-27** (claim of run 12/27/2026, 7:43:34 AM CT): no reason given
+
+
+## H37 progress · 2026-12-27 (round 12)
+
+#3406 (in #3414, merged into dev 85fb79edcb): Node: the same body twice in one party 340 of 1603 to 0; look-alikes walking in step 236 to 0; glances at the visitor 35 % to 6 %; 1835 pairs under 0.6 m 2,359 to 112. Open: two newspaper-corner workers end their walks 0.73 m apart (town-1871.js clamps walk ends to the block corner).
+
+Independent review · 2026-12-27 (people review run 52173947603, batch #3414 before two take-backs; recheck run 52185195268 on the batch head): NOT FIXED. The overlap and the staring can't be told from the pictures; the look-alike pack still shows. The queue forms a line well and the encounter holds.

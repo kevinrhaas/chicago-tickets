@@ -119,3 +119,10 @@ Open: both faults; five of the nine gaze targets still have no picture.
 Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. The eyes now move together and drop on the downward look, and the lids close fully. Still visible: a pink-red patch at the near eye's inner corner in three-quarter (eyes/1m-gaze-left) and upper lids covering half the iris at 3 m with no pupil or catchlight (eyes/3m-open).
 
 **Released 2026-12-27** (claim of run 12/27/2026, 7:43:38 AM CT): no reason given
+
+
+## H12 progress · 2026-12-27 (round 12)
+
+#3411 (in #3414, merged into dev 85fb79edcb): eye changes in human-skin.js, with test_skin_eye_hair_r12.mjs.
+
+Independent review · 2026-12-27 (people review run 52173947603, batch #3414 before two take-backs; recheck run 52185195268 on the batch head): NOT FIXED. The pink eye corner is fixed. At 3 m the lids still cover 40 to 50 % of the eye (half a pupil now shows, still no catchlight), and the iris still reads as a slot. The checks that must hold still hold.

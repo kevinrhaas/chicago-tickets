@@ -157,3 +157,10 @@ Open: all of the above.
 Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. Mary's bib edges are clean. Still visible: a pale blotchy patch on John's lapel and a ragged shoulder outline when he turns (collars/john-turn-f03, f05); the 1812 soldier's lace through the crossbelts at the front; the belt ends square at the back (Kevin's decision on the wider re-lay still open).
 
 **Released 2026-12-27** (claim of run 12/27/2026, 7:43:45 AM CT): no reason given
+
+
+## H22 progress · 2026-12-27 (round 12)
+
+#3409 (in #3414, merged into dev 85fb79edcb): lace no longer drawn under the belts (46 of 300 to 0); John's seam edges 437 to 103; lapel facing roughness 0.6 to 0.75. The cartridge box lift over the belt end was taken back: it broke tools/test_human_fit_layers.mjs and the box's fit goes with the modelled box (the T-3553 Blender work).
+
+Independent review · 2026-12-27 (people review run 52173947603, batch #3414 before two take-backs; recheck run 52185195268 on the batch head): NOT FIXED. Lace through the belts is fixed. The lapel patch, the shoulder and the frill still show.

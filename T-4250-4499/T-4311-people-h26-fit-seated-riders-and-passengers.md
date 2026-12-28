@@ -124,3 +124,10 @@ Open: the face first, then the panels and the edge line. Seat contact and the re
 Independent review · 2026-12-27 (people review run 52130575776 on dev with #3398): NOT FIXED. Mr. Glessner's face is now drawn from both sides (the worst fault from the MacBook check is gone). Still visible: a bright line along the window's lower edge in both frames, and flat grey panels behind him kerbside (riders/glessner-brougham-passenger-*), so the lining and line fixes don't show in the drawn scene.
 
 **Released 2026-12-27** (claim of run 12/27/2026, 7:43:30 AM CT): no reason given
+
+
+## H26 progress · 2026-12-27 (round 12)
+
+#3413 (in #3414, merged into dev 85fb79edcb): the brougham's lining is left out of the Interact use outline, which drew the bright line along each window's lower edge. Clear cab glass is in cab-door.js but off by default (cab_inside.clear_glass): it added an orange reflection band over the street-side lights.
+
+Independent review · 2026-12-27 (people review run 52173947603, batch #3414 before two take-backs; recheck run 52185195268 on the batch head): NOT FIXED. The bright window line is fixed. The flat grey behind Mr. Glessner is a house front seen through the far window and is unchanged. The recheck still shows a white edge on the seat back on the street side (riders/glessner-brougham-passenger-streetside); its cause is not confirmed.

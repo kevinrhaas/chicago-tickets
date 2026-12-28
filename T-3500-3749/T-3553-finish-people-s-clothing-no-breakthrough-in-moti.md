@@ -595,3 +595,10 @@ Left:
 This run did not hold the ticket's claim, so it leaves the claim with round 12.
 
 **For round 12's batch, 2026-12-27:** https://github.com/kevinrhaas/chicago/pull/3414 now conflicts with dev in two files after this merge. `changelog.d/T-3553.json`: both sides add it, so keep both sets of items. `human-regulars.js`: the box-hanging lines; keep the new box's handling with the batch's belt-end lift, then look at the box in a picture.
+
+
+## Clothing progress · 2026-12-27 (round 12)
+
+#3404 (in #3414, merged into dev 85fb79edcb): the seated drape reaches less (0.31 to 0.28) and lies pressed flat; points standing past the seat back edge: John 58 to 16, Frances 70 to 10, Mary 59 to 16, Peck 125 to 16. The trousers, cartridge box and shirt and blanket overlap are with the Blender session on Kevin's MacBook (#3403 is in dev; tools/test_human_fit_layers.mjs still fails on dev for potawatomi_woman_1812, calico shirt through the blanket).
+
+Independent review · 2026-12-27 (people review run 52173947603, batch #3414 before two take-backs; recheck run 52185195268 on the batch head): NOT FIXED. The coat tails and John's skirt now sit as seated, with no hip flaps. Frances's front silhouette still shows.
