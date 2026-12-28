@@ -34,7 +34,6 @@ T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on th
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4504 — People review: check eleven merged people changes by eye and on devices
 T-4699 — Carry the ground plants of 1835 and 1812 into the whole Unreal years
-T-4720 — x
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
@@ -218,3 +217,4 @@ T-4675 — A whole year as an Unreal app: package one year's tiles as a Mac app,
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
 T-4718 — People: seated women on 1933 fair benches, knees and hands break through their skirts (owner iPad, dev, 2026-12-28)
 T-4719 — 1933 fair walks: a second walk surface shows through the paving as you walk (owner iPad, dev, 2026-12-28)
+T-4720 — 1933 fair walks: other ground surfaces still flip against the walks (bridge feet, flower beds, pageant apron, rail track bed, south-side sidewalks)

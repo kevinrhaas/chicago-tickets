@@ -1,0 +1,34 @@
+---
+id: T-4720
+title: 1933 fair walks: other ground surfaces still flip against the walks (bridge feet, flower beds, pageant apron, rail track bed, south-side sidewalks)
+state: open
+epic: RENDERING
+requested_by: steward
+seen: true
+effort: M
+legacy_id: null
+parent: null
+opened: 2026-12-28
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+Found while fixing T-4719 (owner iPad, dev, 2026-12-28). T-4719's Node measure of 1933 fair ground pieces that sit within a few cm of the fair walks and can swap with them in the depth test still finds about 679 m² after its fix (down from 728). The places it names:
+- bridge feet where the walks cross the lagoons
+- flower beds beside the walks
+- the pageant stage apron
+- the rail display's track bed (about 19 m²)
+- a few pavilion aprons
+- south-side sidewalks laid over yards (about 12,622 m² counted by the wider sweep; check which of these are actually visible from the walks)
+
+None of these were in the owner's screenshots. Each needs a picture on dev from a walking camera before it is fixed, so only the ones that really show through get changed.
+
+**Acceptance:** walking each named place on the build server's review job at 1933, no second surface shows through the walk in any frame, and tools/test_fair_walk_showthrough_t4719.mjs's flip area falls to the places judged out of sight, with its gate lowered to match.
