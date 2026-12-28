@@ -1,7 +1,7 @@
 ---
 id: T-4717
 title: 1933 visitor audit — children’s reading room, picnic lawn and restricted fair bank
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-28
 closed: null
-pr: null
+pr: 3441
 claimed_by: Fair interiors and services 12/28/2026, 5:35:18 AM CT
 blocked_on: null
 needs_bake: false
