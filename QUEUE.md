@@ -30,25 +30,6 @@
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 # Owner, 2026-12-12 (thread "List unfinished leftovers from past work": "file all these tickets ... put them in queue and start working them in parallel"): T-4163, T-4164, the speed and memory leftovers.
 
-T-4687 — Make worn board grain and highlights agree
-T-4688 — Compare neutral and filmic color on a Chicago street
-T-4689 — Hear the room around a passing horse
-T-4690 — Break up repeated grain on natural ground
-T-4691 — Carry upper body momentum through walking changes
-T-4692 — Reflect nearby architecture in exterior windows
-T-4693 — See current turn around river obstacles
-T-4694 — Give close trees a flared trunk base
-T-4695 — Soften Great Fire smoke intersections
-T-4696 — Bounce nearby facade color into street shade
-T-4697 — Vary daylight haze with distance and sun direction
-T-4698 — Share the work of avoiding other pedestrians
-T-4700 — Roll out street realism on eligible computers
-T-4701 — Give walkers room at multi-way crossings
-T-4702 — Recover road texture contrast without a repeating pattern
-T-4703 — Check which wall faces the sun for reflected light
-T-4704 — Give wet streets more convincing puddle reflections
-T-4705 — Give the sunlit crown of a tree depth and variation
-T-4706 — Give close faces more lifelike light and material response
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4504 — People review: check eleven merged people changes by eye and on devices

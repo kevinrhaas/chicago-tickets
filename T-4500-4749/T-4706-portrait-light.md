@@ -1,7 +1,7 @@
 ---
 id: T-4706
 title: Give close faces more lifelike light and material response
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,17 +9,17 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-27
-closed: null
+closed: 2026-12-27
 pr: 3422
 claimed_by: Chicago street detail 2026-12-27T23:23:57.367Z
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-28T03:10:29Z
 claimed_run: null
 claimed_at: 2026-12-27T23:23:57.367Z
-group: T-4704,T-4705,T-4706
 decision: null
 decision_answer: null
+group: T-4704,T-4705,T-4706
 ---
 
 Owner requested the next realism improvements in parallel with matched before-and-after comparisons and merge to dev when green.
