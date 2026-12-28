@@ -1,7 +1,7 @@
 ---
 id: T-4707
 title: 1933 Soldier Field from above and on foot, rebuild roofs, stands, stairs, field and neighboring pavilions
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-27
 closed: null
-pr: null
+pr: 3426
 claimed_by: run 12/27/2026, 7:09:19 PM CT
 blocked_on: null
 needs_bake: false
