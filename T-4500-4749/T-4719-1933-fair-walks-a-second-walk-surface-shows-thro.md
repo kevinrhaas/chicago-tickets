@@ -1,7 +1,7 @@
 ---
 id: T-4719
 title: 1933 fair walks: a second walk surface shows through the paving as you walk (owner iPad, dev, 2026-12-28)
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-28
-closed: null
+closed: 2026-12-28
 pr: 3442
 claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-28T14:44:43Z
 claimed_run: null
 claimed_at: null
 decision: null
