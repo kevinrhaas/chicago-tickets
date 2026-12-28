@@ -175,6 +175,7 @@ T-4329 — People H44 — Automate visual and motion regression checks
 T-4330 — People H45 — Prove one complete street encounter
 # Extend the approved approach to the wider cast
 T-3553 — Finish people's clothing: no breakthrough in motion, better collars and seats, the six-role wardrobe reviewed beside period photographs, coat tails that sway
+T-4743 — People H23 follow-up: Frances Glessner keeps her standing front silhouette when seated
 T-4311 — People H26 — Fit seated riders and passengers
 T-4735 — People H26 follow-up: recheck seat contact, stirrups, reins and the side-saddle habit on riders in motion
 T-4736 — People H26 follow-up: brougham from inside: corners, lining and clear glass
