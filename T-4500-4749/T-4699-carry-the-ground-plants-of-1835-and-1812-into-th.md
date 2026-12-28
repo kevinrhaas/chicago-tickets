@@ -1,7 +1,7 @@
 ---
 id: T-4699
 title: Carry the ground plants of 1835 and 1812 into the whole Unreal years
-state: open
+state: review
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-27
 closed: null
-pr: null
+pr: 3446
 claimed_by: null
 blocked_on: null
 needs_bake: false
