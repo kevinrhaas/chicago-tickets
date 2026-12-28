@@ -31,3 +31,22 @@ Found while comparing 1835 in Unreal with the web page (2026-12-27).
 - The board roof of `inf_sawpit_shed`, seen from e 118, n -44, yaw 184, is weathered grey and not black; the shingle roofs in the same view do not change.
 - A test fails on the old code: two coverings with different shader text have different program keys.
 - The other six scenes are searched for materials that share a program though their shader text differs, and the result is written here.
+
+## Completion note (PR 3419)
+
+The board roofs of 1812 and 1835 are weathered boards again on the web.
+
+1835, the sawpit shed, before and after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/78c781d368e5602ddafa04e8a95f0aab66768ce9/evidence/unreal-2026-12-26/roofkey-2026-12-27/1835-board-roof-before.jpg?raw=true" width="900" alt="1835 shed with a black roof, before">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/78c781d368e5602ddafa04e8a95f0aab66768ce9/evidence/unreal-2026-12-26/roofkey-2026-12-27/1835-board-roof-after.jpg?raw=true" width="900" alt="The same shed with a grey board roof, after">
+
+1812, a log house, before and after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8a2e1057c766ee90c60fbe55418b8b367b428310/evidence/unreal-2026-12-26/roofkey-2026-12-27/1812-board-roof-before.jpg?raw=true" width="900" alt="1812 log house with a black roof, before">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/8a2e1057c766ee90c60fbe55418b8b367b428310/evidence/unreal-2026-12-26/roofkey-2026-12-27/1812-board-roof-after.jpg?raw=true" width="900" alt="The same house with a pale board roof, after">
+
+- The shed's roof went from (14, 22, 35) to (96, 109, 129) of 255; the shingle roofs beside it look the same.
+- `tools/test_roof_covering_shader.mjs` fails on the old code and passes now.
+- All seven scenes were searched on the running page: only these roofs shared a program with different shader text, in 1812 and 1835. After the change both years have none.
+- Merged to dev. The live site changes when dev is next promoted.
