@@ -32,3 +32,14 @@ Found while fixing T-4719 (owner iPad, dev, 2026-12-28). T-4719's Node measure o
 None of these were in the owner's screenshots. Each needs a picture on dev from a walking camera before it is fixed, so only the ones that really show through get changed.
 
 **Acceptance:** walking each named place on the build server's review job at 1933, no second surface shows through the walk in any frame, and tools/test_fair_walk_showthrough_t4719.mjs's flip area falls to the places judged out of sight, with its gate lowered to match.
+
+## Burlington walk edge, 28 December 2026
+
+On dev at 2695ad810f, the patch across the path in T-4719 is gone. A separate small triangular slab still projects into the grass just outside the right brick edging as you face the locomotives. Check the apron outline against the curved walk at that edge. The projection stays in place in these two frames. They do not establish a depth-order fault.
+
+Light renderer, July 1 at 10:30 a.m., eye 1.65 m, bearing 207°, vertical field of view 60°. Local east and north coordinates in metres.
+
+- [Approach from 2523.50, −5818.10](../evidence/T-4720/train.jpg)
+- [Closer from 2522.30, −5820.47](../evidence/T-4720/trainNear.jpg)
+
+When reviewing the rail display, check for paving sticking past the brick edge as well as surfaces showing through it. Keep the continuous tan path and the apron beneath the locomotive steps.
