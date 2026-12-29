@@ -1,7 +1,7 @@
 ---
 id: T-4798
 title: Remove the second coverage ramp at solid hair roots
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: T-4722
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3489
 claimed_by: Chicago people and weather 2026-12-29T20:32:06.289Z
 blocked_on: null
 needs_bake: false
@@ -29,3 +29,7 @@ Piece 1 of 2 of T-4722. Chicago people and weather held the parent while separat
 **Acceptance**
 
 Use the real solid cap, preserve its cutout and textured strands and demonstrate fewer pale points in all three matched Isabella captures. Keep a John control.
+
+## Review
+
+[Chicago PR #3489](https://github.com/kevinrhaas/chicago/pull/3489). [WebGL portrait studies](https://github.com/kevinrhaas/chicago-evidence/tree/5627dc3d525aff6a7efdac68167927fff1ebf49a/evidence/portraits-4724-2026-12-29). All three lights improve on each sampled region. T-4799 and T-4801 retain the separate hardware and full picture checks.
