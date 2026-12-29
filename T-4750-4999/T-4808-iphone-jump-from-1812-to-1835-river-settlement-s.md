@@ -121,6 +121,8 @@ A click intended for the green clock-play button was dispatched at approximately
 
 The earlier 1933 picker observation showed a banner without a distinct reset in the sampled frames. Here the tester saw the transition back to arrival during an active visit. No planned reload or destination change was established. The cause is unknown.
 
+**Arrival outcome.** Around **23:33:22 UTC**, the fresh arrival screen showed **17.3/18.2 MB** and “almost there” with the countdown near **1934**. By about **23:33:28 UTC**, roughly **61 seconds after the observed transition**, the **Century of Progress, summer 1933** home panel had rendered. The banner remained visible until the tester dismissed it. The tester did not observe whether the original queued request to get off Rocket 9 took effect.
+
 ### Banner JSON supplied by the tester
 
 ```json
