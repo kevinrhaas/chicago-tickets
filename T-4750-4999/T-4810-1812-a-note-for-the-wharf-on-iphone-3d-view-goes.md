@@ -59,3 +59,9 @@ On iPhone via iPhone Mirroring, build `dev@ce410a191`, the tester chose **Jump t
 Repeat this approach on iPhone from the same starting heading and check whether the exterior remains visible enough to navigate. The landmark and route differ from the 1812 observation above and [T-4812](T-4812-1893-up-the-ferris-wheel-on-iphone-foreground-ob.md) in 1893. The similar symptoms do not establish a shared cause or how collisions behaved.
 
 **Follow-up on the 1933 route.** The tester backed out, strafed right and walked through an opening toward the giant thermometer, completing this attempt at Goal 1. The obstruction did not prevent completion. The later Goal 2 overlap and unexpected scene change are recorded in [T-4814](T-4814-1933-rocket-car-over-the-lagoon-on-iphone-goal-2.md).
+
+## Separate Goal 3 route — 1933 Rocket Car Over the Lagoon near Science Bridge
+
+On `dev@ce410a191` via iPhone Mirroring, the tester walked north toward a large, light-colored wall near **Science Bridge** during **Goal 3**. The wall texture filled the mirrored 3D view while the HUD remained visible. A backward drag restored the exterior view. The tester then turned right, walked around the corner and reached the bridge.
+
+This was a separate approach from the Goal 1 facade above. The observation does not establish the cause or how collisions behaved.

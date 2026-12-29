@@ -47,3 +47,9 @@ All timings were observed through iPhone Mirroring. The later X-ray selection do
 ## Expected behavior and verification
 
 On iPhone at the Hall of Science in 1933, switch from **By grade** to **X-ray**, then **Normal**. Check the selected control, scene tint and spinner after each tap. Verify that the selected mode and scene update together and that Normal restores the original view. Compare the phone display directly with the mirrored view and record the time to each visible change.
+
+## Separate observation near Science Bridge — blue tint during Goal 3
+
+On `dev@ce410a191` via iPhone Mirroring during **1933 Rocket Car Over the Lagoon**, the tester made two wide drags to look around near **Science Bridge**. The mirrored scene then appeared blue-tinted while the trek timer continued advancing. A later tap on the scene preceded the return of normal colors. The tester also saw the **Research** rail open after a tap.
+
+At the Hall of Science, the tester saw **By grade** selected. Near the bridge, the active Confidence mode was not verified. The tap targets, timing and input delivery are uncertain through mirroring. The sequence does not establish that a tap caused either change or that the two locations share a cause.
