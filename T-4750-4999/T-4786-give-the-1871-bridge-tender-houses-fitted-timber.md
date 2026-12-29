@@ -1,7 +1,7 @@
 ---
 id: T-4786
 title: Give the 1871 bridge tender houses fitted timber and glazing
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: null
+closed: 2026-12-29
 pr: 3484
 claimed_by: Rooflines and glass 12/29/2026, 12:35:30 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-29T21:12:49Z
 claimed_run: null
 claimed_at: 2026-12-29T18:35:37.203Z
 decision: null
