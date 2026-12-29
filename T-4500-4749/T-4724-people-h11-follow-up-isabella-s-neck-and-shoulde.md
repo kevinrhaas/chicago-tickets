@@ -1,7 +1,7 @@
 ---
 id: T-4724
 title: People H11 follow-up: Isabella's neck and shoulders pinker than her face
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,17 +9,17 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-28
-closed: null
+closed: 2026-12-29
 pr: 3489
 claimed_by: Chicago people and weather 2026-12-29T20:32:06.289Z
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-29T23:12:53Z
 claimed_run: null
 claimed_at: 2026-12-29T20:32:06.289Z
-group: T-4724,T-4798,T-4800
 decision: null
 decision_answer: null
+group: T-4724,T-4798,T-4800
 ---
 
 People H11 follow-up: Isabella's neck and shoulders pinker than her face.

@@ -1,7 +1,7 @@
 ---
 id: T-4798
 title: Remove the second coverage ramp at solid hair roots
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,17 +9,17 @@ effort: S
 legacy_id: null
 parent: T-4722
 opened: 2026-12-29
-closed: null
+closed: 2026-12-29
 pr: 3489
 claimed_by: Chicago people and weather 2026-12-29T20:32:06.289Z
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-29T23:12:53Z
 claimed_run: null
 claimed_at: 2026-12-29T20:32:06.289Z
-group: T-4724,T-4798,T-4800
 decision: null
 decision_answer: null
+group: T-4724,T-4798,T-4800
 ---
 
 Remove the second coverage ramp at solid hair roots.
