@@ -234,3 +234,4 @@ T-4675 — A whole year as an Unreal app: package one year's tiles as a Mac app,
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
 T-4750 — 1933 South Side fence across the sidewalk near E 1424, N −4100. Sweep fences and obstructions and identify missing fair queues
 T-4751 — Window mode: hold the bearing through gentle landscape tilts on an iPhone on the 1933 fairgrounds
+T-4752 — Walk every year and fix shifting pavement, coarse finishes and pedestrian detail at turns
