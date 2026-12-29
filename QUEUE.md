@@ -97,8 +97,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # T-4537 covers downtown lighting. T-4315, T-4323 and T-4331 cover people. T-4529, T-4086 and T-4091 cover rooms. T-4009 covers phone memory.
 
 
-T-4796 — Carry the same gust through flags and clothing as trees, rain and wind sound
-T-4797 — Reflect lit streets and moving silhouettes in wet pavement
 
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 # 1893 • [Handover and proposed tickets](1893-HANDOVER.md) · [Photo priorities](1893-PHOTO-REVIEW.md) · [215 sites](1893-PHOTO-SITES.csv).
