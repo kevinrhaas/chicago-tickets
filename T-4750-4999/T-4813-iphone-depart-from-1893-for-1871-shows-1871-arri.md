@@ -42,6 +42,10 @@ The **638.2 s** refers to the previous visit. The banner was visible about **3 s
 
 T-4808 records page-stop banners with observed arrival restarts on other routes. This report tracks the destination mismatch.
 
+## Subsequent attempt
+
+On a separate Depart at about **23:00:58 UTC**, the tester saw the loading screen reset and ultimately reached **1871** by **23:03:45 UTC**. See [T-4808](T-4808-iphone-jump-from-1812-to-1835-river-settlement-s.md) for that attempt and its different banner. The successful repeat does not explain why the first attempt returned to 1893.
+
 ## Expected behavior and verification
 
 After Depart for **1871 The Great Fire**, the home panel, Free roam HUD, rail and rendered scene should all agree on 1871. Repeat the same route on iPhone. Record the requested year, arrival screen, final destination and any banner or visible loading reset separately.

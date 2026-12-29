@@ -74,4 +74,6 @@ The tester saw a new banner.
 
 > Page stopped 2.9 s into the visit. Just before: boot to=light@1 (2.9 s before); graphics to=light@1 (21 ms before); flat to=first (0 ms before).
 
-The **2.9 s** is the visit duration shown in the banner. About **11 seconds** elapsed between confirming Depart and seeing the reset. Arrival was still in progress at the time of this observation. The cause is unknown.
+The **2.9 s** is the visit duration shown in the banner. About **11 seconds** elapsed between confirming Depart and seeing the reset.
+
+**Repeat outcome.** Arrival continued after the visible reset. By **23:03:45 UTC**, the home panel showed **“The Great Fire: Chicago, summer 1871”** and the rail showed **1871**. This was roughly **166–167 seconds after Depart** and **156 seconds after the reset**. There was no destination-changing phone input in the interim. The page-stop banner remained until the tester dismissed it after arrival. This second attempt reached the requested year. The first attempt returned to 1893 (see [T-4813](T-4813-iphone-depart-from-1893-for-1871-shows-1871-arri.md)). The reason for the different outcomes is unknown.
