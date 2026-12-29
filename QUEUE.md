@@ -97,7 +97,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # T-4537 covers downtown lighting. T-4315, T-4323 and T-4331 cover people. T-4529, T-4086 and T-4091 cover rooms. T-4009 covers phone memory.
 
 
-T-4774 — Fit the exposed pavement edges along 1871 and 1904 streets
 T-4796 — Carry the same gust through flags and clothing as trees, rain and wind sound
 T-4797 — Reflect lit streets and moving silhouettes in wet pavement
 
@@ -107,7 +106,6 @@ T-4797 — Reflect lit streets and moving silhouettes in wet pavement
 # 1933 • T-4454 ranks the remaining fairground and city work and links the photo register.
 #        T-4390 covers ride crews, staff actions and seated figures. Both retain their queue positions.
 
-T-4775 — Shape grounded banks of shrubs at the 1893 and 1933 fairs
 T-4776 — Give street windows recessed trim and shaped sills across six years
 T-4777 — Give glazing a reflected sky and readable interior depth across six years
 T-4778 — Seat street architecture on shaded foundations across six years
@@ -156,7 +154,6 @@ T-4804 — Ground the arc and incandescent lamps at the 1893 and 1933 fairs
 # Owner, 2026-10-13, thread "1812 structures": build every documented 1812 structure. T-2484 came down from the foot of band 7.
 # Owner, 2026-11-07, thread "Research and place 1812 people": "maybe you should do a multi agent research sweep to identify and place and fill in any possible people, and do reconstructions for the balance in 1812 since we dont have many". T-3461 cards first; T-3462..T-3467 place each group.
 
-T-4773 — Give yard casks fitted heads and raised iron bands in 1812 and 1835
 # --- 8C. PORTABLE HUMANS — Blender is canonical; browser/three.js first, Unreal is a later consumer
 # Owner, 2026-12-15, people audit. File all 46, consolidate overlap, queue in recommended order and start in parallel.
 # PEOPLE-REALISM.md maps the work and prerequisites. T-3553 retains H23. Reuse the completed portable human work.
