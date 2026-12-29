@@ -253,3 +253,22 @@ The 1871 return trace sampled about 1.14 s in the view traversal, 0.76 s in shad
 Two follow-up experiments stayed out of the PR. Giving an approaching walker priority over a receding walker who already had an individual body got one more close body ahead of the eye on average, with first-visit p95 rising from 75.15 to 76.50 ms. Grouping near street meshes under tile parents changed p95 by less than 0.3 ms in either direction. The next test should isolate the cost of the new full bodies in the color and shadow passes while holding movement and identities fixed.
 
 **Released 2026-12-29** (claim of run 12/29/2026, 7:41:06 AM CT): PR #3473 merged into dev. Prairie first-visit p95 recovered, but Lake Street still has close-body waits and slower first-visit frames. The 8.33 ms frame and 3 ms people targets remain open.
+
+### December 29 · Lake Street texture reuse and fitting · [PR #3482](https://github.com/kevinrhaas/chicago/pull/3482)
+
+The longest first-visit pauses shortened. The typical frame still misses 120 Hz. No change to pedestrian limits, distance bands, resolution or shadow settings. Sharing a static human sheet no longer marks the pixels dirty when creating a new sampler. The first trace included repeated uploads of identical 2048-pixel sheets taking 30–67 ms each. The confirming trace removed those repeats. The first upload of each distinct sheet still costs time. The fitting and cloth changes preserved the sampled geometry buffers. All 27 named portrait states matched. Outdoor rosters plus street actors matched at 15 fixed-clock stops.
+
+Ran 64 walks in Chromium 153 on the M5 Max via ANGLE Metal, built-in 120 Hz display, Full, fixed 1280 × 720, seed 1279 and locally replayed published assets. The first 32 compared a697e51ccc and 7182744534 on Lake, Prairie and Tremont. On Lake first visits p99 fell from 115.3 to 93.9 ms, p95 rose from 73.1 to 74.9 ms and the count reaching full detail rose from 17.5 to 18.75 of 19. Prairie first visits averaged 36.5 → 36.9 FPS and Tremont 65.6 → 75.6.
+
+The other 32 compared dev 89b3943ede to its local merge of this PR on Lake Street, including the intervening street sorting and posture changes. Two reversed sequences gave eight first visits and eight returns per build. Some walks overlapped another local test suite. The figures below are means of individual walks. Each visit stood for 4 seconds, walked 27 m in 6 seconds and stood another 3 seconds. Return visits reused the same page.
+
+| Lake Street | Frame p95 | Frame p99 | FPS | People CPU p95 |
+| --- | ---: | ---: | ---: | ---: |
+| First | 78.3 → 79.7 ms | 124.1 → 96.7 ms | 22.91 → 22.60 | 8.74 → 8.56 ms |
+| Return | 59.7 → 59.8 ms | 68.5 → 68.5 ms | 21.16 → 21.06 | 7.79 → 7.80 ms |
+
+Among the 19 requesting close detail inside 4 m on first visits, 4.75 → 6.38 were ready on the first such sample, 11.13 → 13.50 showed full detail ahead and 15.63 → 18.00 reached it at some point within 9 m, including after passing. Across eight first visits intervals of at least 100 ms fell from 23 to 13. In the first sequence all seven missed upgrades had a visible shared body while waiting for the individual build.
+
+Keep open. A separate PR trace recorded median CPU renderer time of 20.7 ms on entry and 21.3 ms on return. GPU execution measured 6.43 and 6.80 ms. Trace the time from request through source acquisition, first build step and display, especially the 0108 group around 6:51 and 7:25. Measure the two scene traversals and preserve off-camera shadow casters. The first unique texture uploads, 3 ms people budget and 8.33 ms frame budget remain unresolved.
+
+Merged to dev as 762b7766ec. The merged tree matched the tested integration. All 2,077 Linux steps, preflight, 752 mobile and 749 desktop published checks, 35 upload checks and all 18 active GitHub checks passed.
