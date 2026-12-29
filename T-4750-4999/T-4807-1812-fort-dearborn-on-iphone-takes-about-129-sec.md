@@ -62,9 +62,11 @@ All response times were observed through iPhone Mirroring and cannot be attribut
 
 ## Follow-up observation — 1904 Prairie Avenue progress after the year-picker reset
 
-On `dev@ce410a191` via iPhone Mirroring, the tester selected **1904 Prairie Avenue** in the year picker and tapped **Play Here**. The arrival screen reset around **23:07:28 UTC**, as recorded in [T-4808](T-4808-iphone-jump-from-1812-to-1835-river-settlement-s.md). The tester sampled the progress display twice during the subsequent load.
+On `dev@ce410a191` via iPhone Mirroring, the tester selected **1904 Prairie Avenue** in the year picker and tapped **Play Here** around **23:07:22 UTC**. The arrival screen reset around **23:07:28 UTC**, as recorded in [T-4808](T-4808-iphone-jump-from-1812-to-1835-river-settlement-s.md).
 
 - Around **23:07:46 UTC**, the screen showed **41.5/62.5 MB** and “under a minute”.
 - Around **23:08:45 UTC**, about **59 seconds later**, the screen again showed **41.5/62.5 MB**. The ETA had changed to “about 2 min at this speed”.
+- By **23:09:21 UTC**, the displayed download had advanced to **44.4/62.5 MB**.
+- By about **23:10:04 UTC**, the home panel appeared over the rendered scene and read **“You're on Prairie Avenue, summer 1904”**. The **506 ms** page-stop banner remained visible.
 
-The countdown year and tips continued changing between readings. The two samples do not establish that the download stopped or that the app hung. The final scene was still pending at the second reading. Network conditions, cache state, mirroring conditions and the cause of the delay are unknown.
+The scene appeared about **162 seconds after Play Here** and **156 seconds after the observed reset**. The countdown year and tips continued changing between the two identical progress readings. Progress later advanced and the scene rendered, so these readings do not establish a hard hang. Network conditions, cache state, mirroring conditions and the cause of the delay remain unknown.

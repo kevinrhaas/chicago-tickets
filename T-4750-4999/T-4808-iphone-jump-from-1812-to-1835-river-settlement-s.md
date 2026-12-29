@@ -92,4 +92,8 @@ On `dev@ce410a191` via iPhone Mirroring, the tester returned to the year picker,
 
 > Page stopped 506 ms into the visit. Just before: boot to=light@1 (506 ms before); graphics to=light@1 (4 ms before); flat to=first (0 ms before).
 
-The banner reported **506 ms** into the visit. About **6 seconds** elapsed from Play Here to the visible reset. Loading continued after the reset. The final destination and outcome were pending at the time of this report. The cause is unknown.
+The banner reported **506 ms** into the visit. About **6 seconds** elapsed from Play Here to the visible reset. Loading continued after the reset.
+
+**Outcome.** By **23:09:21 UTC**, progress had advanced to **44.4/62.5 MB**. By about **23:10:04 UTC**, the scene had rendered and the home panel showed **“You're on Prairie Avenue, summer 1904”**. The **506 ms** page-stop banner remained visible. The requested year was reached about **162 seconds after Play Here** and **156 seconds after the observed reset**.
+
+See [T-4807](T-4807-1812-fort-dearborn-on-iphone-takes-about-129-sec.md) for the progress readings and ETA changes. This run does not establish a hard hang. Network conditions, cache state, mirroring conditions and the cause of the reset remain unknown.
