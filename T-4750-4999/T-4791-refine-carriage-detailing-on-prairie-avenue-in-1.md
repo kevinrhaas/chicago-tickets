@@ -1,0 +1,27 @@
+---
+id: T-4791
+title: Refine carriage detailing on Prairie Avenue in 1904
+state: claimed
+epic: META
+requested_by: owner
+seen: false
+effort: S
+legacy_id: null
+parent: null
+opened: 2026-12-29
+closed: null
+pr: null
+claimed_by: Freight and transit 12/29/2026, 12:53:11 PM CT
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: 2026-12-29T18:53:21.916Z
+decision: null
+decision_answer: null
+group: T-4789,T-4790,T-4791,T-4792
+---
+
+Refine carriage detailing on Prairie Avenue in 1904.
+
+**Acceptance:** Improve carriage finishes while keeping the original geometry and motion, team alignment and phone memory budget. Record inferred details, add regression tests and compare matched desktop and phone-sized WebGL views with geometry costs.

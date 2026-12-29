@@ -119,6 +119,10 @@ T-4785 — Bring out the edges and overlap of timber shingles in 1812 and 1835
 T-4786 — Give the 1871 bridge tender houses fitted timber and glazing
 T-4787 — Refine glass and frame definition on the Prairie Avenue conservatories of 1904
 T-4788 — Shape the 1893 Administration dome and fit the 1933 Travel and Transport fan windows
+T-4789 — Fit lid and side boards to the shipping cases of 1812 and 1835
+T-4790 — Show cut timber and split wood across the tops of the 1871 dock piles
+T-4791 — Refine carriage detailing on Prairie Avenue in 1904
+T-4792 — Fit lamp rims and lenses to the 1893 Intramural train and 1933 Greyhound
 # --- 7D. INTERIORS — 1871 first, then every year (owner, 2026-12-07).
 # The general hold ended on 14 December. The original build tickets retain their evidence.
 # [1871 interiors handover and proposed tickets](1871-INTERIORS-HANDOVER.md)
