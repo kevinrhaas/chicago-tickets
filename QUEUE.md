@@ -112,17 +112,11 @@ T-4776 — Give street windows recessed trim and shaped sills across six years
 T-4777 — Give glazing a reflected sky and readable interior depth across six years
 T-4778 — Seat street architecture on shaded foundations across six years
 T-4779 — Distinguish period wear on street architecture across six years
-T-4780 — Measure moving clearances with visitor space and real door sweeps
-T-4781 — Inspect open edges by mesh and material in the six Chicago model sets
 T-4782 — Fit small metal hardware to street architecture across six years
-T-4783 — Bound the cost of distant architectural details across six years
 T-4789 — Fit lid and side boards to the shipping cases of 1812 and 1835
 T-4790 — Show cut timber and split wood across the tops of the 1871 dock piles
 T-4791 — Refine carriage detailing on Prairie Avenue in 1904
 T-4792 — Fit lamp rims and lenses to the 1893 Intramural train and 1933 Greyhound
-T-4793 — Give prairie wildflowers in 1812 and 1835 individually shaped rays
-T-4794 — Improve the close view of street trees in 1871 and 1904
-T-4795 — Shape the flower displays at the 1893 and 1933 fairs
 T-4802 — Give candlelit windows depth in 1812 and 1835
 T-4803 — Shape the glow inside street lanterns in 1871 and 1904
 T-4804 — Ground the arc and incandescent lamps at the 1893 and 1933 fairs
