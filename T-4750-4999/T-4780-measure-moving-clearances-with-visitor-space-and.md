@@ -1,7 +1,7 @@
 ---
 id: T-4780
 title: Measure moving clearances with visitor space and real door sweeps
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3480
 claimed_by: Geometry verification 12/29/2026, 11:56:20 AM CT
 blocked_on: null
 needs_bake: false
