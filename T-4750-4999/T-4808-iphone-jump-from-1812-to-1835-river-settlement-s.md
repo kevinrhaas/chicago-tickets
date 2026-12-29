@@ -107,3 +107,22 @@ On `dev@ce410a191` via iPhone Mirroring, the tester deliberately force-closed an
 The banner reports **2.1 seconds** into the visit. It was visible roughly **4 seconds after Play Here**. The sequence of events in the banner resembles the 1904 picker report above. In this 1933 observation, the sampled frames showed no distinct loading reset. The deliberate picker navigation could explain the banner. The cause is unknown.
 
 **Outcome.** By about **23:20:26 UTC**, the 1933 home scene had rendered. The banner remained until the tester dismissed it. The tester tapped **Free roam** around **23:20:29 UTC**. By about **23:20:51 UTC**, roughly **22 seconds later**, the Sky Ride scene was visible in Free roam. Timings were observed through iPhone Mirroring.
+
+## Separate in-scene reset after the 1933 trek — Rocket 9
+
+After completing **Rocket Car Over the Lagoon**, the tester chose **Keep exploring** and remained aboard **Rocket 9**. Observed on iPhone via iPhone Mirroring, build `dev@ce410a191`. All times below are approximate and in UTC.
+
+- **23:32:06** — The tester selected **Get off at next stop** and saw a notice that the request was queued. The tester did not see whether disembarkation occurred.
+- **23:32:24** — The tester tapped **3:00** on the HUD. A clock strip appeared.
+- **23:32:25.5** — The tester tapped **Navigator**.
+- **23:32:27.4** — The mirrored view went black, then showed **Opening the city** and a fresh **2026** arrival screen.
+
+A click intended for the green clock-play button was dispatched at approximately the first observed black frame. Mirroring leaves the delivery, actual target and order of the click relative to the screen change uncertain. The banner's last recorded event is `nav` for `inspect` at level 1. It does not identify the target of that click.
+
+The earlier 1933 picker observation showed a banner without a distinct reset in the sampled frames. Here the tester saw the transition back to arrival during an active visit. No planned reload or destination change was established. The cause is unknown.
+
+### Banner JSON supplied by the tester
+
+```json
+{"page":"my9bw2ql-h125","year":"1933","build":"DEV PREVIEW · dev@ce410a191 · Dec 29, 2026, 4:16 PM CT","start":1798586377437,"ended":null,"last":{"t":766486,"calls":382,"draws":468,"tris":1186742,"geo":2014,"tex":232,"progs":221,"geoMB":183,"texMB":33,"w":430,"h":874,"ratio":1,"heap":null,"at":"1905,-2920"},"entries":[{"t":9,"k":"boot","to":"light@1"},{"t":4738,"k":"graphics","to":"light@1"},{"t":4760,"k":"flat","to":"first"},{"t":46648,"k":"ready"},{"t":76117,"k":"nav","level":1,"app":"home"},{"t":77618,"k":"nav","level":1,"app":"confidence"},{"t":91238,"k":"nav","level":0,"app":"confidence"},{"t":147828,"k":"nav","level":1,"app":"inspect"},{"t":181350,"k":"nav","level":1,"app":"jaunts"},{"t":182034,"k":"nav","level":0,"app":"jaunts"},{"t":220602,"k":"nav","level":1,"app":"jaunts"},{"t":222168,"k":"nav","level":1,"app":"goto"},{"t":230393,"k":"nav","level":0,"app":"goto"},{"t":566475,"k":"tap","to":"point"},{"t":573120,"k":"tap","to":"point"},{"t":573324,"k":"nav","level":1,"app":"inspect"},{"t":574970,"k":"nav","level":0,"app":"inspect"},{"t":625318,"k":"tap","to":"point"},{"t":625614,"k":"nav","level":1,"app":"inspect"},{"t":632910,"k":"nav","level":0,"app":"inspect"},{"t":768865,"k":"nav","level":1,"app":"inspect"}]}
+```

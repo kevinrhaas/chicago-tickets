@@ -57,3 +57,9 @@ The tester did not deliberately select a destination. The exact tap target is un
 In `dev@ce410a191`, the [checklist and Keep going handlers](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/js/trek-view.js#L117-L134) toggle the list and dismiss the confirmation respectively. Neither selects a destination. The [banner and button styles](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/css/trek.css#L6-L36) allow taps outside interactive controls to reach content below. These rules do not identify the actual tap target.
 
 Repeat with Go To open on iPhone. Check the target and timing of taps on the chevron and adjacent header area. Verify that the panel is readable, opening and closing the checklist leaves the visitor in place, and a covered destination cannot be activated inadvertently.
+
+## Goal 3 — checklist obscured the boarding option in Nearby
+
+Near the mainland tower in **1933 Rocket Car Over the Lagoon**, the expanded goal checklist obscured **“Wait and board – Lower deck”** in **Nearby**. Collapsing the checklist exposed the option. Selecting it boarded the rocket car and completed the trek. See [T-4810](T-4810-1812-a-note-for-the-wharf-on-iphone-3d-view-goes.md) for the approach and completion details.
+
+On iPhone, check that the boarding option is visible and usable in Nearby while the Goal 3 checklist is expanded.
