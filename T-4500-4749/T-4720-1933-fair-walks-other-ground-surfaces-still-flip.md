@@ -1,7 +1,7 @@
 ---
 id: T-4720
 title: 1933 fair walks: other ground surfaces still flip against the walks (bridge feet, flower beds, pageant apron, rail track bed, south-side sidewalks)
-state: review
+state: done
 epic: RENDERING
 requested_by: steward
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-28
-closed: null
+closed: 2026-12-28
 pr: 3459
 claimed_by: run 12/28/2026, 9:53:20 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-29T01:37:43Z
 claimed_run: null
 claimed_at: 2026-12-28T15:53:21.699Z
 decision: null
