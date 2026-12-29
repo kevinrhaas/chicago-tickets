@@ -209,3 +209,20 @@ The built-in people clock and the main-thread CPU profiler ran together on the s
 | 1904 Prairie return | 26.66 | 58.4 | 11.8 | 1.16 | 1.28 | 0.53 | 0.05 | 1.15 |
 
 Pass timings in ms can overlap. Lake still spends time on approach prediction and selection. At Prairie the nearest-body fit remains a hotspot. The highest people frame there was 80.5 ms cold, 47.9 ms on return. The two Tremont visits covered different distances. Profiling, screenshots and concurrent Linux checks add overhead. None of the visits met the proposed 3 ms target. These numbers are diagnostic and do not certify performance.
+
+### December 29 · Metal walks on [PR #3469](https://github.com/kevinrhaas/chicago/pull/3469)
+
+Compared 980de13d56 and a40666e501 on an M5 Max, built-in display at 120 Hz, Chromium 153 ANGLE Metal, Full with fixed 1280 × 720 buffer, seed 1279, published files and local replay of hosted assets. Linux stopped. Two fresh visits per build in ABBA order, each with a same-page repeat. Start at 1871 Lake (625, −105.5, yaw 90°, pitch −7°), 1904 Prairie (1393.85, −3253, 359°, −9°) or 1835 Tremont (687.14, −106.8, 0.35°, −9°). Wait four seconds, hold forward for six seconds (eight at Tremont), wait three, then start again from the same spot. Street motion can block the walk.
+
+| Walk | Mean of frame p95 values in ms, before → after | Mean of people p95 values in ms, before → after |
+| --- | ---: | ---: |
+| Lake first | 74.9 → 75.0 | 14.3 → 10.25 |
+| Lake return | 63.6 → 58.4 | 12.9 → 9.3 |
+| Prairie first | 49.8 → 54.9 | 14.65 → 10.75 |
+| Prairie return | 33.55 → 26.2 | 8.9 → 7.3 |
+| Tremont first | 33.35 → 26.15 | 13.15 → 9.1 |
+| Tremont return, distances differed | 17.45 → 17.0 | 3.5 → 3.15 |
+
+Lake first-pass mean FPS rose from 20.25 to 24.55. Of 19 requesting nearest detail within 4 m at some point, 13 reached it during the visit, up from 9. On return 21 of 21 did, up from 13. Christine and Charles reached nearest detail on Prairie 481 and 1,203.5 ms earlier. The Prairie first pass regressed in frame pacing. A separate draw trace attributed 131 of 142 added calls per frame to people and their shadows. All 126 Prairie identities matched at five fixed stops with the clock held, counting both representations. No change to detail tiers or pedestrian limits.
+
+In an instrumented Lake first visit under concurrent CPU load, 19 source requests were ready after a median 476 ms. Twelve started a full build, a median 1,276 ms after readiness. Seven had no recorded start. Investigate build throughput and reuse of render work for fully assembled people. Recheck the first visible frame of each new material and the sun pass. A trial skipping clean static leaf calls and deferring sun checks produced no repeatable return gain and was left out. The 3 ms people target and the 8.33 ms whole-frame goal remain open. These runs do not certify the 60 Hz reference route.
