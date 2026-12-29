@@ -24,4 +24,6 @@ group: T-4753,T-4754
 
 1893 downtown survey and individual elevations for the remaining 190 street fronts.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Review all 190 downtown street fronts against the period atlas and directories. Use business names and street numbers where supported, state uncertain attributions and give the remaining premises individual street elevations. Check the rebuilt downtown context, roof and street picks, and both detail settings.

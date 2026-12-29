@@ -24,4 +24,6 @@ group: T-4753,T-4754
 
 1893 Prairie Avenue remaining houses and dated reuse of 1904 models.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Use existing 1904 models for Prairie Avenue wherever the lots, earlier photographs or maps and occupancy evidence support their July 1893 appearance. Fill the remaining supported sites, distinguish replacements and open ground, and check dates, steps, yards and approach walks in both detail settings.
