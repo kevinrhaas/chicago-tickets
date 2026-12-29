@@ -115,6 +115,10 @@ T-4780 — Measure moving clearances with visitor space and real door sweeps
 T-4781 — Inspect open edges by mesh and material in the six Chicago model sets
 T-4782 — Fit small metal hardware to street architecture across six years
 T-4783 — Bound the cost of distant architectural details across six years
+T-4785 — Bring out the edges and overlap of timber shingles in 1812 and 1835
+T-4786 — Give the 1871 bridge tender houses fitted timber and glazing
+T-4787 — Refine glass and frame definition on the Prairie Avenue conservatories of 1904
+T-4788 — Shape the 1893 Administration dome and fit the 1933 Travel and Transport fan windows
 # --- 7D. INTERIORS — 1871 first, then every year (owner, 2026-12-07).
 # The general hold ended on 14 December. The original build tickets retain their evidence.
 # [1871 interiors handover and proposed tickets](1871-INTERIORS-HANDOVER.md)
