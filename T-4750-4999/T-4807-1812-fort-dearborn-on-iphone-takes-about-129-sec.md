@@ -59,3 +59,12 @@ One run after relaunching Dev Chicago 4D on the same iPhone via iPhone Mirroring
 The tester deliberately exited before the 1871 scene rendered. Whether or when the load would have completed is unknown. Progress advanced in chunks, and the displayed total grew from 33.2 MB to 36.7 MB. No page-stop banner appeared during this observation.
 
 All response times were observed through iPhone Mirroring and cannot be attributed to the app alone. Network conditions, cache state and the cause of the delay are unknown. This single run does not establish a hard hang.
+
+## Follow-up observation — 1904 Prairie Avenue progress after the year-picker reset
+
+On `dev@ce410a191` via iPhone Mirroring, the tester selected **1904 Prairie Avenue** in the year picker and tapped **Play Here**. The arrival screen reset around **23:07:28 UTC**, as recorded in [T-4808](T-4808-iphone-jump-from-1812-to-1835-river-settlement-s.md). The tester sampled the progress display twice during the subsequent load.
+
+- Around **23:07:46 UTC**, the screen showed **41.5/62.5 MB** and “under a minute”.
+- Around **23:08:45 UTC**, about **59 seconds later**, the screen again showed **41.5/62.5 MB**. The ETA had changed to “about 2 min at this speed”.
+
+The countdown year and tips continued changing between readings. The two samples do not establish that the download stopped or that the app hung. The final scene was still pending at the second reading. Network conditions, cache state, mirroring conditions and the cause of the delay are unknown.
