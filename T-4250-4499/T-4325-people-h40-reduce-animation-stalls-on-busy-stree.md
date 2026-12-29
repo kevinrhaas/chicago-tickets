@@ -1,7 +1,7 @@
 ---
 id: T-4325
 title: People H40 — Reduce animation stalls on busy streets
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/29/2026, 5:23:05 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-29T11:23:06.632Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -226,3 +226,5 @@ Compared 980de13d56 and a40666e501 on an M5 Max, built-in display at 120 Hz, Chr
 Lake first-pass mean FPS rose from 20.25 to 24.55. Of 19 requesting nearest detail within 4 m at some point, 13 reached it during the visit, up from 9. On return 21 of 21 did, up from 13. Christine and Charles reached nearest detail on Prairie 481 and 1,203.5 ms earlier. The Prairie first pass regressed in frame pacing. A separate draw trace attributed 131 of 142 added calls per frame to people and their shadows. All 126 Prairie identities matched at five fixed stops with the clock held, counting both representations. No change to detail tiers or pedestrian limits.
 
 In an instrumented Lake first visit under concurrent CPU load, 19 source requests were ready after a median 476 ms. Twelve started a full build, a median 1,276 ms after readiness. Seven had no recorded start. Investigate build throughput and reuse of render work for fully assembled people. Recheck the first visible frame of each new material and the sun pass. A trial skipping clean static leaf calls and deferring sun checks produced no repeatable return gain and was left out. The 3 ms people target and the 8.33 ms whole-frame goal remain open. These runs do not certify the 60 Hz reference route.
+
+**Released 2026-12-29** (claim of run 12/29/2026, 5:23:05 AM CT): PR #3469 merged into dev. Full-detail Mac walks still miss 8.33 ms, people p95 exceeds 3 ms, and Lake Street has a build backlog. See the December 29 measurements above, including the Prairie Avenue first-pass regression.
