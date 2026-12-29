@@ -50,11 +50,13 @@ On a separate Depart at about **23:00:58 UTC**, the tester saw the loading scree
 
 After Depart for **1871 The Great Fire**, the home panel, Free roam HUD, rail and rendered scene should all agree on 1871. Repeat the same route on iPhone. Record the requested year, arrival screen, final destination and any banner or visible loading reset separately.
 
-## In progress — requested 1904 Prairie Avenue from 1871, loading label shows 1871
+## Separate wrong-year arrival — Depart from 1871 for 1904 Prairie Avenue returned to 1871
 
-On `dev@ce410a191` via iPhone Mirroring, the tester selected **Prairie Avenue** from **1871 After the fire** and confirmed **“Depart 1871 for 1904?”** around **23:05:14 UTC**. The tester made no further phone input and saw no loading reset through this observation.
+On `dev@ce410a191` via iPhone Mirroring, the tester selected **Prairie Avenue** from **1871 After the fire** and confirmed **“Depart 1871 for 1904?”** around **23:05:14 UTC**. The tester saw no loading reset.
 
 - By **23:05:16 UTC**, a banner reported **236.9 s** in the preceding visit. See [T-4808](T-4808-iphone-jump-from-1812-to-1835-river-settlement-s.md) for the navigation banner and last event.
 - At **23:06:01 UTC**, the countdown had passed 1904 and showed **1902**. The loading screen read **“APPROACHING CHICAGO, 1871.”**
+- By about **23:07:00 UTC**, roughly **106 seconds after Depart**, the home panel had loaded and the rail showed **1871**. The banner was still visible. Dismissing it was the tester’s first phone input after Depart.
+- After dismissal the home panel read **“The Great Fire: Chicago, summer 1871”** and offered **Before the fire**, **The Great Fire** and **After the fire**.
 
-**1904** was the confirmed destination. Loading was still in progress. The final scene and year were unknown. The label alone does not establish where the visit ended or what caused the discrepancy.
+The requested destination was **1904 Prairie Avenue**. The app returned to **1871**. The cause of the destination mismatch and any connection to the banner are unknown.
