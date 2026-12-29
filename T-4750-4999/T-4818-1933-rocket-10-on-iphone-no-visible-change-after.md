@@ -47,3 +47,11 @@ This is timing context for the same session. The tester did not observe the outc
 - **Cancel stop** remained visible through about **23:37:26**, roughly **181 seconds** after the request. The tester then deliberately chose **Get off now**. The panel closed and the player appeared on the ground with an off-ride notice. The tester restored the town clock to **3:00 PM**, held, at **1×**.
 
 The [Sky Ride timing notes](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/docs/RESEARCH/worlds-fairs/1933/SKY-SERVICE.md#L20-L22) give about **253 seconds** for a full crossing and turn. The [ride update](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/js/main.js#L13150-L13173) uses elapsed frame time, separate from the [town clock rate](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/js/main.js#L9786-L9793). The remaining ride time when the request was made and any background or mirroring effects are unknown. This sample does not establish a missed stop.
+
+## Separate 1933 retest — queued exit on Rocket 4 with the town clock held
+
+On the **lower deck of Rocket 4**, the tester selected **Get off at next stop** at about **23:39:58 UTC**. The ride panel named **Northerly Island**. The tester kept iPhone Mirroring in the foreground, left the town clock held at **3:00 PM** with **1×** selected and made no further phone inputs while waiting.
+
+**Cancel stop** remained visible until the transition between **23:44:08.545 and 23:44:08.979 UTC**, about **251 seconds** after the request. The ride panel disappeared and an off-ride notice appeared. After closing the inspector, the tester saw the player on the ground.
+
+This sequence is consistent with a successful queued exit. The tester did not independently confirm the terminal. The earlier Rocket 10 run ended with a manual exit, so its queued-stop outcome remains unknown.
