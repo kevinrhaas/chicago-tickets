@@ -1,7 +1,7 @@
 ---
 id: T-4675
 title: A whole year as an Unreal app: package one year's tiles as a Mac app, walk it, and set the method for all seven scenes
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-27
-closed: null
+closed: 2026-12-28
 pr: 3461
 claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-29T04:19:42Z
 claimed_run: null
 claimed_at: null
 decision: null
