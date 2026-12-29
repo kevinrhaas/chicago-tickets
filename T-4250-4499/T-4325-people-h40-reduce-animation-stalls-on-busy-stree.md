@@ -1,7 +1,7 @@
 ---
 id: T-4325
 title: People H40 — Reduce animation stalls on busy streets
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/29/2026, 10:50:31 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-29T16:50:32.662Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -272,3 +272,5 @@ Among the 19 requesting close detail inside 4 m on first visits, 4.75 → 6.38 w
 Keep open. A separate PR trace recorded median CPU renderer time of 20.7 ms on entry and 21.3 ms on return. GPU execution measured 6.43 and 6.80 ms. Trace the time from request through source acquisition, first build step and display, especially the 0108 group around 6:51 and 7:25. Measure the two scene traversals and preserve off-camera shadow casters. The first unique texture uploads, 3 ms people budget and 8.33 ms frame budget remain unresolved.
 
 Merged to dev as 762b7766ec. The merged tree matched the tested integration. All 2,077 Linux steps, preflight, 752 mobile and 749 desktop published checks, 35 upload checks and all 18 active GitHub checks passed.
+
+**Released 2026-12-29** (claim of run 12/29/2026, 10:50:31 AM CT): PR #3482 merged to dev. Fewer 100 ms pauses and earlier full detail, but the wait for individual builds and 8.33 ms frame budget remain open.
