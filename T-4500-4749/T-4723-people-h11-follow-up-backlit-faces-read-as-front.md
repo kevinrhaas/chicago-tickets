@@ -1,7 +1,7 @@
 ---
 id: T-4723
 title: People H11 follow-up: backlit faces read as front-lit, with no rim or ear glow
-state: claimed
+state: split
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-28
-closed: null
+closed: 2026-12-29
 pr: null
 claimed_by: Chicago people and weather 2026-12-29T20:32:06.289Z
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-29T20:45:57.314Z
 claimed_run: null
 claimed_at: 2026-12-29T20:32:06.289Z
 decision: null
