@@ -1,7 +1,7 @@
 ---
 id: T-4750
 title: 1933 South Side fence across the sidewalk near E 1424, N −4100. Sweep fences and obstructions and identify missing fair queues
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-28
 closed: null
-pr: null
+pr: 3465
 claimed_by: run 12/28/2026, 7:47:31 PM CT
 blocked_on: null
 needs_bake: false
