@@ -29,3 +29,25 @@ Walk every year and fix shifting pavement, coarse finishes and pedestrian detail
 - Correct reproducible shifts or missing detail in the paving and close finishes. Match walker support to the visible Prairie Avenue walk. Verify at Full and Light.
 - Retain the detailed pedestrian at a reversing turn and hand off at the correct distance. Keep pedestrian counts, budgets and visual detail intact.
 - Cover the fixes with automated regressions. Check the published desktop and mobile builds and run the full project gates before integration into dev.
+
+## 28 December 2026 · Mac findings
+
+The city survey used Chromium 153 and ANGLE Metal on an Apple M5 Max, Full detail. With the street clock held, the walker moved forward, stepped sideways both ways and walked back at 1/120 s increments. We also compared the first view with a return to the same stop. Tree fades were allowed to settle for the comparison. The local replay served hosted fixtures locally. There were no browser console, HTTP or WebGL errors in the final route set. A separate set of 23 animated keyboard walks ran on a 120 Hz display. This does not establish sustained 120 fps.
+
+| Scene | On foot | Aerial | Distance rounded to m |
+| --- | ---: | ---: | ---: |
+| 1812 | 24 | 6 | 810 |
+| 1835 | 19 | 1 | 655 |
+| 1871 | 46 | 3 | 1,600 |
+| 1893 fair | 25 | 1 | 872 |
+| 1893 downtown | 14 | 0 | 499 |
+| 1904 | 18 | 1 | 606 |
+| 1933 | 14 | 0 | 501 |
+
+- 1835. Check the North Branch bridge joints, Tremont House stoop and fence. A pass on the landing used to lift the visitor on the handrail. The new landing also moves the front positions of the 16 residents who use that door.
+- 1871. The yard on DeKoven had a cut wider than the cottage. At Crosby’s Opera House go away and come back after interiors load. E777 N−405 put the visitor inside the shop across the street, with a curtain 14 cm from the eye. The new stop at E775.5 N−402.8 is 1.98 m clear. Screened the other ground anchors and repeated the two Sherman House approaches separately.
+- 1893. Prairie and cable sidewalks now support the visitor at their visible heights. The fair board seams and veranda trim were compared at street level. The individual building survey is separate under T-4753 and T-4754.
+- 1904. Behind Glessner, head west from E1334 N−3229.471. The wall of 213 E 18th now stops the visitor. All 1,155 ordinary wall approaches stayed out. The narrow yard remained walkable. At 1721 Prairie the kitchen steps now climb to the east pavilion door. All 135 rear steps were tested with occupied house walls in place.
+- 1933. Watch the carillon-axis pair from E2066.75 N−3032.7 facing east. Both now retain full detail through reversal. The fence near E1423.5 N−4100 is tracked separately in T-4750.
+
+Open limits include crowded streets waiting on detailed people and uneven cadence (T-4325), changing foliage shadows at the Glessner arch and Wooded Island (related to T-4668), and arbitrary teleports deep into multiple overlapping house sections. Nine of 45 artificial placements inside closed buildings were still in an adjacent section after one frame. No offered stop or ordinary approach put the visitor there. This is sampled coverage, not every possible camera path.
