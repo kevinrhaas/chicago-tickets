@@ -52,5 +52,10 @@ One run after relaunching Dev Chicago 4D on the same iPhone via iPhone Mirroring
 - **About 22:40:45** — Selected **1871 The Great Fire** and tapped **Play Here**.
 - **22:41:16** — The arrival screen showed **23.8/33.2 MB** and “under a minute”.
 - **22:42:21** — About 96 seconds after Play Here, the arrival screen still showed countdown year **1884** and **35.5/36.7 MB**. The scene had yet to render, 65 seconds after the “under a minute” estimate.
+- **About 22:43:43** — Roughly **178 seconds after Play Here**, the arrival screen showed year **1874**, **35.6/36.7 MB** and “about 2 min at this speed”. The displayed download stayed around 35.5–35.6 MB for roughly 80 seconds while the countdown and tips continued to change.
+- **About 22:43:50** — The leave confirmation appeared after the tester tapped **All Destinations** to stop waiting.
+- **22:43:51** — The tester tapped **Return**. The year picker appeared around **22:44:01**.
 
-Progress advanced in chunks, and the displayed total grew from 33.2 MB to 36.7 MB. No page-stop banner was seen during this observation. The observation ended before the final outcome was known. Network conditions and cache state are unknown. This single observation does not establish a hard hang or explain the delay.
+The tester deliberately exited before the 1871 scene rendered. Whether or when the load would have completed is unknown. Progress advanced in chunks, and the displayed total grew from 33.2 MB to 36.7 MB. No page-stop banner appeared during this observation.
+
+All response times were observed through iPhone Mirroring and cannot be attributed to the app alone. Network conditions, cache state and the cause of the delay are unknown. This single run does not establish a hard hang.
