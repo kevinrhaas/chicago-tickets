@@ -174,6 +174,7 @@ T-4288 — People H02 — Build a reference and review set
 T-4325 — People H40 — Reduce animation stalls on busy streets
 T-4326 — People H41 — Audit draw calls, mesh levels and memory
 # Faces, speech and hair
+T-4805 — Audition VoxCPM2 supplemental character voices across six years
 T-4798 — Remove the second coverage ramp at solid hair roots
 T-4799 — Check the forehead band and hairline on Mac Metal and finish remaining defects
 T-4800 — Expose the visible ear to the rear light in the portrait review
