@@ -123,6 +123,9 @@ T-4789 — Fit lid and side boards to the shipping cases of 1812 and 1835
 T-4790 — Show cut timber and split wood across the tops of the 1871 dock piles
 T-4791 — Refine carriage detailing on Prairie Avenue in 1904
 T-4792 — Fit lamp rims and lenses to the 1893 Intramural train and 1933 Greyhound
+T-4793 — Give prairie wildflowers in 1812 and 1835 individually shaped rays
+T-4794 — Improve the close view of street trees in 1871 and 1904
+T-4795 — Shape the flower displays at the 1893 and 1933 fairs
 # --- 7D. INTERIORS — 1871 first, then every year (owner, 2026-12-07).
 # The general hold ended on 14 December. The original build tickets retain their evidence.
 # [1871 interiors handover and proposed tickets](1871-INTERIORS-HANDOVER.md)
