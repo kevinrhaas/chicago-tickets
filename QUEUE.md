@@ -105,6 +105,7 @@ T-4761 — Attach 1871 hanging shop signs to their iron brackets
 T-4762 — Seat the rein rings on 1871 hitching posts and refine nearby cast iron
 T-4763 — Generate evidence-bounded variations for repeated 1871 shop hardware
 T-4767 — Improve rail profiles and timber track supports downtown in 1871 and on Prairie Avenue in 1904
+T-4771 — Model telegraph and utility pole fittings in 1871 and 1904
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 # 1893 • [Handover and proposed tickets](1893-HANDOVER.md) · [Photo priorities](1893-PHOTO-REVIEW.md) · [215 sites](1893-PHOTO-SITES.csv).
 #        Keep transport follow-ups under T-4407 in its existing queue position.
@@ -112,6 +113,7 @@ T-4767 — Improve rail profiles and timber track supports downtown in 1871 and 
 #        T-4390 covers ride crews, staff actions and seated figures. Both retain their queue positions.
 
 T-4768 — Open the bench frames and refine lamps on the walks at the 1893 and 1933 fairs
+T-4772 — Refine lagoon boat hulls and decks at the 1893 and 1933 fairs
 # --- 7D. INTERIORS — 1871 first, then every year (owner, 2026-12-07).
 # The general hold ended on 14 December. The original build tickets retain their evidence.
 # [1871 interiors handover and proposed tickets](1871-INTERIORS-HANDOVER.md)
@@ -149,6 +151,7 @@ T-4768 — Open the bench frames and refine lamps on the walks at the 1893 and 1
 # Owner, 2026-11-07, thread "Research and place 1812 people": "maybe you should do a multi agent research sweep to identify and place and fill in any possible people, and do reconstructions for the balance in 1812 since we dont have many". T-3461 cards first; T-3462..T-3467 place each group.
 
 T-4766 — Fit swinging timber gate hardware at both Fort Dearborn stockades in 1812 and 1835
+T-4770 — Fit riverboat hull seams, gunwales and oars in 1812 and 1835
 # --- 8C. PORTABLE HUMANS — Blender is canonical; browser/three.js first, Unreal is a later consumer
 # Owner, 2026-12-15, people audit. File all 46, consolidate overlap, queue in recommended order and start in parallel.
 # PEOPLE-REALISM.md maps the work and prerequisites. T-3553 retains H23. Reuse the completed portable human work.
