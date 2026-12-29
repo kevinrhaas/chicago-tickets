@@ -23,4 +23,9 @@ decision_answer: null
 
 Walk every year and fix shifting pavement, coarse finishes and pedestrian detail at turns.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+- Walk the six years at street level on Mac Metal. Compare approach, close and return views, including historical trouble spots. Keep a record of coverage and remaining issues.
+- Correct reproducible shifts or missing detail in the paving and close finishes. Match walker support to the visible Prairie Avenue walk. Verify at Full and Light.
+- Retain the detailed pedestrian at a reversing turn and hand off at the correct distance. Keep pedestrian counts, budgets and visual detail intact.
+- Cover the fixes with automated regressions. Check the published desktop and mobile builds and run the full project gates before integration into dev.
