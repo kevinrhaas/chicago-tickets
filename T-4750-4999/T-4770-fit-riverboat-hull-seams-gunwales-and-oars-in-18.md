@@ -1,7 +1,7 @@
 ---
 id: T-4770
 title: Fit riverboat hull seams, gunwales and oars in 1812 and 1835
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3477
 claimed_by: Boats and overhead lines 12/29/2026, 10:59:13 AM CT
 blocked_on: null
 needs_bake: false
