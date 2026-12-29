@@ -1,7 +1,7 @@
 ---
 id: T-4752
 title: Walk every year and fix shifting pavement, coarse finishes and pedestrian detail at turns
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-28
-closed: null
+closed: 2026-12-29
 pr: 3466
 claimed_by: Mac city walk 12/28/2026, 11:47:52 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-29T09:04:28Z
 claimed_run: City walk December 28
 claimed_at: 2026-12-29T05:47:53.754Z
 decision: null
