@@ -1,7 +1,7 @@
 ---
 id: T-4774
 title: Fit the exposed pavement edges along 1871 and 1904 streets
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3478
 claimed_by: Street and garden details 12/29/2026, 11:22:53 AM CT
 blocked_on: null
 needs_bake: false
