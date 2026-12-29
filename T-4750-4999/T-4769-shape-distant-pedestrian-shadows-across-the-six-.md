@@ -1,7 +1,7 @@
 ---
 id: T-4769
 title: Shape distant pedestrian shadows across the six years without another draw pass
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: null
+closed: 2026-12-29
 pr: 3475
 claimed_by: Six-year geometry 12/29/2026, 9:52:15 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-29T20:32:54Z
 claimed_run: null
 claimed_at: 2026-12-29T15:52:22.563Z
 decision: null

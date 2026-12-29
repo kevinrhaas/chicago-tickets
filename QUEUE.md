@@ -97,7 +97,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # T-4537 covers downtown lighting. T-4315, T-4323 and T-4331 cover people. T-4529, T-4086 and T-4091 cover rooms. T-4009 covers phone memory.
 
 
-T-4767 — Improve rail profiles and timber track supports downtown in 1871 and on Prairie Avenue in 1904
 T-4774 — Fit the exposed pavement edges along 1871 and 1904 streets
 T-4796 — Carry the same gust through flags and clothing as trees, rain and wind sound
 T-4797 — Reflect lit streets and moving silhouettes in wet pavement
@@ -108,7 +107,6 @@ T-4797 — Reflect lit streets and moving silhouettes in wet pavement
 # 1933 • T-4454 ranks the remaining fairground and city work and links the photo register.
 #        T-4390 covers ride crews, staff actions and seated figures. Both retain their queue positions.
 
-T-4768 — Open the bench frames and refine lamps on the walks at the 1893 and 1933 fairs
 T-4775 — Shape grounded banks of shrubs at the 1893 and 1933 fairs
 T-4776 — Give street windows recessed trim and shaped sills across six years
 T-4777 — Give glazing a reflected sky and readable interior depth across six years
@@ -165,7 +163,6 @@ T-4795 — Shape the flower displays at the 1893 and 1933 fairs
 # Owner, 2026-10-13, thread "1812 structures": build every documented 1812 structure. T-2484 came down from the foot of band 7.
 # Owner, 2026-11-07, thread "Research and place 1812 people": "maybe you should do a multi agent research sweep to identify and place and fill in any possible people, and do reconstructions for the balance in 1812 since we dont have many". T-3461 cards first; T-3462..T-3467 place each group.
 
-T-4766 — Fit swinging timber gate hardware at both Fort Dearborn stockades in 1812 and 1835
 T-4773 — Give yard casks fitted heads and raised iron bands in 1812 and 1835
 # --- 8C. PORTABLE HUMANS — Blender is canonical; browser/three.js first, Unreal is a later consumer
 # Owner, 2026-12-15, people audit. File all 46, consolidate overlap, queue in recommended order and start in parallel.
@@ -217,7 +214,6 @@ T-4740 — People H37 follow-up: look-alike walkers in a pack and an overlapping
 T-4741 — People H37 follow-up: staring can't be judged because the State Street camera sits inside a building
 T-4742 — People H37 follow-up: 60 s reviews of children at play, queue being served, 1835/1871 door talk and parties
 T-4331 — People H46 — Roll out and certify all four scenes
-T-4769 — Shape distant pedestrian shadows across the six years without another draw pass
 
 # --- 8D. PERIOD CARRIAGES AND WAGONS — the Glessner carriage ride first (owner, 2026-11-09), then the photographic vehicles (epic T-2791)
 # T-2795 and T-2801 closed with the waiting Glessner team (#1908).
@@ -261,4 +257,3 @@ T-4669 — Downtown Chicago of 1893 in Unreal: export the whole scene as 200 m t
 T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 m tiles and import it, counted against the web
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
 T-4755 — 1933 fair queues and fare controls at Soldier Field, North and 31st gates, Adler, GE and Wings of a Century
-T-4784 — Name the historic views in the trailer and remove the 1893 and 1933 preview labels

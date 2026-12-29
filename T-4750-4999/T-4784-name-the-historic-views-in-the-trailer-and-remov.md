@@ -1,7 +1,7 @@
 ---
 id: T-4784
 title: Name the historic views in the trailer and remove the 1893 and 1933 preview labels
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: null
+closed: 2026-12-29
 pr: 3483
 claimed_by: run 12/29/2026, 12:28:27 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-29T20:28:56Z
 claimed_run: null
 claimed_at: 2026-12-29T18:28:28.555Z
 decision: null
