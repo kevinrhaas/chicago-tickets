@@ -32,6 +32,12 @@ Chicago 4D on iPhone, build `dev@ce410a191`, **1933**. The tester checked the 19
 
 The tester did not establish that they reached a doorway. The observations concern what appeared on screen. They do not establish what was stored, whether an entry appeared later or what caused the discrepancy.
 
+## Additional 1933 inspection after the Northerly Island exit
+
+The tester selected **Electrical Group, Radio and Communications** from **Nearby**. The scene reoriented and the inspector opened. **Photos & Illustrations** showed two images. The viewer’s **Next** and **Zoom** controls both worked.
+
+Afterward, **1933 Logbook → Places** still read “No places yet. Use Go to, or walk up to a building’s door.” The tester did not establish that they physically reached a doorway. This observation records the visible Logbook result after inspection. It does not establish what was stored or why the list appeared empty.
+
 ## Intended behavior in the reported build
 
 The Logbook documents Go To arrivals and building inspections as ways to record a place. Its per-year Places list combines places found, arrived at and inspected. A physical doorway visit is not required for an inspection to count. See [Logbook scope](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/js/logbook.js#L6-L14) and [how Places is assembled](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/js/logbook.js#L227-L241). T-4118 describes the original feature.
