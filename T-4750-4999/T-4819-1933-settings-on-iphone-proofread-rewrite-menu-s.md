@@ -21,6 +21,19 @@ decision: null
 decision_answer: null
 ---
 
-1933 Settings on iPhone — Proofread / Rewrite menu stayed over the scene after a Navigator header drag.
+## User observation
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+One sample in **1933 → Settings** on iPhone via **iPhone Mirroring**. Times are approximate and in UTC.
+
+1. Around **23:38:00**, the tester dragged upward from the Navigator header near the date to expand the sheet.
+2. The sheet expanded. Some header text appeared selected, and a floating iOS-style **“Proofread / Rewrite”** menu appeared over the scene.
+3. The tester tapped blank sky, switched to **Light** and back to **Dark**, opened **Show**, closed and reopened the rail, then tapped grass. The menu remained over the scene throughout those actions.
+4. The menu was still visible around **23:38:26**, about **26 seconds after the drag**.
+
+## Limits
+
+The exact selection target was not verified. This single mirrored observation does not establish whether the app, iOS or iPhone Mirroring was responsible. The time of eventual dismissal is unknown.
+
+## Expected behavior and verification
+
+Dragging the Navigator header to expand the sheet should leave the scene and controls clear of unintended text-selection menus. Repeat the sequence on iPhone, comparing the phone display directly with the mirrored view. Check what, if anything, becomes selected near the date and whether the menu remains after tapping outside the sheet or reopening the rail.
