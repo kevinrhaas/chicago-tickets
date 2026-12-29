@@ -104,15 +104,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # 1933 • T-4454 ranks the remaining fairground and city work and links the photo register.
 #        T-4390 covers ride crews, staff actions and seated figures. Both retain their queue positions.
 
-T-4776 — Give street windows recessed trim and shaped sills across six years
-T-4777 — Give glazing a reflected sky and readable interior depth across six years
-T-4778 — Seat street architecture on shaded foundations across six years
-T-4779 — Distinguish period wear on street architecture across six years
-T-4782 — Fit small metal hardware to street architecture across six years
-T-4789 — Fit lid and side boards to the shipping cases of 1812 and 1835
-T-4790 — Show cut timber and split wood across the tops of the 1871 dock piles
-T-4791 — Refine carriage detailing on Prairie Avenue in 1904
-T-4792 — Fit lamp rims and lenses to the 1893 Intramural train and 1933 Greyhound
 T-4802 — Give candlelit windows depth in 1812 and 1835
 T-4803 — Shape the glow inside street lanterns in 1871 and 1904
 T-4804 — Ground the arc and incandescent lamps at the 1893 and 1933 fairs
@@ -244,7 +235,6 @@ T-4668 — Smooth branch and leaf transitions on Chicago trees and offer optiona
 T-4669 — Downtown Chicago of 1893 in Unreal: export the whole scene as 200 m tiles and import it, counted against the web
 T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 m tiles and import it, counted against the web
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
-T-4755 — 1933 fair queues and fare controls at Soldier Field, North and 31st gates, Adler, GE and Wings of a Century
 T-4806 — Place six selected fictional street voices on spatial Effects across six scenes
 T-4807 — 1812 Fort Dearborn on iPhone takes about 129 seconds to open after Play Here and shows a misleading ETA
 T-4808 — iPhone jump from 1812 to 1835 River Settlement stops the page and restarts arrival after Depart
