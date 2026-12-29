@@ -46,3 +46,18 @@ The jump should complete and open 1835 River Settlement without a page stop, cou
 ## Acceptance
 
 Repeat the jump on iPhone after ending the Fort Dearborn jaunt. Verify that a single Depart reaches the 1835 scene without a page stop or automatic retry.
+
+## Separate occurrence — 1812 Fort Dearborn from the year picker
+
+Observed through iPhone Mirroring in the same Dev Chicago 4D session on build `dev@ce410a191`. Times below are UTC.
+
+- **About 22:44:28** — After returning to the year picker from the incomplete 1871 run recorded in T-4807, the tester selected **1812 Fort Dearborn** and tapped **Play Here**.
+- **About 22:44:52** — Roughly **24 seconds after Play Here**, the arrival countdown showed a year near **1880** and download progress of about **6.8/19.3 MB**. Without further phone input, the screen went black, then white. Arrival restarted at **2026** and the download began again.
+
+The banner read exactly as follows.
+
+> Page stopped 659 ms into the visit. Just before: boot to=light@1 (659 ms before); graphics to=light@1 (7 ms before); flat to=first (0 ms before).
+
+The banner reports **659 ms** as the visit duration. The **24 seconds** is the approximate elapsed time the tester observed through Mirroring from tapping Play Here to the restart.
+
+The automatic retry was still in progress at last check. Its outcome, the cause of the restart, network conditions and cache state are unknown.
