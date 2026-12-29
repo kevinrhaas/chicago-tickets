@@ -36,8 +36,24 @@ User observation on iPhone in Chicago 4D, build `dev@ce410a191`, in **1933**.
 
 The inspector opened, but the trek goal card appeared across the middle of the inspector and obscured the entry text. Ending the trek removed the card and revealed the text.
 
-The tester did not try to collapse or move the goal card. Whether either action was available or would have exposed the text is unknown. The cause of the overlap is unknown.
+During this inspector observation, the tester did not try to collapse or move the goal card. Whether either action was available or would have exposed the text is unknown. The cause of the overlap is unknown.
 
 ## Expected behavior and verification
 
 Repeat the sequence on iPhone. Verify that the full **World a Million Years Ago** entry can be read while Goal 2 remains active, without ending the trek. Close the inspector and confirm the trek can continue from Goal 2.
+
+## Follow-up — Goal 2 card over Navigator → Go To and an unexpected scene change
+
+On the same iPhone build via iPhone Mirroring, the tester completed Goal 1 after backing away from the facade, strafing right and walking through an opening toward the giant thermometer. See [T-4810](T-4810-1812-a-note-for-the-wharf-on-iphone-3d-view-goes.md) for the separate 3D visibility observation.
+
+1. With **Goal 2** active, the tester opened **Navigator → Go To**. The trek card covered most of the Go To panel.
+2. Tapping the Goal 2 chevron exposed the checklist. The tester accidentally opened **End**, chose **Keep going**, then tapped near the Goal 2 header intending to collapse the checklist.
+3. Within roughly a second, the rail closed and the scene changed from the thermometer to a domed building. Goal 2 stayed active and the displayed distance and directions changed.
+
+The tester did not deliberately select a destination. The exact tap target is unknown. The mirrored sequence does not establish whether a delayed Go To action, an underlying control or something else accounted for the change.
+
+### What to verify
+
+In `dev@ce410a191`, the [checklist and Keep going handlers](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/js/trek-view.js#L117-L134) toggle the list and dismiss the confirmation respectively. Neither selects a destination. The [banner and button styles](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/css/trek.css#L6-L36) allow taps outside interactive controls to reach content below. These rules do not identify the actual tap target.
+
+Repeat with Go To open on iPhone. Check the target and timing of taps on the chevron and adjacent header area. Verify that the panel is readable, opening and closing the checklist leaves the visitor in place, and a covered destination cannot be activated inadvertently.

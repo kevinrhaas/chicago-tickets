@@ -56,4 +56,6 @@ On iPhone via iPhone Mirroring, build `dev@ce410a191`, the tester chose **Jump t
 2. The low windowed facade ahead grew to fill the view. Nearly uniform blue-gray geometry then obscured the 3D scene while the HUD and trek card remained visible.
 3. Walking backward restored the exterior view.
 
-Repeat this approach on iPhone from the same starting heading and check whether the exterior remains visible enough to navigate. The landmark and route differ from the 1812 observation above and [T-4812](T-4812-1893-up-the-ferris-wheel-on-iphone-foreground-ob.md) in 1893. The similar symptoms do not establish a shared cause, how collisions behaved or whether the goal was reachable on this route.
+Repeat this approach on iPhone from the same starting heading and check whether the exterior remains visible enough to navigate. The landmark and route differ from the 1812 observation above and [T-4812](T-4812-1893-up-the-ferris-wheel-on-iphone-foreground-ob.md) in 1893. The similar symptoms do not establish a shared cause or how collisions behaved.
+
+**Follow-up on the 1933 route.** The tester backed out, strafed right and walked through an opening toward the giant thermometer, completing this attempt at Goal 1. The obstruction did not prevent completion. The later Goal 2 overlap and unexpected scene change are recorded in [T-4814](T-4814-1933-rocket-car-over-the-lagoon-on-iphone-goal-2.md).
