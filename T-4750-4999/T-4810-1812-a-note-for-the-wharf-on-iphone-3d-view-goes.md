@@ -47,3 +47,13 @@ The 3D view should remain clear enough to navigate toward the south gates as the
 ## Acceptance
 
 Repeat both approaches on iPhone during Goal 1. Check the 3D view at the recorded distances and verify that the player can see the surroundings and navigate while the HUD and trek card remain visible.
+
+## Separate Goal 1 observation — 1933 Rocket Car Over the Lagoon
+
+On iPhone via iPhone Mirroring, build `dev@ce410a191`, the tester chose **Jump there** from Sky Ride for **Rocket Car Over the Lagoon** in **1933**. Goal 1 asked the tester to find the giant thermometer and look up. The initial distance was **252 ft**, with guidance to head east and then turn left.
+
+1. At the starting heading **ENE 075°**, the tester held the left walk control forward.
+2. The low windowed facade ahead grew to fill the view. Nearly uniform blue-gray geometry then obscured the 3D scene while the HUD and trek card remained visible.
+3. Walking backward restored the exterior view.
+
+Repeat this approach on iPhone from the same starting heading and check whether the exterior remains visible enough to navigate. The landmark and route differ from the 1812 observation above and [T-4812](T-4812-1893-up-the-ferris-wheel-on-iphone-foreground-ob.md) in 1893. The similar symptoms do not establish a shared cause, how collisions behaved or whether the goal was reachable on this route.
