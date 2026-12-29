@@ -254,3 +254,4 @@ T-4806 — Place six selected fictional street voices on spatial Effects across 
 T-4807 — 1812 Fort Dearborn on iPhone takes about 129 seconds to open after Play Here and shows a misleading ETA
 T-4808 — iPhone jump from 1812 to 1835 River Settlement stops the page and restarts arrival after Depart
 T-4809 — 1835 People search on iPhone leaves the viewport enlarged and rightmost rail controls clipped after keyboard dismissal
+T-4810 — 1812 A Note for the Wharf on iPhone — 3D view goes nearly dark while walking south during Goal 1
