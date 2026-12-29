@@ -1,7 +1,7 @@
 ---
 id: T-4762
 title: Seat the rein rings on 1871 hitching posts and refine nearby cast iron
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3474
 claimed_by: Chicago geometry pilots 12/29/2026, 9:08:54 AM CT
 blocked_on: null
 needs_bake: false
