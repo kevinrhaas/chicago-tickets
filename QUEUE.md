@@ -98,7 +98,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 
 
 T-4767 — Improve rail profiles and timber track supports downtown in 1871 and on Prairie Avenue in 1904
-T-4771 — Model telegraph and utility pole fittings in 1871 and 1904
 T-4774 — Fit the exposed pavement edges along 1871 and 1904 streets
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 # 1893 • [Handover and proposed tickets](1893-HANDOVER.md) · [Photo priorities](1893-PHOTO-REVIEW.md) · [215 sites](1893-PHOTO-SITES.csv).
@@ -107,7 +106,6 @@ T-4774 — Fit the exposed pavement edges along 1871 and 1904 streets
 #        T-4390 covers ride crews, staff actions and seated figures. Both retain their queue positions.
 
 T-4768 — Open the bench frames and refine lamps on the walks at the 1893 and 1933 fairs
-T-4772 — Refine lagoon boat hulls and decks at the 1893 and 1933 fairs
 T-4775 — Shape grounded banks of shrubs at the 1893 and 1933 fairs
 T-4776 — Give street windows recessed trim and shaped sills across six years
 T-4777 — Give glazing a reflected sky and readable interior depth across six years
@@ -154,7 +152,6 @@ T-4783 — Bound the cost of distant architectural details across six years
 # Owner, 2026-11-07, thread "Research and place 1812 people": "maybe you should do a multi agent research sweep to identify and place and fill in any possible people, and do reconstructions for the balance in 1812 since we dont have many". T-3461 cards first; T-3462..T-3467 place each group.
 
 T-4766 — Fit swinging timber gate hardware at both Fort Dearborn stockades in 1812 and 1835
-T-4770 — Fit riverboat hull seams, gunwales and oars in 1812 and 1835
 T-4773 — Give yard casks fitted heads and raised iron bands in 1812 and 1835
 # --- 8C. PORTABLE HUMANS — Blender is canonical; browser/three.js first, Unreal is a later consumer
 # Owner, 2026-12-15, people audit. File all 46, consolidate overlap, queue in recommended order and start in parallel.
