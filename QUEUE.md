@@ -104,12 +104,14 @@ T-4764 — Compare a Prairie Avenue fixture with a physically lit reference rend
 T-4761 — Attach 1871 hanging shop signs to their iron brackets
 T-4762 — Seat the rein rings on 1871 hitching posts and refine nearby cast iron
 T-4763 — Generate evidence-bounded variations for repeated 1871 shop hardware
+T-4767 — Improve rail profiles and timber track supports downtown in 1871 and on Prairie Avenue in 1904
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 # 1893 • [Handover and proposed tickets](1893-HANDOVER.md) · [Photo priorities](1893-PHOTO-REVIEW.md) · [215 sites](1893-PHOTO-SITES.csv).
 #        Keep transport follow-ups under T-4407 in its existing queue position.
 # 1933 • T-4454 ranks the remaining fairground and city work and links the photo register.
 #        T-4390 covers ride crews, staff actions and seated figures. Both retain their queue positions.
 
+T-4768 — Open the bench frames and refine lamps on the walks at the 1893 and 1933 fairs
 # --- 7D. INTERIORS — 1871 first, then every year (owner, 2026-12-07).
 # The general hold ended on 14 December. The original build tickets retain their evidence.
 # [1871 interiors handover and proposed tickets](1871-INTERIORS-HANDOVER.md)
@@ -146,6 +148,7 @@ T-4763 — Generate evidence-bounded variations for repeated 1871 shop hardware
 # Owner, 2026-10-13, thread "1812 structures": build every documented 1812 structure. T-2484 came down from the foot of band 7.
 # Owner, 2026-11-07, thread "Research and place 1812 people": "maybe you should do a multi agent research sweep to identify and place and fill in any possible people, and do reconstructions for the balance in 1812 since we dont have many". T-3461 cards first; T-3462..T-3467 place each group.
 
+T-4766 — Fit swinging timber gate hardware at both Fort Dearborn stockades in 1812 and 1835
 # --- 8C. PORTABLE HUMANS — Blender is canonical; browser/three.js first, Unreal is a later consumer
 # Owner, 2026-12-15, people audit. File all 46, consolidate overlap, queue in recommended order and start in parallel.
 # PEOPLE-REALISM.md maps the work and prerequisites. T-3553 retains H23. Reuse the completed portable human work.
@@ -196,6 +199,7 @@ T-4740 — People H37 follow-up: look-alike walkers in a pack and an overlapping
 T-4741 — People H37 follow-up: staring can't be judged because the State Street camera sits inside a building
 T-4742 — People H37 follow-up: 60 s reviews of children at play, queue being served, 1835/1871 door talk and parties
 T-4331 — People H46 — Roll out and certify all four scenes
+T-4769 — Shape distant pedestrian shadows across the six years without another draw pass
 
 # --- 8D. PERIOD CARRIAGES AND WAGONS — the Glessner carriage ride first (owner, 2026-11-09), then the photographic vehicles (epic T-2791)
 # T-2795 and T-2801 closed with the waiting Glessner team (#1908).
