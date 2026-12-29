@@ -99,6 +99,9 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 
 T-4767 — Improve rail profiles and timber track supports downtown in 1871 and on Prairie Avenue in 1904
 T-4774 — Fit the exposed pavement edges along 1871 and 1904 streets
+T-4796 — Carry the same gust through flags and clothing as trees, rain and wind sound
+T-4797 — Reflect lit streets and moving silhouettes in wet pavement
+
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 # 1893 • [Handover and proposed tickets](1893-HANDOVER.md) · [Photo priorities](1893-PHOTO-REVIEW.md) · [215 sites](1893-PHOTO-SITES.csv).
 #        Keep transport follow-ups under T-4407 in its existing queue position.
