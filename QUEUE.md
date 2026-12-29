@@ -250,4 +250,3 @@ T-4669 — Downtown Chicago of 1893 in Unreal: export the whole scene as 200 m t
 T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 m tiles and import it, counted against the web
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
 T-4755 — 1933 fair queues and fare controls at Soldier Field, North and 31st gates, Adler, GE and Wings of a Century
-T-4756 — Refresh the site and trailer with one Wild West flyover, a continuous Midway and draft cuts for all six years
