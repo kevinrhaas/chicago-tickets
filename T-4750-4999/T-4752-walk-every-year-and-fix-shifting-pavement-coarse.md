@@ -51,3 +51,9 @@ The city survey used Chromium 153 and ANGLE Metal on an Apple M5 Max, Full detai
 - 1933. Watch the carillon-axis pair from E2066.75 N−3032.7 facing east. Both now retain full detail through reversal. The fence near E1423.5 N−4100 is tracked separately in T-4750.
 
 Open limits include crowded streets waiting on detailed people and uneven cadence (T-4325), changing foliage shadows at the Glessner arch and Wooded Island (related to T-4668), and arbitrary teleports deep into multiple overlapping house sections. Nine of 45 artificial placements inside closed buildings were still in an adjacent section after one frame. No offered stop or ordinary approach put the visitor there. This is sampled coverage, not every possible camera path.
+
+### Dearborn verification, December 29
+
+The published browser walk found 120 deck vertices below the allowed grade near the restored Tremont House steps. Both crossings now meet the full 1.83 m plank walk outside the stair, with 0.254 m clearance. The exact count for the far view changes from 113,850 to 113,862 top triangles. The crossing at Lake goes from 300 to 324, and the one across Dearborn from 228 to 216. The independent Float32 ground audit counts all 113,862 with zero buried and 47.90 mm minimum clearance over the protected terrain. The two published viewports pass all 234 stage 2 checks.
+
+To repeat on foot in 1835 start at E689.01 N−104, yaw 0.35°, pitch −19°. Walk forward along the new centre for 11 seconds. On Metal the moving visitor covered 49.27 m. Over the stretch N−102.9 to N−55 the largest change in ground height between rendered frames was 8 mm, down from 60 mm along the same path. Replayed all 20 inspection stops in 1835. The full local set covers 5.54 km with 652 images at 172 stops.

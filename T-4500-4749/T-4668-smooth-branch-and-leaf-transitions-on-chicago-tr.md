@@ -24,3 +24,9 @@ decision_answer: null
 Smooth branch and leaf transitions on Chicago trees and offer optional desktop high detail while retaining mobile models.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+### Reproduction from the T-4752 city walk, December 29
+
+On Mac Metal, Full, hold the clock at 10:30. Compare arrival against the same camera after a 35 m walk and return at Wooded Island (1893, E4522 N−11409.04 yaw 175°) and the Glessner arch (1904, E1366 N−3207.7 yaw 222.6°). Both return to exactly the same eye and ground heights. The tree shadows can differ. On the lower 35% of the captures, the proportion of pixels changing by over 24 in at least one RGB channel was 37.65% and 15.71%, respectively. Those are image differences, not a measurement of terrain displacement.
+
+The diagnostic replay with the sun and shadow matrix fixed showed fading trees on return. Settling the fade reduced the difference. Resetting tree selection from outside the area restored the arrival image. Check the history of tree selection around each transition, including a continuous return and a jump back to the start. No reset or reduction of tree detail shipped with the walk.
