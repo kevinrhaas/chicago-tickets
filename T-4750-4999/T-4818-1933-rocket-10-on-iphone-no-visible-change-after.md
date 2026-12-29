@@ -54,4 +54,8 @@ On the **lower deck of Rocket 4**, the tester selected **Get off at next stop** 
 
 **Cancel stop** remained visible until the transition between **23:44:08.545 and 23:44:08.979 UTC**, about **251 seconds** after the request. The ride panel disappeared and an off-ride notice appeared. After closing the inspector, the tester saw the player on the ground.
 
-This sequence is consistent with a successful queued exit. The tester did not independently confirm the terminal. The earlier Rocket 10 run ended with a manual exit, so its queued-stop outcome remains unknown.
+After the automatic exit from Rocket 4, **Nearby** showed both lower- and upper-deck **Wait and board** entries labeled **“Sky Ride · Northerly Island”**. Both labels matched the destination shown before exit. These in-app cues support a successful queued exit at Northerly Island. The tester did not independently verify the terminal. The earlier Rocket 10 run ended with a manual exit, so its queued-stop outcome remains unknown.
+
+## Separate immediate exit — Rocket 3 upper deck
+
+The tester then boarded the upper deck of **Rocket 3** and selected **Get off** on the ride bar. The player returned to the ground and an off-ride notice appeared. This was a manual, immediate exit. The tester did not queue a stop on Rocket 3.
