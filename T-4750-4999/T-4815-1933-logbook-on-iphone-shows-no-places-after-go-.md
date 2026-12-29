@@ -48,7 +48,13 @@ Afterward, **1933 Logbook → Places** still read “No places yet. Use Go to, o
 
 A review of `dev@ce410a191` suggests that some 1933 fair buildings may be missing from the footprints used to record “stood there” visits. The [visit tracker](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/js/main.js#L11841-L11853) uses navigation outlines. The [map code](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/js/navigation.js#L195-L205) builds those outlines from the structure registry and handles context footprints separately. This possible coverage gap is unconfirmed. The two empty readings do not establish what was recorded internally or why Places remained empty.
 
-The **John J. Glessner House** comparison in 1933 has **not yet been tested**. It is listed in the [1933 structure index](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/data/sidecars/1933/index.json#L7-L13).
+### Physical comparison near East 18th and South Prairie
+
+After the separate restart in T-4808, the tester again used Go To for **John J. Glessner House** in 1933. From the grass, the tester used the Map to turn toward the footprint, then walked for about five seconds toward a brick wall with Inspect closed. The view briefly went into wall geometry.
+
+The Map changed from “Found 0 of 3 places” to “Found 1 of 3 places.” The Logbook showed two entries, “A building — stood there, went there” and “A building — went there.” Go on the first moved the scene. Nearby listed South Side streets and Prairie Avenue addresses. This supports an on-foot visit being counted. Neither entry was independently identified as Glessner or a particular neighbor.
+
+Glessner House is listed in the [1933 structure index](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/data/sidecars/1933/index.json#L7-L13).
 
 ## Intended behavior in the reported build
 
