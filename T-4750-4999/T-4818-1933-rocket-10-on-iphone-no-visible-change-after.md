@@ -21,6 +21,18 @@ decision: null
 decision_answer: null
 ---
 
-1933 Rocket 10 on iPhone — no visible change after two compact clock play attempts, expanded Time panel worked.
+## User observation
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+On iPhone via iPhone Mirroring in **1933**, the tester was aboard the **lower deck of Rocket 10** with the clock held at **3:00 PM**. The tester opened the compact clock strip beneath the ride bar. Times below are approximate and in UTC.
+
+- **23:34:12** — The tester clicked toward the green play control on the compact strip. The play triangle and **3:00** remained visible through **23:34:18**.
+- **23:34:18** — The tester tried the compact control a second time. By **23:34:20**, there was still no visible change, about eight seconds after the first attempt and two seconds after the second.
+- The tester expanded the **Time** panel using the strip chevron. Around **23:34:23**, clicking the larger play control changed the status to **RUNNING** and displayed a pause icon.
+
+## Limits and comparison
+
+The mirrored view does not establish whether either compact-control click reached the phone, which element received it or whether an overlay was involved. The cause is unknown. [T-4808](T-4808-iphone-jump-from-1812-to-1835-river-settlement-s.md) records a separate Rocket 9 sequence with a clock-play attempt near a transition to the arrival screen. No shared cause is established.
+
+## Verification
+
+On iPhone aboard Rocket 10 with time held at 3:00 PM, compare the compact and expanded play controls with the ride bar visible. Check the actual tap target, the time state and the icon after each attempt, using the phone display directly and through Mirroring. Verify that activating either play control starts time and shows the running state.
