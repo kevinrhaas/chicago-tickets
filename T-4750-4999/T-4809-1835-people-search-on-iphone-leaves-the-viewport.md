@@ -49,3 +49,15 @@ After leaving the search field, the content and navigation should fit the screen
 ## Acceptance
 
 Repeat the steps on iPhone. Verify that after dismissing the keyboard with the checkmark, the content fits and the rightmost rail controls are visible and usable in People, Alexander Beaubien’s details and Shops without a manual zoom adjustment or reset. Confirm that search and both detail views still work.
+
+## Second occurrence — 1812, asking Prestly Andrews a question
+
+Observed in Dev Chicago 4D on build `dev@ce410a191` through iPhone Mirroring.
+
+1. In 1812, select **Prestly Andrews** and choose **Ask a question**.
+2. Scroll to **Ask your own question**, focus the text field and enter “What was your work?”
+3. Tap **Ask**.
+
+The viewport enlarged when the field gained focus. Tapping **Ask** dismissed focus, but the viewport stayed enlarged and the right side of the content remained clipped.
+
+The answer appeared under **What the record says** with information about Andrews’s work and its sources. An iOS Autofill suggestion also lingered over the content in the mirrored view. The cause of the clipping and any relationship to the Autofill suggestion are unknown.
