@@ -228,3 +228,26 @@ Lake first-pass mean FPS rose from 20.25 to 24.55. Of 19 requesting nearest deta
 In an instrumented Lake first visit under concurrent CPU load, 19 source requests were ready after a median 476 ms. Twelve started a full build, a median 1,276 ms after readiness. Seven had no recorded start. Investigate build throughput and reuse of render work for fully assembled people. Recheck the first visible frame of each new material and the sun pass. A trial skipping clean static leaf calls and deferring sun checks produced no repeatable return gain and was left out. The 3 ms people target and the 8.33 ms whole-frame goal remain open. These runs do not certify the 60 Hz reference route.
 
 **Released 2026-12-29** (claim of run 12/29/2026, 5:23:05 AM CT): PR #3469 merged into dev. Full-detail Mac walks still miss 8.33 ms, people p95 exceeds 3 ms, and Lake Street has a build backlog. See the December 29 measurements above, including the Prairie Avenue first-pass regression.
+
+### December 29 · Crowd fitting and Prairie Avenue · [PR #3473](https://github.com/kevinrhaas/chicago/pull/3473)
+
+The built-in screen reported 120 Hz. Chromium 153 used ANGLE Metal on the M5 Max at Full, fixed 1280 × 720, seed 1279. Compared the previous published build a40666e501 to a697e51ccc with the Linux VM stopped. Local asset replay, two visits per build in ABBA order plus a BAAB repeat on Lake Street. Four seconds standing, six seconds forward (eight at Tremont), three seconds standing. Each first visit used a fresh page, then a repeat on that page. Per-run means are below. Times in ms.
+
+| Route | Frame p95 before → after | People CPU p95 | FPS |
+| --- | ---: | ---: | ---: |
+| Prairie first | 58.20 → 49.75 | 10.55 → 9.85 | 29.25 → 34.55 |
+| Prairie return | 26.40 → 25.65 | 7.30 → 3.45 | 44.85 → 48.10 |
+| Lake first | 73.58 → 76.90 | 10.22 → 8.45 | 24.43 → 23.75 |
+| Lake return | 59.10 → 58.40 | 9.32 → 7.72 | 23.10 → 21.73 |
+| Tremont first | 26.20 → 25.30 | 9.05 → 8.95 | 65.45 → 66.85 |
+| Tremont return | 16.95 → 17.05 | 3.15 → 3.20 | 84.00 → 84.40 |
+
+Prairie is back around the earlier 49.8 ms first-visit result before #3469. Christine and Charles Nelson first appeared at full detail about 0.60 and 0.67 seconds earlier. Lake first visits reached full detail for 17.25 of 19 nearby pedestrians on average, up from 13. With the additional condition that they were sampled ahead of the camera at full detail within 9 m, the means were 13.25 and 8.75. This directional measure includes people outside the field of view.
+
+Lake has a frame-time tradeoff. Moving samples averaged 5.05 nearby full-detail bodies instead of 3.15 on the first visit and 8.59 instead of 7.21 on return. Mean draw calls rose from 1,012 to 1,076 and from 1,235 to 1,398. Lake first-visit p95 and average FPS worsened despite lower people CPU cost. The reverse-order run alone had first-visit p95 of 75.35 and 75.45 ms. No route sustained 120 fps. Keep T-4325 open for the remaining crowd waits, draw cost and texture upload stalls.
+
+The camera coordinates match #3469 above. Near counts distinct actors requesting the nearest level within 4 m. A success means a visible root with a full body was observed within 9 m at some point in the visit. Frames were measured during forward motion and the people timer covered the whole visit. The fixed-clock comparisons separately matched every roster and actor ID at 15 stops, with 126 unique people at each Prairie stop. Enabling the moving figure bounds saved 36–127 draw calls at Prairie and changed zero RGBA bytes with shadows redrawn.
+
+The 1871 return trace sampled about 1.14 s in the view traversal, 0.76 s in shadow traversal and 0.74 s in Three.js world matrix updates over 316 frames. These are sampled self times in a separate profiling visit. A diagnostic first visit saw two 2048-pixel texture uploads consume 59 ms of one 133.5 ms interval. Testing direct upload did not demonstrate a frame-time win. Keep timing first-visible texture use and full detail before the camera passes each person. The optional strict grip audit still reports the baseline contact differences.
+
+Two follow-up experiments stayed out of the PR. Giving an approaching walker priority over a receding walker who already had an individual body got one more close body ahead of the eye on average, with first-visit p95 rising from 75.15 to 76.50 ms. Grouping near street meshes under tile parents changed p95 by less than 0.3 ms in either direction. The next test should isolate the cost of the new full bodies in the color and shadow passes while holding movement and identities fixed.
