@@ -1,7 +1,7 @@
 ---
 id: T-4768
 title: Open the bench frames and refine lamps on the walks at the 1893 and 1933 fairs
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3475
 claimed_by: Six-year geometry 12/29/2026, 9:52:15 AM CT
 blocked_on: null
 needs_bake: false

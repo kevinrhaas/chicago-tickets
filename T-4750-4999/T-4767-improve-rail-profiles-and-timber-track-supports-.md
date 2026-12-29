@@ -1,7 +1,7 @@
 ---
 id: T-4767
 title: Improve rail profiles and timber track supports downtown in 1871 and on Prairie Avenue in 1904
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3475
 claimed_by: Six-year geometry 12/29/2026, 9:52:15 AM CT
 blocked_on: null
 needs_bake: false
