@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: Mac city walk 12/28/2026, 8:47:09 PM CT
+claimed_by: Mac city walk 12/28/2026, 11:47:52 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: City walk December 28
-claimed_at: 2026-12-29T02:47:15.263Z
+claimed_at: 2026-12-29T05:47:53.754Z
 decision: null
 decision_answer: null
 ---
