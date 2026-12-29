@@ -258,3 +258,4 @@ T-4813 — iPhone Depart from 1893 for 1871 shows 1871 arrival but returns to Ja
 T-4814 — 1933 Rocket Car Over the Lagoon on iPhone — Goal 2 card obscures World a Million Years Ago inspector text
 T-4815 — 1933 Logbook on iPhone shows no places after Go To at Bendix Lama Temple and inspecting Hall of Science
 T-4816 — 1933 Confidence on iPhone — By grade stayed visible after X-ray and Normal taps at Hall of Science
+T-4817 — 1933 Sky Ride west on iPhone — check Meet anyone you see guidance against fairgoer interactions
