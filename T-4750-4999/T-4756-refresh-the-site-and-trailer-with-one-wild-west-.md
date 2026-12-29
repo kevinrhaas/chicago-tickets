@@ -1,7 +1,7 @@
 ---
 id: T-4756
 title: Refresh the site and trailer with one Wild West flyover, a continuous Midway and draft cuts for all six years
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3470
 claimed_by: run 12/29/2026, 8:01:46 AM CT
 blocked_on: null
 needs_bake: false
