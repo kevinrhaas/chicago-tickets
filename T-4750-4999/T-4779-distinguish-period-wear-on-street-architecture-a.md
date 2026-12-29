@@ -1,0 +1,27 @@
+---
+id: T-4779
+title: Distinguish period wear on street architecture across six years
+state: claimed
+epic: META
+requested_by: owner
+seen: false
+effort: S
+legacy_id: null
+parent: null
+opened: 2026-12-29
+closed: null
+pr: null
+claimed_by: Street architecture 12/29/2026, 11:56:07 AM CT
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: 2026-12-29T17:56:14.586Z
+decision: null
+decision_answer: null
+group: T-4776,T-4777,T-4778,T-4779,T-4782
+---
+
+Distinguish period wear on street architecture across six years.
+
+**Acceptance:** Vary weathering by material and period with restrained wear on the newly built fairgrounds. Keep variation stable as the camera moves. Check the six years with matched desktop and phone-sized views, report geometry costs and identify reconstructions.

@@ -109,6 +109,14 @@ T-4774 — Fit the exposed pavement edges along 1871 and 1904 streets
 T-4768 — Open the bench frames and refine lamps on the walks at the 1893 and 1933 fairs
 T-4772 — Refine lagoon boat hulls and decks at the 1893 and 1933 fairs
 T-4775 — Shape grounded banks of shrubs at the 1893 and 1933 fairs
+T-4776 — Give street windows recessed trim and shaped sills across six years
+T-4777 — Give glazing a reflected sky and readable interior depth across six years
+T-4778 — Seat street architecture on shaded foundations across six years
+T-4779 — Distinguish period wear on street architecture across six years
+T-4780 — Measure moving clearances with visitor space and real door sweeps
+T-4781 — Inspect open edges by mesh and material in the six Chicago model sets
+T-4782 — Fit small metal hardware to street architecture across six years
+T-4783 — Bound the cost of distant architectural details across six years
 # --- 7D. INTERIORS — 1871 first, then every year (owner, 2026-12-07).
 # The general hold ended on 14 December. The original build tickets retain their evidence.
 # [1871 interiors handover and proposed tickets](1871-INTERIORS-HANDOVER.md)
