@@ -21,6 +21,22 @@ decision: null
 decision_answer: null
 ---
 
-1893 Midway Plaisance on iPhone — user reports people appear to disappear on approach.
+## User observation
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+The user watching the mirrored iPhone screen reported that people ahead appeared to disappear as the tester walked toward them. The tester has not independently reproduced or isolated this behavior. iPhone Mirroring may affect what is visible. The cause is unknown.
+
+## Environment and route
+
+Chicago 4D on iPhone via iPhone Mirroring, build `dev@ce410a191`.
+
+1. Open **1893 Columbian Exposition**.
+2. Select the **Up the Ferris Wheel** trek and start it with **Jump there**.
+3. Walk west along the **Midway Plaisance** toward the **Libbey Glass Works**, then continue toward the **German Village gate**. Watch people ahead as the distance closes.
+
+## Expected behavior
+
+People in clear view should remain visible as the tester approaches, until they move out of view or something blocks the sightline.
+
+## Verification
+
+Repeat the route on the iPhone and compare the phone display directly with the mirrored view. Record whether the effect occurs on either display, where along the route it occurs and whether the same person can be followed through the approach. If it cannot be reproduced, document the conditions and result without assigning a cause.
