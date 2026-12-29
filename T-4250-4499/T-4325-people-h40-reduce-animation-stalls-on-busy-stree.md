@@ -1,7 +1,7 @@
 ---
 id: T-4325
 title: People H40 — Reduce animation stalls on busy streets
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/29/2026, 7:41:06 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-29T13:41:07.761Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -251,3 +251,5 @@ The camera coordinates match #3469 above. Near counts distinct actors requesting
 The 1871 return trace sampled about 1.14 s in the view traversal, 0.76 s in shadow traversal and 0.74 s in Three.js world matrix updates over 316 frames. These are sampled self times in a separate profiling visit. A diagnostic first visit saw two 2048-pixel texture uploads consume 59 ms of one 133.5 ms interval. Testing direct upload did not demonstrate a frame-time win. Keep timing first-visible texture use and full detail before the camera passes each person. The optional strict grip audit still reports the baseline contact differences.
 
 Two follow-up experiments stayed out of the PR. Giving an approaching walker priority over a receding walker who already had an individual body got one more close body ahead of the eye on average, with first-visit p95 rising from 75.15 to 76.50 ms. Grouping near street meshes under tile parents changed p95 by less than 0.3 ms in either direction. The next test should isolate the cost of the new full bodies in the color and shadow passes while holding movement and identities fixed.
+
+**Released 2026-12-29** (claim of run 12/29/2026, 7:41:06 AM CT): PR #3473 merged into dev. Prairie first-visit p95 recovered, but Lake Street still has close-body waits and slower first-visit frames. The 8.33 ms frame and 3 ms people targets remain open.
