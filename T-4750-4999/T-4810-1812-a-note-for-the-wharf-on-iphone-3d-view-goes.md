@@ -65,3 +65,9 @@ Repeat this approach on iPhone from the same starting heading and check whether 
 On `dev@ce410a191` via iPhone Mirroring, the tester walked north toward a large, light-colored wall near **Science Bridge** during **Goal 3**. The wall texture filled the mirrored 3D view while the HUD remained visible. A backward drag restored the exterior view. The tester then turned right, walked around the corner and reached the bridge.
 
 This was a separate approach from the Goal 1 facade above. The observation does not establish the cause or how collisions behaved.
+
+## Goal 3 follow-up — low windowed building and trek completion
+
+During **1933 Rocket Car Over the Lagoon** on `dev@ce410a191` via iPhone Mirroring, the tester approached the low windowed building again. Geometry filled the view. Backing up restored the exterior. On a later westward approach, the tester appeared to pass through the building. Dark blue-gray geometry obscured the view before the exterior became visible again. These observations do not establish how collisions behaved or what caused the obstruction.
+
+Near the mainland tower, collapsing the goal checklist revealed **“Wait and board – Lower deck”** in **Nearby**. Selecting it boarded the rocket car. The app showed **“Last goal done”** followed by **“Trek complete”**, with **8:55**, **one star** and a **new best time**. The tester completed the trek despite the visibility issues.
