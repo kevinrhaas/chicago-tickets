@@ -232,3 +232,4 @@ T-4669 — Downtown Chicago of 1893 in Unreal: export the whole scene as 200 m t
 T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 m tiles and import it, counted against the web
 T-4675 — A whole year as an Unreal app: package one year's tiles as a Mac app, walk it, and set the method for all seven scenes
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
+T-4750 — 1933 South Side fence across the sidewalk near E 1424, N −4100. Sweep fences and obstructions and identify missing fair queues
