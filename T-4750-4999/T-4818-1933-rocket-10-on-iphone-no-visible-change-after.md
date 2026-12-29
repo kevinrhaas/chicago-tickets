@@ -37,3 +37,13 @@ The mirrored view does not establish whether either compact-control click reache
 ## Verification
 
 On iPhone aboard Rocket 10 with time held at 3:00 PM, compare the compact and expanded play controls with the ride bar visible. Check the actual tap target, the time state and the icon after each attempt, using the phone display directly and through Mirroring. Verify that activating either play control starts time and shows the running state.
+
+## Subsequent clock settings and ride context
+
+This is timing context for the same session. The tester did not observe the outcome of the queued stop.
+
+- Around **23:34:25 UTC**, the tester selected **Get off at next stop** on Rocket 10. **Cancel stop** appeared. The town clock ran at **1×** until about **23:35:23**, then at **10×**. During the wait the only phone input was to check Time and change the rate.
+- By **23:36:18** the clock read **3:10 PM**. Around **23:36:45** it read about **3:14 PM**. The view visibly progressed, including a red structure appearing in the left foreground without look or movement input.
+- **Cancel stop** remained visible through about **23:37:26**, roughly **181 seconds** after the request. The tester then deliberately chose **Get off now**. The panel closed and the player appeared on the ground with an off-ride notice. The tester restored the town clock to **3:00 PM**, held, at **1×**.
+
+The [Sky Ride timing notes](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/docs/RESEARCH/worlds-fairs/1933/SKY-SERVICE.md#L20-L22) give about **253 seconds** for a full crossing and turn. The [ride update](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/js/main.js#L13150-L13173) uses elapsed frame time, separate from the [town clock rate](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/js/main.js#L9786-L9793). The remaining ride time when the request was made and any background or mirroring effects are unknown. This sample does not establish a missed stop.
