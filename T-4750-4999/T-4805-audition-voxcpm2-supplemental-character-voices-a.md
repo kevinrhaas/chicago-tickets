@@ -1,7 +1,7 @@
 ---
 id: T-4805
 title: Audition VoxCPM2 supplemental character voices across six years
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-29
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/29/2026, 4:27:29 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-29T22:27:31.246Z
 decision: null
 decision_answer: null
 ---
