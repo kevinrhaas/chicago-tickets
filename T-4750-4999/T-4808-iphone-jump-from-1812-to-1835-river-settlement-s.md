@@ -104,4 +104,6 @@ On `dev@ce410a191` via iPhone Mirroring, the tester deliberately force-closed an
 
 > Page stopped 2.1 s into the visit. Just before: boot to=light@1 (2.1 s before); graphics to=light@1 (62 ms before); flat to=first (0 ms before).
 
-The banner reports **2.1 seconds** into the visit. It was visible roughly **4 seconds after Play Here**. The sequence of events in the banner resembles the 1904 picker report above. In this 1933 observation, the sampled frames showed no distinct loading reset. The deliberate picker navigation could explain the banner. The cause is unknown. The 1933 arrival was still in progress at this observation.
+The banner reports **2.1 seconds** into the visit. It was visible roughly **4 seconds after Play Here**. The sequence of events in the banner resembles the 1904 picker report above. In this 1933 observation, the sampled frames showed no distinct loading reset. The deliberate picker navigation could explain the banner. The cause is unknown.
+
+**Outcome.** By about **23:20:26 UTC**, the 1933 home scene had rendered. The banner remained until the tester dismissed it. The tester tapped **Free roam** around **23:20:29 UTC**. By about **23:20:51 UTC**, roughly **22 seconds later**, the Sky Ride scene was visible in Free roam. Timings were observed through iPhone Mirroring.
