@@ -235,3 +235,4 @@ T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Mid
 T-4750 — 1933 South Side fence across the sidewalk near E 1424, N −4100. Sweep fences and obstructions and identify missing fair queues
 T-4751 — Window mode: hold the bearing through gentle landscape tilts on an iPhone on the 1933 fairgrounds
 T-4752 — Walk every year and fix shifting pavement, coarse finishes and pedestrian detail at turns
+T-4753 — 1893 downtown survey and individual elevations for the remaining 190 street fronts
