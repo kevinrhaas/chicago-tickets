@@ -1,7 +1,7 @@
 ---
 id: T-4789
 title: Fit lid and side boards to the shipping cases of 1812 and 1835
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3485
 claimed_by: Freight and transit 12/29/2026, 12:53:11 PM CT
 blocked_on: null
 needs_bake: false
