@@ -38,6 +38,18 @@ The tester selected **Electrical Group, Radio and Communications** from **Nearby
 
 Afterward, **1933 Logbook → Places** still read “No places yet. Use Go to, or walk up to a building’s door.” The tester did not establish that they physically reached a doorway. This observation records the visible Logbook result after inspection. It does not establish what was stored or why the list appeared empty.
 
+## 1933 iPhone follow-up — entering Infant Incubators on foot
+
+1. **Before walking in.** The tester used **Go To → Infant Incubators**, closed the inspector and checked **Logbook → 1933 → Places**. It showed “No places yet.”
+2. **Approach and entry.** The tester walked toward the awning, briefly contacted wall geometry, backed out and walked through the visible right-hand doorway into an interior with rows of fixtures.
+3. **After entry.** The tester paused inside for **more than five seconds** with **Inspect closed**, then opened **Logbook → 1933**. Places still showed “No places yet.”
+
+### Hypothesis to check
+
+A review of `dev@ce410a191` suggests that some 1933 fair buildings may be missing from the footprints used to record “stood there” visits. The [visit tracker](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/js/main.js#L11841-L11853) uses navigation outlines. The [map code](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/js/navigation.js#L195-L205) builds those outlines from the structure registry and handles context footprints separately. This possible coverage gap is unconfirmed. The two empty readings do not establish what was recorded internally or why Places remained empty.
+
+The **John J. Glessner House** comparison in 1933 has **not yet been tested**. It is listed in the [1933 structure index](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/data/sidecars/1933/index.json#L7-L13).
+
 ## Intended behavior in the reported build
 
 The Logbook documents Go To arrivals and building inspections as ways to record a place. Its per-year Places list combines places found, arrived at and inspected. A physical doorway visit is not required for an inspection to count. See [Logbook scope](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/js/logbook.js#L6-L14) and [how Places is assembled](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/js/logbook.js#L227-L241). T-4118 describes the original feature.
