@@ -44,3 +44,13 @@ The scene should open promptly. Progress should update regularly, and the ETA sh
 Repeat this path on iPhone with network and cache conditions recorded. Compare tap-to-scene times under equivalent conditions, demonstrate a shorter wait, and check the displayed progress and estimates against the actual time to the Home panel.
 
 Related work includes T-3758, closed in November for download progress and ETA.
+
+## Follow-up observation — 1871 The Great Fire
+
+One run after relaunching Dev Chicago 4D on the same iPhone via iPhone Mirroring, build `dev@ce410a191`. All times are UTC.
+
+- **About 22:40:45** — Selected **1871 The Great Fire** and tapped **Play Here**.
+- **22:41:16** — The arrival screen showed **23.8/33.2 MB** and “under a minute”.
+- **22:42:21** — About 96 seconds after Play Here, the arrival screen still showed countdown year **1884** and **35.5/36.7 MB**. The scene had yet to render, 65 seconds after the “under a minute” estimate.
+
+Progress advanced in chunks, and the displayed total grew from 33.2 MB to 36.7 MB. No page-stop banner was seen during this observation. The observation ended before the final outcome was known. Network conditions and cache state are unknown. This single observation does not establish a hard hang or explain the delay.
