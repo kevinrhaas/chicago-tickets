@@ -60,4 +60,4 @@ The banner read exactly as follows.
 
 The banner reports **659 ms** as the visit duration. The **24 seconds** is the approximate elapsed time the tester observed through Mirroring from tapping Play Here to the restart.
 
-The automatic retry was still in progress at last check. Its outcome, the cause of the restart, network conditions and cache state are unknown.
+The automatic retry succeeded without further phone input. By about **22:45:36 UTC**, the 1812 scene and Home panel were visible, roughly **43 seconds after the 22:44:52 reset** and **68 seconds after the original Play Here** as observed through Mirroring. The page-stop banner remained visible. The cause of the restart, network conditions and cache state are unknown.
