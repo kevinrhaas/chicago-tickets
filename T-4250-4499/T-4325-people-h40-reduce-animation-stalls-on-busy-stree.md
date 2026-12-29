@@ -194,3 +194,18 @@ Chromium 153 on Apple M5 Max, ANGLE Metal, Full, 120 Hz display, no reduction in
 The remaining cold approach is easiest to see on Lake Street (1871, E625 N−105.5, east, pitch −7°, seed 1279, 1280 × 720). Wait four seconds then walk forward for six. In two additional cold control runs on the T-4752 candidate based on 7f21652bfb, no observed walker within 4 m and 38° of the view axis reached LOD0 during the moving interval. The crowd or an interim figure remained visible. At 1835 Dearborn (E687.14 N−106.8, yaw 0.35°, pitch −9°, eight seconds walking) some people reached LOD0.
 
 A paired trial deprioritized people receding behind the viewer and deferred unstarted interim builds when the close source became ready, retaining a fallback on close-build failure. It helped only one of the two Lake runs, and time spent on the crowd fallback increased in the other. Excluded from T-4752. The next pass should separate source readiness, queue wait, fitting and GPU preparation time on the same approaching IDs. The CPU budget and flame graph requirements remain open.
+
+### 28 December follow-up · browser profiling on the T-4752 candidate
+
+The built-in people clock and the main-thread CPU profiler ran together on the same M5 Max. Full, fixed quality and a 1280 × 720 drawing buffer. The CDP sampling interval was 1.5 ms. Each new scene page used seed 1279. Revisit the exact same location on the same page after the walk without resetting the crowd. Wait four seconds, hold W for six seconds (eight at Tremont), stop and wait three seconds. The people clock covers the whole visit, and frame intervals cover movement. The candidate contained the new fitting code before the final data refresh.
+
+| Walk | Net m | Frame p95 ms | People p95 ms | Skeleton mean | Variation mean | Cloth mean | Expression mean | Preparation mean |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1871 Lake first | 26.96 | 66.8 | 14.2 | 0.54 | 3.33 | 1.11 | 0.03 | 2.02 |
+| 1871 Lake return | 26.98 | 67.7 | 12.5 | 0.30 | 2.56 | 0.74 | 0.02 | 1.80 |
+| 1835 Tremont first | 30.39 | 41.4 | 14.2 | 0.58 | 1.47 | 0.60 | 0.05 | 2.12 |
+| 1835 Tremont return | 13.11 | 24.9 | 4.4 | 1.22 | 0.02 | 1.23 | 0.08 | 0.20 |
+| 1904 Prairie first | 26.38 | 50.1 | 16.8 | 0.95 | 2.93 | 0.68 | 0.03 | 2.39 |
+| 1904 Prairie return | 26.66 | 58.4 | 11.8 | 1.16 | 1.28 | 0.53 | 0.05 | 1.15 |
+
+Pass timings in ms can overlap. Lake still spends time on approach prediction and selection. At Prairie the nearest-body fit remains a hotspot. The highest people frame there was 80.5 ms cold, 47.9 ms on return. The two Tremont visits covered different distances. Profiling, screenshots and concurrent Linux checks add overhead. None of the visits met the proposed 3 ms target. These numbers are diagnostic and do not certify performance.
