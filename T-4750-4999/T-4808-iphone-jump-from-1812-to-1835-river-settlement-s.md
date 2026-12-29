@@ -77,3 +77,9 @@ The tester saw a new banner.
 The **2.9 s** is the visit duration shown in the banner. About **11 seconds** elapsed between confirming Depart and seeing the reset.
 
 **Repeat outcome.** Arrival continued after the visible reset. By **23:03:45 UTC**, the home panel showed **“The Great Fire: Chicago, summer 1871”** and the rail showed **1871**. This was roughly **166–167 seconds after Depart** and **156 seconds after the reset**. There was no destination-changing phone input in the interim. The page-stop banner remained until the tester dismissed it after arrival. This second attempt reached the requested year. The first attempt returned to 1893 (see [T-4813](T-4813-iphone-depart-from-1893-for-1871-shows-1871-arri.md)). The reason for the different outcomes is unknown.
+
+## Navigation banner without an observed reset — 1871 → 1904 Prairie Avenue
+
+On `dev@ce410a191` via iPhone Mirroring, the tester selected **Prairie Avenue** from **1871 After the fire** and confirmed **“Depart 1871 for 1904?”** around **23:05:14 UTC**. By **23:05:16 UTC**, the 1904 arrival screen displayed **“Page stopped 236.9 s into the visit”**. The last event shown was `nav app=jump level=1 (0 ms before)`.
+
+The **236.9 s** describes the preceding visit. The banner was visible about **2 seconds after Depart**. The 1904 arrival was still loading, with no reset observed and the destination outcome pending. Planned navigation or a reload could explain the banner. Its cause is unknown.
