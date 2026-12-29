@@ -21,6 +21,22 @@ decision: null
 decision_answer: null
 ---
 
-1933 Logbook on iPhone shows no places after Go To at Bendix Lama Temple and inspecting Hall of Science.
+## User observations
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Chicago 4D on iPhone, build `dev@ce410a191`, **1933**. The tester checked the 1933 **Logbook → Places** after each action.
+
+1. **Go To → Bendix Lama Temple** moved the scene to the temple and opened its inspector. Immediately afterward, Places read “No places yet. Use Go to, or walk up to a building's door.”
+2. The **Hall of Science** quick destination moved the scene. Places still reported no places.
+3. From that destination, the tester walked forward across the lawn toward the hall. **Interact → Nearby → Hall of Science** opened its inspector and historic image. The 1933 Logbook still said “No places yet” afterward.
+
+The tester did not establish that they reached a doorway. The observations concern what appeared on screen. They do not establish what was stored, whether an entry appeared later or what caused the discrepancy.
+
+## Intended behavior in the reported build
+
+The Logbook documents Go To arrivals and building inspections as ways to record a place. Its per-year Places list combines places found, arrived at and inspected. A physical doorway visit is not required for an inspection to count. See [Logbook scope](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/js/logbook.js#L6-L14) and [how Places is assembled](https://github.com/kevinrhaas/chicago/blob/ce410a1912639483eb50e534f29e92ebf4493c49/chicago/4d/renderers/web/js/logbook.js#L227-L241). T-4118 describes the original feature.
+
+The 1933 Go To catalogue includes **Bendix Lama Temple** (`chinese_lama_temple`) and **Hall of Science** (`hall_of_science_1933`). The scene also has a Hall of Science court start (`jaunt_hall_of_science_court`). The quick destination's exact target was not established. Treat movement alone as a separate observation from opening the hall's inspector.
+
+## Verification
+
+On iPhone, check 1933 Places immediately after each step. Verify that the temple appears after Go To and that opening the hall's inspector records the hall without requiring a doorway visit. Check which destination the shortcut uses and whether it qualifies independently. Confirm that arriving and inspecting the same place produce one entry in 1933.
