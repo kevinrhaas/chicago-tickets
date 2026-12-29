@@ -97,3 +97,11 @@ The banner reported **506 ms** into the visit. About **6 seconds** elapsed from 
 **Outcome.** By **23:09:21 UTC**, progress had advanced to **44.4/62.5 MB**. By about **23:10:04 UTC**, the scene had rendered and the home panel showed **“You're on Prairie Avenue, summer 1904”**. The **506 ms** page-stop banner remained visible. The requested year was reached about **162 seconds after Play Here** and **156 seconds after the observed reset**.
 
 See [T-4807](T-4807-1812-fort-dearborn-on-iphone-takes-about-129-sec.md) for the progress readings and ETA changes. This run does not establish a hard hang. Network conditions, cache state, mirroring conditions and the cause of the reset remain unknown.
+
+## 1933 via Play Here — banner without a distinct reset in the sampled frames
+
+On `dev@ce410a191` via iPhone Mirroring, the tester deliberately force-closed and reopened Dev Chicago 4D. The year picker appeared around **23:19:31 UTC**. The tester selected **1933** and tapped **Play Here** around **23:19:34 UTC**. By about **23:19:38 UTC**, the arrival screen showed this banner.
+
+> Page stopped 2.1 s into the visit. Just before: boot to=light@1 (2.1 s before); graphics to=light@1 (62 ms before); flat to=first (0 ms before).
+
+The banner reports **2.1 seconds** into the visit. It was visible roughly **4 seconds after Play Here**. The sequence of events in the banner resembles the 1904 picker report above. In this 1933 observation, the sampled frames showed no distinct loading reset. The deliberate picker navigation could explain the banner. The cause is unknown. The 1933 arrival was still in progress at this observation.
