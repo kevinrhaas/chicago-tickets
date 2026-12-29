@@ -49,3 +49,12 @@ On a separate Depart at about **23:00:58 UTC**, the tester saw the loading scree
 ## Expected behavior and verification
 
 After Depart for **1871 The Great Fire**, the home panel, Free roam HUD, rail and rendered scene should all agree on 1871. Repeat the same route on iPhone. Record the requested year, arrival screen, final destination and any banner or visible loading reset separately.
+
+## In progress — requested 1904 Prairie Avenue from 1871, loading label shows 1871
+
+On `dev@ce410a191` via iPhone Mirroring, the tester selected **Prairie Avenue** from **1871 After the fire** and confirmed **“Depart 1871 for 1904?”** around **23:05:14 UTC**. The tester made no further phone input and saw no loading reset through this observation.
+
+- By **23:05:16 UTC**, a banner reported **236.9 s** in the preceding visit. See [T-4808](T-4808-iphone-jump-from-1812-to-1835-river-settlement-s.md) for the navigation banner and last event.
+- At **23:06:01 UTC**, the countdown had passed 1904 and showed **1902**. The loading screen read **“APPROACHING CHICAGO, 1871.”**
+
+**1904** was the confirmed destination. Loading was still in progress. The final scene and year were unknown. The label alone does not establish where the visit ended or what caused the discrepancy.

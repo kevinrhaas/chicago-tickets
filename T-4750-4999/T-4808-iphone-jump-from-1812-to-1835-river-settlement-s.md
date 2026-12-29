@@ -80,6 +80,6 @@ The **2.9 s** is the visit duration shown in the banner. About **11 seconds** el
 
 ## Navigation banner without an observed reset — 1871 → 1904 Prairie Avenue
 
-On `dev@ce410a191` via iPhone Mirroring, the tester selected **Prairie Avenue** from **1871 After the fire** and confirmed **“Depart 1871 for 1904?”** around **23:05:14 UTC**. By **23:05:16 UTC**, the 1904 arrival screen displayed **“Page stopped 236.9 s into the visit”**. The last event shown was `nav app=jump level=1 (0 ms before)`.
+On `dev@ce410a191` via iPhone Mirroring, the tester selected **Prairie Avenue** from **1871 After the fire** and confirmed **“Depart 1871 for 1904?”** around **23:05:14 UTC**. By **23:05:16 UTC**, the loading screen displayed **“Page stopped 236.9 s into the visit”**. The last event shown was `nav app=jump level=1 (0 ms before)`.
 
-The **236.9 s** describes the preceding visit. The banner was visible about **2 seconds after Depart**. The 1904 arrival was still loading, with no reset observed and the destination outcome pending. Planned navigation or a reload could explain the banner. Its cause is unknown.
+The **236.9 s** describes the preceding visit. The banner was visible about **2 seconds after Depart**. **1904** was the requested destination. No phone input or visible reset followed Depart. At **23:06:01 UTC** the countdown showed **1902** and the label read **“APPROACHING CHICAGO, 1871.”** See [T-4813](T-4813-iphone-depart-from-1893-for-1871-shows-1871-arri.md) for this in-progress destination discrepancy. The final year was still unknown. Planned navigation or a reload could explain the banner. Its cause is unknown.
