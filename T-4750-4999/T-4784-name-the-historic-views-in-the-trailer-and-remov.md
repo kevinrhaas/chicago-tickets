@@ -24,3 +24,5 @@ decision_answer: null
 Name the historic views in the trailer and remove the 1893 and 1933 preview labels.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+
+Name buildings, attractions and views on the site and in the main reel, including “1893 — Buffalo Bill’s Wild West”. Drop the fair preview wording from cards and captions. Keep every cut, the soundtrack and the 2,337 frame times. Check the final image and hosted media, mobile and desktop labels and the fair links. Merge into dev only.
