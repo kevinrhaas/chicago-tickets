@@ -251,3 +251,4 @@ T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
 T-4755 — 1933 fair queues and fare controls at Soldier Field, North and 31st gates, Adler, GE and Wings of a Century
 T-4806 — Place six selected fictional street voices on spatial Effects across six scenes
+T-4807 — 1812 Fort Dearborn on iPhone takes about 129 seconds to open after Play Here and shows a misleading ETA
