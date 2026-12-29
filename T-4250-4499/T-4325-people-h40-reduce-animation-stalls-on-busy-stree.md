@@ -186,3 +186,11 @@ Flame graphs were not taken.
 Open: needs code.
 
 **Released 2026-12-27** (claim of Mac people check before round 11 12/27/2026, 5:30:42 AM CT): Mac check done 2026-12-27: results in the note; none passes everything it asks for
+
+## 28 December 2026 · T-4752 street walks on Mac
+
+Chromium 153 on Apple M5 Max, ANGLE Metal, Full, 120 Hz display, no reduction in pedestrian counts. The T-4752 clothing fit change narrows the surface search while preserving all 800 tested position and normal buffers. In four alternating fresh-browser runs on f9c0f60759 at E1393.85 N−3253 facing 359° (1904, 1280 × 800), mean time to full detail fell from 3.52 to 2.71 seconds for Christine and 7.14 to 5.38 seconds for Charles. Walking p95 frame time was 47.6 ms before and 50.4 ms after. These are whole frames, including rendering.
+
+The remaining cold approach is easiest to see on Lake Street (1871, E625 N−105.5, east, pitch −7°, seed 1279, 1280 × 720). Wait four seconds then walk forward for six. In two additional cold control runs on the T-4752 candidate based on 7f21652bfb, no observed walker within 4 m and 38° of the view axis reached LOD0 during the moving interval. The crowd or an interim figure remained visible. At 1835 Dearborn (E687.14 N−106.8, yaw 0.35°, pitch −9°, eight seconds walking) some people reached LOD0.
+
+A paired trial deprioritized people receding behind the viewer and deferred unstarted interim builds when the close source became ready, retaining a fallback on close-build failure. It helped only one of the two Lake runs, and time spent on the crowd fallback increased in the other. Excluded from T-4752. The next pass should separate source readiness, queue wait, fitting and GPU preparation time on the same approaching IDs. The CPU budget and flame graph requirements remain open.
