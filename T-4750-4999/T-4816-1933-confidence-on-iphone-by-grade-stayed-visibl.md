@@ -21,6 +21,28 @@ decision: null
 decision_answer: null
 ---
 
-1933 Confidence on iPhone — By grade stayed visible after X-ray and Normal taps at Hall of Science.
+## Environment
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+User observation on iPhone via iPhone Mirroring, Chicago 4D build `dev@ce410a191`, in **1933** at **Hall of Science**. Times are approximate and in UTC.
+
+## Observed sequence
+
+- Selecting **Confidence → By grade** visibly tinted the scene blue.
+- **23:18:30** — The tester tapped **X-ray**. By grade remained selected. The blue scene and a small spinner looked unchanged.
+- **23:18:42** — The tester tapped **Normal** to restore the original mode. By **23:18:48** there was still no visible response. The scene, selection and spinner had looked unchanged for at least **18 seconds** from the X-ray tap, including the later Normal tap.
+- **23:18:59** — The iOS App Switcher opened through iPhone Mirroring.
+- Through about **23:19:02**, By grade and the blue scene remained visible without an observed response to the mode changes. This was about **20 seconds after Normal**.
+
+## Recovery and limits
+
+The tester deliberately force-closed Dev Chicago 4D and reopened it. The year picker rendered around **23:19:31**. The tester selected **1933** and tapped **Play Here** around **23:19:34**. See [T-4808](T-4808-iphone-jump-from-1812-to-1835-river-settlement-s.md) for the banner during that launch.
+
+- By **23:20:26**, the 1933 home scene rendered. The banner persisted until dismissed.
+- **23:20:29** — The tester tapped **Free roam**. By about **23:20:51**, roughly **22 seconds later**, Free roam was open with the **Sky Ride** scene visible.
+- On reopening **Confidence**, the tester saw **X-ray** selected. Around **23:20:56**, the tester tapped **Normal**. By **23:20:57**, Normal was selected and the solid scene was visible again.
+
+All timings were observed through iPhone Mirroring. The later X-ray selection does not establish when it took effect. The App Switcher observation concerns iOS navigation. These observations do not isolate the app, device or mirroring as the source of the delay or establish a hard hang.
+
+## Expected behavior and verification
+
+On iPhone at the Hall of Science in 1933, switch from **By grade** to **X-ray**, then **Normal**. Check the selected control, scene tint and spinner after each tap. Verify that the selected mode and scene update together and that Normal restores the original view. Compare the phone display directly with the mirrored view and record the time to each visible change.
