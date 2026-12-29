@@ -129,3 +129,17 @@ The earlier 1933 picker observation showed a banner without a distinct reset in 
 ```json
 {"page":"my9bw2ql-h125","year":"1933","build":"DEV PREVIEW · dev@ce410a191 · Dec 29, 2026, 4:16 PM CT","start":1798586377437,"ended":null,"last":{"t":766486,"calls":382,"draws":468,"tris":1186742,"geo":2014,"tex":232,"progs":221,"geoMB":183,"texMB":33,"w":430,"h":874,"ratio":1,"heap":null,"at":"1905,-2920"},"entries":[{"t":9,"k":"boot","to":"light@1"},{"t":4738,"k":"graphics","to":"light@1"},{"t":4760,"k":"flat","to":"first"},{"t":46648,"k":"ready"},{"t":76117,"k":"nav","level":1,"app":"home"},{"t":77618,"k":"nav","level":1,"app":"confidence"},{"t":91238,"k":"nav","level":0,"app":"confidence"},{"t":147828,"k":"nav","level":1,"app":"inspect"},{"t":181350,"k":"nav","level":1,"app":"jaunts"},{"t":182034,"k":"nav","level":0,"app":"jaunts"},{"t":220602,"k":"nav","level":1,"app":"jaunts"},{"t":222168,"k":"nav","level":1,"app":"goto"},{"t":230393,"k":"nav","level":0,"app":"goto"},{"t":566475,"k":"tap","to":"point"},{"t":573120,"k":"tap","to":"point"},{"t":573324,"k":"nav","level":1,"app":"inspect"},{"t":574970,"k":"nav","level":0,"app":"inspect"},{"t":625318,"k":"tap","to":"point"},{"t":625614,"k":"nav","level":1,"app":"inspect"},{"t":632910,"k":"nav","level":0,"app":"inspect"},{"t":768865,"k":"nav","level":1,"app":"inspect"}]}
 ```
+
+## Separate in-scene restart — John J. Glessner House, 1933
+
+On iPhone via iPhone Mirroring, build `dev@ce410a191`, the tester selected **Go To → John J. Glessner House** in **1933**, closed the inspector and made two look drags. The tester could distinguish little change in the camera view, then opened and closed the inspector.
+
+Around **23:50:49 UTC**, the tester clicked the **Navigator** pill. The next observed frame was black. **“Opening the city”** appeared, followed by a fresh **2026** arrival sequence. The tester did not intentionally reload or jump to another year. Whether the click reached the app and how its delivery lined up with the transition are unknown.
+
+### Page-stop banner
+
+- **“Page stopped 1096.3 s into the visit”**. This duration refers to the visit.
+- Recent events included `nav app=inspect` at levels **0** and **1**. The last listed event was `nav app=inspect level=1` at **0 ms before**.
+- Last read — **398 draws**, **1.53M triangles**, **299 textures (39 MB)**, **1437 geometries (195 MB)**, **175 programs**, **430×874 at 1x**.
+
+The observed return to the arrival screen resembles the Rocket 9 sequence above. The cause is unknown. Neither the event list nor the observed timing establishes a connection to the click or to mirroring. The Glessner House comparison for [T-4815](T-4815-1933-logbook-on-iphone-shows-no-places-after-go-.md) remains incomplete. This observation does not establish a physical visit or a Logbook result.
