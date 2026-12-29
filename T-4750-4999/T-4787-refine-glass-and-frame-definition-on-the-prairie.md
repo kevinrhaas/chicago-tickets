@@ -1,7 +1,7 @@
 ---
 id: T-4787
 title: Refine glass and frame definition on the Prairie Avenue conservatories of 1904
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3484
 claimed_by: Rooflines and glass 12/29/2026, 12:35:30 PM CT
 blocked_on: null
 needs_bake: false
