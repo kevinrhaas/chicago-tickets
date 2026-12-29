@@ -43,3 +43,9 @@ Light renderer, July 1 at 10:30 a.m., eye 1.65 m, bearing 207°, vertical field 
 - [Closer from 2522.30, −5820.47](../evidence/T-4720/trainNear.jpg)
 
 When reviewing the rail display, check for paving sticking past the brick edge as well as surfaces showing through it. Keep the continuous tan path and the apron beneath the locomotive steps.
+
+## Matched walking review, 29 December 2026
+
+[Earlier run](https://github.com/kevinrhaas/chicago/actions/runs/52423411186) and [revised run](https://github.com/kevinrhaas/chicago/actions/runs/52423430466) recorded two views 2 m apart at 16 sites in both tiers. The Science Bridge approach now shows the plank deck instead of the approach pavement. At Electrical the grey stripe and exposed grass through the path have gone. The Burlington projection and the two Lakeside breaks are corrected. [Review, coordinates and measurement limits](https://github.com/kevinrhaas/chicago/blob/96ebbc267032abfbfbc551d40ae439d663cdae97/chicago/4d/docs/RESEARCH/worlds-fairs/1933/WALK-EDGES.md).
+
+Separate South Side finding for the next parcel pass. In the revised run, see materials/t4720-side-full-f00 and f01. Start at E 1423.5, N −4100 facing north. The ground layers hold their order, but a yard fence crosses the sidewalk and blocks the second view. Check the right of way against the parcel trace before altering either edge. The fence remains in this PR.
