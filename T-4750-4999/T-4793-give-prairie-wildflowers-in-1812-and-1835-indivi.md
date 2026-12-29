@@ -1,7 +1,7 @@
 ---
 id: T-4793
 title: Give prairie wildflowers in 1812 and 1835 individually shaped rays
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3486
 claimed_by: Prairie and gardens 12/29/2026, 2:25:11 PM CT
 blocked_on: null
 needs_bake: false
