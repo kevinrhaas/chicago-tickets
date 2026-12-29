@@ -127,6 +127,9 @@ T-4792 — Fit lamp rims and lenses to the 1893 Intramural train and 1933 Greyho
 T-4793 — Give prairie wildflowers in 1812 and 1835 individually shaped rays
 T-4794 — Improve the close view of street trees in 1871 and 1904
 T-4795 — Shape the flower displays at the 1893 and 1933 fairs
+T-4802 — Give candlelit windows depth in 1812 and 1835
+T-4803 — Shape the glow inside street lanterns in 1871 and 1904
+T-4804 — Ground the arc and incandescent lamps at the 1893 and 1933 fairs
 # --- 7D. INTERIORS — 1871 first, then every year (owner, 2026-12-07).
 # The general hold ended on 14 December. The original build tickets retain their evidence.
 # [1871 interiors handover and proposed tickets](1871-INTERIORS-HANDOVER.md)
