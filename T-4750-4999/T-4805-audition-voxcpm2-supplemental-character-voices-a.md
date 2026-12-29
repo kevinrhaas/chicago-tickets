@@ -71,3 +71,13 @@ Each row provides a voice-direction brief and an original short audition line. I
 ## Environment checkpoint (2026-12-29)
 
 Existing source and audio documentation reviewed. This session's Linux executor lacks VoxCPM, PyTorch, GPU and direct Hugging Face weight access, and the checkout is not an authenticated local clone; no genuine audio generated or project gate asserted here. The official playground or the owner's M5 Mac are the next audition routes. Keep open until actual samples and comparison evidence exist.
+
+## First external audition — 2026-12-29
+
+Official Hugging Face VoxCPM demo, Voice Design mode; no reference audio. Successfully submitted newspaper-vendor, 1871. The demo returned a completed playable MP3 of about four seconds after approximately 89 seconds including shared queue time (not local inference speed).
+
+Control instruction: Young adult woman, bright and energetic, projecting naturally across a busy street, clear American English, a lightly old-fashioned but unforced cadence, no caricature.
+
+Target text: The morning paper! Come and have a look at the news.
+
+The browser was left with the generated result available for the owner to play. Both attempts to transfer its MP3 to the executor timed out. No durable audio file, independently verified listening score, exact seed/model revision, local GPU benchmark, or comparative score is being claimed. Reproduce this voice in the local batch; the other 19 candidates remain ungenerated. No renderer, voice mapping, or deployed asset was modified.
