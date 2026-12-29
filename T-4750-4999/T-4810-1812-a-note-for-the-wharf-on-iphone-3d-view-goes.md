@@ -71,3 +71,13 @@ This was a separate approach from the Goal 1 facade above. The observation does 
 During **1933 Rocket Car Over the Lagoon** on `dev@ce410a191` via iPhone Mirroring, the tester approached the low windowed building again. Geometry filled the view. Backing up restored the exterior. On a later westward approach, the tester appeared to pass through the building. Dark blue-gray geometry obscured the view before the exterior became visible again. These observations do not establish how collisions behaved or what caused the obstruction.
 
 Near the mainland tower, collapsing the goal checklist revealed **“Wait and board – Lower deck”** in **Nearby**. Selecting it boarded the rocket car. The app showed **“Last goal done”** followed by **“Trek complete”**, with **8:55**, **one star** and a **new best time**. The tester completed the trek despite the visibility issues.
+
+## Separate iPhone run — 1933 Rocket Car Over the Lagoon, Goals 1 and 2
+
+On `dev@ce410a191` in **1933**, the tester started **Rocket Car Over the Lagoon** via **Jump there** at about **23:53:50 UTC**.
+
+- **Goal 1** — While the tester walked toward the goal, a low building or wall filled most of the view. Backing up restored the scene. The tester walked through an opening and completed Goal 1 at about **23:54:16 UTC**.
+- **Goal 2 toward Hall of Science** — Walking close to a long white building filled the view with its wall. Strafing left restored the scene. Later, walking straight toward a building filled the view with a dark surface. Strafing left changed the view to a light surface. Backing up revealed the scene again. The trek remained active and Goal 2 was still incomplete at that point.
+- **Goal 2 completion after Go To** — The tester then used **Go To → Hall of Science**, which placed them about **201 ft** from Goal 2, and walked southwest. Goal 2 completed and Goal 3 appeared at about **23:57:13 UTC**. The tester completed Goal 2 by teleporting and then approaching on foot. This run did not demonstrate a continuous walk from Goal 1 to Goal 2.
+
+These observations do not establish what caused the view to fill with geometry, how collisions behaved or whether the entire second leg can be walked continuously.
