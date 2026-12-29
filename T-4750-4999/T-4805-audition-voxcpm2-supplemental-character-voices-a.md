@@ -19,6 +19,7 @@ claimed_run: null
 claimed_at: 2026-12-29T22:27:31.246Z
 decision: null
 decision_answer: null
+group: T-4805,T-4806
 ---
 
 ## Request
@@ -89,3 +90,34 @@ Owner: "Go ahead and generate all 20 voices on my Mac, let me hear the compariso
 The original audition-only authorization above is extended: use the owner's Apple Silicon Mac for all 20 voices, deliver real playable comparisons, and integrate only the passing supplemental voices through the existing recorded spatial audio system. Authorized squash merge to dev when all project gates are green. No production promotion, no changes to current narrator defaults, no cloning named people, no new school-age editions and no new paid synthesis without specific spending authorization.
 
 Current session checked its executor and available device tools; it is a Linux cloud workspace, not the owner's Mac. Owner chose to switch to the Mac-connected session. No new audio, integration PR, or merge has been performed this turn. The Mac session should claim this ticket via ticket.mjs, run on the latest dev in an isolated checkout, and use the 20-row cast above. Use the current upstream API (https://voxcpm.readthedocs.io/en/latest/quickstart.html): explicitly select MPS, no silent CPU fallback; record exact code/weights version and settings, warm-up and per-clip timings, seed, memory, hashes. Generate a signature line per voice and a second matched test line using the approved original synthetic voice itself as reference. If comparator clips are already available, compare truly matched text at similar loudness; otherwise disclose the unmatched baseline and do not incur paid credits without approval. Prepare a local single-playback audition page, both all 20 signature clips and matched pairs with quality scores/rejections. File a separately scoped integration ticket after review, link its selection evidence, apply only successful voices as new sound-off-by-default recorded assets, verify actual playback and phone/desktop performance, and merge dev only after full green gates. Preserve the current configuration and assets. Post the comparison link and PR/merge SHA to the owner.
+
+## Local audition, 29 December 2026
+
+All 20 original designs heard clean and under the project's wind, plus a neutral reading and a same-script comparison per candidate. No cloning of real or library voices. Only the signature supplied the synthetic reference. No signature or lake line matched the hosted index. For A/B, reproduced the exact existing street-1904 lady and gent greeting texts with the new speakers, verified text, spoken and audio hashes, then level-matched the playback copies. These two library voices are reference points, not an engine-wide ranking. The existing greetings tend to be more conversational than the projected calls. The gent file ends abruptly on “corner”. Keep all named roles and narration unchanged.
+
+Owner Mac • ~/Chicago4D/T4805/Listening Room.html (self-contained), manifest.json, raw/, logs/ and requirements.txt. VoxCPM 2.0.3, checkpoint openbmb/VoxCPM2 at 7936080b41163874f38610f46f438e2c0757f9fd, PyTorch 2.11.0 MPS float32 with CPU fallback disabled. 2.16.0 failed on torch.jit.script at import. Load 5.91 s, warm-up 7.27 s for 0.96 s. 60 clean mono 48 kHz WAVs, 220.64 s in 199.60 s (0.905 RTF, 0.863 median), peak sampled Metal driver allocation 11.87 GiB and peak RSS 14.28 GiB (shared memory, do not sum). No clipped samples, failed renders or silent files. Seeds 480500 + 10 × zero-based row + 0/1/2 for scene/lake/greeting. CFG 2, 10 steps, 150 token cap, no retries or denoising. Review MP3s −24.59 to −24.42 LUFS. Blind pair controls randomize the source side by role. Single assistant listening review, not a listener panel or evidence of period sound.
+
+Scores in order, 1–5 higher is better for naturalness, intelligibility, consistency, pronunciation, direction, period impression and freedom from artifacts. First means selected for ambient use only. [Integration ticket T-4806](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-4750-4999/T-4806-place-six-selected-fictional-street-voices-on-sp.md).
+
+| Design | Scores | Decision | Listening notes |
+|---|---|---|---|
+| fort-carpenter | 4 5 5 5 4 4 5 | reserve | Clear and even. The pause before “if you please” sounds rehearsed, and the low register is less distinct in wind. |
+| fort-householder | 3 5 4 4 4 3 2 | hold | Warm, but a hiss follows the words and the opening catches on “in”. |
+| fort-boatman | 4 5 5 5 5 5 4 | first | The call on “rope” carries through wind. A little grain and a slower second phrase fit the wharf. |
+| tavern-keeper | 4 5 5 5 3 4 5 | first | An inviting pause after “on” gives the offer space. Sounds younger than directed. |
+| shop-clerk | 3 5 4 4 3 3 4 | reserve | The question is easy to follow, though each phrase lands with the same emphatic stress. |
+| teamster | 3 5 4 5 3 3 3 | hold | The shout fits a wagon turn but turns the quiet test line into another order. Hard edges on the loud vowels. |
+| newspaper-vendor | 4 5 4 5 4 4 4 | first | A short, bright two-part call reads well across the street. The same projection overstates the lake line. |
+| dry-goods-merchant | 3 5 4 5 4 4 3 | reserve | Clear words and courteous timing. A hollow room sound trails the ends of phrases. |
+| seamstress | 4 5 5 5 4 3 5 | reserve | A clean, close voice. The upward inflection makes the instruction sound like a question and gets lost in wind. |
+| dock-worker | 3 5 4 5 4 3 3 | hold | Strong call but a strained shout on all three readings. Too similar in delivery to the teamster. |
+| fair-visitor | 3 5 4 5 3 3 4 | hold | The very high, emphatic delivery sounds much younger than the brief. Hard stresses dominate the scene. |
+| exposition-guide | 4 5 5 5 5 5 4 | first | A clear invitation followed by a useful pause. The firm second phrase stays intelligible under wind. |
+| midway-vendor | 3 5 3 5 4 3 3 | hold | The invitation starts strongly. Breathy sibilants and a change of accent on the test line distract. |
+| german-visitor | 4 5 3 4 4 4 4 | reserve | Lively, compact German line. English changes the resonance and rhythm considerably. A fluent reviewer could check the fast middle words. |
+| prairie-driver | 4 5 5 5 5 5 5 | first | The low, unhurried question sounds at home by a carriage. Keeps its character on the lake line. |
+| prairie-household | 3 5 5 5 3 4 4 | reserve | Clean and quick. The high, emphatic close sounds more urgent than a composed household request. |
+| delivery-clerk | 3 5 4 5 3 3 4 | hold | The pitch jumps sharply on “leave it” and the repeated hard stress overwhelms the quieter lines. |
+| fair-announcer | 4 5 5 5 4 4 3 | reserve | Excellent diction, but a little static is audible before the opening and the delivery feels contemporary. |
+| fair-demonstrator | 4 5 4 5 5 4 5 | first | Clear, steady scene take. “Switch the current on” cuts through the wind. The greeting changes accent, so use the scene line alone. |
+| fair-worker | 3 5 4 5 4 3 4 | reserve | A strong first phrase with a conspicuous breath before the next. Sounds more commanding than amused. |
