@@ -28,11 +28,14 @@
 # Owner, 2026-11-05 re-rank: dev's red content-build smoke and the phone's shadow-caster cut, moved up from 8b's foot and band 7.
 # Owner, 2026-12-11 (thread "Cut low-end PC memory and 1871 load time": "Yes"): T-4107, T-4009, T-4010 up from the queue's foot, T-4107 first; the 1871 low-end load time and freezes folded into T-4107.
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
+T-4765 — Measure and reduce repeated street hardware geometry without changing its silhouette
 # Owner, 2026-12-12 (thread "List unfinished leftovers from past work": "file all these tickets ... put them in queue and start working them in parallel"): T-4163, T-4164, the speed and memory leftovers.
 
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4504 — People review: check eleven merged people changes by eye and on devices
+T-4759 — Inspect supported geometry in all six years with reproducible attachment and gap checks
+T-4760 — Measure door swing travel and detect obstructions throughout opening
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
@@ -83,6 +86,7 @@ T-1949 — Verify the completed 20th-22nd Prairie streetscape
 # Glessner look research (owner, 2026-10-29), evidence only, up from 8b's foot.
 T-3246 — Marble look target for Glessner: one photo-generated world beside our render, evidence only
 
+T-4764 — Compare a Prairie Avenue fixture with a physically lit reference render
 # --- 7B. 1871 — PRE-FIRE CHICAGO AND THE GREAT FIRE (owner, 2026-11-19, thread "Build the 1871 Great Fire jaunt and streetscapes":
 # ---     "you can add a chunk of tickets below the south through time and start working them in parallel"). One band for its own
 # ---     agents, worked in parallel: streets and names, surfaces and walks, dense downtown, the fire, the landmarks, people and
@@ -97,6 +101,9 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # T-4537 covers downtown lighting. T-4315, T-4323 and T-4331 cover people. T-4529, T-4086 and T-4091 cover rooms. T-4009 covers phone memory.
 
 
+T-4761 — Attach 1871 hanging shop signs to their iron brackets
+T-4762 — Seat the rein rings on 1871 hitching posts and refine nearby cast iron
+T-4763 — Generate evidence-bounded variations for repeated 1871 shop hardware
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 # 1893 • [Handover and proposed tickets](1893-HANDOVER.md) · [Photo priorities](1893-PHOTO-REVIEW.md) · [215 sites](1893-PHOTO-SITES.csv).
 #        Keep transport follow-ups under T-4407 in its existing queue position.
