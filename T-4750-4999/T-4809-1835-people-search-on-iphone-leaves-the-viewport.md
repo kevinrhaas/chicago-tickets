@@ -62,3 +62,9 @@ Observed in Dev Chicago 4D on build `dev@ce410a191` through iPhone Mirroring.
 The viewport enlarged when the field gained focus. Tapping **Ask** dismissed focus, but the viewport stayed enlarged and the right side of the content remained clipped.
 
 The answer appeared under **What the record says** with information about Andrews’s work and its sources. An iOS Autofill suggestion also lingered over the content in the mirrored view. The cause of the clipping and any relationship to the Autofill suggestion are unknown.
+
+## Third occurrence — in-app bug-report form after a 1904 Prairie Avenue trek
+
+On iPhone using build `dev@ce410a191`, the tester accidentally opened the in-app bug-report form after a **1904 Prairie Avenue** trek. The viewport enlarged when the text field gained focus. After the tester dismissed the keyboard, the screen remained zoomed in and the right side was clipped.
+
+The tester did not submit a report through the form. After the tester force-closed and reopened the app, the year picker fit the screen again. The cause of the persistent zoom and clipping is unknown.
