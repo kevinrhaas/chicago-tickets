@@ -62,6 +62,10 @@ The banner reports **659 ms** as the visit duration. The **24 seconds** is the a
 
 The automatic retry succeeded without further phone input. By about **22:45:36 UTC**, the 1812 scene and Home panel were visible, roughly **43 seconds after the 22:44:52 reset** and **68 seconds after the original Play Here** as observed through Mirroring. The page-stop banner remained visible. The cause of the restart, network conditions and cache state are unknown.
 
+## Related banner without an observed reset — first 1893 → 1871 Depart
+
+See [T-4813](T-4813-iphone-depart-from-1893-for-1871-shows-1871-arri.md) for the full banner and wrong-year outcome. After Depart at about **22:59:27 UTC**, the 1871 arrival showed a banner by **22:59:30** reporting **638.2 s** in the previous visit and `nav app=jump level=1` as its last event. Loading continued. The tester tapped **Copy details** and made no destination-changing input. By **23:00:37** the home panel showed 1893, confirmed in Free roam. The tester saw no separate loading reset on this attempt. The banner alone does not establish a crash or automatic retry.
+
 ## Separate observed reset — second 1893 → 1871 Depart
 
 On `dev@ce410a191` via iPhone Mirroring, the tester again confirmed **“Depart 1893 for 1871?”** around **23:00:58 UTC**. The app showed **“Jumping to 1871”**, then an arrival screen labeled **1871**. At about **23:01:09 UTC**, with no further phone input, the screen went black, then white. **“Opening the city”** reappeared, followed by an arrival countdown starting at **2026**.

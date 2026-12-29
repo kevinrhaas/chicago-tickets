@@ -21,6 +21,27 @@ decision: null
 decision_answer: null
 ---
 
-iPhone Depart from 1893 for 1871 shows 1871 arrival but returns to Jackson Park in 1893.
+## Environment
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+Chicago 4D on iPhone via iPhone Mirroring, build `dev@ce410a191`. Times are UTC. The tester selected **1871 The Great Fire** from **1893 Columbian Exposition** and ended up back in **1893**.
+
+## Sequence observed
+
+1. In 1893, end **Up the Ferris Wheel**, choose **Keep exploring**, then open **Time → Other years → The Great Fire**. The tester tapped **Depart** at about **22:59:27**.
+2. By **22:59:30**, a page-stop banner appeared on the **1871** arrival screen. Loading continued. The tester tapped **Copy details** on the banner during arrival. There was no destination-changing input between Depart and the home panel.
+3. Around **23:00:30**, the 1871 arrival was still in progress. By **23:00:37**, the home panel showed **“Jackson Park Fairgrounds · summer 1893”**. The banner remained visible.
+4. The tester chose **Free roam**. The HUD and rail both showed **1893**, and the scene was the fairgrounds.
+
+## Banner transcribed from the screen
+
+The clipboard did not transfer through iPhone Mirroring. The tester read the following on screen.
+
+> Page stopped 638.2 s into the visit. Just before: nav app=jaunts level=0 (270.0 s before); nav app=jaunts level=1 (12.5 s before); nav app=jaunts level=0 (11.5 s before); nav app=jump level=1 (0 ms before). Last read: 344 draws, 1.47M triangles, 149 textures (16 MB), 1256 geometries (279 MB), 115 programs, 430×874 at 1x.
+
+The **638.2 s** refers to the previous visit. The banner was visible about **3 seconds after Depart**. The tester saw no separate reset of the 1871 loading screen. Planned navigation or a reload could explain the banner. Neither a crash nor an automatic retry was established. The cause of the wrong-year result and any connection to the banner are unknown.
+
+T-4808 records page-stop banners with observed arrival restarts on other routes. This report tracks the destination mismatch.
+
+## Expected behavior and verification
+
+After Depart for **1871 The Great Fire**, the home panel, Free roam HUD, rail and rendered scene should all agree on 1871. Repeat the same route on iPhone. Record the requested year, arrival screen, final destination and any banner or visible loading reset separately.
