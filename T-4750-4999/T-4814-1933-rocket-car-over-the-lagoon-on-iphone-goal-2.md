@@ -1,7 +1,7 @@
 ---
 id: T-4814
 title: 1933 Rocket Car Over the Lagoon on iPhone — Goal 2 card obscures World a Million Years Ago inspector text
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3511
 claimed_by: steward 12/30/2026, 3:01:10 PM CT
 blocked_on: null
 needs_bake: false
