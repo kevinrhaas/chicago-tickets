@@ -38,3 +38,9 @@ The exact selection target was not verified. This single mirrored observation do
 ## Expected behavior and verification
 
 Dragging the Navigator header to expand the sheet should leave the scene and controls clear of unintended text-selection menus. Repeat the sequence on iPhone, comparing the phone display directly with the mirrored view. Check what, if anything, becomes selected near the date and whether the menu remains after tapping outside the sheet or reopening the rail.
+
+## 1933 Three Towers — Proofread / Rewrite persisted after closing an inspector
+
+Later in the same **Goal 3** sequence, after the blue tint had cleared (see [T-4816](T-4816-1933-confidence-on-iphone-by-grade-stayed-visibl.md)), the tester tapped the scene and an inspector opened. The tester attempted to drag across the inspector header. Text appeared selected and the **Proofread / Rewrite** menu appeared. The menu remained visible after the tester closed the inspector and pressed **Escape**.
+
+This observation involved the inspector header, separate from the earlier Navigator header in Settings. Exact timing, selection and hit targets, input delivery and rendering remain uncertain through iPhone Mirroring. The cause of the persistent menu is unknown.

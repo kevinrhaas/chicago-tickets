@@ -94,3 +94,14 @@ On `dev@ce410a191` in **1933**, the tester used **Jump there** to start **Believ
 During **Goal 3** near **Pabst Blue Ribbon Casino**, the tester briefly selected **Take the wheel**. At about **00:08:12–00:08:13 UTC**, a beige surface filled most of the view while the HUD remained visible and the auto-liner was moving. The tester made no driving gesture during that interval. The exterior was visible again by about **00:08:14 UTC**. The tester then selected **Hand back the wheel**.
 
 The tester observed input delivery and rendering through iPhone Mirroring. This sequence does not establish a collision, what caused the view to change or whether it shares a cause with the walking observations above. See [T-4814](T-4814-1933-rocket-car-over-the-lagoon-on-iphone-goal-2.md) for the boarding sequence and access to the ride controls during this run.
+
+### Three Towers follow-up — brief obstruction aboard the island auto-liner and view after getting off
+
+The tester observed this later **1933 Three Towers** sequence through iPhone Mirroring. Times are approximate and in UTC.
+
+- **00:09:49** — The tester selected **Take the wheel** again and held the joystick forward for roughly **one second**. The view advanced. A beige, interior-like surface briefly obscured the view, then the exterior and steering wheel came into view. The tester handed the wheel back. This was a separate interval from the earlier one without a driving gesture. The tester could not distinguish the effects of momentum from those of the joystick input.
+- **00:10:32** — The tester selected **Get off at next stop** and saw **Cancel stop** appear.
+- **By 00:11:00** — The ride panel disappeared and an **Off the bus** notice appeared. The panel had shown **Electrical Group to North Entrance**. The tester did not independently confirm the stop name.
+- **After Map closed** — A lakeside view from ground level appeared, then a bus-like structure filled much of the view. **Goal 3 remained active** as the tester continued on foot.
+
+Exact timing, input targets and delivery, and what the phone rendered relative to the mirrored view remain uncertain. These observations do not establish a collision or the cause of either obstruction. See [T-4816](T-4816-1933-confidence-on-iphone-by-grade-stayed-visibl.md) for the subsequent blue tint.

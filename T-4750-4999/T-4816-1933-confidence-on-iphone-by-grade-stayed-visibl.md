@@ -53,3 +53,9 @@ On iPhone at the Hall of Science in 1933, switch from **By grade** to **X-ray**,
 On `dev@ce410a191` via iPhone Mirroring during **1933 Rocket Car Over the Lagoon**, the tester made two wide drags to look around near **Science Bridge**. The mirrored scene then appeared blue-tinted while the trek timer continued advancing. A later tap on the scene preceded the return of normal colors. The tester also saw the **Research** rail open after a tap.
 
 At the Hall of Science, the tester saw **By grade** selected. Near the bridge, the active Confidence mode was not verified. The tap targets, timing and input delivery are uncertain through mirroring. The sequence does not establish that a tap caused either change or that the two locations share a cause.
+
+## 1933 Three Towers — blue tint after leaving the auto-liner
+
+During **Goal 3**, after the **Off the bus** notice and the views described in [T-4810](T-4810-1812-a-note-for-the-wharf-on-iphone-3d-view-goes.md), the tester made a look drag around **00:11:07 UTC**. The mirrored view changed and appeared blue-tinted while the trek timer continued advancing. A scene tap around **00:11:14 UTC** coincided with normal colour returning. The tester observed no restart during this interval.
+
+As in the Science Bridge observation, the active Confidence mode was unverified. Exact timing, hit targets, input delivery and rendering remain uncertain through iPhone Mirroring. The sequence does not establish what caused the tint or its disappearance. See [T-4819](T-4819-1933-settings-on-iphone-proofread-rewrite-menu-s.md) for a later, separate tap that opened an inspector.
