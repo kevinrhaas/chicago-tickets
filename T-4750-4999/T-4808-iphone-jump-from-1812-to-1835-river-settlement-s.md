@@ -143,3 +143,15 @@ Around **23:50:49 UTC**, the tester clicked the **Navigator** pill. The next obs
 - Last read — **398 draws**, **1.53M triangles**, **299 textures (39 MB)**, **1437 geometries (195 MB)**, **175 programs**, **430×874 at 1x**.
 
 The observed return to the arrival screen resembles the Rocket 9 sequence above. The cause is unknown. Neither the event list nor the observed timing establishes a connection to the click or to mirroring. The Glessner House comparison for [T-4815](T-4815-1933-logbook-on-iphone-shows-no-places-after-go-.md) remains incomplete. This observation does not establish a physical visit or a Logbook result.
+
+## Separate in-scene restart — 1933 Believe It or Not, Goal 1
+
+On `dev@ce410a191` via iPhone Mirroring, **Goal 1** of **Believe It or Not** was active in **1933**. Times are approximate and in UTC.
+
+- **00:03:30** — After a look drag, the mirrored screen appeared blue-tinted. The view stayed visually unchanged for several seconds while the trek timer advanced.
+- **00:03:34.5** — The tester clicked the **Navigator** pill. Normal colour returned and Navigator opened beneath the trek card.
+- **By 00:03:35.3** — With no further phone input, the screen went black. A fresh arrival screen followed.
+
+**Partial banner details.** The banner read **“Page stopped 760.3 s into the visit”** and last listed `nav app=inspect level=1` at **0 ms before**. The full copied diagnostic was not provided.
+
+The tester did not intentionally reload or jump to another year. **The outcome of Goal 1 was not observed.** The last listed event matches the Glessner House report above. The mirrored sequence and banner do not establish when or how the app received the inputs, what caused the restart or whether the two incidents share a cause.
