@@ -1,7 +1,7 @@
 ---
 id: T-4807
 title: 1812 Fort Dearborn on iPhone takes about 129 seconds to open after Play Here and shows a misleading ETA
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3512
 claimed_by: steward 12/30/2026, 3:01:07 PM CT
 blocked_on: null
 needs_bake: false
