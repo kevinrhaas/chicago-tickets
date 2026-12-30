@@ -1,7 +1,7 @@
 ---
 id: T-4818
 title: 1933 Rocket 10 on iPhone — no visible change after two compact clock play attempts, expanded Time panel worked
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3503
 claimed_by: run 12/29/2026, 11:38:28 PM CT
 blocked_on: null
 needs_bake: false
