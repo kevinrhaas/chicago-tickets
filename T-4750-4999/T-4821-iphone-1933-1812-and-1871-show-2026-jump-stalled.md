@@ -1,6 +1,6 @@
 ---
 id: T-4821
-title: iPhone — 2026 Jump Stalled for 1933, 1812, 1871, 1904 and 1835 across two dev builds
+title: iPhone — 2026 Jump Stalled for 1933, 1812, 1871, 1904 and 1835 across multiple dev builds
 state: claimed
 epic: RENDERING
 requested_by: owner
@@ -72,6 +72,12 @@ This single comparison predates the unmerged startup and layout patches. The iPh
 On `dev@03057fbba` via iPhone Mirroring, System Check showed **Ready / Light Detail**. The tester selected **1835** from **Classic Console**. The transfer proceeded, and by about **02:15:50 UTC** the screen displayed **“2026 JUMP STALLED”** before a scene rendered.
 
 This was a pre-patch comparison using another entry point. No new raw diagnostic was captured. The cause remains unknown, including whether this attempt shared the earlier 1835 shader precision error. An iPhone retest on a build containing the patch is still needed.
+
+## 1933 picker comparison on dev@159cee6df
+
+After returning to the Observatory on iPhone via Mirroring, the tester selected **1933 Century of Progress** from the picker and tapped **Play Here**. The build was dated **Dec 29, 2026, 8:25 PM CT**. By about **02:58:36 UTC**, the arrival displayed **“2026 JUMP STALLED”** before a scene rendered.
+
+Details reported a null object while evaluating `gl.getShaderPrecisionFormat(gl.VERTEX_SHADER, gl.HIGH_FLOAT).precision`. This is the same expression reported in the earlier 1835 diagnostic on `dev@c7f27bfcc`. The cause and any relationship to the ongoing fixes remain unknown. This newer-build observation has not been identified as a patch retest. Verification on an iPhone build known to contain the changes is still needed.
 
 ## Limits and comparisons
 
