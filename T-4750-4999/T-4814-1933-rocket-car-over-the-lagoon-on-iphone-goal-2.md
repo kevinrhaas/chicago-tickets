@@ -1,7 +1,7 @@
 ---
 id: T-4814
 title: 1933 Rocket Car Over the Lagoon on iPhone — Goal 2 card obscures World a Million Years Ago inspector text
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,17 +9,17 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-30
-pr: 3500
-claimed_by: run 12/29/2026, 11:21:04 PM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-30T08:17:45Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-30T05:21:05.822Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4809,T-4810,T-4814,T-4821,T-4822
+group: null
 ---
 
 ## Environment
@@ -73,3 +73,9 @@ The tester observed the following sequence through iPhone Mirroring.
 3. During **Goal 3**, the collapsed card still covered most of the ride strip. The tester could reach both **Take the wheel** and **Hand back the wheel** along the thin exposed edge. The tester briefly took the wheel and handed it back after the exterior view returned.
 
 See [T-4810](T-4810-1812-a-note-for-the-wharf-on-iphone-3d-view-goes.md) for the brief change in visibility near Pabst Blue Ribbon Casino at about **00:08:12–00:08:14 UTC**. This observation ends with the handoff.
+
+## Reopened 2026-12-30 after PR #3500
+
+iPhone Mirroring · dev@a75ae5fd8 · Ready / Light Detail. Single session. Input delivery, network and cache conditions unverified.
+
+Rocket Car Over the Lagoon Goal 1 → Nearby → 23rd Street entrance. The large card correctly cleared the inspector, but the yellow direction arrow overlapped the Go To / Roam labels. After Go To → Bendix Lama Temple, it obscured the beginning of John J. Glessner House in expanded Logbook. It disappeared on ending the trek. Hide the arrow while the panels are open, restore guidance on return, and check both compact and expanded panels. Goal 2 was not reached.

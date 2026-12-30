@@ -108,3 +108,5 @@
 2026-12-15 — Owner, Chicago 4D people audit, “file all 46 tickets in chicago-tickets, consolidate any overlap with existing tickets and put them in the queue in the order you recommend then start working them in parallel”. Band 8C starts with T-4287, T-4289, T-4290 and T-4288. T-3553 keeps H23. T-4287 through T-4331 cover the other 45. Exact order and prerequisites in PEOPLE-REALISM.md. Other bands unchanged.
 
 2026-12-22 — Owner requested the 16 camera tickets in working order, with parallel implementation confined to 1835. Band 4 adds T-4508, T-4510, T-4511, T-4512, T-4513, T-4514, T-4515, T-4516, T-4517, T-4518, T-4519, T-4520, T-4521, T-4522, T-4523. T-4524 is blocked on owner approval in 8b. Leave 1904 alone until explicit approval. Existing rows keep their order.
+
+2026-12-30 — Owner requested reopening the remaining iPhone issues, prioritizing T-4808 then T-4807. Restored those first, then T-4814, T-4809 and T-4817 from the same retest. Existing rows keep their order.

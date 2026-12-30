@@ -1,7 +1,7 @@
 ---
 id: T-4809
 title: 1835 People search on iPhone leaves the viewport enlarged and rightmost rail controls clipped after keyboard dismissal
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,17 +9,17 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-30
-pr: 3500
-claimed_by: run 12/29/2026, 10:51:34 PM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-30T08:17:45Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-30T04:51:36.307Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4809,T-4810,T-4814,T-4821,T-4822
+group: null
 ---
 
 ## Environment
@@ -68,3 +68,9 @@ The answer appeared under **What the record says** with information about Andrew
 On iPhone using build `dev@ce410a191`, the tester accidentally opened the in-app bug-report form after a **1904 Prairie Avenue** trek. The viewport enlarged when the text field gained focus. After the tester dismissed the keyboard, the screen remained zoomed in and the right side was clipped.
 
 The tester did not submit a report through the form. After the tester force-closed and reopened the app, the year picker fit the screen again. The cause of the persistent zoom and clipping is unknown.
+
+## Reopened 2026-12-30 after PR #3500
+
+iPhone Mirroring · dev@a75ae5fd8 · Ready / Light Detail. Single session. Input delivery, network and cache conditions unverified.
+
+People → Prestly Andrews in 1812 → Ask a question → Ask your own question → What was your work? → Ask. Answer and sources visible, viewport stayed fitted on both this and the 1835 Beaubien test. An iOS AutoFill suggestion remained over sample questions and then over the scene after closing Navigator, until manually dismissed. Reduce unintended autofill requests and ensure the field releases focus. Verify on iPhone. OS and mirroring attribution unknown.

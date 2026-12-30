@@ -1,7 +1,7 @@
 ---
 id: T-4807
 title: 1812 Fort Dearborn on iPhone takes about 129 seconds to open after Play Here and shows a misleading ETA
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,17 +9,17 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-29
-pr: 3497
-claimed_by: run 12/29/2026, 7:56:40 PM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-30T04:56:50Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-30T01:56:42.553Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4807,T-4817
+group: null
 ---
 
 ## Environment
@@ -71,3 +71,9 @@ On `dev@ce410a191` via iPhone Mirroring, the tester selected **1904 Prairie Aven
 - By about **23:10:04 UTC**, the home panel appeared over the rendered scene and read **“You're on Prairie Avenue, summer 1904”**. The **506 ms** page-stop banner remained visible.
 
 The scene appeared about **162 seconds after Play Here** and **156 seconds after the observed reset**. The countdown year and tips continued changing between the two identical progress readings. Progress later advanced and the scene rendered, so these readings do not establish a hard hang. Network conditions, cache state, mirroring conditions and the cause of the delay remain unknown.
+
+## Reopened 2026-12-30 after PR #3497
+
+iPhone Mirroring · dev@a75ae5fd8 · Ready / Light Detail. Single session. Input delivery, network and cache conditions unverified.
+
+Picker 1812 rendered by 46 s. After Depart 1893 → 1871 at 14:58:15 UTC and a page stop (T-4808), progress showed 16.6/22.1 MB at +29 and +42 s, 27.6/27.7 MB from +76 to +201 s in samples while the countdown moved, then 36.2/36.7 MB at +220 s. Home appeared by +248 s. Elapsed appeared during slow work. Depart 1871 → 1904 at 15:03:01 showed about 7 min at +10 s, elapsed at +23 s, about 2 min at +101 s, Home by +142 s without an observed stop. Investigate the long wait and late total changes. Keep feedback accurate through non-transfer work and compare times on phone.

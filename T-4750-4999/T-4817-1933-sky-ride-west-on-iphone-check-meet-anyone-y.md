@@ -1,7 +1,7 @@
 ---
 id: T-4817
 title: 1933 Sky Ride west on iPhone — check Meet anyone you see guidance against fairgoer interactions
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,17 +9,17 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-29
-pr: 3497
-claimed_by: run 12/29/2026, 8:28:21 PM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-30T04:56:50Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-30T02:28:22.560Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4807,T-4817
+group: null
 ---
 
 ## Reported experience
@@ -35,3 +35,9 @@ The [touch arrival tip](https://github.com/kevinrhaas/chicago/blob/ce410a1912639
 ## Verification
 
 At Sky Ride west on iPhone, compare a known interactive person with nearby fair crowd figures. Check which figure the tap selects, any HUD feedback, and whether Nearby offers a route to Greet. Compare the direct phone view with mirroring. Verify that the touch tip accurately describes who can be approached and how to reach the offered action. If some figures are scenery, make that distinction clear in the guidance.
+
+## Reopened 2026-12-30 after PR #3497
+
+iPhone Mirroring · dev@a75ae5fd8 · Ready / Light Detail. Single session. Input delivery, network and cache conditions unverified.
+
+1933 Go To → Sky Ride. A tap aimed at a nearby red-clad torso opened a sourced Fair visitor panel at 15:10:27 UTC. Interact → Nearby said nothing was in reach at 264° and again at 287° with the figure centered. At 315° only buildings were listed. The revised arrival tip points to Nearby. Check whether fair visitors can be found there or guide people to the direct action. No assumption of identity, eligibility, input accuracy or a missed tap.

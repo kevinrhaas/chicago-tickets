@@ -1,7 +1,7 @@
 ---
 id: T-4808
 title: iPhone jump from 1812 to 1835 River Settlement stops the page and restarts arrival after Depart
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,17 +9,17 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-30
-pr: 3503
-claimed_by: run 12/29/2026, 11:38:28 PM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-30T09:06:45Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-30T05:38:29.874Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4808,T-4818,T-4819,T-4820
+group: null
 ---
 
 ## Environment
@@ -189,3 +189,24 @@ By **00:18:00 UTC**, without further phone input, the mirrored view had gone bla
 > DEV PREVIEW · dev@c7f27bfcc · Dec 29, 2026, 5:56 P
 
 The timestamp may be truncated. This identifies the post-retry build only. The original report listed `dev@ce410a191` for the earlier visit. The stopped page’s build remains independently unverified because the full diagnostic for this 851.9-second visit was unavailable.
+
+## Reopened 2026-12-30 after PR #3503
+
+iPhone Mirroring · dev@a75ae5fd8 · Ready / Light Detail. Single session. Input delivery, network and cache conditions unverified.
+
+Four of six selected destinations showed a fresh page-stop banner without intervening phone input. All recovered automatically into the correct year. No hard hang, shader error, display loss or specific cause established. Times from the action through Mirroring are upper bounds to first observed Home or scene. The diagnostic offsets measure time from the interrupted visit start to its last saved event only.
+
+| UTC action | First banner by | Last saved event | Scene by |
+| --- | --- | --- | --- |
+| 14:51:23.77 Depart 1812 for 1835 after ending the fort jaunt | +23 s | terrain 5423 ms | +91 s |
+| 14:55:43.4 Depart 1835 for 1893 | +64 s | ground 6161 ms | +82 s |
+| 14:58:15 Depart 1893 for 1871 | +16 s | scene 0/299 at 2026 ms | +248 s |
+| 15:05:50.93 picker 1933 Play Here | +37 s | ground 9564 ms | +99 s |
+
+1933 showed 1992 and 1.1/14.5 MB then 2026 Preparing your arrival and 0.1/14.5 MB. No stop observed on picker 1812 or 1871 → 1904. See T-4807. Investigate and reduce startup pressure and repeat these paths on iPhone. Verify scene entry without an unplanned restart. Preserve diagnostics and recovery.
+
+### Copied interrupted records
+
+```json
+[{"page":"mya96gyw-zo9k","year":"1835","build":"DEV PREVIEW · dev@a75ae5fd8 · Dec 30, 2026, 3:09 AM CT","start":1798642289768,"ended":null,"last":null,"entries":[{"t":1,"k":"boot","to":"light@1","q":"?moment=1&year=1835&e=1112&n=180&bearing=45&pitch=0&season=summer&hour=15%3A00&v"},{"t":1358,"k":"phase","to":"scene"},{"t":1373,"k":"graphics","to":"light@1"},{"t":1381,"k":"flat","to":"first"},{"t":1803,"k":"scene","to":"0/765"},{"t":5422,"k":"scene","to":"759/765"},{"t":5423,"k":"phase","to":"terrain"}]},{"page":"mya9bzod-afkl","year":"1893","build":"DEV PREVIEW · dev@a75ae5fd8 · Dec 30, 2026, 3:09 AM CT","start":1798642547293,"ended":null,"last":null,"entries":[{"t":1,"k":"boot","to":"light@1","q":"?moment=1&year=1893&e=1112&n=180&bearing=45&pitch=0&season=summer&hour=15%3A00&v"},{"t":1501,"k":"phase","to":"scene"},{"t":1518,"k":"graphics","to":"light@1"},{"t":1531,"k":"flat","to":"first"},{"t":2155,"k":"scene","to":"0/0"},{"t":2156,"k":"phase","to":"terrain"},{"t":5227,"k":"phase","to":"buildings"},{"t":6161,"k":"phase","to":"ground"}]},{"page":"mya9f96j-r7qr","year":"1871","build":"DEV PREVIEW · dev@a75ae5fd8 · Dec 30, 2026, 3:09 AM CT","start":1798642699579,"ended":null,"last":null,"entries":[{"t":1,"k":"boot","to":"light@1","q":"?moment=1&year=1871&e=4176&n=-11098&bearing=270&pitch=0&season=summer&hour=15%3A"},{"t":1780,"k":"phase","to":"scene"},{"t":1809,"k":"graphics","to":"light@1"},{"t":1831,"k":"flat","to":"first"},{"t":2026,"k":"scene","to":"0/299"}]},{"page":"mya9oyxw-t5i6","year":"1933","build":"DEV PREVIEW · dev@a75ae5fd8 · Dec 30, 2026, 3:09 AM CT","start":1798643152868,"ended":null,"last":null,"entries":[{"t":0,"k":"boot","to":"light@1"},{"t":596,"k":"phase","to":"scene"},{"t":613,"k":"graphics","to":"light@1"},{"t":625,"k":"flat","to":"first"},{"t":854,"k":"scene","to":"0/3"},{"t":1798,"k":"phase","to":"terrain"},{"t":2715,"k":"phase","to":"buildings"},{"t":9564,"k":"phase","to":"ground"}]}]
+```
