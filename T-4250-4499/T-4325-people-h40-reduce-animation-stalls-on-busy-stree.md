@@ -1,7 +1,7 @@
 ---
 id: T-4325
 title: People H40 — Reduce animation stalls on busy streets
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-15
 closed: null
 pr: null
-claimed_by: run 12/29/2026, 6:01:37 PM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2026-12-30T00:01:41.032Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -298,3 +298,5 @@ The number requesting full detail within 4 m was 19 on every first Lake visit. A
 **Keep open.** First visits under load and the 8.33 ms frame target remain unresolved. Separate profiles on the earlier candidate measured 19.4 ms median CPU renderer time and 10.52 ms GPU p95 on entry. Both builds showed a 31 ms first upload of a 2048² body map. One run also waited 32 ms in sign-closeups-1871.js hide for a UV readback. A 16-row then 2,032-row upload matched every mip and reduced the isolated call, but walking did not confirm a reliable gain. Retest end to end before adopting. The conservative crowd shadow test found no safe skips on the eastbound walk.
 
 The final code passed all four Linux parts, full preflight (2,101 steps), 752 mobile and 749 desktop published checks, 35 upload checks and all 17 active GitHub checks. The Inspect smoke now checks the current Photos & illustrations label. Temporary road-test materials get a first draw before capture. Four consecutive desktop crossing tests passed without changing the visibility thresholds.
+
+**Released 2026-12-29** (claim of run 12/29/2026, 6:01:37 PM CT): PR #3490 merged and verified on dev. Cold walks under load still miss close models and the 8.33 ms frame budget. Keep open.
