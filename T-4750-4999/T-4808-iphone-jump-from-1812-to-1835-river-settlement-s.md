@@ -19,6 +19,7 @@ claimed_run: null
 claimed_at: 2026-12-30T21:01:05.026Z
 decision: null
 decision_answer: null
+group: T-4808,T-4827
 ---
 
 ## Environment
