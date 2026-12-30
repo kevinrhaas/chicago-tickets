@@ -46,6 +46,10 @@ The first 1933 arrival after relaunch also showed **“Display reset 276.5 s int
 
 The tester force-closed **only Dev Chicago 4D** through the iOS App Switcher around **00:29:37**, relaunched around **00:29:55** and saw the picker by **00:29:57**. The visible build was again `dev@c7f27bfcc`. Pressing **Play Here** for **1904 Prairie Avenue** around **00:30:01** led to **“2026 JUMP STALLED”** by **00:30:04.3**, with no destination rendered. This was an intentional new session, separate from the six attempts above. No automatic restart was observed.
 
+**Limited Safari comparison.** The tester backgrounded Dev Chicago 4D without force-closing it and opened [example.com](https://example.com) in iPhone Safari. The public page displayed by **00:30:55**. Returning via the App Switcher showed the same stalled screen. Only that single page load at that moment was observed. Reachability of the app’s asset endpoints and general network health remain unknown.
+
+**Second attempt in this session.** Around **00:31:17.5**, the tester deliberately tapped **Try Again** on the 1904 stall screen. The app showed **“Opening the city”** and **“1904 Preparing your arrival”**, then **“2026 JUMP STALLED”** again by **00:31:18.7**, before a scene rendered. This was a user-initiated retry. No automatic restart was observed and the cause is unknown.
+
 ## Limits and comparisons
 
 No rendered destination was observed in these attempts. These samples establish neither universal scope nor a cause. Input delivery and exact timing through Mirroring are uncertain. No automatic page stop or restart is established. Compare T-4807 for slow arrival progress, T-4808 for page-stop banners and restarts, and T-4813 for a rendered wrong year. The distinguishing observation here is the explicit stall screen at 2026.
