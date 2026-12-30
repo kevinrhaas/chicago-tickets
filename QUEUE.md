@@ -249,3 +249,4 @@ T-4816 — 1933 Confidence on iPhone — By grade stayed visible after X-ray and
 T-4817 — 1933 Sky Ride west on iPhone — check Meet anyone you see guidance against fairgoer interactions
 T-4818 — 1933 Rocket 10 on iPhone — no visible change after two compact clock play attempts, expanded Time panel worked
 T-4819 — 1933 Settings on iPhone — Proofread / Rewrite menu stayed over the scene after a Navigator header drag
+T-4820 — 1933 Believe It or Not on iPhone — dark navy 3D view with display interruption banner and visible Goal 1 HUD
