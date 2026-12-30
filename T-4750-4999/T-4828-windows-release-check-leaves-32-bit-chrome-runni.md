@@ -1,7 +1,7 @@
 ---
 id: T-4828
 title: Windows release check leaves 32-bit Chrome running after a slow first launch
-state: review
+state: done
 epic: META
 requested_by: steward
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-30
-closed: null
+closed: 2026-12-30
 pr: 3509
 claimed_by: Codex Windows QA
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-30T23:29:45Z
 claimed_run: null
 claimed_at: 2026-12-30T22:49:17.231Z
 decision: null
