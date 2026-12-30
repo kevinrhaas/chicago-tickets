@@ -53,6 +53,8 @@ The tester force-closed **only Dev Chicago 4D** through the iOS App Switcher aro
 
 **Third deliberate attempt in this session, ninth overall.** After the two 1904 attempts, the tester returned to the picker, selected **1835 River Settlement** and pressed **Play Here** around **00:32:20.7 UTC**. The destination showed **1835**. By **00:32:22.9 UTC**, the screen showed **“2026 JUMP STALLED”** before a scene rendered. This attempt followed a deliberate selection. No automatic restart was observed. The cause remains unknown.
 
+**1835 scene JSON in iPhone Safari.** Around **00:35:27 UTC**, the tester opened the [1835 scene JSON](https://dev.chicago.polecat.live/4d/dev/data/scenes/1835.json) in iPhone Safari and saw **“Chicago, summer 1835”**. This observation covers only that file as displayed in Safari at that moment. It does not establish whether other assets loaded, whether app networking worked, whether Safari or the app used cached data, or whether the app could render the scene. The stall cause remains unknown.
+
 ## Limits and comparisons
 
 No rendered destination was observed in these attempts. These samples establish neither universal scope nor a cause. Input delivery and exact timing through Mirroring are uncertain. No automatic page stop or restart is established. Compare T-4807 for slow arrival progress, T-4808 for page-stop banners and restarts, and T-4813 for a rendered wrong year. The distinguishing observation here is the explicit stall screen at 2026.
