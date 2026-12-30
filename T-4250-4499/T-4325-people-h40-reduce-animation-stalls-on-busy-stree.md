@@ -274,3 +274,27 @@ Keep open. A separate PR trace recorded median CPU renderer time of 20.7 ms on e
 Merged to dev as 762b7766ec. The merged tree matched the tested integration. All 2,077 Linux steps, preflight, 752 mobile and 749 desktop published checks, 35 upload checks and all 18 active GitHub checks passed.
 
 **Released 2026-12-29** (claim of run 12/29/2026, 10:50:31 AM CT): PR #3482 merged to dev. Fewer 100 ms pauses and earlier full detail, but the wait for individual builds and 8.33 ms frame budget remain open.
+
+### December 29 · Garment fitting, close models and street traversal · [PR #3490](https://github.com/kevinrhaas/chicago/pull/3490)
+
+Merged to dev as `13a30da338`. The dev preview served the same six renderer files as the merge. No change to crowd limits, distance bands, resolution or body and garment detail. The Full walking planner can fill an existing preparation slot as a closing LOD1 figure enters the nominal close band. Tours and faster travel keep their queue priorities.
+
+**Controlled comparison before the dev refresh.** M5 Max, Chromium 153, ANGLE Metal, 120 Hz built-in display, fixed Full 1280 × 720, seed 1279. The 64 visits used local asset replay. Each set alternated the builds in both directions. First visits used new browser contexts, then repeated the same route on the same page. The comparison used the source tree of dev 762b7766ec and the performance patch d9f78ad5a6. The merged branch subsequently incorporated portrait and other dev changes.
+
+| Lake Street, eight visits per build | FPS | Mean frame p95 | Mean frame p99 | Sum of waits inside 4 m per visit |
+| --- | ---: | ---: | ---: | ---: |
+| First | 23.36 → 23.52 | 75.85 → 74.11 ms | 93.03 → 95.64 ms | 11.04 → 8.21 s |
+| Return | 21.81 → 22.76 | 58.50 → 58.16 ms | 64.94 → 62.45 ms | 2.80 → 2.02 s |
+
+The number requesting full detail within 4 m was 19 on every first Lake visit. An average 7.25 → 9 were already ready on first sample and 18 → 19 reached full detail while still within 4 m. Waiting sums across people, including the standing portions. Samples are roughly 85 ms apart or longer. Intervals of 100 ms or more rose from five to eleven on the first walks. Prairie first p95 was 41.80 → 42.05 ms and return p95 25.23 → 25.45 ms. Tremont travel distances varied. Fifteen fixed-clock stops matched pedestrian IDs. Five Lake stops matched the full 1871 building list for pixels, calls and triangles with shadows redrawn.
+
+**Follow-up with other CPU work running.** A separate virtual machine was using roughly seven to eight cores. A first walk after the portrait refresh saw only 6/19 ready within 4 m. One walk on the actual dev merge saw 4/19 at 16 fps. A further eight Lake visits on the merged site alternated the six renderer files from the immediate parent 7e8667820f and the merge, in A B B A order with a same-page return for each. The outdoor roster remained 1,560. Two visits per build and direction provide limited evidence.
+
+| Under load | FPS | Frame p95 | Full inside 4 m | Sum of waits inside 4 m |
+| --- | ---: | ---: | ---: | ---: |
+| First | 18.05 → 17.80 | 100.05 → 91.85 ms | 6.5 → 6 of 19 | 29.98 → 30.61 s |
+| Return | 17.65 → 18.40 | 71.20 → 74.75 ms | 13.5 → 19 of 21 | 24.82 → 16.38 s |
+
+**Keep open.** First visits under load and the 8.33 ms frame target remain unresolved. Separate profiles on the earlier candidate measured 19.4 ms median CPU renderer time and 10.52 ms GPU p95 on entry. Both builds showed a 31 ms first upload of a 2048² body map. One run also waited 32 ms in sign-closeups-1871.js hide for a UV readback. A 16-row then 2,032-row upload matched every mip and reduced the isolated call, but walking did not confirm a reliable gain. Retest end to end before adopting. The conservative crowd shadow test found no safe skips on the eastbound walk.
+
+The final code passed all four Linux parts, full preflight (2,101 steps), 752 mobile and 749 desktop published checks, 35 upload checks and all 17 active GitHub checks. The Inspect smoke now checks the current Photos & illustrations label. Temporary road-test materials get a first draw before capture. Four consecutive desktop crossing tests passed without changing the visibility thresholds.
