@@ -91,3 +91,11 @@ iPhone Mirroring · dev@a0a7a2985 · Dec 30, 2026 1:36 PM CT. Picker recommended
 Picker → 1812 Fort Dearborn → Play Here at 19:54:54 UTC. ARRIVED visible by 19:58:04, still on that screen at 19:58:12. First observed Home and rendered surroundings at 19:58:15, about 201 seconds after Play Here. Free roam showed the fort. No observed page-stop banner or reset. This completed, with a long wait.
 
 The startup placeholder briefly showed Time left / Working it out. Active loading showed elapsed time and a preparation stage with no speculative ETA or shifting total. Sampled 15.4 MB from +26 to +67 seconds while Buildings changed to Streets. 22.2 MB and First View from +114 to +170 seconds in samples, with countdown at 1813 for much of that time. Tips and elapsed time continued. Display reported memory saver on and 0.0 MB from this device. The prior 46 s sample was under different conditions. Investigate the remaining time to a usable scene, separating transfer, preparation and presentation. No specific bottleneck established.
+
+## 1893 to 1871 · dev@a0a7a2985 · iPhone Mirroring · Dec 30 UTC
+
+After reaching Grand Basin, free roam → Navigator → Home → Other years → 1871 → Depart at 20:25:09.6. Screen showed 18.6 MB Scene by +15 s. Fresh 2026 Preparing your arrival by +40 s, page stop banner by +44 s. No further phone input before restart. Last read 32.9 s into the interrupted visit, latest recorded phase Buildings. Copied details during automatic retry.
+
+Retry showed 11 MB Buildings at +52–79 s, 22 MB Streets at +123–228 s and 32.3 MB First View at +250–374 s in samples. Elapsed restarted with the retry. No speculative ETA seen during active loading. ARRIVED by 20:31:27, Home by 20:31:35 (about 385 s from Depart, about 345 s from observed reset) with the banner. Card, confirmation and first Home matched 15 July 1871, before any chapter selection. No hard hang or cause established. Mirroring and varying conditions prevent attributing the difference from the earlier 248 s sample to the build.
+
+See T-4808 for the copied record.

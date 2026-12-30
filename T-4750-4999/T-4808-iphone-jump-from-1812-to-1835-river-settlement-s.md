@@ -247,3 +247,13 @@ After the separate module error in T-4826, manually selected Try Again at 20:21:
 ```json
 {"page":"myakzgwg-543x","year":"1893","build":"DEV PREVIEW · dev@a0a7a2985 · Dec 30, 2026, 1:36 PM CT","start":1798662118480,"ended":null,"last":{"t":7109,"calls":1,"draws":1,"tris":30752,"geo":26,"tex":29,"progs":9,"geoMB":null,"texMB":null,"w":300,"h":150,"ratio":1,"heap":null,"at":null},"entries":[{"t":1,"k":"boot","to":"light@1","q":"?moment=1&year=1893&e=1112&n=180&bearing=45&pitch=0&season=summer&hour=15%3A00&v"},{"t":786,"k":"phase","to":"scene"},{"t":798,"k":"graphics","to":"light@1"},{"t":803,"k":"flat","to":"first"},{"t":1051,"k":"scene","to":"0/0"},{"t":1052,"k":"phase","to":"terrain"},{"t":3967,"k":"phase","to":"buildings"},{"t":4873,"k":"phase","to":"ground"}]}
 ```
+
+## 1893 to 1871 · dev@a0a7a2985 · iPhone Mirroring · Dec 30 UTC
+
+After reaching Grand Basin, free roam → Navigator → Home → Other years → 1871 → Depart at 20:25:09.6. Screen showed 18.6 MB Scene by +15 s. Fresh 2026 Preparing your arrival by +40 s, page stop banner by +44 s. No further phone input before restart. Last read 32.9 s into the interrupted visit, latest recorded phase Buildings. Copied details during automatic retry.
+
+Retry showed 11 MB Buildings at +52–79 s, 22 MB Streets at +123–228 s and 32.3 MB First View at +250–374 s in samples. Elapsed restarted with the retry. No speculative ETA seen during active loading. ARRIVED by 20:31:27, Home by 20:31:35 (about 385 s from Depart, about 345 s from observed reset) with the banner. Card, confirmation and first Home matched 15 July 1871, before any chapter selection. No hard hang or cause established. Mirroring and varying conditions prevent attributing the difference from the earlier 248 s sample to the build.
+
+```json
+{"page":"myal3ni0-01ea","year":"1871","build":"DEV PREVIEW · dev@a0a7a2985 · Dec 30, 2026, 1:36 PM CT","start":1798662313656,"ended":null,"last":{"t":32855,"calls":1,"draws":1,"tris":12,"geo":14,"tex":2,"progs":5,"geoMB":null,"texMB":null,"w":300,"h":150,"ratio":1,"heap":null,"at":null},"entries":[{"t":1,"k":"boot","to":"light@1","q":"?moment=1&year=1871&e=4800&n=-11901.89&bearing=210.5&pitch=0&season=summer&hour="},{"t":2439,"k":"phase","to":"scene"},{"t":2479,"k":"graphics","to":"light@1"},{"t":2505,"k":"flat","to":"first"},{"t":2863,"k":"scene","to":"0/299"},{"t":5925,"k":"scene","to":"56/299"},{"t":9093,"k":"scene","to":"223/299"},{"t":10482,"k":"phase","to":"terrain"},{"t":15683,"k":"phase","to":"buildings"}]}
+```

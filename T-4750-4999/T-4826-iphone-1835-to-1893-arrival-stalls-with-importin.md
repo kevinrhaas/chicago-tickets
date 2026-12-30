@@ -23,7 +23,7 @@ decision_answer: null
 
 iPhone 1835 to 1893 arrival stalls with Importing a module script failed in Details.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** An 1835 → 1893 jump opens the correct scene without manual retry under normal conditions. Exercise a transient module failure and verify recovery or an actionable diagnostic identifying the failed step, with retry and return still accessible. Retest on iPhone.
 
 ## iPhone Mirroring · 2026-12-30 UTC · dev@a0a7a2985
 
