@@ -1,7 +1,7 @@
 ---
 id: T-4824
 title: 1871 jump promises 8 October but Home reports 15 July before chapter selection
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-30
 closed: null
-pr: null
+pr: 3505
 claimed_by: steward 12/30/2026, 9:35:37 AM CT
 blocked_on: null
 needs_bake: false
