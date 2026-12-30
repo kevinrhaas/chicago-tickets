@@ -1,7 +1,7 @@
 ---
 id: T-4809
 title: 1835 People search on iPhone leaves the viewport enlarged and rightmost rail controls clipped after keyboard dismissal
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: null
+closed: 2026-12-30
 pr: 3506
 claimed_by: steward 12/30/2026, 9:35:34 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-30T19:34:05Z
 claimed_run: null
 claimed_at: 2026-12-30T15:35:35.507Z
 decision: null
