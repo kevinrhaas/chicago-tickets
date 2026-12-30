@@ -68,3 +68,9 @@ No rendered destination was observed in these attempts. These samples establish 
 ## Verification
 
 Check the same destinations on iPhone via Play Here, Try Again and Back to the Observatory. Compare a fresh launch with a relaunch after an interruption. Record the build, selected year, header, any banner, elapsed time and whether each attempt renders the selected destination or presents the stall screen.
+
+## Controlled retry comparison — local Chrome only
+
+A local published build based on `c7f27bfcc` with the compact Details changes in T-4822 was tested in Chrome at 430 × 874, Light detail. For each of 1933, 1812, 1871, 1904 and 1835, the test deliberately blocked WebGL context creation on the first load and allowed it again when the tester pressed **Try again**. All five displayed the simulated diagnostic. Each manual retry then reached the ready state for its requested year.
+
+This exercises recovery after removing one known artificial fault. It does not reproduce the repeated iPhone stalls, identify the phone error, or verify recovery on iPhone. The cause remains open.
