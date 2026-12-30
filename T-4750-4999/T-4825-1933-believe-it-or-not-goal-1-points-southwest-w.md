@@ -1,7 +1,7 @@
 ---
 id: T-4825
 title: 1933 Believe It or Not Goal 1 points southwest while asking the visitor to go south-southeast
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-30
-closed: null
+closed: 2026-12-30
 pr: 3505
 claimed_by: steward 12/30/2026, 9:35:37 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-30T18:19:45Z
 claimed_run: null
 claimed_at: 2026-12-30T15:35:38.387Z
 decision: null
