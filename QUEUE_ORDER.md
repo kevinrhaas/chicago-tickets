@@ -112,3 +112,5 @@
 2026-12-30 — Owner requested reopening the remaining iPhone issues, prioritizing T-4808 then T-4807. Restored those first, then T-4814, T-4809 and T-4817 from the same retest. Existing rows keep their order.
 
 2026-12-30 — Restored T-4807, T-4809 after the owner-requested iPhone retest on dev@a0a7a2985. Retained existing relative order.
+
+2026-12-30 — Restored T-4808 after the owner-requested iPhone retest on dev@a0a7a2985. Retained existing relative order.

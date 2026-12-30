@@ -1,7 +1,7 @@
 ---
 id: T-4808
 title: iPhone jump from 1812 to 1835 River Settlement stops the page and restarts arrival after Depart
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,17 +9,17 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-30
-pr: 3506
-claimed_by: steward 12/30/2026, 9:35:34 AM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-30T19:34:05Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-30T15:35:35.503Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4808,T-4809,T-4814
+group: null
 ---
 
 ## Environment
@@ -216,3 +216,15 @@ Four of six selected destinations showed a fresh page-stop banner without interv
 Staged phone layer reads, capped the number of scene loads and reduced upload batch size. The recorder samples during startup. In local touch Chromium all four previously interrupted destinations rendered. Peak outstanding 1871 assets fell from 298 to 32 and held bytes from 29.6 to 3.8 MB. Browser backing memory varied, with a higher 1835 sample in one comparison. No specific reason for iPhone page stops has been established. Retest 1812 → 1835 → 1893 → 1871 and picker → 1933, retain any new diagnostics and inspect recovery and destination if interrupted.
 
 All four local gate parts and the staged mobile and desktop smoke runs passed. Physical iPhone confirmation is still required before production.
+
+## Reopened 2026-12-30 after PR #3506
+
+iPhone Mirroring · dev@a0a7a2985 · Dec 30, 2026 1:36 PM CT. Picker recommended cloud play. Selected Play Here on Light Detail. Wi-Fi icon visible. Timings are bounds through Mirroring. Network quality, cache state, delivery and cause unknown.
+
+From 1812 Free roam → Navigator → Home → Other years → 1835 → Depart at 20:06:36.5 UTC. Another app appeared during loading. Returned to Chicago via the iPhone back link at 20:07:54. The saved trail has hidden at 3364 ms, shown at 67942 ms. At 20:08:22, 1953 and 13.9 MB / Streets. White screen by 20:08:29, fresh 2026 arrival and Page stopped banner by 20:08:32. No deliberate retry. The banner's 101.3 s is the last saved sample offset, not elapsed since Depart. Copied details during automatic recovery. Rendered 1835 by 20:10:06, about 97 s after the white screen, with the banner still present until dismissed. This sample includes backgrounding and is not a continuous foreground measurement. No specific cause established.
+
+### Copied diagnostic
+
+```json
+{"page":"myakfy02-hzaa","year":"1835","build":"DEV PREVIEW · dev@a0a7a2985 · Dec 30, 2026, 1:36 PM CT","start":1798661207523,"ended":null,"last":{"t":101294,"calls":2,"draws":2,"tris":2940,"geo":100,"tex":149,"progs":26,"geoMB":null,"texMB":null,"w":300,"h":150,"ratio":1,"heap":null,"at":null},"entries":[{"t":0,"k":"boot","to":"light@1","q":"?moment=1&year=1835&e=1112&n=180&bearing=45&pitch=0&season=summer&hour=15%3A00&v"},{"t":2594,"k":"phase","to":"scene"},{"t":2621,"k":"graphics","to":"light@1"},{"t":2637,"k":"flat","to":"first"},{"t":3364,"k":"hidden"},{"t":67932,"k":"scene","to":"197/765"},{"t":67942,"k":"shown"},{"t":70942,"k":"scene","to":"653/765"},{"t":72830,"k":"phase","to":"terrain"},{"t":77297,"k":"phase","to":"buildings"},{"t":88641,"k":"phase","to":"ground"}]}
+```
