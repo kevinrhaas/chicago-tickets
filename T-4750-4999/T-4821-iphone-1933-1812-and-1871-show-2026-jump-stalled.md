@@ -1,6 +1,6 @@
 ---
 id: T-4821
-title: iPhone — 2026 Jump Stalled for 1933, 1812, 1871, 1904 and 1835 across two sessions
+title: iPhone — 2026 Jump Stalled for 1933, 1812, 1871, 1904 and 1835 across two dev builds
 state: claimed
 epic: RENDERING
 requested_by: owner
@@ -60,6 +60,12 @@ The tester force-closed **only Dev Chicago 4D** through the iOS App Switcher aro
 **1835 display after the ninth attempt.** Through iPhone Mirroring the tester saw a pink/red STREETS indicator and the other indicators dim. No readable FAULT line appeared in the time-stream. The small readouts appeared to show approximately 0.0/9.2 MB downloaded, 0.5 MB/s, 0.0 MB from this device and about 2 minutes. These were approximate values on the stalled screen. Actual network throughput, cache use and remaining time are unknown. Expanded Details remained unreadable (T-4822).
 
 The countdown can still show 2026 when startup fails. STREETS groups scene, terrain and ground. Neither the colour nor these readouts establish a specific failed step or cause.
+
+## Newer build comparison after a deliberate relaunch
+
+After deliberately force-closing and relaunching Dev Chicago 4D, the tester saw `dev@03057fbba` (Dec 29, 2026, 7:09 PM CT) on the iPhone picker via Mirroring. The tester tapped **Play Here** for **1904** around **01:42:34 UTC**. By **01:42:38 UTC**, the screen showed **“2026 JUMP STALLED”** before a scene rendered. Details opened, but its contents remained offscreen (T-4822).
+
+This single comparison predates the unmerged startup and layout patches. The iPhone retest of those changes remains outstanding. No diagnostic was read for this attempt. Its cause is unknown, and the shader precision error recovered from 1835 on the earlier build cannot be assumed here.
 
 ## Limits and comparisons
 
