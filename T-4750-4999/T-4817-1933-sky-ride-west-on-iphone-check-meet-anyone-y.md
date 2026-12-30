@@ -41,3 +41,9 @@ At Sky Ride west on iPhone, compare a known interactive person with nearby fair 
 iPhone Mirroring · dev@a75ae5fd8 · Ready / Light Detail. Single session. Input delivery, network and cache conditions unverified.
 
 1933 Go To → Sky Ride. A tap aimed at a nearby red-clad torso opened a sourced Fair visitor panel at 15:10:27 UTC. Interact → Nearby said nothing was in reach at 264° and again at 287° with the figure centered. At 315° only buildings were listed. The revised arrival tip points to Nearby. Check whether fair visitors can be found there or guide people to the direct action. No assumption of identity, eligibility, input accuracy or a missed tap.
+
+## Local candidate for PR #3505 · 30 December 2026
+
+The meeting tip now describes a direct tap as well as Interact and Nearby. The tests keep the eligibility caveat. Verify the Sky Ride figure with direct phone input. The original tap target and figure eligibility remain uncertain.
+
+All four local gate parts and the staged mobile and desktop smoke runs passed. Physical iPhone confirmation is still required before production.

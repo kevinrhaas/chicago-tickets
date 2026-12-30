@@ -77,3 +77,9 @@ The scene appeared about **162 seconds after Play Here** and **156 seconds after
 iPhone Mirroring · dev@a75ae5fd8 · Ready / Light Detail. Single session. Input delivery, network and cache conditions unverified.
 
 Picker 1812 rendered by 46 s. After Depart 1893 → 1871 at 14:58:15 UTC and a page stop (T-4808), progress showed 16.6/22.1 MB at +29 and +42 s, 27.6/27.7 MB from +76 to +201 s in samples while the countdown moved, then 36.2/36.7 MB at +220 s. Home appeared by +248 s. Elapsed appeared during slow work. Depart 1871 → 1904 at 15:03:01 showed about 7 min at +10 s, elapsed at +23 s, about 2 min at +101 s, Home by +142 s without an observed stop. Investigate the long wait and late total changes. Keep feedback accurate through non-transfer work and compare times on phone.
+
+## Local candidate for PR #3505 · 30 December 2026
+
+Phone readout now shows elapsed time, completed wire bytes and the active task. Independent room and street reads overlap. With a simulated 150 ms per JSON request the isolated 1871 room-library load used nine requests both ways and took 842 ms before and 306 ms after. This does not measure device arrival time or establish why the original jump took so long. Repeat 1812, 1893 → 1871 and 1871 → 1904 on the candidate.
+
+All four local gate parts and the staged mobile and desktop smoke runs passed. Physical iPhone confirmation is still required before production.
