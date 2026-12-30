@@ -63,3 +63,13 @@ Repeat with Go To open on iPhone. Check the target and timing of taps on the che
 Near the mainland tower in **1933 Rocket Car Over the Lagoon**, the expanded goal checklist obscured **“Wait and board – Lower deck”** in **Nearby**. Collapsing the checklist exposed the option. Selecting it boarded the rocket car and completed the trek. See [T-4810](T-4810-1812-a-note-for-the-wharf-on-iphone-3d-view-goes.md) for the approach and completion details.
 
 On iPhone, check that the boarding option is visible and usable in Nearby while the Goal 3 checklist is expanded.
+
+## 1933 Three Towers — goal card over Interact and the ride strip
+
+The tester observed the following sequence through iPhone Mirroring.
+
+1. The tester completed **Goal 1** on foot.
+2. During **Goal 2**, the expanded goal card covered **Interact**. Collapsing the card exposed **Wait and board the bus**. Goal 2 completed after the tester selected **Interact → Wait and board the bus**.
+3. During **Goal 3**, the collapsed card still covered most of the ride strip. The tester could reach both **Take the wheel** and **Hand back the wheel** along the thin exposed edge. The tester briefly took the wheel and handed it back after the exterior view returned.
+
+See [T-4810](T-4810-1812-a-note-for-the-wharf-on-iphone-3d-view-goes.md) for the brief change in visibility near Pabst Blue Ribbon Casino at about **00:08:12–00:08:14 UTC**. This observation ends with the handoff.

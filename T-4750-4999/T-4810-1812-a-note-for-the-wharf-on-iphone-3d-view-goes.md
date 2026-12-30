@@ -88,3 +88,9 @@ These observations do not establish what caused the view to fill with geometry, 
 On `dev@ce410a191` in **1933**, the tester used **Jump there** to start **Believe It or Not** at the **23rd Street gate**. At about **00:02:23 UTC**, while following **Goal 1** toward **Living Wonders**, the tester moved southeast close to a low windowed building. A blue-gray surface filled nearly the entire view while the HUD remained visible. Holding the joystick backward restored the exterior view.
 
 **Goal 1 remained active** at the time of the observation. The loss of visibility and recovery resemble the Rocket Car Over the Lagoon observations above. This does not establish a shared cause, a collision problem or that Goal 1 is unreachable.
+
+## 1933 Three Towers — brief loss of view aboard the moving auto-liner
+
+During **Goal 3** near **Pabst Blue Ribbon Casino**, the tester briefly selected **Take the wheel**. At about **00:08:12–00:08:13 UTC**, a beige surface filled most of the view while the HUD remained visible and the auto-liner was moving. The tester made no driving gesture during that interval. The exterior was visible again by about **00:08:14 UTC**. The tester then selected **Hand back the wheel**.
+
+The tester observed input delivery and rendering through iPhone Mirroring. This sequence does not establish a collision, what caused the view to change or whether it shares a cause with the walking observations above. See [T-4814](T-4814-1933-rocket-car-over-the-lagoon-on-iphone-goal-2.md) for the boarding sequence and access to the ride controls during this run.
