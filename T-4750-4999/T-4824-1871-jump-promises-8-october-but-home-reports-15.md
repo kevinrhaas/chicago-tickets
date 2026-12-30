@@ -21,6 +21,6 @@ decision: null
 decision_answer: null
 ---
 
-1871 jump promises 8 October but Home reports 15 July before chapter selection.
+On dev@a75ae5fd8 via iPhone Mirroring on 30 December 2026, choose Other years from 1893, select The Great Fire and confirm Depart. After automatic recovery the 1871 rail was correct. The confirmation promised 8 October 1871 but the welcome showed 15 July 1871 before chapter selection. An October chapter had an orange outline. Choosing Before the fire then showed the Water Tower. The intended chapter default was not established by this observation. See T-4808 for the separate interruption.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance** The departure and actual initial date agree, or the confirmation clearly describes the chapter choice without promising a different date. Preserve date changes for explicit chapter choices. Test both the promised date and the initial state, then recheck the path on a phone.
