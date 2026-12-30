@@ -82,3 +82,9 @@ On dev@c7f27bfcc (Dec 29, 2026 5:56 PM CT), the tester selected the page via iPh
 > Could not load the scene — null is not an object (evaluating 'gl.getShaderPrecisionFormat(gl.VERTEX_SHADER, gl.HIGH_FLOAT).precision')
 
 The bundled Three.js 0.185.1 reads that property in getMaxPrecision while initializing WebGLCapabilities. In a local 430 × 874 Chrome simulation with the compact layout change, making just the first vertex HIGH_FLOAT query on the scene canvas return null reproduced a stall at three.module.js:2368 before the 1835 scene rendered. This identifies a failing lookup. Why the phone returned null, whether the other attempts had this error and any relationship to T-4820 are unknown. Retest on the iPhone is required.
+
+## Local startup change and required phone retest
+
+The working branch probes the scene canvas before renderer construction, without inventing precision values or forcing a page reload. In a 430 × 874 Chrome test of 1835, one injected null cleared on the next check (~250 ms) and the scene reached ready. A simulated WebGL loss restored after 300 ms also reached ready, as did an uninterrupted load. With the query forced to keep returning null, the wait ended after nine checks over about two seconds. The expanded message was visible and named shader precision. Removing the injected fault and tapping Try Again reached 1835. These simulations exercise the mitigation only.
+
+**iPhone retest still required** on a build containing the change. Check 1835 from the Observatory after a deliberate relaunch, then compare 1933, 1812, 1871 and 1904. Record whether each selected scene actually renders. On a stall, check expanded Details without copy/paste, capture the exact message and build, try the manual retry and confirm the return action. If another display interruption occurs, record it separately before comparing the next launch.
