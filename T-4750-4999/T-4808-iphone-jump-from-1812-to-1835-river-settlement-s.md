@@ -1,7 +1,7 @@
 ---
 id: T-4808
 title: iPhone jump from 1812 to 1835 River Settlement stops the page and restarts arrival after Depart
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: null
+closed: 2026-12-30
 pr: 3503
 claimed_by: run 12/29/2026, 11:38:28 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-30T09:06:45Z
 claimed_run: null
 claimed_at: 2026-12-30T05:38:29.874Z
 decision: null

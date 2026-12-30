@@ -1,7 +1,7 @@
 ---
 id: T-4820
 title: 1933 Believe It or Not on iPhone — dark navy 3D view with display interruption banner and visible Goal 1 HUD
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: null
+closed: 2026-12-30
 pr: 3503
 claimed_by: run 12/30/2026, 12:27:49 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-30T09:06:45Z
 claimed_run: null
 claimed_at: 2026-12-30T06:27:50.518Z
 decision: null

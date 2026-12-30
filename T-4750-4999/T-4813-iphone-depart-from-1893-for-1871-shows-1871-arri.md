@@ -1,7 +1,7 @@
 ---
 id: T-4813
 title: iPhone Depart from 1893 for 1871 shows 1871 arrival but returns to Jackson Park in 1893
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: null
+closed: 2026-12-30
 pr: 3502
 claimed_by: run 12/29/2026, 11:05:51 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-30T09:06:45Z
 claimed_run: null
 claimed_at: 2026-12-30T05:05:52.242Z
 decision: null
