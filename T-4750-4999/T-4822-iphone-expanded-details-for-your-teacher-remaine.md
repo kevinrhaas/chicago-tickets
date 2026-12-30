@@ -47,3 +47,7 @@ In Chrome for Testing with a 430 × 874 touch viewport, a local test deliberatel
 - With a long synthetic 1835 error at 430 × 874 and 320 × 568, Tab reached the summary and Enter expanded it. Page Down reached the end of the text. After returning to the top, simulated touch swipes independently reached the end. Neither width overflowed horizontally.
 
 The browser check supports a layout change. Phone layout, focus, gesture delivery and the role of Mirroring remain unverified. Retest on iPhone with both short and long diagnostics before treating this as resolved.
+
+## Text recovered outside the app
+
+On the 1835 stall on dev@c7f27bfcc the tester selected the page and pasted locally into an unsaved TextEdit document. The shader precision diagnostic is recorded in T-4821. This recovered the text without establishing why it was unreadable on screen. Verify that expanded Details can be read directly on iPhone and that the retry and return actions remain accessible.

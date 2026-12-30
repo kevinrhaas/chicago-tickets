@@ -74,3 +74,11 @@ Check the same destinations on iPhone via Play Here, Try Again and Back to the O
 A local published build based on `c7f27bfcc` with the compact Details changes in T-4822 was tested in Chrome at 430 × 874, Light detail. For each of 1933, 1812, 1871, 1904 and 1835, the test deliberately blocked WebGL context creation on the first load and allowed it again when the tester pressed **Try again**. All five displayed the simulated diagnostic. Each manual retry then reached the ready state for its requested year.
 
 This exercises recovery after removing one known artificial fault. It does not reproduce the repeated iPhone stalls, identify the phone error, or verify recovery on iPhone. The cause remains open.
+
+## Recovered Details for the current 1835 attempt only
+
+On dev@c7f27bfcc (Dec 29, 2026 5:56 PM CT), the tester selected the page via iPhone Mirroring and pasted locally into an unsaved TextEdit document (T-4822). The diagnostic was
+
+> Could not load the scene — null is not an object (evaluating 'gl.getShaderPrecisionFormat(gl.VERTEX_SHADER, gl.HIGH_FLOAT).precision')
+
+The bundled Three.js 0.185.1 reads that property in getMaxPrecision while initializing WebGLCapabilities. In a local 430 × 874 Chrome simulation with the compact layout change, making just the first vertex HIGH_FLOAT query on the scene canvas return null reproduced a stall at three.module.js:2368 before the 1835 scene rendered. This identifies a failing lookup. Why the phone returned null, whether the other attempts had this error and any relationship to T-4820 are unknown. Retest on the iPhone is required.
