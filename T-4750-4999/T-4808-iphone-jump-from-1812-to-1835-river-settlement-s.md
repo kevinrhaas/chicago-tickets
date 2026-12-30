@@ -257,3 +257,23 @@ Retry showed 11 MB Buildings at +52–79 s, 22 MB Streets at +123–228 s and 32
 ```json
 {"page":"myal3ni0-01ea","year":"1871","build":"DEV PREVIEW · dev@a0a7a2985 · Dec 30, 2026, 1:36 PM CT","start":1798662313656,"ended":null,"last":{"t":32855,"calls":1,"draws":1,"tris":12,"geo":14,"tex":2,"progs":5,"geoMB":null,"texMB":null,"w":300,"h":150,"ratio":1,"heap":null,"at":null},"entries":[{"t":1,"k":"boot","to":"light@1","q":"?moment=1&year=1871&e=4800&n=-11901.89&bearing=210.5&pitch=0&season=summer&hour="},{"t":2439,"k":"phase","to":"scene"},{"t":2479,"k":"graphics","to":"light@1"},{"t":2505,"k":"flat","to":"first"},{"t":2863,"k":"scene","to":"0/299"},{"t":5925,"k":"scene","to":"56/299"},{"t":9093,"k":"scene","to":"223/299"},{"t":10482,"k":"phase","to":"terrain"},{"t":15683,"k":"phase","to":"buildings"}]}
 ```
+
+## 1871 → 1904 · dev@a0a7a2985 · Dec 30 UTC
+
+After choosing Before the fire in July 1871, Navigator → Home → Other years → Prairie Avenue → Depart 1871 for 1904 at 20:32:59.9. The loader showed the correct 1904 destination, 48.5 MB Buildings at 20:33:22–34. By 20:33:42, without additional phone input, the iPhone showed “A problem repeatedly occurred” on the dev 1904 URL with via=jump and from=1871. No scene or automatic recovery observed. The error persisted after a tap aimed at the top-left close control. No wrong-year landing established (T-4813).
+
+Deliberately force-closed only Dev Chicago 4D around 20:34:30. Relaunched at 20:34:42. Picker showed Ready / Light Detail. Selected 1904 Play Here at 20:35:11. The banner here reported 22.9 s, with a copied start timestamp of 20:33:08.113 and the jump pose, consistent with the prior failed attempt. This banner alone does not imply a new restart. Conditions and underlying cause unknown.
+
+```json
+{"page":"myaldtld-vw4o","year":"1904","build":"DEV PREVIEW · dev@a0a7a2985 · Dec 30, 2026, 1:36 PM CT","start":1798662788113,"ended":null,"last":{"t":22915,"calls":1,"draws":1,"tris":12,"geo":14,"tex":2,"progs":5,"geoMB":null,"texMB":null,"w":300,"h":150,"ratio":1,"heap":null,"at":null},"entries":[{"t":2,"k":"boot","to":"light@1","q":"?moment=1&year=1904&e=1135&n=1070&bearing=355&pitch=0&season=summer&hour=15%3A00"},{"t":1630,"k":"phase","to":"scene"},{"t":1655,"k":"graphics","to":"light@1"},{"t":1683,"k":"flat","to":"first"},{"t":1853,"k":"scene","to":"0/287"},{"t":4861,"k":"scene","to":"86/287"},{"t":7262,"k":"phase","to":"terrain"},{"t":9965,"k":"phase","to":"buildings"}]}
+```
+
+From the picker, the second run showed 28.4 MB Buildings between 20:35:27 and 20:36:25 in samples, 34.5 MB Streets by 20:36:43 and 36.1 MB First View by 20:37:10. ARRIVED by 20:37:58, Prairie Avenue Home with the 1 July 1904 date by 20:38:04 (~173 s from Play Here). No new page stop observed on this direct attempt.
+
+## 1933 from the picker · dev@a0a7a2985 · Dec 30 UTC
+
+Returned from 1904 via All Destinations. Ready / Light Detail. Play Here at 20:38:45. At 20:39:15, Streets 3.7 MB elapsed 0:28, year 1944. By 20:39:20, 0.3 MB Scene elapsed 0:02, year 2024, with no further phone input. Page stopped banner with last record at 27.8 s and Ground as latest phase. Copied the record on retry. First View held at 3.2 MB in samples from 20:39:56 to 20:41:38. Home visible by 20:41:47, 182 s from Play Here, confirmed summer 1933. Dismissed the banner thereafter. No specific cause established.
+
+```json
+{"page":"myall2z8-6127","year":"1933","build":"DEV PREVIEW · dev@a0a7a2985 · Dec 30, 2026, 1:36 PM CT","start":1798663126868,"ended":null,"last":{"t":27771,"calls":8,"draws":8,"tris":158805,"geo":37,"tex":77,"progs":17,"geoMB":null,"texMB":null,"w":300,"h":150,"ratio":1,"heap":null,"at":null},"entries":[{"t":0,"k":"boot","to":"light@1"},{"t":573,"k":"phase","to":"scene"},{"t":579,"k":"graphics","to":"light@1"},{"t":583,"k":"flat","to":"first"},{"t":958,"k":"scene","to":"0/3"},{"t":1804,"k":"phase","to":"terrain"},{"t":3009,"k":"phase","to":"buildings"},{"t":8665,"k":"phase","to":"ground"}]}
+```
