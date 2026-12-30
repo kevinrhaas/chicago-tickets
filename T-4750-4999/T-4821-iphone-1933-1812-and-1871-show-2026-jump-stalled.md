@@ -67,6 +67,12 @@ After deliberately force-closing and relaunching Dev Chicago 4D, the tester saw 
 
 This single comparison predates the unmerged startup and layout patches. The iPhone retest of those changes remains outstanding. No diagnostic was read for this attempt. Its cause is unknown, and the shader precision error recovered from 1835 on the earlier build cannot be assumed here.
 
+## Alternate entry via Classic Console on the newer build
+
+On `dev@03057fbba` via iPhone Mirroring, System Check showed **Ready / Light Detail**. The tester selected **1835** from **Classic Console**. The transfer proceeded, and by about **02:15:50 UTC** the screen displayed **“2026 JUMP STALLED”** before a scene rendered.
+
+This was a pre-patch comparison using another entry point. No new raw diagnostic was captured. The cause remains unknown, including whether this attempt shared the earlier 1835 shader precision error. An iPhone retest on a build containing the patch is still needed.
+
 ## Limits and comparisons
 
 No rendered destination was observed in these attempts. These samples establish neither universal scope nor a cause. Input delivery and exact timing through Mirroring are uncertain. No automatic page stop or restart is established. Compare T-4807 for slow arrival progress, T-4808 for page-stop banners and restarts, and T-4813 for a rendered wrong year. The distinguishing observation here is the explicit stall screen at 2026.
