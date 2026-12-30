@@ -57,6 +57,10 @@ The tester force-closed **only Dev Chicago 4D** through the iOS App Switcher aro
 
 **1835 scene JSON in iPhone Safari.** Around **00:35:27 UTC**, the tester opened the [1835 scene JSON](https://dev.chicago.polecat.live/4d/dev/data/scenes/1835.json) in iPhone Safari and saw **“Chicago, summer 1835”**. This observation covers only that file as displayed in Safari at that moment. It does not establish whether other assets loaded, whether app networking worked, whether Safari or the app used cached data, or whether the app could render the scene. The stall cause remains unknown.
 
+**1835 display after the ninth attempt.** Through iPhone Mirroring the tester saw a pink/red STREETS indicator and the other indicators dim. No readable FAULT line appeared in the time-stream. The small readouts appeared to show approximately 0.0/9.2 MB downloaded, 0.5 MB/s, 0.0 MB from this device and about 2 minutes. These were approximate values on the stalled screen. Actual network throughput, cache use and remaining time are unknown. Expanded Details remained unreadable (T-4822).
+
+The countdown can still show 2026 when startup fails. STREETS groups scene, terrain and ground. Neither the colour nor these readouts establish a specific failed step or cause.
+
 ## Limits and comparisons
 
 No rendered destination was observed in these attempts. These samples establish neither universal scope nor a cause. Input delivery and exact timing through Mirroring are uncertain. No automatic page stop or restart is established. Compare T-4807 for slow arrival progress, T-4808 for page-stop banners and restarts, and T-4813 for a rendered wrong year. The distinguishing observation here is the explicit stall screen at 2026.
