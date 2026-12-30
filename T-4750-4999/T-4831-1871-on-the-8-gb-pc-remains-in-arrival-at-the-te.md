@@ -42,3 +42,9 @@ At 589 s the distant-base measure had completed in 26.4 s, programWarm was still
 ## Acceptance
 
 Measure ground and the work before boot-prime on the same class of machine. Two 1871 cold arrivals must reach ready inside the existing limit, enter the right scene, hold the world with WebGL for 30 seconds and record the memory peak. Keep the 32-bit protection and actual content.
+
+## Repeat on dev a0a7a2985, 22:19 UTC
+
+The second 1871 cold load ended unresponsive, with renderer peaks of 3,204 MB virtual and 1,899 MB private. No page errors. The original checker also sets crashed for a pair of missed probes, so this is not a confirmed process crash.
+
+The visible page reported 32-bit, profile cost 1.92 s. Scene finished at 25.3 s, terrain at 30.7 s, buildings at 72.9 s, ground at 200.0 s and people at 215.6 s. Interaction began at 200.4 s. At 431 s the released shader count was still 62, rising to 130 at 465 s and 174 at 491 s. At 491 s the page still reported arrival, no app error and no boot-prime mark. A later probe went unanswered. The machine again reported 0% disk idle during this visit. Both runs failed before the first playable frame, below the 3,450 MB virtual warning.
