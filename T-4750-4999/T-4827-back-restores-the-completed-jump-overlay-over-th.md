@@ -1,7 +1,7 @@
 ---
 id: T-4827
 title: Back restores the completed Jump overlay over the previous visit in cached Chromium
-state: claimed
+state: review
 epic: RENDERING
 requested_by: steward
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-30
 closed: null
-pr: null
+pr: 3507
 claimed_by: steward 12/30/2026, 3:03:41 PM CT
 blocked_on: null
 needs_bake: false
