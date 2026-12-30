@@ -110,3 +110,5 @@
 2026-12-22 — Owner requested the 16 camera tickets in working order, with parallel implementation confined to 1835. Band 4 adds T-4508, T-4510, T-4511, T-4512, T-4513, T-4514, T-4515, T-4516, T-4517, T-4518, T-4519, T-4520, T-4521, T-4522, T-4523. T-4524 is blocked on owner approval in 8b. Leave 1904 alone until explicit approval. Existing rows keep their order.
 
 2026-12-30 — Owner requested reopening the remaining iPhone issues, prioritizing T-4808 then T-4807. Restored those first, then T-4814, T-4809 and T-4817 from the same retest. Existing rows keep their order.
+
+2026-12-30 — Restored T-4807, T-4809 after the owner-requested iPhone retest on dev@a0a7a2985. Retained existing relative order.

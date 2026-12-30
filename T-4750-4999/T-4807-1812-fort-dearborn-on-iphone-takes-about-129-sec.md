@@ -1,7 +1,7 @@
 ---
 id: T-4807
 title: 1812 Fort Dearborn on iPhone takes about 129 seconds to open after Play Here and shows a misleading ETA
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,17 +9,17 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-30
-pr: 3505
-claimed_by: steward 12/30/2026, 9:35:37 AM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-30T18:19:45Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-30T15:35:38.387Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4807,T-4817,T-4824,T-4825
+group: null
 ---
 
 ## Environment
@@ -83,3 +83,11 @@ Picker 1812 rendered by 46 s. After Depart 1893 → 1871 at 14:58:15 UTC and a p
 Phone readout now shows elapsed time, completed wire bytes and the active task. Independent room and street reads overlap. With a simulated 150 ms per JSON request the isolated 1871 room-library load used nine requests both ways and took 842 ms before and 306 ms after. This does not measure device arrival time or establish why the original jump took so long. Repeat 1812, 1893 → 1871 and 1871 → 1904 on the candidate.
 
 All four local gate parts and the staged mobile and desktop smoke runs passed. Physical iPhone confirmation is still required before production.
+
+## Reopened 2026-12-30 after PR #3505
+
+iPhone Mirroring · dev@a0a7a2985 · Dec 30, 2026 1:36 PM CT. Picker recommended cloud play. Selected Play Here on Light Detail. Wi-Fi icon visible. Timings are bounds through Mirroring. Network quality, cache state, delivery and cause unknown.
+
+Picker → 1812 Fort Dearborn → Play Here at 19:54:54 UTC. ARRIVED visible by 19:58:04, still on that screen at 19:58:12. First observed Home and rendered surroundings at 19:58:15, about 201 seconds after Play Here. Free roam showed the fort. No observed page-stop banner or reset. This completed, with a long wait.
+
+The startup placeholder briefly showed Time left / Working it out. Active loading showed elapsed time and a preparation stage with no speculative ETA or shifting total. Sampled 15.4 MB from +26 to +67 seconds while Buildings changed to Streets. 22.2 MB and First View from +114 to +170 seconds in samples, with countdown at 1813 for much of that time. Tips and elapsed time continued. Display reported memory saver on and 0.0 MB from this device. The prior 46 s sample was under different conditions. Investigate the remaining time to a usable scene, separating transfer, preparation and presentation. No specific bottleneck established.

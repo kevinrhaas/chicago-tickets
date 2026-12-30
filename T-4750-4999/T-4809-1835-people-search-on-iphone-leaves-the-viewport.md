@@ -1,7 +1,7 @@
 ---
 id: T-4809
 title: 1835 People search on iPhone leaves the viewport enlarged and rightmost rail controls clipped after keyboard dismissal
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,17 +9,17 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-30
-pr: 3506
-claimed_by: steward 12/30/2026, 9:35:34 AM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-30T19:34:05Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-30T15:35:35.507Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4808,T-4809,T-4814
+group: null
 ---
 
 ## Environment
@@ -80,3 +80,9 @@ People → Prestly Andrews in 1812 → Ask a question → Ask your own question 
 Ask now ends a nonempty edit before revealing the answer and the form opts out of autocomplete. Verified focus release, retained question and fitted controls in a local 390 px browser. Check the native suggestion after sending Prestly Andrews a question and closing Navigator on the iPhone. Its origin and behavior via Mirroring remain unverified.
 
 All four local gate parts and the staged mobile and desktop smoke runs passed. Physical iPhone confirmation is still required before production.
+
+## Reopened 2026-12-30 after PR #3506
+
+iPhone Mirroring · dev@a0a7a2985 · Dec 30, 2026 1:36 PM CT. Picker recommended cloud play. Selected Play Here on Light Detail. Wi-Fi icon visible. Timings are bounds through Mirroring. Network quality, cache state, delivery and cause unknown.
+
+1812 → Free roam → Navigator → People → search Prestly → checkmark → People (1) → Prestly Andrews → expanded record → Ask your own question → type “What was your work?” → Ask at 20:05:51 UTC. What the record says returned the work and two sources. Field focus styling and keyboard accessory cleared, viewport stayed fitted and Settings remained accessible. A native AutoFill suggestion remained over sample questions, then over the scene after closing Navigator at 20:05:58. Manually dismissed it at 20:06:04. Suggestion contents omitted. Retest the remaining overlay separately from viewport fit. No attribution to app, OS or Mirroring established.
