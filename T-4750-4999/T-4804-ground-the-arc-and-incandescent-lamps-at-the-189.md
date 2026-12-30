@@ -1,7 +1,7 @@
 ---
 id: T-4804
 title: Ground the arc and incandescent lamps at the 1893 and 1933 fairs
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3495
 claimed_by: Chicago after dusk 12/29/2026, 3:04:10 PM CT
 blocked_on: null
 needs_bake: false
