@@ -1,7 +1,7 @@
 ---
 id: T-4822
 title: iPhone — expanded Details for your teacher remained unreadable on the stalled 1835 arrival
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: null
+closed: 2026-12-30
 pr: 3500
 claimed_by: run 12/29/2026, 9:42:07 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-30T08:17:45Z
 claimed_run: null
 claimed_at: 2026-12-30T03:42:18.132Z
 decision: null

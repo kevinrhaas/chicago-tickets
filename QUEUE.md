@@ -232,14 +232,9 @@ T-4669 — Downtown Chicago of 1893 in Unreal: export the whole scene as 200 m t
 T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 m tiles and import it, counted against the web
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
 T-4808 — iPhone jump from 1812 to 1835 River Settlement stops the page and restarts arrival after Depart
-T-4809 — 1835 People search on iPhone leaves the viewport enlarged and rightmost rail controls clipped after keyboard dismissal
-T-4810 — 1812 A Note for the Wharf on iPhone — 3D view goes nearly dark while walking south during Goal 1
 T-4813 — iPhone Depart from 1893 for 1871 shows 1871 arrival but returns to Jackson Park in 1893
-T-4814 — 1933 Rocket Car Over the Lagoon on iPhone — Goal 2 card obscures World a Million Years Ago inspector text
 T-4815 — 1933 Logbook on iPhone shows no places after Go To at Bendix Lama Temple and inspecting Hall of Science
 T-4816 — 1933 Confidence on iPhone — By grade stayed visible after X-ray and Normal taps at Hall of Science
 T-4818 — 1933 Rocket 10 on iPhone — no visible change after two compact clock play attempts, expanded Time panel worked
 T-4819 — 1933 Settings on iPhone — Proofread / Rewrite menu stayed over the scene after a Navigator header drag
 T-4820 — 1933 Believe It or Not on iPhone — dark navy 3D view with display interruption banner and visible Goal 1 HUD
-T-4821 — iPhone — 2026 Jump Stalled for 1933, 1812, 1871, 1904 and 1835 across multiple dev builds
-T-4822 — iPhone — expanded Details for your teacher remained unreadable on the stalled 1835 arrival
