@@ -37,7 +37,15 @@ On iPhone via iPhone Mirroring, **1933** on the post-retry build `dev@c7f27bfcc`
 - Around **00:23:49**, the tester opened **Confidence** and saw **X-ray** selected. The tester had not checked which mode was selected before the interruption.
 - Around **00:23:51**, the tester selected **Normal** and closed the panel. The 3D view remained dark and the banner remained visible.
 
-The HUD responded to input while the 3D view remained dark. No page stop or restart was observed through this follow-up. Recovery and the trek outcome were still pending. Seeing X-ray selected afterward does not establish when it became active or whether it was related to the interruption.
+The HUD responded to input while the 3D view remained dark. No page stop or restart was observed through this follow-up. Seeing X-ray selected afterward does not establish when it became active or whether it was related to the interruption.
+
+## Intentional recovery test
+
+- **00:24:25–00:24:28** — A backward joystick gesture did not visibly restore the scene. Movement delivery is uncertain.
+- **00:24:34–00:24:39** — The tester backgrounded and foregrounded the app through iPhone Mirroring without force-closing it. The same dark view, interruption banner and Goal 1 card at **1:24 / 1,643 ft** returned immediately.
+- **00:24:47** — The tester deliberately force-closed Dev Chicago 4D, then relaunched it around **00:25:02**. The year picker appeared by **00:25:06**. No automatic page stop or restart was observed. Stored trek progress is unknown.
+
+On selecting 1933 and pressing Play Here around **00:25:10**, the tester saw **“2026 JUMP STALLED”** by **00:25:14**. The new arrival also showed **“Display reset 276.5 s into the visit”**. The relationship of that message to the interruption or intentional close is unknown. See [T-4821](T-4821-iphone-1933-1812-and-1871-show-2026-jump-stalled.md) for the repeated stalls in this session, including requests for 1812, 1871 and 1904.
 
 ## Limits and related reports
 

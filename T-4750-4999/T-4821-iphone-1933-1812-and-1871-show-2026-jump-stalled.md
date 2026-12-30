@@ -1,6 +1,6 @@
 ---
 id: T-4821
-title: iPhone — 1933, 1812 and 1871 show 2026 Jump Stalled after relaunch, including a 1933 retry
+title: iPhone — 2026 Jump Stalled for 1933, 1812, 1871 and 1904, repeated for 1904 after another relaunch
 state: open
 epic: RENDERING
 requested_by: owner
