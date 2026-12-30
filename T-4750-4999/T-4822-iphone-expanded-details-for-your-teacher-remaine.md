@@ -37,3 +37,13 @@ This report concerns access to the diagnostic while the stalled screen is still 
 ## Verification
 
 On an iPhone stalled arrival, expand **Details for your teacher** and check whether the full diagnostic can be read without retrying or leaving the screen. Compare the phone display directly with the mirrored view. Check scrolling and keyboard focus separately, including with a long error message.
+
+## Local browser comparison — iPhone verification still needed
+
+In Chrome for Testing with a 430 × 874 touch viewport, a local test deliberately prevented WebGL context creation to exercise the 1835 failure screen. This generated a known example error. The error on the tester’s phone was never read. This setup says nothing about why the arrivals in T-4821 stalled.
+
+- On unchanged `c7f27bfcc`, tapping **Details for your teacher** expanded the diagnostic to approximately y=865–935 in an 874 px viewport. The centre of the message was outside the visible area.
+- With the local layout change, the 1835 message occupied approximately y=615–685. **Try again** and **Back to the Observatory** remained accessible. A short simulated diagnostic also fit in the 1812, 1871, 1904 and 1933 examples at tested phone sizes down to 320 × 568.
+- With a long synthetic 1835 error at 430 × 874 and 320 × 568, Tab reached the summary and Enter expanded it. Page Down reached the end of the text. After returning to the top, simulated touch swipes independently reached the end. Neither width overflowed horizontally.
+
+The browser check supports a layout change. Phone layout, focus, gesture delivery and the role of Mirroring remain unverified. Retest on iPhone with both short and long diagnostics before treating this as resolved.
