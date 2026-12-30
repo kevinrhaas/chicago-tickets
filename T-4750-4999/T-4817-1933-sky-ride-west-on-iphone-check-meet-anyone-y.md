@@ -1,7 +1,7 @@
 ---
 id: T-4817
 title: 1933 Sky Ride west on iPhone — check Meet anyone you see guidance against fairgoer interactions
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: null
+closed: 2026-12-29
 pr: 3497
 claimed_by: run 12/29/2026, 8:28:21 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-30T04:56:50Z
 claimed_run: null
 claimed_at: 2026-12-30T02:28:22.560Z
 decision: null
