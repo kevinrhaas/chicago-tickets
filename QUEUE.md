@@ -154,7 +154,6 @@ T-4288 — People H02 — Build a reference and review set
 T-4325 — People H40 — Reduce animation stalls on busy streets
 T-4326 — People H41 — Audit draw calls, mesh levels and memory
 # Faces, speech and hair
-T-4805 — Audition VoxCPM2 supplemental character voices across six years
 T-4799 — Check the forehead band and hairline on Mac Metal and finish remaining defects
 T-4801 — Verify the backlit rim and far eye on the build server and Mac
 T-4725 — People H12 follow-up: at 3 m upper lids cover 40-50% of the eye, no catchlight, iris reads as a slot
@@ -235,7 +234,6 @@ T-4668 — Smooth branch and leaf transitions on Chicago trees and offer optiona
 T-4669 — Downtown Chicago of 1893 in Unreal: export the whole scene as 200 m tiles and import it, counted against the web
 T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 m tiles and import it, counted against the web
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
-T-4806 — Place six selected fictional street voices on spatial Effects across six scenes
 T-4807 — 1812 Fort Dearborn on iPhone takes about 129 seconds to open after Play Here and shows a misleading ETA
 T-4808 — iPhone jump from 1812 to 1835 River Settlement stops the page and restarts arrival after Depart
 T-4809 — 1835 People search on iPhone leaves the viewport enlarged and rightmost rail controls clipped after keyboard dismissal

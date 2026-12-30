@@ -1,7 +1,7 @@
 ---
 id: T-4806
 title: Place six selected fictional street voices on spatial Effects across six scenes
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: null
+closed: 2026-12-29
 pr: 3492
 claimed_by: run 12/29/2026, 4:35:00 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-30T01:08:01Z
 claimed_run: null
 claimed_at: 2026-12-29T22:35:03.994Z
 decision: null
