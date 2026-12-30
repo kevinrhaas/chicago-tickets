@@ -79,3 +79,9 @@ See [T-4810](T-4810-1812-a-note-for-the-wharf-on-iphone-3d-view-goes.md) for the
 iPhone Mirroring · dev@a75ae5fd8 · Ready / Light Detail. Single session. Input delivery, network and cache conditions unverified.
 
 Rocket Car Over the Lagoon Goal 1 → Nearby → 23rd Street entrance. The large card correctly cleared the inspector, but the yellow direction arrow overlapped the Go To / Roam labels. After Go To → Bendix Lama Temple, it obscured the beginning of John J. Glessner House in expanded Logbook. It disappeared on ending the trek. Hide the arrow while the panels are open, restore guidance on return, and check both compact and expanded panels. Goal 2 was not reached.
+
+## Local candidate for PR #3506 · 30 December 2026
+
+The separate edge arrow follows the trek card’s visibility while a phone sheet or Nearby is up. Verified the arrow and Goal 2 hide and return with the sheet in Chromium. Retest Rocket Car with Go To, Logbook and the Goal 2 inspector on the phone.
+
+All four local gate parts and the staged mobile and desktop smoke runs passed. Physical iPhone confirmation is still required before production.

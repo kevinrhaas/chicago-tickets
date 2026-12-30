@@ -74,3 +74,9 @@ The tester did not submit a report through the form. After the tester force-clos
 iPhone Mirroring · dev@a75ae5fd8 · Ready / Light Detail. Single session. Input delivery, network and cache conditions unverified.
 
 People → Prestly Andrews in 1812 → Ask a question → Ask your own question → What was your work? → Ask. Answer and sources visible, viewport stayed fitted on both this and the 1835 Beaubien test. An iOS AutoFill suggestion remained over sample questions and then over the scene after closing Navigator, until manually dismissed. Reduce unintended autofill requests and ensure the field releases focus. Verify on iPhone. OS and mirroring attribution unknown.
+
+## Local candidate for PR #3506 · 30 December 2026
+
+Ask now ends a nonempty edit before revealing the answer and the form opts out of autocomplete. Verified focus release, retained question and fitted controls in a local 390 px browser. Check the native suggestion after sending Prestly Andrews a question and closing Navigator on the iPhone. Its origin and behavior via Mirroring remain unverified.
+
+All four local gate parts and the staged mobile and desktop smoke runs passed. Physical iPhone confirmation is still required before production.
