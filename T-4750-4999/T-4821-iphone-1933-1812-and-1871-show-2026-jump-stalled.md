@@ -1,6 +1,6 @@
 ---
 id: T-4821
-title: iPhone — 2026 Jump Stalled for 1933, 1812, 1871 and 1904, repeated for 1904 after another relaunch
+title: iPhone — 2026 Jump Stalled for 1933, 1812, 1871, 1904 and 1835 across two sessions
 state: claimed
 epic: RENDERING
 requested_by: owner
@@ -43,13 +43,15 @@ On the 1904 stall screen, **Details for your teacher** appeared expanded. A scro
 
 The first 1933 arrival after relaunch also showed **“Display reset 276.5 s into the visit”**. The 276.5 seconds is the banner's visit duration, separate from the short intervals above. Its relationship to the earlier interruption, the intentional close and these stalls is unknown.
 
-## Separate 1904 test after another deliberate relaunch
+## Second deliberate relaunch and attempts for 1904 and 1835
 
 The tester force-closed **only Dev Chicago 4D** through the iOS App Switcher around **00:29:37**, relaunched around **00:29:55** and saw the picker by **00:29:57**. The visible build was again `dev@c7f27bfcc`. Pressing **Play Here** for **1904 Prairie Avenue** around **00:30:01** led to **“2026 JUMP STALLED”** by **00:30:04.3**, with no destination rendered. This was an intentional new session, separate from the six attempts above. No automatic restart was observed.
 
 **Limited Safari comparison.** The tester backgrounded Dev Chicago 4D without force-closing it and opened [example.com](https://example.com) in iPhone Safari. The public page displayed by **00:30:55**. Returning via the App Switcher showed the same stalled screen. Only that single page load at that moment was observed. Reachability of the app’s asset endpoints and general network health remain unknown.
 
 **Second attempt in this session.** Around **00:31:17.5**, the tester deliberately tapped **Try Again** on the 1904 stall screen. The app showed **“Opening the city”** and **“1904 Preparing your arrival”**, then **“2026 JUMP STALLED”** again by **00:31:18.7**, before a scene rendered. This was a user-initiated retry. No automatic restart was observed and the cause is unknown.
+
+**Third deliberate attempt in this session, ninth overall.** After the two 1904 attempts, the tester returned to the picker, selected **1835 River Settlement** and pressed **Play Here** around **00:32:20.7 UTC**. The destination showed **1835**. By **00:32:22.9 UTC**, the screen showed **“2026 JUMP STALLED”** before a scene rendered. This attempt followed a deliberate selection. No automatic restart was observed. The cause remains unknown.
 
 ## Limits and comparisons
 

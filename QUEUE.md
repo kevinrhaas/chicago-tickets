@@ -250,4 +250,4 @@ T-4817 — 1933 Sky Ride west on iPhone — check Meet anyone you see guidance a
 T-4818 — 1933 Rocket 10 on iPhone — no visible change after two compact clock play attempts, expanded Time panel worked
 T-4819 — 1933 Settings on iPhone — Proofread / Rewrite menu stayed over the scene after a Navigator header drag
 T-4820 — 1933 Believe It or Not on iPhone — dark navy 3D view with display interruption banner and visible Goal 1 HUD
-T-4821 — iPhone — 2026 Jump Stalled for 1933, 1812, 1871 and 1904, repeated for 1904 after another relaunch
+T-4821 — iPhone — 2026 Jump Stalled for 1933, 1812, 1871, 1904 and 1835 across two sessions
