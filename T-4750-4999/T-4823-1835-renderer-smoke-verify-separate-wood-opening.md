@@ -1,7 +1,7 @@
 ---
 id: T-4823
 title: 1835 renderer smoke — verify separate wood openings and hewn-log wall finishes in the material checks
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3498
 claimed_by: run 12/29/2026, 10:15:11 PM CT
 blocked_on: null
 needs_bake: false
