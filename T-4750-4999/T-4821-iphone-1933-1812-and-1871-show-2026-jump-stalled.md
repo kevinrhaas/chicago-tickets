@@ -79,6 +79,13 @@ After returning to the Observatory on iPhone via Mirroring, the tester selected 
 
 Details reported a null object while evaluating `gl.getShaderPrecisionFormat(gl.VERTEX_SHADER, gl.HIGH_FLOAT).precision`. This is the same expression reported in the earlier 1835 diagnostic on `dev@c7f27bfcc`. The cause and any relationship to the ongoing fixes remain unknown. This newer-build observation has not been identified as a patch retest. Verification on an iPhone build known to contain the changes is still needed.
 
+## Two 1812 comparisons on dev@159cee6df
+
+1. **From the Observatory.** On iPhone via Mirroring, System Check showed **Ready / Light Detail**. The tester selected **1812 Fort Dearborn** and tapped **Play Here** at about **03:03:17 UTC**. By about **03:03:20 UTC**, the screen showed **“2026 JUMP STALLED”** before a scene rendered. Expanded Details reported the same null WebGL lookup as the 1933 observation above, evaluating `gl.getShaderPrecisionFormat(gl.VERTEX_SHADER, gl.HIGH_FLOAT).precision`.
+2. **After a deliberate relaunch.** Around **03:20 UTC**, the tester force-closed and reopened the app, then retried **1812**. The boot line again showed `dev@159cee6df`. By about **03:20:29 UTC** the stalled page had reappeared. The tester did not inspect Details on this retry. Its diagnostic is unknown.
+
+Neither comparison is an identified patch retest. The cause and any relationship to the ongoing fix remain unknown. Only the first of these two attempts has a reported diagnostic.
+
 ## Limits and comparisons
 
 No rendered destination was observed in these attempts. These samples establish neither universal scope nor a cause. Input delivery and exact timing through Mirroring are uncertain. No automatic page stop or restart is established. Compare T-4807 for slow arrival progress, T-4808 for page-stop banners and restarts, and T-4813 for a rendered wrong year. The distinguishing observation here is the explicit stall screen at 2026.
