@@ -107,3 +107,11 @@ The tester observed this later **1933 Three Towers** sequence through iPhone Mir
 Exact timing, input targets and delivery, and what the phone rendered relative to the mirrored view remain uncertain. These observations do not establish a collision or the cause of either obstruction. See [T-4816](T-4816-1933-confidence-on-iphone-by-grade-stayed-visibl.md) for the subsequent blue tint.
 
 **Later Three Towers outcome.** After walking and turning to look southeast, the tester saw **Goal 3** marked **DONE** at about **00:14:09 UTC** via iPhone Mirroring. The card named **The Federal Building**, and **Goal 4** became active. The sequence does not establish which action triggered completion or what caused the earlier visibility changes.
+
+### Three Towers finish — The Court of States and Hall of States
+
+- **Around 00:16:09 UTC** — While on foot, the tester saw **Goal 4** marked **DONE**. The card named **The Court of States**. The tester chose **Ride a rickshaw**. The card displayed **“Got: A rickshaw ride”** with narrative text. **Goal 5** then became active.
+- **Around 00:16:37 UTC** — The **Hall of States** card displayed **“Last goal done”**.
+- **By 00:16:41 UTC** — The app showed **“Trek complete”**, **11:01**, **one star** and a **new best**. The completion screen listed **a rickshaw ride** as carried.
+
+The run began with **Jump there** and included the auto-liner during **Goals 2–3**, so the tester completed only part of the route on foot. The card and completion screen do not establish that a separate animated rickshaw ride occurred. The earlier iPhone Mirroring uncertainties still apply. Finishing the trek does not establish a collision or explain the earlier obstructions.
