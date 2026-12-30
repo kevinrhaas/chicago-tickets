@@ -1,7 +1,7 @@
 ---
 id: T-4821
 title: iPhone — 2026 Jump Stalled for 1933, 1812, 1871 and 1904, repeated for 1904 after another relaunch
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-29
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 12/29/2026, 6:31:37 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-30T00:31:38.130Z
 decision: null
 decision_answer: null
+group: T-4809,T-4810,T-4814,T-4821
 ---
 
 ## User observation
