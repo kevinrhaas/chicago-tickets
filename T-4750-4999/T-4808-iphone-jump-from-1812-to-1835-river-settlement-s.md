@@ -132,7 +132,9 @@ The earlier 1933 picker observation showed a banner without a distinct reset in 
 
 ## Separate in-scene restart — John J. Glessner House, 1933
 
-On iPhone via iPhone Mirroring, build `dev@ce410a191`, the tester selected **Go To → John J. Glessner House** in **1933**, closed the inspector and made two look drags. The tester could distinguish little change in the camera view, then opened and closed the inspector.
+**Build clarification.** The copied diagnostic for page `my9ccony-nlg2` identifies the stopped page as **`dev@12568634c`** (Dec 29, 2026, 5:12 PM CT). The original observation listed `dev@ce410a191`. This clarification applies only to this occurrence.
+
+On iPhone via iPhone Mirroring, the tester selected **Go To → John J. Glessner House** in **1933**, closed the inspector and made two look drags. The tester could distinguish little change in the camera view, then opened and closed the inspector.
 
 Around **23:50:49 UTC**, the tester clicked the **Navigator** pill. The next observed frame was black. **“Opening the city”** appeared, followed by a fresh **2026** arrival sequence. The tester did not intentionally reload or jump to another year. Whether the click reached the app and how its delivery lined up with the transition are unknown.
 
@@ -143,6 +145,14 @@ Around **23:50:49 UTC**, the tester clicked the **Navigator** pill. The next obs
 - Last read — **398 draws**, **1.53M triangles**, **299 textures (39 MB)**, **1437 geometries (195 MB)**, **175 programs**, **430×874 at 1x**.
 
 The observed return to the arrival screen resembles the Rocket 9 sequence above. The cause is unknown. Neither the event list nor the observed timing establishes a connection to the click or to mirroring. The Glessner House comparison for [T-4815](T-4815-1933-logbook-on-iphone-shows-no-places-after-go-.md) remains incomplete. This observation does not establish a physical visit or a Logbook result.
+
+### Full diagnostic supplied by the tester
+
+The page start plus the final event offset gives **23:50:48.618 UTC** on Dec 29, consistent with the reported time, visit duration and rendering statistics. This is the last logged event time. The diagnostic has `ended: null`, so the exact stop time and the order of input delivery remain unverified.
+
+```json
+{"page":"my9ccony-nlg2","year":"1933","build":"DEV PREVIEW · dev@12568634c · Dec 29, 2026, 5:12 PM CT","start":1798587152350,"ended":null,"last":{"t":1094070,"calls":331,"draws":398,"tris":1532117,"geo":1437,"tex":299,"progs":175,"geoMB":195,"texMB":39,"w":430,"h":874,"ratio":1,"heap":null,"at":"1343,-3309"},"entries":[{"t":820425,"k":"nav","level":0,"app":"goto"},{"t":828039,"k":"nav","level":1,"app":"goto"},{"t":832050,"k":"nav","level":2,"app":"goto"},{"t":832954,"k":"nav","level":1,"app":"inspect"},{"t":852931,"k":"nav","level":0,"app":"inspect"},{"t":861228,"k":"nav","level":1,"app":"inspect"},{"t":867092,"k":"nav","level":1,"app":"logbook"},{"t":882181,"k":"nav","level":1,"app":"goto"},{"t":887404,"k":"nav","level":1,"app":"inspect"},{"t":888611,"k":"nav","level":1,"app":"confidence"},{"t":889824,"k":"nav","level":1,"app":"logbook"},{"t":894727,"k":"nav","level":0,"app":"logbook"},{"t":922480,"k":"nav","level":1,"app":"logbook"},{"t":924738,"k":"nav","level":1,"app":"guide"},{"t":928281,"k":"nav","level":2,"app":"guide"},{"t":931066,"k":"nav","level":2,"app":"goto"},{"t":932911,"k":"nav","level":1,"app":"inspect"},{"t":934613,"k":"nav","level":1,"app":"logbook"},{"t":935564,"k":"nav","level":0,"app":"logbook"},{"t":952496,"k":"nav","level":1,"app":"logbook"},{"t":953528,"k":"nav","level":0,"app":"logbook"},{"t":969082,"k":"nav","level":1,"app":"logbook"},{"t":974164,"k":"nav","level":0,"app":"logbook"},{"t":1003116,"k":"nav","level":1,"app":"logbook"},{"t":1003999,"k":"nav","level":0,"app":"logbook"},{"t":1006610,"k":"nav","level":1,"app":"logbook"},{"t":1007455,"k":"nav","level":0,"app":"logbook"},{"t":1031619,"k":"nav","level":1,"app":"logbook"},{"t":1041045,"k":"nav","level":1,"app":"goto"},{"t":1043693,"k":"nav","level":0,"app":"inspect"},{"t":1048549,"k":"pick","meshes":0,"batches":8},{"t":1048565,"k":"picked","hit":"structures:merged"},{"t":1056380,"k":"nav","level":1,"app":"inspect"},{"t":1061719,"k":"nav","level":1,"app":"goto"},{"t":1064213,"k":"nav","level":0,"app":"inspect"},{"t":1068353,"k":"nav","level":1,"app":"inspect"},{"t":1070838,"k":"nav","level":0,"app":"inspect"},{"t":1081184,"k":"nav","level":1,"app":"inspect"},{"t":1082481,"k":"nav","level":0,"app":"inspect"},{"t":1096268,"k":"nav","level":1,"app":"inspect"}]}
+```
 
 ## Separate in-scene restart — 1933 Believe It or Not, Goal 1
 
