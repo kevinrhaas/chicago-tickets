@@ -105,3 +105,5 @@ The tester observed this later **1933 Three Towers** sequence through iPhone Mir
 - **After Map closed** — A lakeside view from ground level appeared, then a bus-like structure filled much of the view. **Goal 3 remained active** as the tester continued on foot.
 
 Exact timing, input targets and delivery, and what the phone rendered relative to the mirrored view remain uncertain. These observations do not establish a collision or the cause of either obstruction. See [T-4816](T-4816-1933-confidence-on-iphone-by-grade-stayed-visibl.md) for the subsequent blue tint.
+
+**Later Three Towers outcome.** After walking and turning to look southeast, the tester saw **Goal 3** marked **DONE** at about **00:14:09 UTC** via iPhone Mirroring. The card named **The Federal Building**, and **Goal 4** became active. The sequence does not establish which action triggered completion or what caused the earlier visibility changes.
