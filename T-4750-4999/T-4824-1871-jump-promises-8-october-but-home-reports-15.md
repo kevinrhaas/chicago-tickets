@@ -1,7 +1,7 @@
 ---
 id: T-4824
 title: 1871 jump promises 8 October but Home reports 15 July before chapter selection
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,14 +11,15 @@ parent: null
 opened: 2026-12-30
 closed: null
 pr: null
-claimed_by: null
+claimed_by: steward 12/30/2026, 9:35:37 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-30T15:35:38.387Z
 decision: null
 decision_answer: null
+group: T-4807,T-4817,T-4824,T-4825
 ---
 
 On dev@a75ae5fd8 via iPhone Mirroring on 30 December 2026, choose Other years from 1893, select The Great Fire and confirm Depart. After automatic recovery the 1871 rail was correct. The confirmation promised 8 October 1871 but the welcome showed 15 July 1871 before chapter selection. An October chapter had an orange outline. Choosing Before the fire then showed the Water Tower. The intended chapter default was not established by this observation. See T-4808 for the separate interruption.
