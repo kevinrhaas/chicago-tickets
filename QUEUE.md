@@ -234,8 +234,6 @@ T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Mid
 T-4808 — iPhone jump from 1812 to 1835 River Settlement stops the page and restarts arrival after Depart
 T-4809 — 1835 People search on iPhone leaves the viewport enlarged and rightmost rail controls clipped after keyboard dismissal
 T-4810 — 1812 A Note for the Wharf on iPhone — 3D view goes nearly dark while walking south during Goal 1
-T-4811 — 1893 Midway Plaisance on iPhone — user reports people appear to disappear on approach
-T-4812 — 1893 Up the Ferris Wheel on iPhone — foreground obscures the view at Street in Cairo and near the wheel in Goal 3
 T-4813 — iPhone Depart from 1893 for 1871 shows 1871 arrival but returns to Jackson Park in 1893
 T-4814 — 1933 Rocket Car Over the Lagoon on iPhone — Goal 2 card obscures World a Million Years Ago inspector text
 T-4815 — 1933 Logbook on iPhone shows no places after Go To at Bendix Lama Temple and inspecting Hall of Science

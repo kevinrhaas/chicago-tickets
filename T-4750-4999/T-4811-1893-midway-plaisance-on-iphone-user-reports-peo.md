@@ -1,7 +1,7 @@
 ---
 id: T-4811
 title: 1893 Midway Plaisance on iPhone — user reports people appear to disappear on approach
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: null
+closed: 2026-12-30
 pr: 3499
 claimed_by: run 12/29/2026, 8:00:03 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-30T07:44:55Z
 claimed_run: null
 claimed_at: 2026-12-30T02:00:04.925Z
 decision: null
