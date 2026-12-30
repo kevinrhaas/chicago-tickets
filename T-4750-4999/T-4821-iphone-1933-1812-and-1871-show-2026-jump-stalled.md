@@ -21,6 +21,35 @@ decision: null
 decision_answer: null
 ---
 
-iPhone — 1933, 1812 and 1871 show 2026 Jump Stalled after relaunch, including a 1933 retry.
+## User observation
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+On iPhone via iPhone Mirroring, the tester saw **“2026 JUMP STALLED”** and **“The jump stalled somewhere around 2026”** in six attempts across four requested destinations in one session. Times are approximate UTC.
+
+The tester deliberately force-closed Dev Chicago 4D around **00:24:47** after the 1933 display interruption in [T-4820](T-4820-1933-believe-it-or-not-on-iphone-dark-navy-3d-vi.md), relaunched around **00:25:02** and saw the year picker by **00:25:06**. The preceding visit was on `dev@c7f27bfcc`. The tester subsequently reported the same visible build in the separate 1904 test below.
+
+| Requested destination | Action | Stall visible by |
+| --- | --- | --- |
+| 1933 | Selected 1933 and pressed Play Here at 00:25:10 | 00:25:14 |
+| 1933 | Pressed Try Again at 00:25:20 | 00:25:21 |
+| 1933 | Back to the Observatory, reselected 1933 and pressed Play Here at 00:25:34 | 00:25:37 |
+| 1812 Fort Dearborn | Back to the Observatory, selected 1812 and pressed Play Here at 00:26:05. The header showed 1812. | 00:26:08 |
+| 1871 The Great Fire | Returned to the Observatory, selected 1871 and pressed Play Here at 00:26:55. The header showed 1871. | 00:27:00 |
+| 1904 Prairie Avenue | Selected 1904 around 00:28:42 after running System Check. The 1904 arrival briefly showed download activity. | 00:28:46.7 |
+
+Before the sixth attempt, the tester used **System Check → Check Again** on the picker around **00:28:30**. It completed with **Ready / Light Detail** and a draw test of **40/100 Fair**. The connection was **not measured**. This result does not establish network health.
+
+On the 1904 stall screen, **Details for your teacher** appeared expanded. A scroll and a margin swipe selected text without exposing the contents. The layout and delivery of those gestures are unclear.
+
+The first 1933 arrival after relaunch also showed **“Display reset 276.5 s into the visit”**. The 276.5 seconds is the banner's visit duration, separate from the short intervals above. Its relationship to the earlier interruption, the intentional close and these stalls is unknown.
+
+## Separate 1904 test after another deliberate relaunch
+
+The tester force-closed **only Dev Chicago 4D** through the iOS App Switcher around **00:29:37**, relaunched around **00:29:55** and saw the picker by **00:29:57**. The visible build was again `dev@c7f27bfcc`. Pressing **Play Here** for **1904 Prairie Avenue** around **00:30:01** led to **“2026 JUMP STALLED”** by **00:30:04.3**, with no destination rendered. This was an intentional new session, separate from the six attempts above. No automatic restart was observed.
+
+## Limits and comparisons
+
+No rendered destination was observed in these attempts. These samples establish neither universal scope nor a cause. Input delivery and exact timing through Mirroring are uncertain. No automatic page stop or restart is established. Compare T-4807 for slow arrival progress, T-4808 for page-stop banners and restarts, and T-4813 for a rendered wrong year. The distinguishing observation here is the explicit stall screen at 2026.
+
+## Verification
+
+Check the same destinations on iPhone via Play Here, Try Again and Back to the Observatory. Compare a fresh launch with a relaunch after an interruption. Record the build, selected year, header, any banner, elapsed time and whether each attempt renders the selected destination or presents the stall screen.
