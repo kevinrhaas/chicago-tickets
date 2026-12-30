@@ -19,6 +19,7 @@ claimed_run: null
 claimed_at: 2026-12-30T02:00:04.925Z
 decision: null
 decision_answer: null
+group: T-4811,T-4812
 ---
 
 ## User observation
