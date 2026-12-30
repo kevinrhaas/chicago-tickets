@@ -30,3 +30,9 @@ Using the dev benchmark with a mock timer-query context, requestAnimationFrame r
 ## Acceptance
 
 When timers run but animation frames stop, settle the pending wait at the pass deadline, release the GL queries and leave unavailable measurements unset. Preserve completed measurements and the non-query path. Add regression coverage.
+
+## Local tests on 30 December 2026
+
+Regression coverage on the patched code passed both cases. Withheld frames caused both timer queries to be released and their callbacks cancelled. Available measurements still returned finite positive results. The independent V8 reproduction on the original dev source failed its watchdog.
+
+A separate real Win32 Chrome check was inconclusive for cancellation. The real program setup consumed about 471 ms against a 300 ms test budget, so no animation frame was requested. The control used about 906 ms of a 1,000 ms budget and returned no finite readings. No conclusion about the scene failures follows from this check.
