@@ -104,9 +104,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # 1933 • T-4454 ranks the remaining fairground and city work and links the photo register.
 #        T-4390 covers ride crews, staff actions and seated figures. Both retain their queue positions.
 
-T-4802 — Give candlelit windows depth in 1812 and 1835
-T-4803 — Shape the glow inside street lanterns in 1871 and 1904
-T-4804 — Ground the arc and incandescent lamps at the 1893 and 1933 fairs
 # --- 7D. INTERIORS — 1871 first, then every year (owner, 2026-12-07).
 # The general hold ended on 14 December. The original build tickets retain their evidence.
 # [1871 interiors handover and proposed tickets](1871-INTERIORS-HANDOVER.md)
