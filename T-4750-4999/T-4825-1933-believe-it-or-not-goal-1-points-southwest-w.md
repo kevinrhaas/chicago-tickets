@@ -19,7 +19,7 @@ claimed_run: null
 claimed_at: 2026-12-30T21:01:11.024Z
 decision: null
 decision_answer: null
-group: T-4814,T-4825
+group: T-4814,T-4825,T-4815
 ---
 
 On dev@a75ae5fd8 via iPhone Mirroring on 30 December 2026, open 1933, choose Believe It or Not and Jump there. Goal 1 said to face south-southeast and walk between the ticket windows while the same card said “Head south-west, then left in 99 ft.” Distance remained at 1,964 ft through attempted drags. Sustained walking and input delivery were not established. Run ended deliberately at 1:53, 0/6.
