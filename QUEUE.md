@@ -39,7 +39,6 @@ T-4825 — 1933 Believe It or Not Goal 1 points southwest while asking the visit
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 # Owner, 2026-12-12 (thread "List unfinished leftovers from past work": "file all these tickets ... put them in queue and start working them in parallel"): T-4163, T-4164, the speed and memory leftovers.
 T-4829 — 1904 on the 8 GB Windows PC stops responding before arrival in 32-bit Chrome
-T-4830 — GPU timing can stall arrival indefinitely when the window stops receiving animation frames
 T-4831 — 1871 on the 8 GB PC remains in arrival at the ten-minute Win32 release limit
 
 

@@ -1,7 +1,7 @@
 ---
 id: T-4830
 title: GPU timing can stall arrival indefinitely when the window stops receiving animation frames
-state: review
+state: done
 epic: META
 requested_by: steward
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-30
-closed: null
+closed: 2026-12-30
 pr: 3510
 claimed_by: Codex Windows QA
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-30T23:20:03Z
 claimed_run: null
 claimed_at: 2026-12-30T22:49:19.525Z
 decision: null
