@@ -1,7 +1,7 @@
 ---
 id: T-4828
 title: Windows release check leaves 32-bit Chrome running after a slow first launch
-state: claimed
+state: review
 epic: META
 requested_by: steward
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-30
 closed: null
-pr: null
+pr: 3509
 claimed_by: Codex Windows QA
 blocked_on: null
 needs_bake: false
@@ -38,3 +38,7 @@ The local change waits for a sampler reading on the blank page, excludes that re
 ## Isolated launch verification, 30 December 2026
 
 The patched launcher connected to the owned Chrome for Testing 159.0.8154.112 Win32 process in 71 seconds on this PC. This clears the original 30-second failure and fits the bounded 120-second wait. A follow-up process check found no Chrome remaining. The 25 initial disk cooldown samples and 15 more after Chrome exited had all shown 0% idle. The isolated test did not navigate to a scene.
+
+## In review
+
+[PR #3509 into dev](https://github.com/kevinrhaas/chicago/pull/3509) includes the fix and focused regression coverage in the gate. The Windows scene retests are tracked separately in T-4829 and T-4831.
