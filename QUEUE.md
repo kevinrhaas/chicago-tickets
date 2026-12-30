@@ -38,6 +38,7 @@ T-4816 — 1933 Confidence on iPhone — By grade stayed visible after X-ray and
 T-4825 — 1933 Believe It or Not Goal 1 points southwest while asking the visitor to go south-southeast
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 # Owner, 2026-12-12 (thread "List unfinished leftovers from past work": "file all these tickets ... put them in queue and start working them in parallel"): T-4163, T-4164, the speed and memory leftovers.
+T-4829 — 1904 on the 8 GB Windows PC stops responding before arrival in 32-bit Chrome
 
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under

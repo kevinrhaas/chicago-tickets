@@ -1,0 +1,32 @@
+---
+id: T-4829
+title: 1904 on the 8 GB Windows PC stops responding before arrival in 32-bit Chrome
+state: open
+epic: META
+requested_by: steward
+seen: true
+effort: M
+legacy_id: null
+parent: null
+opened: 2026-12-30
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+## Observation on 30 December 2026
+
+On dev@a0a7a2985, run tools/pc_32bit_check.mjs --runs 1904x3,1871x2 with the Win32 build of Chrome for Testing 159.0.8154.112. Hardware was a Vostro 3681, i5-10400, 8 GB, Intel UHD 630 driver 31.0.101.2130, Windows x64.
+
+All three 1904 cold loads missed two consecutive 20-second readiness probes. None reached the world. The first had no renderer sample. Runs two and three peaked at 764/144 and 706/141 MB virtual/private respectively. These are early samples, far below the 3,450 MB warning. An unresponsive verdict does not prove a renderer crash or address exhaustion. The first two runs overlapped ticket checkout on a busy disk. System free memory was about 420 MB just after run three. Repeat under lighter disk activity before attributing this to app code.
+
+## Acceptance
+
+Identify the stall or environmental trigger with a phase trace. Recheck three cold loads on the same 32-bit PC under the existing limits and document any remaining failures. Require scene 1904, world entry for 30 seconds, valid WebGL, renderer memory readings, 32-bit routing and no page errors.
