@@ -82,3 +82,9 @@ On `dev@ce410a191` in **1933**, the tester started **Rocket Car Over the Lagoon*
 - **Goal 3 and trek completion** — After using Go To and walking southwest to complete Goal 2, the tester approached the mainland tower and selected **“Wait and board – Lower deck”**. The app showed **“Last goal done”** followed by **“Trek complete”**, with **7:22**, **two stars** and a **new best time**.
 
 These observations do not establish what caused the view to fill with geometry, how collisions behaved or whether the entire second leg can be walked continuously.
+
+## Separate 1933 trek — Believe It or Not, Goal 1 toward Living Wonders
+
+On `dev@ce410a191` in **1933**, the tester used **Jump there** to start **Believe It or Not** at the **23rd Street gate**. At about **00:02:23 UTC**, while following **Goal 1** toward **Living Wonders**, the tester moved southeast close to a low windowed building. A blue-gray surface filled nearly the entire view while the HUD remained visible. Holding the joystick backward restored the exterior view.
+
+**Goal 1 remained active** at the time of the observation. The loss of visibility and recovery resemble the Rocket Car Over the Lagoon observations above. This does not establish a shared cause, a collision problem or that Goal 1 is unreachable.
