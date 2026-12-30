@@ -1,7 +1,7 @@
 ---
 id: T-4814
 title: 1933 Rocket Car Over the Lagoon on iPhone — Goal 2 card obscures World a Million Years Ago inspector text
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,17 +9,17 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-30
-pr: 3506
-claimed_by: steward 12/30/2026, 9:35:34 AM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-30T19:34:05Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-30T15:35:35.508Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4808,T-4809,T-4814
+group: null
 ---
 
 ## Environment
@@ -85,3 +85,9 @@ Rocket Car Over the Lagoon Goal 1 → Nearby → 23rd Street entrance. The large
 The separate edge arrow follows the trek card’s visibility while a phone sheet or Nearby is up. Verified the arrow and Goal 2 hide and return with the sheet in Chromium. Retest Rocket Car with Go To, Logbook and the Goal 2 inspector on the phone.
 
 All four local gate parts and the staged mobile and desktop smoke runs passed. Physical iPhone confirmation is still required before production.
+
+## Reopened 2026-12-30 after PR #3506
+
+iPhone Mirroring · dev@a0a7a2985 · Dec 30, 2026 1:36 PM CT. System Check Ready / Light Detail on relaunch. Selected 1933 Play Here. Wi-Fi icon visible. Timings are bounds through Mirroring. Network quality, cache state, delivery and cause unknown.
+
+1933, Home → Treks → Rocket Car Over the Lagoon at 20:42:15 UTC, Goal 1 (giant thermometer). The 23rd Street entrance inspector, Go To and expanded Logbook were clear, including the rail and the John J. Glessner House row. Go To → Infant Incubators (315 ft E) at 20:44:19. Facing SSE 150°, 126 ft to goal, Head west. At 20:44:24 and :32 the right-edge yellow arrow covered the right end of the Interact label and dropdown. Tapping the exposed portion at :39 worked. The card and arrow were absent while Nearby and Inspect were open. After closing Navigator and Nearby at 20:45:26 the arrow again overlapped the bottom right of Interact. Keep guidance clear of docked Interact as well as open sheets. Ended trek 0/3 at 3:56. Goal 2 untested this run. No lost tap established.

@@ -1,7 +1,7 @@
 ---
 id: T-4816
 title: 1933 Confidence on iPhone — By grade stayed visible after X-ray and Normal taps at Hall of Science
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,17 +9,17 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-30
-pr: 3502
-claimed_by: run 12/29/2026, 11:26:15 PM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-30T09:06:45Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-30T05:26:17.819Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4813,T-4815,T-4816
+group: null
 ---
 
 ## Environment
@@ -75,3 +75,9 @@ See [T-4808](T-4808-iphone-jump-from-1812-to-1835-river-settlement-s.md) for the
 > DEV PREVIEW · dev@c7f27bfcc · Dec 29, 2026, 5:56 P
 
 The timestamp may be truncated. This identifies the post-retry build only. The original report listed `dev@ce410a191` for the earlier visit. The stopped page’s build remains independently unverified because the full diagnostic for this 851.9-second visit was unavailable.
+
+## Reopened 2026-12-30 after PR #3502
+
+iPhone Mirroring · dev@a0a7a2985 · Dec 30, 2026 1:36 PM CT. System Check Ready / Light Detail on relaunch. Selected 1933 Play Here. Wi-Fi icon visible. Timings are bounds through Mirroring. Network quality, cache state, delivery and cause unknown.
+
+1933 free roam near Infant Incubators, compact Navigator → Confidence. By grade selected at 20:47:14 UTC with visible dithering. Normal restored at :19. X-ray selected at :24 and still indicated at :30. Tried Normal at 20:47:34.55 then Go To at 20:47:35.57. X-ray remained green with a small spinner through 20:48:02.82. Without further phone input Go To was open and the CONF indicator gone by 20:48:19.44. Reopened Confidence at 20:48:23.92 and confirmed Normal by :25. No page stop, display interruption banner or relaunch observed. Single sample of delayed visible recovery. Check responsiveness during mode changes. Cannot distinguish app, device, input or Mirroring effects.

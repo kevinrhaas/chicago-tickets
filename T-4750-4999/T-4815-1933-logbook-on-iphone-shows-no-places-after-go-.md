@@ -1,7 +1,7 @@
 ---
 id: T-4815
 title: 1933 Logbook on iPhone shows no places after Go To at Bendix Lama Temple and inspecting Hall of Science
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,17 +9,17 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-30
-pr: 3502
-claimed_by: run 12/29/2026, 11:22:04 PM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-30T09:06:45Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-30T05:22:06.237Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4813,T-4815,T-4816
+group: null
 ---
 
 ## User observations
@@ -65,3 +65,9 @@ The 1933 Go To catalogue includes **Bendix Lama Temple** (`chinese_lama_temple`)
 ## Verification
 
 On iPhone, check 1933 Places immediately after each step. Verify that the temple appears after Go To and that opening the hall's inspector records the hall without requiring a doorway visit. Check which destination the shortcut uses and whether it qualifies independently. Confirm that arriving and inspecting the same place produce one entry in 1933.
+
+## Reopened 2026-12-30 after PR #3502
+
+iPhone Mirroring · dev@a0a7a2985 · Dec 30, 2026 1:36 PM CT. System Check Ready / Light Detail on relaunch. Selected 1933 Play Here. Wi-Fi icon visible. Timings are bounds through Mirroring. Network quality, cache state, delivery and cause unknown.
+
+1933, Rocket Car trek. Expanded Logbook at 20:44:06 UTC showed five Places including Osborn R. Keith house, John J. Glessner House, 23rd Street entrance, Bendix Lama Temple and Hall of Science. The latter three had “opened its card”. Go To → Infant Incubators at 20:44:19 rendered an exterior. Interact → Nearby → Infant Incubators at 20:44:46 opened the named inspector. Expanded Logbook at 20:44:56–20:45:06 still showed the same five, straight from Hall of Science to People. Ended trek, Keep exploring, still five at 20:46:25. Opened Infant Incubators again from Nearby at 20:46:36 in free roam, read the overview, still the same five at 20:46:48. Check whether opening this named card records and displays it consistently with other fair places. No physical entry or doorway attempt this run.

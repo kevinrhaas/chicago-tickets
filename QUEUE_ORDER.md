@@ -114,3 +114,5 @@
 2026-12-30 — Restored T-4807, T-4809 after the owner-requested iPhone retest on dev@a0a7a2985. Retained existing relative order.
 
 2026-12-30 — Restored T-4808 after the owner-requested iPhone retest on dev@a0a7a2985. Retained existing relative order.
+
+2026-12-30 — Restored T-4814, T-4815, T-4816 after the owner-requested iPhone retest on dev@a0a7a2985. Retained existing relative order.
