@@ -155,3 +155,11 @@ On `dev@ce410a191` via iPhone Mirroring, **Goal 1** of **Believe It or Not** was
 **Partial banner details.** The banner read **“Page stopped 760.3 s into the visit”** and last listed `nav app=inspect level=1` at **0 ms before**. The full copied diagnostic was not provided.
 
 The tester did not intentionally reload or jump to another year. **The outcome of Goal 1 was not observed.** The last listed event matches the Glessner House report above. The mirrored sequence and banner do not establish when or how the app received the inputs, what caused the restart or whether the two incidents share a cause.
+
+### Automatic retry and trek options
+
+By about **00:04:25.8 UTC**, roughly **50 seconds** after the **00:03:35.3 UTC** black screen, the automatic retry displayed the **“Century of Progress · summer 1933”** home panel. The page-stop banner was still visible. By **00:04:31.6 UTC**, Free roam had opened at **Sky Ride west**. No active trek card was visible.
+
+The tester opened **Navigator → Jaunts → Believe It or Not**. The start dialog offered **“Walk there with directions,” “Jump there,”** and **“Not now.”** No resume control was visible in that dialog. The tester chose **“Not now.”** This observation leaves open whether a resume option exists elsewhere and how the app stores completed progress.
+
+See [T-4810](T-4810-1812-a-note-for-the-wharf-on-iphone-3d-view-goes.md) for the earlier visibility observation on the approach to Living Wonders during Goal 1 of this run.
