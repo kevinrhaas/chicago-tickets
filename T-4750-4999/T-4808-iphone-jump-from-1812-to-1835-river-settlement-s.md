@@ -176,10 +176,16 @@ See [T-4810](T-4810-1812-a-note-for-the-wharf-on-iphone-3d-view-goes.md) for the
 
 ## Separate in-scene restart — 1933 Confidence near the States Building
 
-During the existing `dev@ce410a191` visit via iPhone Mirroring, **By grade** tinted the scene and **Normal** restored it. Around **00:17:57.8 UTC**, the tester tapped **X-ray** from **Normal**. Normal remained selected and a small spinner appeared. See [T-4816](T-4816-1933-confidence-on-iphone-by-grade-stayed-visibl.md) for the Confidence observation.
+During the existing visit via iPhone Mirroring, **By grade** tinted the scene and **Normal** restored it. Around **00:17:57.8 UTC**, the tester tapped **X-ray** from **Normal**. Normal remained selected and a small spinner appeared. See [T-4816](T-4816-1933-confidence-on-iphone-by-grade-stayed-visibl.md) for the Confidence observation.
 
 By **00:18:00 UTC**, without further phone input, the mirrored view had gone black. The tester then saw **“Opening the city”** and a fresh **1933** arrival. The tester did not intentionally reload or jump to another year.
 
 **Partial banner details.** The banner read **“Page stopped 851.9 s into the visit”**. The last listed navigation entry was `app=confidence level=1` at **0 ms before**. The full copied diagnostic was not provided. Neither the banner nor the mirrored sequence establishes input delivery, whether X-ray took effect or what caused the restart.
 
-**Arrival was still in progress** when reported. The footer appeared to show a different dev build after the restart. The post-restart build was unverified.
+**Retry outcome.** The 1933 home scene appeared around **00:19:02 UTC**, about **62 seconds** after the black screen at 00:18:00. By **00:19:09 UTC**, Free roam had opened at **Sky Ride west**.
+
+**Build evidence.** After the retry, the tester copied this text from **About** on the reloaded page.
+
+> DEV PREVIEW · dev@c7f27bfcc · Dec 29, 2026, 5:56 P
+
+The timestamp may be truncated. This identifies the post-retry build only. The original report listed `dev@ce410a191` for the earlier visit. The stopped page’s build remains independently unverified because the full diagnostic for this 851.9-second visit was unavailable.

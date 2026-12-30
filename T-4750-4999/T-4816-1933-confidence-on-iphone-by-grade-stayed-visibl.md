@@ -62,8 +62,16 @@ As in the Science Bridge observation, the active Confidence mode was unverified.
 
 ## Separate 1933 observation near the States Building — X-ray from Normal
 
-During an existing visit on `dev@ce410a191` via iPhone Mirroring, **By grade** tinted the scene near the **States Building** and **Normal** restored the original colours. Around **00:17:57.8 UTC**, the tester tapped **X-ray** with **Normal** selected. **Normal** remained visibly selected and a small spinner appeared.
+During an existing visit via iPhone Mirroring, **By grade** tinted the scene near the **States Building** and **Normal** restored the original colours. Around **00:17:57.8 UTC**, the tester tapped **X-ray** with **Normal** selected. **Normal** remained visibly selected and a small spinner appeared.
 
 With no further phone input, the mirrored view went black by **00:18:00 UTC**. **“Opening the city”** appeared, followed by a fresh **1933** arrival. The tester did not intentionally reload or change years. Whether the app received the tap, whether X-ray took effect and what caused the restart remain unknown.
 
-See [T-4808](T-4808-iphone-jump-from-1812-to-1835-river-settlement-s.md) for the **851.9 s** banner and partial diagnostic details. Arrival was still in progress at the time of this report. The footer appeared to show a different dev build after the restart, pending verification.
+See [T-4808](T-4808-iphone-jump-from-1812-to-1835-river-settlement-s.md) for the **851.9 s** banner and partial diagnostic details.
+
+**Retry outcome.** The 1933 home scene appeared around **00:19:02 UTC**, about **62 seconds** after the black screen at 00:18:00. By **00:19:09 UTC**, Free roam had opened at **Sky Ride west**.
+
+**Build evidence.** After the retry, the tester copied this text from **About** on the reloaded page.
+
+> DEV PREVIEW · dev@c7f27bfcc · Dec 29, 2026, 5:56 P
+
+The timestamp may be truncated. This identifies the post-retry build only. The original report listed `dev@ce410a191` for the earlier visit. The stopped page’s build remains independently unverified because the full diagnostic for this 851.9-second visit was unavailable.
