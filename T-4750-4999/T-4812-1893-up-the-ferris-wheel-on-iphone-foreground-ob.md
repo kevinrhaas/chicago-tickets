@@ -1,7 +1,7 @@
 ---
 id: T-4812
 title: 1893 Up the Ferris Wheel on iPhone — foreground obscures the view at Street in Cairo and near the wheel in Goal 3
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3499
 claimed_by: run 12/29/2026, 8:03:31 PM CT
 blocked_on: null
 needs_bake: false
