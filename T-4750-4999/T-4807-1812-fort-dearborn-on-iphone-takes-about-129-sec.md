@@ -98,3 +98,7 @@ After reaching Grand Basin, free roam → Navigator → Home → Other years →
 Retry showed 11 MB Buildings at +52–79 s, 22 MB Streets at +123–228 s and 32.3 MB First View at +250–374 s in samples. Elapsed restarted with the retry. No speculative ETA seen during active loading. ARRIVED by 20:31:27, Home by 20:31:35 (about 385 s from Depart, about 345 s from observed reset) with the banner. Card, confirmation and first Home matched 15 July 1871, before any chapter selection. No hard hang or cause established. Mirroring and varying conditions prevent attributing the difference from the earlier 248 s sample to the build.
 
 See T-4808 for the copied record.
+
+## Local candidate checks · December 30, 2026 · awaiting full gate
+
+Candidate shares a bounded link queue across layers during First View and skips empty compilation waits. Paired local Chromium Light touch tests at 430 × 874 with ANGLE Metal, final preparation loop in ms (baseline → candidate): 1812 691 → 410 and reverse order 577 → 439, 1871 3495 → 1384, 1933 1818 → 1584. Same final shader key sets (69, 134 and 131). Full ready times varied in both directions (ms): 1812 6519 → 7293 and 6718 → 6222, 1871 15717 → 15285, 1933 7778 → 8192. No page errors. These isolated improvements do not establish an end-to-end speedup or explain the phone wait. Retest all three years on the physical phone.
