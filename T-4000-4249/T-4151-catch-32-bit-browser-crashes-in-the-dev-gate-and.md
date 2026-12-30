@@ -38,3 +38,7 @@ Before the T-4132 fixes and dev today:
 **Test PC, real 32-bit Chrome 159, dev preview (2026-12-11 19:14 UTC):** 3/3 PASS. 1904 ready 165 s and 133 s, peak virtual 3,278 and 3,390 MB; 1871 ready 170 s, 3,344 MB. Tabs died at 3.42-3.61 GB before T-4132, so the ceilings are held to the reading plus the smaller of 5 % and 100 MiB.
 
 **CI on the PR head:** all gate parts and the room job green (1904 2,846 MB committed, 1871 3,097 MB, 311 MB set aside each).
+
+## Windows follow-up, 2026-12-30
+
+T-4828 tracks a timeout before the first 1904 navigation that left the newly launched 32-bit Chrome occupying the test port. The scene checks remain separate.
