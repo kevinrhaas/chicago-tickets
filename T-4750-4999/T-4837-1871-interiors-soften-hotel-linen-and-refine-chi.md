@@ -1,7 +1,7 @@
 ---
 id: T-4837
 title: 1871 interiors — soften hotel linen and refine china, silverware and glass in the dining rooms
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-31
-closed: null
+closed: 2026-12-31
 pr: 3526
 claimed_by: 1871 interiors dining review 12/31/2026, 3:48:24 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-31T22:30:02Z
 claimed_run: null
 claimed_at: 2026-12-31T21:48:26.456Z
 decision: null
