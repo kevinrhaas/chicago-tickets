@@ -1,7 +1,7 @@
 ---
 id: T-4808
 title: iPhone jump from 1812 to 1835 River Settlement stops the page and restarts arrival after Depart
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,14 +9,14 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-31
-pr: 3523
-claimed_by: run 12/31/2026, 9:41:19 AM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-31T17:42:57Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-31T15:41:19.950Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -322,3 +322,14 @@ One session, Light Detail, UTC sampling bounds. App resumed 1933 on launch. Inte
 - Navigator → Other years → A Century of Progress → Depart 1835 for 1933 at 15:37:41.631. At 15:38:29.932 First view, 4.9 MB, elapsed 0:45. Black by 15:38:32.791. By 15:38:39.894, arrival again at 0.9 MB, elapsed 0:07. No further phone input until after recovery. Banner “Page stopped. Last record 44.7 s into the visit.” buildings (42.3 s before), ground (41.1 s), flora (17.4 s), interaction (17.3 s). Last read 1 draw, 12k triangles, 138 textures, 68 geometries, 129 programs, 430×874 at 1x. Home by 15:39:22.137 (within 101 s of Depart), confirmed A Century of Progress · summer 1933 and correct rail. Banner persisted until dismissed.
 
 The banner ages are recorded visit times. Cause, input delivery, network and cache state unestablished. Both destinations recovered. #3521 reduced upload bursts in desktop tests but did not prevent these reports. Recheck both jumps for uninterrupted arrival.
+
+## Reopened after #3523 · iPhone Mirroring 2026-12-31 · fead1207d and 233b578c2
+
+One iPhone 15 Pro Max Mirroring session, Ready / Light Detail. All times UTC, measured at the Mac in sampled frames. Each banner gives the age of the last record within the interrupted visit, separately from wall time since Depart or Play Here. No intentional refresh and no tester input between the initiating action and each recovery. Input delivery, network, cache state and cause unestablished.
+
+- dev@fead1207d (11:42 AM CT). Picker → 1812 Fort Dearborn → Play Here at 17:53:47.270. Home by 17:54:16.954, then rendered exterior in Free roam. No observed restart.
+- Free roam → Navigator → Other years → 1835 → Depart 1812 for 1835 at 17:54:40.818. At 17:55:15.470 Streets, 8.4 MB, elapsed 0:32. Dark at 17:55:23.569. Back to Terrain, 6.0 MB, elapsed 0:07 at 17:55:31.671. Banner “Page stopped. Last record 38.8 s into the visit.” Terrain (32.0 s before), buildings (26.7 s), ground (18.0 s), flora (1.4 s). Last read 3 draws, 38k triangles, 163 textures, 141 geometries, 28 programs, 300×150 at 1x, build fead1207d. Home by 17:56:17.397, within 97 s of Depart. Dismissed the persistent banner. Verified 1835 rail and exterior.
+- Navigator → Other years → A Century of Progress → Depart 1835 for 1933 at 17:56:55.906. Streets at 17:57:13.638, 5.7 MB, elapsed 0:15. At 17:57:22.755 the timer had reset to 0:05 with 0.9 MB, Buildings. Banner “Page stopped. Last record 16.1 s into the visit.” Scene 0/3 (15.2 s before), terrain (13.9 s), buildings (11.7 s), ground (9.2 s). Last read 1 draw, 38k triangles, 77 textures, 37 geometries, 17 programs, 300×150 at 1x, build fead1207d. Home by 17:58:03.428, within 68 s of Depart. Dismissed the persistent banner and confirmed the summer 1933 title and rendered Sky Ride exterior.
+- Separate comparison. 1933 → Navigator → Other years → Recall → Return at 17:58:40.491. Observatory → 1835 River Settlement → Play Here at 17:58:50.761. Terrain at 17:58:59.652, 6.0 MB, elapsed 0:07. By 17:59:07.751 back to Scene, 1.8 MB, elapsed 0:03. Retry footer and banner dev@233b578c2 (11:45 AM CT). Banner “Page stopped. Last record 9.6 s into the visit.” Scene 0/765 (8.7 s before), scene 412/765 (5.7 s), terrain (3.6 s), buildings (615 ms). Last read 1 draw, 12 triangles, 2 textures, 14 geometries, 9 programs, 300×150 at 1x. Home showed Chicago, summer 1835 by 18:00:00.955, within 71 s of Play Here. Banner persisted.
+
+All three interruptions recovered automatically. Returning to the picker did not reliably avoid a page stop. #3523 was present on both builds. The only source change between them folded the changelog. Locally verified release of the tracked CPU buffers and workers at pagehide in Chromium and WebKit. An aborted jump and five consecutive transfers succeeded in desktop WebKit. The six-year dry run passed at 233b578c2. These do not establish the device cause. Next compare an OS termination or WebKit diagnostic at the recorded UTC times before attributing the stops to any particular layer.

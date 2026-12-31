@@ -128,3 +128,5 @@
 2026-12-31 — Owner requested reopening remaining iPhone issues with T-4808 first. Restored T-4808 and T-4809 after the f7fd99470 retest, keeping all existing rows in order.
 
 2026-12-31 — Restored T-4808 at its prior priority per owner after both direct jumps again reported page stops on c78d1059f.
+
+2026-12-31 — Restored T-4808 at its prior priority per owner after the #3523 iPhone retest reported page stops on direct jumps and picker entry.
