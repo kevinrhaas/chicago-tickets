@@ -1,7 +1,7 @@
 ---
 id: T-4832
 title: Record the deployed build for each visit in the Windows 32-bit release check
-state: claimed
+state: review
 epic: META
 requested_by: steward
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-30
 closed: null
-pr: null
+pr: 3513
 claimed_by: Codex Windows QA
 blocked_on: null
 needs_bake: false
@@ -28,3 +28,7 @@ The live Windows batch that started 30 December at 18:02 CT showed dev@2f7ecf572
 ## Acceptance
 
 Capture the build shown by the page on each visit, including early failures whenever observable. Leave missing stamps explicitly unknown. Do not infer the revision from a branch lookup or another visit. Make distinct observed builds visible in the report. Preserve the existing readiness, memory and failure criteria, and test stamped and unstamped pages plus consecutive visits.
+
+## In review
+
+[PR #3513](https://github.com/kevinrhaas/chicago/pull/3513) records the top-level document's stamp for each visit and warns about distinct builds. All 10 checker tests passed locally, including the mixed-build regression.
