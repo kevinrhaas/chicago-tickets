@@ -28,6 +28,8 @@
 # Owner, 2026-11-05 re-rank: dev's red content-build smoke and the phone's shadow-caster cut, moved up from 8b's foot and band 7.
 # Owner, 2026-12-11 (thread "Cut low-end PC memory and 1871 load time": "Yes"): T-4107, T-4009, T-4010 up from the queue's foot, T-4107 first; the 1871 low-end load time and freezes folded into T-4107.
 T-4821 — iPhone — 2026 Jump Stalled for 1933, 1812, 1871, 1904 and 1835 across multiple dev builds
+T-4808 — iPhone jump from 1812 to 1835 River Settlement stops the page and restarts arrival after Depart
+T-4807 — 1812 Fort Dearborn on iPhone takes about 129 seconds to open after Play Here and shows a misleading ETA
 T-4809 — 1835 People search on iPhone leaves the viewport enlarged and rightmost rail controls clipped after keyboard dismissal
 T-4826 — iPhone 1835 to 1893 arrival stalls with Importing a module script failed in Details
 T-4816 — 1933 Confidence on iPhone — By grade stayed visible after X-ray and Normal taps at Hall of Science

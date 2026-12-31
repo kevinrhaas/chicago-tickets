@@ -1,7 +1,7 @@
 ---
 id: T-4807
 title: 1812 Fort Dearborn on iPhone takes about 129 seconds to open after Play Here and shows a misleading ETA
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,14 +9,14 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-30
-pr: 3512
-claimed_by: steward 12/30/2026, 3:01:07 PM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-31T01:24:22Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-30T21:01:08.047Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -102,3 +102,9 @@ See T-4808 for the copied record.
 ## Local candidate checks · December 30, 2026 · awaiting full gate
 
 Candidate shares a bounded link queue across layers during First View and skips empty compilation waits. Paired local Chromium Light touch tests at 430 × 874 with ANGLE Metal, final preparation loop in ms (baseline → candidate): 1812 691 → 410 and reverse order 577 → 439, 1871 3495 → 1384, 1933 1818 → 1584. Same final shader key sets (69, 134 and 131). Full ready times varied in both directions (ms): 1812 6519 → 7293 and 6718 → 6222, 1871 15717 → 15285, 1933 7778 → 8192. No page errors. These isolated improvements do not establish an end-to-end speedup or explain the phone wait. Retest all three years on the physical phone.
+
+## Reopened 2026-12-31 after PR #3512
+
+iPhone Mirroring · dev@8a2006c7f · Dec 30, 2026 7:47 PM CT. Timings are bounds through Mirroring. Network quality, cache state, delivery and cause unknown.
+
+After a device restart, the picker recommended cloud play. Selected 1812 Fort Dearborn → Play Here (Light Detail) at 02:10:13.311 UTC. Arrival read Apple GPU, four cores and 79 Good. Download read 15.3 MB at Buildings from 02:10:35 to 02:11:05. It showed 22.1 MB / First View from 02:12:01 to 02:12:49. The last two samples showed elapsed 2:21. Transition visible by 02:13:00 and Home with the correct Fort Dearborn title by 02:13:10.180, about 177 seconds after Play Here. No observed restart or speculative ETA during this load. The wait persists on a build including #3512. This uncontrolled observation cannot establish improvement or regression. The first subsequent jump separately retried (T-4808).

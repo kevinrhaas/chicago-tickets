@@ -1,7 +1,7 @@
 ---
 id: T-4808
 title: iPhone jump from 1812 to 1835 River Settlement stops the page and restarts arrival after Depart
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,17 +9,17 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-30
-pr: 3507
-claimed_by: steward 12/30/2026, 3:01:04 PM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-31T00:07:59Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-30T21:01:05.026Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4808,T-4827
+group: null
 ---
 
 ## Environment
@@ -281,3 +281,15 @@ Returned from 1904 via All Destinations. Ready / Light Detail. Play Here at 20:3
 ## Local candidate checks · December 30, 2026 · awaiting full gate
 
 Local Chromium at 430 × 874 confirmed one way two graphics contexts can overlap. On the #3506 staged 1812 → 1835 jump with the back-forward cache enabled and navigator.xr unavailable, the original page reported persisted=true with a live 430 px WebGL drawing buffer on pagehide and Back. The candidate retires that renderer only on a confirmed transfer when memory saving is on, including returning to the Observatory. The corresponding departure reported a lost context with zero buffer width, and Back rebuilt 1812 from its address with a live renderer. The cached desktop comparison resumed its original context. An uncached touch run also returned to a usable scene. This is a mitigation for a demonstrated browser behavior. The cause of the iPhone stops remains unknown. Physical retest required on a deployed candidate, including ordinary jumps, picker entry, Back, cancellation and repeated arrivals.
+
+## Reopened 2026-12-31 after PR #3507
+
+iPhone Mirroring · dev@8a2006c7f · Dec 30, 2026 7:47 PM CT. Timings are bounds through Mirroring. Network quality, cache state, delivery and cause unknown.
+
+After a device restart, the picker recommended cloud play. Selected local Light Detail. First 1812 rendered without an observed stop (T-4807). Started Fort Dearborn, Building by Building, ended at the first stop, returned to town and expanded Navigator → Home → Other years → Chicago 1835. Confirmed “Depart 1812 for 1835?” at 02:14:21.319 UTC. At 02:14:49.570 the loader showed 7.6 MB / Buildings. It reached 7.9 MB / Streets and 1885 at 02:15:14.462, went black by 02:15:19.789 (~58 s from Depart), then showed a fresh 6.0 MB / Terrain and elapsed 0:11 at 02:15:32.911. No intervening phone input. The banner reported “Page stopped. Last record 53.0 s into the visit.” Its 53 seconds is the recorded visit interval. Ground was the last logged phase, with no proof of cause. Copied details during automatic retry at 02:16:04.522. The requested 1835 scene rendered by 02:17:14.664 (~173 s after Depart), with 1835 on the rail and Navigator, banner still present. No deliberate reload. This build contains #3507. The new T-4821 follow-up was still local.
+
+Copied diagnostic
+
+```json
+{"page":"myaxkpby-1zo1","year":"1835","build":"DEV PREVIEW · dev@8a2006c7f · Dec 30, 2026, 7:47 PM CT","start":1798683264574,"ended":null,"last":{"t":53039,"calls":2,"draws":2,"tris":2940,"geo":100,"tex":149,"progs":26,"geoMB":null,"texMB":null,"w":300,"h":150,"ratio":1,"heap":null,"at":null},"entries":[{"t":1,"k":"boot","to":"light@1","q":"?moment=1&year=1835&e=1112&n=180&bearing=45&pitch=0&season=summer&hour=15%3A00&v"},{"t":2213,"k":"phase","to":"scene"},{"t":2235,"k":"graphics","to":"light@1"},{"t":2249,"k":"flat","to":"first"},{"t":2731,"k":"scene","to":"0/765"},{"t":5797,"k":"scene","to":"400/765"},{"t":8413,"k":"phase","to":"terrain"},{"t":16276,"k":"phase","to":"buildings"},{"t":32956,"k":"phase","to":"ground"}]}
+```
