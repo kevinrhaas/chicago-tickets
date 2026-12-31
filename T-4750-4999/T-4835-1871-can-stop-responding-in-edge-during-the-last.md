@@ -1,0 +1,34 @@
+---
+id: T-4835
+title: 1871 can stop responding in Edge during the last uploads when Windows is paging
+state: open
+epic: META
+requested_by: steward
+seen: true
+effort: M
+legacy_id: null
+parent: null
+opened: 2026-12-31
+closed: null
+pr: null
+claimed_by: null
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: null
+decision: null
+decision_answer: null
+---
+
+## Reproduction
+
+Follow-up to [T-4834](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-4750-4999/T-4834-1871-stays-in-arrival-past-ten-minutes-in-64-bit.md). On the Vostro 3681 (8 GB, Intel UHD 630, USB hard disk), 64-bit Edge 159.0.4402.78, start after the disk settles. Clear cache and site data before each visit. Run 1904 then 1871 with the default settings on the published dev preview.
+
+- dev@007826cbd, 1904 passed at 316 s. 1871 was in arrival at 601 s with 136 programs, 1,076 geometries and 1,057 textures at the end of the trace. Ground took 137 s. The previous code had reached only 49 programs on the same test. The PR candidate pair had passed at 234/460 s.
+- dev@0ce3c2da4, 1904 passed at 330 s. 1871 stopped responding with the last page answer at 548 s, ground 188 s and 200 shaders released. The last frame samples show 136 programs and an increase from 516 to 952 geometries, followed by 46.7 s of silence before the checker failed the visit. No reported errors or crashes. Peak private renderer 1,752 MB. The system disk was saturated at the end. The test began with 99–100% idle and at least 2,456 MB available. Win32 showed similar symptoms on T-4831.
+- dev@5e20100be, a separate 1871-only linkwidth=4 diagnostic missed the deadline. Do not change the default based on that trial.
+
+## Acceptance
+
+Identify the last blocking work before the first world draw under paging. Keep the current content, user settings and deadlines. Verify the cold Edge pair on the same PC with unmodified preview scripts and the same build for both visits. Record timing, disk and memory pressure, verify 30 s of the correct world with live WebGL and no errors, and repeat the Win32 release sequence.
