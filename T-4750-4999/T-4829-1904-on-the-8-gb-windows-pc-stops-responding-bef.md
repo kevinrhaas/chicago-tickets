@@ -30,3 +30,9 @@ All three 1904 cold loads missed two consecutive 20-second readiness probes. Non
 ## Acceptance
 
 Identify the stall or environmental trigger with a phase trace. Recheck three cold loads on the same 32-bit PC under the existing limits and document any remaining failures. Require scene 1904, world entry for 30 seconds, valid WebGL, renderer memory readings, 32-bit routing and no page errors.
+
+## Physical Win32 retest, 30 December at 18:02 CT
+
+Resumed on the same Vostro after six readings spanning 29 seconds showed 85–99% disk idle, queue 0 and 2,263–2,279 MB available. No checkout ran alongside the visits. Live banner dev@2f7ecf572, Chrome for Testing Win32 159.0.8154.112. The merged checker waited for a sampler reading before any scene visit. Disk activity peaked again even on the blank browser.
+
+Cold load 1 passed at 271 s to ready. The scene finished at 40.7 s, terrain at 65.6, buildings at 141.5, ground at 203.4 and interaction at 270.5. The page read 32-bit with 1,120 MB script allowance, weak profile and low memory enabled. Correct 1904 world held for the check with WebGL intact. Virtual/private peaks 3,215/1,518 MB. A short CPU profile overlapped the welcome transition on this visit. This is the first pass, with two cold repeats still to check.
