@@ -1,7 +1,7 @@
 ---
 id: T-4808
 title: iPhone jump from 1812 to 1835 River Settlement stops the page and restarts arrival after Depart
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,14 +9,14 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-31
-pr: 3516
-claimed_by: run 12/30/2026, 8:18:31 PM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-31T06:15:58Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-31T02:18:31.912Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -302,3 +302,14 @@ Copied the banner at 02:21:02.381. The automatic retry showed 6.8 MB / First Vie
 ```json
 {"page":"myaxrues-l96y","year":"1933","build":"DEV PREVIEW · dev@8a2006c7f · Dec 30, 2026, 7:47 PM CT","start":1798683597748,"ended":null,"last":{"t":39175,"calls":8,"draws":8,"tris":158805,"geo":37,"tex":77,"progs":17,"geoMB":null,"texMB":null,"w":300,"h":150,"ratio":1,"heap":null,"at":null},"entries":[{"t":1,"k":"boot","to":"light@1","q":"?moment=1&year=1933&e=1112&n=180&bearing=45&pitch=0&season=summer&hour=15%3A00&v"},{"t":2214,"k":"phase","to":"scene"},{"t":2241,"k":"graphics","to":"light@1"},{"t":2260,"k":"flat","to":"first"},{"t":2393,"k":"scene","to":"0/3"},{"t":3419,"k":"phase","to":"terrain"},{"t":6299,"k":"phase","to":"buildings"},{"t":22216,"k":"phase","to":"ground"}]}
 ```
+
+## Reopened 2026-12-31 after PR #3516
+
+iPhone 15 Pro Max via Mirroring · dev@f7fd99470 · Dec 31, 2026 2:17 AM CT · Ready / Light Detail. One session. Timings are sample bounds. Input delivery, network and cache conditions uncontrolled.
+
+Both jumps restarted on their own and eventually recovered into the requested scene. No intervening input from Depart to recovery. The banner times below are last records, distinct from elapsed time since Depart. Last phases differ and neither establishes cause.
+
+- From 1812 after People and Ask, Home → Other years → Chicago 1835. Depart at 08:40:09.714 UTC. 7.9 MB / Streets and elapsed 0:35 at 08:40:46.909. At 08:40:57.016 the loader was back to 5.7 MB / Terrain, elapsed 0:08. Banner reported “Page stopped. Last record 34.5 s into the visit.” It listed scene to=750/765 (26.7 s before), terrain (26.6 s), buildings (19.1 s), ground (6.7 s). Last read 2 draws, 3k triangles, 149 textures, 100 geometries, 24 programs, 300×150 at 1x. Rendered by 08:42:05.936 (about 116 s), 1835 Navigator confirmed, banner persisted until dismissed.
+- From the recovered 1835 scene, Home → Other years → A Century of Progress. Depart at 08:42:38.183 UTC. 14.7 MB / First View and elapsed 0:46 at 08:43:26.578. Transition at 08:43:37.690. By 08:43:48.798 the loader showed 1.7 MB / Streets and elapsed 0:10. Banner reported “Page stopped. Last record 55.6 s into the visit.” It listed ground (48.4 s before), flora (15.6 s), interaction (15.6 s), ready (0 ms). Last read 1 draw, 2 triangles, 81 textures, 37 geometries, 129 programs, 430×874 at 1x. Home by 08:44:28.613 (about 111 s), title confirmed summer 1933. Banner dismissed after arrival. Free roam rendered the Sky Ride exterior.
+
+Compare #3516 and the earlier automatic recoveries. Check both direct jumps for uninterrupted arrival. No permanent hang or intentional reload observed.

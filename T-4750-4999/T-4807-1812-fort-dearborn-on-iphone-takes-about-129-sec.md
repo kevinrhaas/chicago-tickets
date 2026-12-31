@@ -108,3 +108,9 @@ Candidate shares a bounded link queue across layers during First View and skips 
 iPhone Mirroring · dev@8a2006c7f · Dec 30, 2026 7:47 PM CT. Timings are bounds through Mirroring. Network quality, cache state, delivery and cause unknown.
 
 After a device restart, the picker recommended cloud play. Selected 1812 Fort Dearborn → Play Here (Light Detail) at 02:10:13.311 UTC. Arrival read Apple GPU, four cores and 79 Good. Download read 15.3 MB at Buildings from 02:10:35 to 02:11:05. It showed 22.1 MB / First View from 02:12:01 to 02:12:49. The last two samples showed elapsed 2:21. Transition visible by 02:13:00 and Home with the correct Fort Dearborn title by 02:13:10.180, about 177 seconds after Play Here. No observed restart or speculative ETA during this load. The wait persists on a build including #3512. This uncontrolled observation cannot establish improvement or regression. The first subsequent jump separately retried (T-4808).
+
+## Device check 2026-12-31 after PR #3517
+
+iPhone 15 Pro Max via Mirroring · dev@f7fd99470 · Dec 31, 2026 2:17 AM CT · Ready / Light Detail. One session. Timings are sample bounds. Input delivery, network and cache conditions uncontrolled.
+
+After Dev Chicago 4D relaunch, 1812 Fort Dearborn → Play Here at 08:31:38.949 UTC. Loader showed 3.9 MB Terrain, 11.1 MB Buildings, 14.6 MB Streets and 17.2 MB Trees. Home visible by 08:32:33.275 (within 55 s). Correct Fort Dearborn title and rendered exterior. No speculative ETA, page-stop banner or shader stall observed in this sample. Compare the earlier 177 s sample without inferring causation. Jumps tracked under T-4808.

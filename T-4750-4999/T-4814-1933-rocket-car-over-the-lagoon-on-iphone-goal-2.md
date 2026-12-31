@@ -107,3 +107,9 @@ Rocket Car Over the Lagoon Goal 1, 126 ft at SSE 150° by 02:28:31. Flag clear o
 From the Havoline Thermometer, Jaunts → Believe It or Not. The card said “Head south-west, then left in 467 ft” at 2150 ft to go. At SW 224° the arrow pointed forward. At SE 136° it pointed right and the flag cleared Interact. These bearings showed one turn cue (T-4825). Looking up at NNE 016° the yellow flag covered part of the upper-right compass at 02:34:05, then again after turning back and looking up at 02:34:38–42. No tap obstruction established. Ended at 0/6 and returned to 1933. T-4814 needs another adjustment.
 
 Expected the marker to stay clear of the compass and adjacent controls, including at a steep pitch. Recheck the original Goal 2 inspector too.
+
+## Device check 2026-12-31 after PR #3518
+
+iPhone 15 Pro Max via Mirroring · dev@f7fd99470 · Dec 31, 2026 2:17 AM CT · Ready / Light Detail. One session. Timings are sample bounds. Input delivery, network and cache conditions uncontrolled.
+
+1933 → Go To → Havoline Thermometer → Jaunts → Believe It or Not goal 1. At NNE 016° looking up, the goal flag cleared the compass and location label twice. At 047° and 111° the flag cleared Interact. At SE 136° Interact was clear but the flag was not visible in the sampled region. Ended the test trek at 0/6. No new Rocket Car Goal 2 sample.

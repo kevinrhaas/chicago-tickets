@@ -85,3 +85,9 @@ iPhone Mirroring · dev@a0a7a2985 · Dec 30, 2026 1:36 PM CT. System Check Ready
 ## 1933 near Havoline Thermometer · 2026-12-31 UTC
 
 iPhone Mirroring, dev@8a2006c7f, local Light Detail after a device restart. Free roam after ending Believe It or Not at 0/6. Compact Confidence → By grade at 02:36:59.588 (selected and dither visible by 02:37:00.767) → Normal 02:37:03.790 (selected and natural color by :04.727) → X-ray :07.397 (selected by :08.666 and still selected :12.919). Tried Normal at :15.622 and Go To at :16.691. X-ray stayed selected with a spinner through :51.409. Without further input, Go To was open and CONF absent by :57.653, ~42 seconds after the Normal attempt. Reopened Confidence 02:38:02.870 and confirmed Normal by :04.155. No observed page stop or interruption. Selection does not establish the full X-ray effect. Input timing and delivery, device, app and Mirroring contributions remain unknown.
+
+## Device check 2026-12-31 after PR #3518
+
+iPhone 15 Pro Max via Mirroring · dev@f7fd99470 · Dec 31, 2026 2:17 AM CT · Ready / Light Detail. One session. Timings are sample bounds. Input delivery, network and cache conditions uncontrolled.
+
+After the recovered 1933 arrival in T-4808, at Sky Ride, selected By grade, Normal, X-ray at 08:45:05.720 UTC, then Normal at 08:45:16.457. Visible tint and translucency corresponded to their selected modes. Normal was selected by 08:45:17.474. Go To tapped 08:45:17.478 and visible by 08:45:21.409. No prolonged spinner or restart seen in this sequence.
