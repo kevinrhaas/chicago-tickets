@@ -1,7 +1,7 @@
 ---
 id: T-4834
 title: 1871 stays in arrival past ten minutes in 64-bit Edge after 1904
-state: open
+state: claimed
 epic: META
 requested_by: steward
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-30
 closed: null
 pr: null
-claimed_by: null
+claimed_by: steward/t4834-edge-arrival
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-31T03:43:16.620Z
 decision: null
 decision_answer: null
 ---
