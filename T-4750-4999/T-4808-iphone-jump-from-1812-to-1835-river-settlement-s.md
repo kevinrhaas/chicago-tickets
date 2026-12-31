@@ -292,3 +292,13 @@ Copied diagnostic
 ```json
 {"page":"myaxkpby-1zo1","year":"1835","build":"DEV PREVIEW · dev@8a2006c7f · Dec 30, 2026, 7:47 PM CT","start":1798683264574,"ended":null,"last":{"t":53039,"calls":2,"draws":2,"tris":2940,"geo":100,"tex":149,"progs":26,"geoMB":null,"texMB":null,"w":300,"h":150,"ratio":1,"heap":null,"at":null},"entries":[{"t":1,"k":"boot","to":"light@1","q":"?moment=1&year=1835&e=1112&n=180&bearing=45&pitch=0&season=summer&hour=15%3A00&v"},{"t":2213,"k":"phase","to":"scene"},{"t":2235,"k":"graphics","to":"light@1"},{"t":2249,"k":"flat","to":"first"},{"t":2731,"k":"scene","to":"0/765"},{"t":5797,"k":"scene","to":"400/765"},{"t":8413,"k":"phase","to":"terrain"},{"t":16276,"k":"phase","to":"buildings"},{"t":32956,"k":"phase","to":"ground"}]}
 ```
+
+## 1835 to 1933 after the phone restart · 2026-12-31 UTC
+
+Same iPhone Mirroring dev@8a2006c7f, local Light Detail. From the recovered 1835 scene selected Other years → A Century of Progress. Confirmed Depart at 02:19:53.343. At 02:20:36.626 the readout showed 7.1 MB / Streets and elapsed 0:40. By 02:20:47.743 it was preparing again and by 02:20:58.880 showed 2.9 MB / Streets, elapsed 0:17 and the page-stop banner. No intervening input. The last copied sample was 39.175 seconds into that visit. Last logged phase Ground, different counters from the 1835 sample. No inference of a common cause.
+
+Copied the banner at 02:21:02.381. The automatic retry showed 6.8 MB / First View and year 1934 from 02:21:53 to 02:24:39, with elapsed 3:26 unchanged in the final samples. By 02:24:44.174 the scene and Home controls appeared (about 291 s after Depart). The title confirmed A Century of Progress, summer 1933. Banner persisted until dismissed. No hang established. Network, caching, delivery and Mirroring latency unknown.
+
+```json
+{"page":"myaxrues-l96y","year":"1933","build":"DEV PREVIEW · dev@8a2006c7f · Dec 30, 2026, 7:47 PM CT","start":1798683597748,"ended":null,"last":{"t":39175,"calls":8,"draws":8,"tris":158805,"geo":37,"tex":77,"progs":17,"geoMB":null,"texMB":null,"w":300,"h":150,"ratio":1,"heap":null,"at":null},"entries":[{"t":1,"k":"boot","to":"light@1","q":"?moment=1&year=1933&e=1112&n=180&bearing=45&pitch=0&season=summer&hour=15%3A00&v"},{"t":2214,"k":"phase","to":"scene"},{"t":2241,"k":"graphics","to":"light@1"},{"t":2260,"k":"flat","to":"first"},{"t":2393,"k":"scene","to":"0/3"},{"t":3419,"k":"phase","to":"terrain"},{"t":6299,"k":"phase","to":"buildings"},{"t":22216,"k":"phase","to":"ground"}]}
+```
