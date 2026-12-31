@@ -1,7 +1,7 @@
 ---
 id: T-4832
 title: Record the deployed build for each visit in the Windows 32-bit release check
-state: review
+state: done
 epic: META
 requested_by: steward
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-30
-closed: null
+closed: 2026-12-30
 pr: 3513
 claimed_by: Codex Windows QA
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-31T00:54:58Z
 claimed_run: null
 claimed_at: 2026-12-31T00:19:59.948Z
 decision: null
