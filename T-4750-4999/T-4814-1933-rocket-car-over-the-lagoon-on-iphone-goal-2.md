@@ -1,7 +1,7 @@
 ---
 id: T-4814
 title: 1933 Rocket Car Over the Lagoon on iPhone — Goal 2 card obscures World a Million Years Ago inspector text
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,17 +9,17 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-30
-pr: 3511
-claimed_by: steward 12/30/2026, 3:01:10 PM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-31T00:47:40Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-30T21:01:11.023Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4814,T-4825,T-4815
+group: null
 ---
 
 ## Environment
@@ -95,3 +95,15 @@ iPhone Mirroring · dev@a0a7a2985 · Dec 30, 2026 1:36 PM CT. System Check Ready
 ## Local candidate checks · December 30, 2026 · awaiting full gate
 
 Reproduced overlap at the right edge with both Interact and the stacked controls in a local browser. The candidate places the marker clear of the measured control stack. At 430 × 874 in the 1933 scene at 137°, the right marker cleared Interact by 7 px. The left marker stayed on the opposite edge. Compact card checks passed at 320, 390 and 430 px and the desktop width. Repeat on the iPhone for Rocket Car, especially Goal 2, before release.
+
+## Reopened 2026-12-30 after PR #3511
+
+iPhone Mirroring · dev@8a2006c7f · local Light Detail after restarting the phone. Single session. Input delivery, network and cache conditions unverified.
+
+Rocket Car Over the Lagoon Goal 1, 126 ft at SSE 150° by 02:28:31. Flag clear of Interact, direction “Head west” on the card. Nearby hid the card and closing it restored the card. Inspector and Logbook were clear. Facing W 274°, keyboard and joystick attempts left the readout at 126 ft. Input delivery uncertain. Go To opened Havoline Thermometer, with the view pointing up at the sign and Goal 1 still 135 ft away. Ended deliberately at 0/3. Goal 2 and route completion untested here.
+
+## Believe It or Not · Goal 1 · 02:33:54–02:34:51 UTC
+
+From the Havoline Thermometer, Jaunts → Believe It or Not. The card said “Head south-west, then left in 467 ft” at 2150 ft to go. At SW 224° the arrow pointed forward. At SE 136° it pointed right and the flag cleared Interact. These bearings showed one turn cue (T-4825). Looking up at NNE 016° the yellow flag covered part of the upper-right compass at 02:34:05, then again after turning back and looking up at 02:34:38–42. No tap obstruction established. Ended at 0/6 and returned to 1933. T-4814 needs another adjustment.
+
+Expected the marker to stay clear of the compass and adjacent controls, including at a steep pitch. Recheck the original Goal 2 inspector too.

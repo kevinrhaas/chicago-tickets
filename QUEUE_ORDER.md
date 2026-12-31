@@ -122,3 +122,5 @@
 2026-12-31 — Restored T-4821 after the owner-requested iPhone retest on dev@b49c218d0. Retained existing relative order.
 
 2026-12-31 — Restored T-4808, T-4807 after the owner-requested iPhone retest on dev@8a2006c7f. Retained existing relative order.
+
+2026-12-30 — Owner requested reopening the remaining iPhone issues, prioritizing T-4808 then T-4807. Restored T-4814 after the compass overlap on dev@8a2006c7f. Existing rows keep their order.

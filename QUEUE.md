@@ -33,6 +33,7 @@ T-4807 — 1812 Fort Dearborn on iPhone takes about 129 seconds to open after Pl
 T-4809 — 1835 People search on iPhone leaves the viewport enlarged and rightmost rail controls clipped after keyboard dismissal
 T-4826 — iPhone 1835 to 1893 arrival stalls with Importing a module script failed in Details
 T-4816 — 1933 Confidence on iPhone — By grade stayed visible after X-ray and Normal taps at Hall of Science
+T-4814 — 1933 Rocket Car Over the Lagoon on iPhone — Goal 2 card obscures World a Million Years Ago inspector text
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 # Owner, 2026-12-12 (thread "List unfinished leftovers from past work": "file all these tickets ... put them in queue and start working them in parallel"): T-4163, T-4164, the speed and memory leftovers.
 T-4829 — 1904 on the 8 GB Windows PC stops responding before arrival in 32-bit Chrome
