@@ -46,3 +46,14 @@ The two scripts from PR #3520 over dev@f7fd99470 passed 1904 at Balanced in 416 
 The #3520 automatic selection did not pass the physical acceptance checks. With both proposed scripts over dev@f7fd99470 and no saved preference, Edge 1904 passed at Balanced in 416 s. In 1871 the scene phase began at 159 s and the visitor was still in arrival at 601 s. 65/69 disk samples showed zero idle. A separate 1871 visit after the disk settled began the scene in 13.9 s and got as far as shader priming, then stopped answering after 568 s. Peak renderer private memory was 1,385 MB. No crash or page error. There was no post-entry read to verify the actual tier. Do not count the earlier forced Light trials as default passes.
 
 The first profile check passed and all 25 local device checks passed. The full gate and renderer workflow still need to run on a candidate that passes both physical checks. A second pre-existing Edge session was using about 2 GB on the 8 GB PC by the end of the runs. It was left open. Recheck with more memory available and trace the first world draw if it still stalls. Preserve the visitor's saved settings and the 600 s limit.
+
+## Physical validation on 31 December 2026
+
+The owner requested that the separate Edge session be closed. After it exited, available memory rose from 1.5 to 4 GB on this Vostro. Edge and Chrome ran separately after five quiet readings with a zero disk queue. The test served the exact two PR JavaScript blobs at 37cf07398 over the unmodified remainder of dev@f7fd99470, with cold site data per visit and no saved settings. All seven visits selected Balanced in 1904 and Light in 1871, entered at spawn, and returned the correct world with live WebGL and no errors after 30 seconds.
+
+| Browser | Result | 1904 ready (s) | 1871 ready (s) | Maximum private renderer MB |
+| --- | --- | --- | --- | --- |
+| Chrome 159.0.8154.112 Win32 | 5/5 | 196, 180, 179 | 349, 340 | 1,584 |
+| Edge 159.0.4402.78 x64 | 2/2 | 180 | 577 | 1,811 |
+
+Win32 stayed at one job worker and one transcoder with a peak virtual size of 2,966 MB. Edge used two of each in 1904 and one of each in 1871. Maximum intervals between frame samples were 6.7 and 8.5 seconds. Idle time was zero in 7/54 disk samples during Edge and 9/97 during Chrome. The longer 1871 Edge visit finished 23 seconds inside the unchanged limit. Earlier checks with a separate high-memory Edge session open failed during paging. The clean results cover the recovered PC, and cannot establish reliability under that heavier load.
