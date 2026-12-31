@@ -1,7 +1,7 @@
 ---
 id: T-4833
 title: 1871 on Win32 Chrome stops answering after world entry on the 8 GB PC
-state: open
+state: claimed
 epic: META
 requested_by: steward
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-30
 closed: null
 pr: null
-claimed_by: null
+claimed_by: steward/t4833-1871-first-frame
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-31T01:11:18.180Z
 decision: null
 decision_answer: null
 ---
