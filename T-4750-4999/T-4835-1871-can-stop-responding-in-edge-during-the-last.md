@@ -36,3 +36,7 @@ Identify the last blocking work before the first world draw under paging. Keep t
 ## Comparison
 
 On dev@f7fd99470, selecting Light for 1871 in an isolated test profile gave 421 s in Win32 Chrome (1,471 MB peak private) and 537 s in Edge x64 (1,443 MB peak private). The paired 1904 visit stayed at Balanced and passed in 382 s. Both 1871 readings were in the right world with WebGL intact 30 seconds after entry. On this machine Balanced stalled in the last uploads in both browsers. Try the existing Light setting automatically for the affected renderer and year when no detail preference is saved. Keep the actual content including people and transport, and verify the unmodified visits separately.
+
+## Automatic choice trial on 31 December
+
+The two scripts from PR #3520 over dev@f7fd99470 passed 1904 at Balanced in 416 s. The page reported ANGLE (Intel, Intel(R) UHD Graphics 630 (0x00009BC8) Direct3D11 vs_5_0 ps_5_0, D3D11). With no saved settings the 1871 visit started the scene phase at 158.9 s, took 148.2 s for ground and was still in interaction at 601 s. No crash. The last sample showed 249 geometries, 486 textures, 62 programs and 488 MB heap. Maximum sample gaps were 21.8 and 21.1 s. Five samples before launching were 96–99% idle with queue zero and 2,053–2,068 MB available. During the pair 65 of 69 disk readings had zero idle. No merge on this evidence.
