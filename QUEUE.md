@@ -43,6 +43,7 @@ T-4831 — 1871 on the 8 GB PC remains in arrival at the ten-minute Win32 releas
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4504 — People review: check eleven merged people changes by eye and on devices
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
+T-4832 — Record the deployed build for each visit in the Windows 32-bit release check
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
 # ---    existing in progress buildings in 1904"): Keith (1808), Glessner's sign-off, 1621-1625, 1637, then 1801, 1812 and 1811,
