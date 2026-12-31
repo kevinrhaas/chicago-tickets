@@ -1,7 +1,7 @@
 ---
 id: T-4816
 title: 1933 Confidence on iPhone — By grade stayed visible after X-ray and Normal taps at Hall of Science
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2026-12-29
 closed: null
 pr: null
-claimed_by: null
+claimed_by: steward 12/30/2026, 8:38:33 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-31T02:38:34.505Z
 decision: null
 decision_answer: null
-group: null
 ---
 
 ## Environment
