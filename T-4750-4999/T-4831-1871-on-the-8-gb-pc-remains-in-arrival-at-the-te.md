@@ -1,7 +1,7 @@
 ---
 id: T-4831
 title: 1871 on the 8 GB PC remains in arrival at the ten-minute Win32 release limit
-state: claimed
+state: review
 epic: META
 requested_by: steward
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-30
 closed: null
-pr: null
+pr: 3522
 claimed_by: run 12/31/2026, 6:28:54 AM CT
 blocked_on: null
 needs_bake: false
