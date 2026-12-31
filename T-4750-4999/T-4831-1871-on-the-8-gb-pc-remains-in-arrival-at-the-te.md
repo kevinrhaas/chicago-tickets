@@ -70,3 +70,7 @@ Win32 Chrome 159.0.8154.112, Vostro 3681, 8 GB, UHD 630, plain dev@8a2006c7f on 
 ## Win32 Chrome on 31 December, after #3519
 
 The 8 GB Vostro ran the stock 1904x3,1871x2 sequence in Win32 Chrome 159.0.8154.112 from dev@0ce3c2da4. Five baseline samples were 98–100% idle with queue 0 and at least 2,610 MB available. 1904 passed in 302/253/225 s. Both 1871 visits lost responsiveness in arrival before the checker saw ready. Neither crashed or logged a page error. Last responses were at 509 and 569 seconds, with 200 and 220 released shaders and priming still false. Ground took 156.3 and 191.7 s. Peak renderer virtual/private MB were 3011/1811 and 2939/1750. At 07:17:35 UTC the PC had just 172 MB available and the disk had 0% idle with queue 11. T-4834 made no change in 32-bit pacing. The post-entry test from T-4833 was never reached for 1871.
+
+## Further checks on 31 December
+
+The second stock Win32 batch was also 3/5 and crossed two preview changes. 1904 passed at 276/236/233 s on 5e20100be. The 1871 visits on c2789b259 and f7fd99470 both stopped responding before entry, with the last answers at 530 s (216 and 194 released shaders). No page errors or crashes. Private peaks 1,872 and 1,753 MB. Windows had just 145 MB available in one sample. A separate 1871 run using the existing Light setting on f7fd99470 passed at 421 s and returned the correct world with live WebGL, 1,471 MB private, one job worker, one texture worker and the 96 MB transcoder limit. This is a diagnostic only. See T-4835 for the 64-bit Edge counterpart and proposed automatic setting.
