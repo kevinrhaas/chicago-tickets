@@ -1,7 +1,7 @@
 ---
 id: T-4826
 title: iPhone 1835 to 1893 arrival stalls with Importing a module script failed in Details
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-30
-closed: null
+closed: 2026-12-31
 pr: 3518
 claimed_by: steward 12/30/2026, 8:39:39 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-31T08:10:34Z
 claimed_run: null
 claimed_at: 2026-12-31T02:39:40.403Z
 decision: null
