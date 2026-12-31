@@ -1,7 +1,7 @@
 ---
 id: T-4833
 title: 1871 on Win32 Chrome stops answering after world entry on the 8 GB PC
-state: claimed
+state: review
 epic: META
 requested_by: steward
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-30
 closed: null
-pr: null
+pr: 3514
 claimed_by: steward/t4833-1871-first-frame
 blocked_on: null
 needs_bake: false
@@ -40,3 +40,7 @@ A fresh Chrome process ran --runs 1871 after five consecutive disk readings of 9
 A passive listener recorded the page's existing localStorage frame samples, using last.t on the page clock. Samples jumped from 423,758 to 499,668 ms (75.91 s across arrival), then to 518,708 ms (19.04 s). Another gap was 13.924 s from 528,962 to 542,886 ms. The page later reduced its drawing ratio from 1 to 0.67, and samples at 561–580 s showed 801–989 calls. Slow sampling is visible even on a passing visit. These gaps do not measure the duration of a single renderer operation.
 
 The last ten disk readings again showed 0% idle, queue up to 21, with 289 MB available at 01:03:15 UTC. Both outcomes occurred under pressure. The stall is intermittent and its cause is still unknown. Keep the 20 s response check intact.
+
+## Candidate for hardware verification
+
+[PR #3514](https://github.com/kevinrhaas/chicago/pull/3514) selects the first 1871 view ahead of the first draw, limits each city upload to a 4 MiB target and shares the shadow preparation budget across static and skinned meshes. It distinguishes timeout from evaluation error at the same 20 s deadline. Physical acceptance is pending the dev deploy. Local checks passed for uploads, program preparation and the Windows checker.
