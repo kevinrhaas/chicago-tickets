@@ -1,7 +1,7 @@
 ---
 id: T-4821
 title: iPhone — 2026 Jump Stalled for 1933, 1812, 1871, 1904 and 1835 across multiple dev builds
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: null
+closed: 2026-12-30
 pr: 3515
 claimed_by: run 12/30/2026, 7:46:13 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-31T04:28:08Z
 claimed_run: null
 claimed_at: 2026-12-31T01:46:18.313Z
 decision: null
