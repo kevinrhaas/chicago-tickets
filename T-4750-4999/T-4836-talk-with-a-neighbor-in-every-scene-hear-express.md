@@ -16,7 +16,7 @@ blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: Era encounters
-claimed_at: 2026-12-31T21:41:02.127Z
+claimed_at: 2026-12-31T23:23:58.900Z
 decision: null
 decision_answer: null
 ---
@@ -34,3 +34,5 @@ Talk with a neighbor in every scene, hear expressive replies and exchange trek c
 ## Verification in progress · 2026-12-31
 
 The 12-speaker rehearsal covers 35 approved topics. Real Qwen3 and Piper turns, loopback-only playback and interrupted speech ran on Linux. An independent review found fair character aliases and pre-departure spoilers. Regression coverage added. Mac performance, hardware rendering and acting quality remain for local validation. See docs/VOICE-LAB.md in the app branch.
+
+Active verification continues. In the published 1904 walk John Glessner answered a question about his profession through the live model. The directory probe and turn returned successfully. Game sound was off for this check. The separate real voice panel streamed two timed sentences and passed interruption and close. The Linux gate passed parts 1 and 2 and is running part 3.
