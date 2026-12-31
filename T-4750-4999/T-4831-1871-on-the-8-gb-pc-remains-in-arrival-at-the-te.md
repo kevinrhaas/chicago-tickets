@@ -60,3 +60,9 @@ Second visit on 9c9a07445 reached ready at 421 s and entered the world. Both loa
 ## 30 December 2026, 19:27 CT diagnostic
 
 One instrumented visit on dev@da9b7ce42 with the proposed T-4833 main.js, upload-release.js and program-warm.js substituted locally via Playwright exhausted the ten-minute budget. The ground phase alone took 274.2 s (page time 88.5 to 362.7 s), before the new first-view staging code. The page was still responding at 601 s with 80 programs in the last frame sample, no page errors, priming false, and no opportunity to test post-entry behavior. Virtual/private peaks were 2,865/1,669 MB. Request interception can affect timing, so this is separate from the plain dev release checks. An earlier same-preview visit with Light explicitly selected and no script substitutions did pass at 426 s (2,702/1,432 MB).
+
+## Single-build physical release batch, 30 December 2026 CT
+
+1871 passed both consecutive cold visits in 478 and 466 s. Ground took 120.2 and 126.8 s. Interaction, which includes shader preparation and first draw, took 290.9 and 268.8 s. The sampled virtual/private renderer peaks were 3,191/1,899 and 3,031/1,855 MB. The slowest arrival was 122 s inside the 600 s limit.
+
+Win32 Chrome 159.0.8154.112, Vostro 3681, 8 GB, UHD 630, plain dev@8a2006c7f on all five cold visits. Every visit entered the correct scene, held the world 30 s, and reported WebGL intact and 32-bit routing with no errors. The complete batch was 5/5. [T-4833 acceptance and disk readings](https://github.com/kevinrhaas/chicago-tickets/commit/83f0c2d04a316aaf3804e8f4a6c0ca5fbfffc13c).
