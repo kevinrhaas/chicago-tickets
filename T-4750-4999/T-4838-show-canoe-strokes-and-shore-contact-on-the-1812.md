@@ -1,7 +1,7 @@
 ---
 id: T-4838
 title: Show canoe strokes and shore contact on the 1812 and 1835 river
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-31
-closed: null
+closed: 2026-12-31
 pr: 3525
 claimed_by: Water in motion 12/31/2026, 3:49:25 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-31T22:33:44Z
 claimed_run: null
 claimed_at: 2026-12-31T21:49:35.115Z
 decision: null
