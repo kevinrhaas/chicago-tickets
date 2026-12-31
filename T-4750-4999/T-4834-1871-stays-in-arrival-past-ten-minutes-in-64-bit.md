@@ -1,7 +1,7 @@
 ---
 id: T-4834
 title: 1871 stays in arrival past ten minutes in 64-bit Edge after 1904
-state: claimed
+state: review
 epic: META
 requested_by: steward
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-30
 closed: null
-pr: null
+pr: 3519
 claimed_by: steward/t4834-edge-arrival
 blocked_on: null
 needs_bake: false
@@ -40,3 +40,9 @@ On dev@8a2006c7f a fresh 1871 Edge visit after five disk samples at 86–99% idl
 A separate timing run after five more readings of 90–100% idle and queue zero watched past the cutoff and kept the failure verdict. Ready at 685.58 s, spawn entry acknowledged at 738.78 s, final evaluation requested at 768.79 s and returned at 782.62 s. The result was the correct 1871 world, Balanced, weak, 64-bit, WebGL live, two job workers and two transcoders, no errors and no crash. Private memory peaked at 2,117 MB across 365 samples. Ground took 180.9 s, interaction 434.6 s. The longest gap between c4d.blackbox.last.t samples was 55.27 s around arrival. These sample gaps are not direct measurements of main thread blocking. The disk returned to 0% idle under load.
 
 The same 64-bit build can reach the correct scene, but it was too slow to pass the ten-minute comparison in three attempts. Ground preparation alone does not explain the delay. Compare the time spent compiling the first view, uploading it and drawing the first frame. Separate wall-clock delay under paging from actual work before changing shader concurrency or visitor settings.
+
+## Trials on the Vostro
+
+[PR #3519](https://github.com/kevinrhaas/chicago/pull/3519) uses one job worker and one texture worker with paced uploads and shadow work in 1871 on weak 64-bit desktops. No forced settings. Win32 keeps its existing behavior.
+
+The dev@8a2006c7f serial shader diagnostic spent 459 s preparing first-view programs and became unresponsive. Preparing only the opening view reached ready in 634 s but did not enter. Neither change is in the PR. With paced work on the same base, the 64-bit Edge 159 trial reached ready in 561 s, entered 63 s later and returned the live 1871 world after 30 s. Balanced detail, one worker each, 1,823 MB peak renderer private memory. The local program tests passed 104 checks. The paired check and final preview checks remain separate.
