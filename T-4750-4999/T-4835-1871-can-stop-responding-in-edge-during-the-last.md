@@ -1,7 +1,7 @@
 ---
 id: T-4835
 title: 1871 can stop responding in Edge during the last uploads when Windows is paging
-state: open
+state: claimed
 epic: META
 requested_by: steward
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-31
 closed: null
 pr: null
-claimed_by: null
+claimed_by: steward/t4835-1871-uhd-arrival
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-31T09:35:56.624Z
 decision: null
 decision_answer: null
 ---
@@ -32,3 +32,7 @@ Follow-up to [T-4834](https://github.com/kevinrhaas/chicago-tickets/blob/main/T-
 ## Acceptance
 
 Identify the last blocking work before the first world draw under paging. Keep the current content, user settings and deadlines. Verify the cold Edge pair on the same PC with unmodified preview scripts and the same build for both visits. Record timing, disk and memory pressure, verify 30 s of the correct world with live WebGL and no errors, and repeat the Win32 release sequence.
+
+## Comparison
+
+On dev@f7fd99470, selecting Light for 1871 in an isolated test profile gave 421 s in Win32 Chrome (1,471 MB peak private) and 537 s in Edge x64 (1,443 MB peak private). The paired 1904 visit stayed at Balanced and passed in 382 s. Both 1871 readings were in the right world with WebGL intact 30 seconds after entry. On this machine Balanced stalled in the last uploads in both browsers. Try the existing Light setting automatically for the affected renderer and year when no detail preference is saved. Keep the actual content including people and transport, and verify the unmodified visits separately.
