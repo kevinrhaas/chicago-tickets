@@ -1,7 +1,7 @@
 ---
 id: T-4829
 title: 1904 on the 8 GB Windows PC stops responding before arrival in 32-bit Chrome
-state: open
+state: claimed
 epic: META
 requested_by: steward
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-30
 closed: null
 pr: null
-claimed_by: null
+claimed_by: codex-local-win32
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2026-12-31T16:29:28Z
 decision: null
 decision_answer: null
 ---
