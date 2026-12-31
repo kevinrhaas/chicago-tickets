@@ -1,7 +1,7 @@
 ---
 id: T-4808
 title: iPhone jump from 1812 to 1835 River Settlement stops the page and restarts arrival after Depart
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,14 +9,14 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-31
-pr: 3521
-claimed_by: run 12/31/2026, 6:28:50 AM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-31T15:08:28Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-31T12:28:50.937Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -313,3 +313,12 @@ Both jumps restarted on their own and eventually recovered into the requested sc
 - From the recovered 1835 scene, Home → Other years → A Century of Progress. Depart at 08:42:38.183 UTC. 14.7 MB / First View and elapsed 0:46 at 08:43:26.578. Transition at 08:43:37.690. By 08:43:48.798 the loader showed 1.7 MB / Streets and elapsed 0:10. Banner reported “Page stopped. Last record 55.6 s into the visit.” It listed ground (48.4 s before), flora (15.6 s), interaction (15.6 s), ready (0 ms). Last read 1 draw, 2 triangles, 81 textures, 37 geometries, 129 programs, 430×874 at 1x. Home by 08:44:28.613 (about 111 s), title confirmed summer 1933. Banner dismissed after arrival. Free roam rendered the Sky Ride exterior.
 
 Compare #3516 and the earlier automatic recoveries. Check both direct jumps for uninterrupted arrival. No permanent hang or intentional reload observed.
+
+## Reopened after #3521 · iPhone Mirroring 2026-12-31 · dev@c78d1059f
+
+One session, Light Detail, UTC sampling bounds. App resumed 1933 on launch. Intentionally returned to picker during that arrival. 1812 Play Here at 15:29:55, home by 15:30:32 and Fort Dearborn rendered in Free roam. No stop observed on that entry.
+
+- Free roam → Navigator → Other years → 1835 → Depart 1812 for 1835 around 15:31:10. Observation tool lost the intervening samples. On reconnect at 15:37:03 the exterior rendered with 1835 on the rail and a persistent banner. No further input from the tester during the gap. Retry timing and intervening screens unknown. Banner reported “Page stopped. Last record 20.6 s into the visit.” scene to=332/765 (15.3 s before), scene to=601/765 (12.3 s), terrain (11.0 s), buildings (2.8 s). Last read 1 draw, 12 triangles, 2 textures, 14 geometries, 9 programs, 300×150 at 1x. Dismissed after recovery.
+- Navigator → Other years → A Century of Progress → Depart 1835 for 1933 at 15:37:41.631. At 15:38:29.932 First view, 4.9 MB, elapsed 0:45. Black by 15:38:32.791. By 15:38:39.894, arrival again at 0.9 MB, elapsed 0:07. No further phone input until after recovery. Banner “Page stopped. Last record 44.7 s into the visit.” buildings (42.3 s before), ground (41.1 s), flora (17.4 s), interaction (17.3 s). Last read 1 draw, 12k triangles, 138 textures, 68 geometries, 129 programs, 430×874 at 1x. Home by 15:39:22.137 (within 101 s of Depart), confirmed A Century of Progress · summer 1933 and correct rail. Banner persisted until dismissed.
+
+The banner ages are recorded visit times. Cause, input delivery, network and cache state unestablished. Both destinations recovered. #3521 reduced upload bursts in desktop tests but did not prevent these reports. Recheck both jumps for uninterrupted arrival.
