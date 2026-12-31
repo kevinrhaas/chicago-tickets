@@ -50,3 +50,9 @@ The dev deployment changed between 1904 visits two and three. T-4832 tracks the 
 All three reached the 1904 world for the 30 s check with valid WebGL, no page exceptions, sampled memory and 32-bit routing. All peaks were below the 3,450 MB warning. The live preview changed after visit 2 with #3507. The first two are same-build repeats. Timing starts at navigation, excluding initial browser and sampler setup.
 
 The earlier three missed-probe failures did not recur after the disk had settled before launch, checkout had ended, and the T-4828 and T-4830 changes landed. These factors changed together. The evidence does not isolate one cause.
+
+## Single-build physical release batch, 30 December 2026 CT
+
+1904 passed three consecutive cold visits in 240, 221 and 214 s. Ground took 61.9, 56.5 and 54.9 s, and interaction 60.6, 58.7 and 56.7 s. The highest virtual/private renderer peaks were 2,913/1,531 MB. This is the second 3/3 batch since the startup and timing fixes. The prior pressure-related stall did not recur. Its exact cause remains unconfirmed.
+
+Win32 Chrome 159.0.8154.112, Vostro 3681, 8 GB, UHD 630, plain dev@8a2006c7f on all five cold visits. Every visit entered the correct scene, held the world 30 s, and reported WebGL intact and 32-bit routing with no errors. The complete batch was 5/5. [T-4833 acceptance and disk readings](https://github.com/kevinrhaas/chicago-tickets/commit/83f0c2d04a316aaf3804e8f4a6c0ca5fbfffc13c).
