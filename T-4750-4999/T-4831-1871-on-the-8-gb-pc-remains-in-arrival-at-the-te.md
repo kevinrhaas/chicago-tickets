@@ -48,3 +48,9 @@ Measure ground and the work before boot-prime on the same class of machine. Two 
 The second 1871 cold load ended unresponsive, with renderer peaks of 3,204 MB virtual and 1,899 MB private. No page errors. The original checker also sets crashed for a pair of missed probes, so this is not a confirmed process crash.
 
 The visible page reported 32-bit, profile cost 1.92 s. Scene finished at 25.3 s, terrain at 30.7 s, buildings at 72.9 s, ground at 200.0 s and people at 215.6 s. Interaction began at 200.4 s. At 431 s the released shader count was still 62, rising to 130 at 465 s and 174 at 491 s. At 491 s the page still reported arrival, no app error and no boot-prime mark. A later probe went unanswered. The machine again reported 0% disk idle during this visit. Both runs failed before the first playable frame, below the 3,450 MB virtual warning.
+
+## Physical PC retest, 30 December 2026 CT
+
+After the T-4829 three-pass retest, 1871 visit 1 (batch run 4) on dev@9c9a07445 passed in Chrome 159.0.8154.112 Win32. Time to ready was 447 s, renderer virtual/private peaks 3,227/1,837 MB. The 32-bit, 1,120 MB heap, weak profile used one job worker and one texture worker. The world held for the 30 s check.
+
+The page reported scene complete at 18.3 s, terrain at 23.0 s, buildings at 60.0 s, ground at 181.4 s and people at 191.5 s. Interaction started at 181.5 s. At 402 s it was still in arrival. A short sampling profile around 400 s showed WebGLRenderer.compile through compileInTurn, shaderSource and program preparation among active stacks. The sampling profile includes idle time and does not attribute the entire delay to any one call. The released shader count increased from 62 at 422 s to 286 by 447 s. The disk was 99% and 84% idle in the two samples immediately before that profile.
