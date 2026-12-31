@@ -31,7 +31,6 @@ T-4808 — iPhone jump from 1812 to 1835 River Settlement stops the page and res
 T-4809 — 1835 People search on iPhone leaves the viewport enlarged and rightmost rail controls clipped after keyboard dismissal
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
 # Owner, 2026-12-12 (thread "List unfinished leftovers from past work": "file all these tickets ... put them in queue and start working them in parallel"): T-4163, T-4164, the speed and memory leftovers.
-T-4829 — 1904 on the 8 GB Windows PC stops responding before arrival in 32-bit Chrome
 
 
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
