@@ -36,3 +36,9 @@ Talk with a neighbor in every scene, hear expressive replies and exchange trek c
 The 12-speaker rehearsal covers 35 approved topics. Real Qwen3 and Piper turns, loopback-only playback and interrupted speech ran on Linux. An independent review found fair character aliases and pre-departure spoilers. Regression coverage added. Mac performance, hardware rendering and acting quality remain for local validation. See docs/VOICE-LAB.md in the app branch.
 
 Active verification continues. In the published 1904 walk John Glessner answered a question about his profession through the live model. The directory probe and turn returned successfully. Game sound was off for this check. The separate real voice panel streamed two timed sentences and passed interruption and close. The Linux gate passed parts 1 and 2 and is running part 3.
+
+## Integration with the Mac work
+
+PR #3527 landed on dev with the street dialogue, speech, actions and journal. The earlier Linux results above are for the original prototype. T-4836 now builds directly on that merged tree. There is one Talk panel. Ordinary Ask keeps all Mac actions and voice fallbacks. A separate Ask live button on explicit local rehearsal walks uses a bounded, dated pilot. Nearby now includes spectators in the Wild West, ball, Florida and Wings stands. The additional Fullerton profile brings the pilot to 13 speakers and 39 topics. Separate ambient dialogue and scripted effects remain in the game.
+
+The combined control passed live Chromium audio, stop and return to ordinary dialogue at 320, 390 and 1280 pixels. The 3D stand tests passed for all four venues. Running all gates again on the integrated changes.
