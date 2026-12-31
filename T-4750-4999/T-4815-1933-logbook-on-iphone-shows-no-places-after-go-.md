@@ -1,7 +1,7 @@
 ---
 id: T-4815
 title: 1933 Logbook on iPhone shows no places after Go To at Bendix Lama Temple and inspecting Hall of Science
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: null
+closed: 2026-12-30
 pr: 3511
 claimed_by: steward 12/30/2026, 3:12:26 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-31T00:47:40Z
 claimed_run: null
 claimed_at: 2026-12-30T21:12:26.966Z
 decision: null
