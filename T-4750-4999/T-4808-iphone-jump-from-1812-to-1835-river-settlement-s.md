@@ -345,3 +345,18 @@ The owner approved a filtered log export from the paired phone. The iOS kernel r
 | Observatory → 1835 | 17:59:03.662 | 2,098,371 |
 
 These events align with the sampled resets above. The killed processes differed across the three attempts. This establishes the immediate termination mechanism for these samples only. It does not identify the allocations, prove a leak, establish a particular layer as the cause or explain all earlier reports. Measure WebContent across visits, including the overlap between departure and the next first view. Preserve recovery and the diagnostic banner.
+
+## iPhone validation after #3524 · 2026-12-31 UTC
+
+One iPhone 15 Pro Max session via iPhone Mirroring on the Mac. Closed only the old Dev Chicago 4D session and relaunched the installed app. Ready / Light Detail. Each sampled arrival footer identified dev@c8ad7192f (Dec 31, 2:16 PM CT). No observed reset, page-stop banner, or manual retry on any of these loads. No additional phone input during each arrival.
+
+| Route | Action UTC | First sampled Home UTC | Upper bound |
+| --- | --- | --- | ---: |
+| Picker → 1812 | Play Here 20:24:31.702 | 20:25:18.756 | 48 s |
+| 1812 → 1835 | Depart 20:25:42.203 | 20:26:54.047 | 72 s |
+| 1835 → 1933 | Depart 20:27:31.186 | 20:28:35.005 | 64 s |
+| 1933 → Recall → picker → 1835 | Play Here 20:29:26.749 | 20:30:30.197 | 64 s |
+
+Both direct jumps used Other years and the displayed Depart confirmation. The first 1835 visit showed the 1835 rail and July 1 arrival, with an exterior and working Navigator. The 1933 panel showed A Century of Progress, summer 1933, and Free roam showed the exterior. Recall Return was tapped at 20:29:13.558 and the picker was visible by 20:29:19.686. The last Home confirmed Chicago, summer 1835, with the exterior and 1835 Navigator visible by 20:30:43.139.
+
+All three previously interrupted repeat routes passed this session. Times are sampled wall-clock bounds through Mirroring. Network and cache state were uncontrolled. No device memory measurement was taken during this retest. This run does not isolate a particular allocation or establish that all page stops are resolved, including longer in-scene sessions. The subsequent dev@4a3b3ee3f change only folded the changelog. Verified the live navigation files match #3524 on both revisions.
