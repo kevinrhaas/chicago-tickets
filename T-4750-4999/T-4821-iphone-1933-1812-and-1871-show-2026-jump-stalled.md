@@ -1,7 +1,7 @@
 ---
 id: T-4821
 title: iPhone — 2026 Jump Stalled for 1933, 1812, 1871, 1904 and 1835 across multiple dev builds
-state: done
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,17 +9,17 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-29
-closed: 2026-12-30
-pr: 3500
-claimed_by: run 12/29/2026, 9:31:48 PM CT
+closed: null
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: 2026-12-30T08:17:45Z
+closed_at: null
 claimed_run: null
-claimed_at: 2026-12-30T03:31:49.391Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4809,T-4810,T-4814,T-4821,T-4822
+group: null
 ---
 
 ## User observation
@@ -113,3 +113,20 @@ The bundled Three.js 0.185.1 reads that property in getMaxPrecision while initia
 The working branch probes the scene canvas before renderer construction, without inventing precision values or forcing a page reload. In a 430 × 874 Chrome test of 1835, one injected null cleared on the next check (~250 ms) and the scene reached ready. A simulated WebGL loss restored after 300 ms also reached ready, as did an uninterrupted load. With the query forced to keep returning null, the wait ended after nine checks over about two seconds. The expanded message was visible and named shader precision. Removing the injected fault and tapping Try Again reached 1835. These simulations exercise the mitigation only.
 
 **iPhone retest still required** on a build containing the change. Check 1835 from the Observatory after a deliberate relaunch, then compare 1933, 1812, 1871 and 1904. Record whether each selected scene actually renders. On a stall, check expanded Details without copy/paste, capture the exact message and build, try the manual retry and confirm the return action. If another display interruption occurs, record it separately before comparing the next launch.
+
+## Reopened 2026-12-31 after PR #3500
+
+iPhone Mirroring · dev@b49c218d0 · Dec 30, 2026 7:30 PM CT. Timings are bounds through Mirroring. Network quality, cache state, delivery and cause unknown.
+
+On Dec 31 UTC, Mirroring resumed the older 1933 session with a dark view and a display-interruption banner offering Reload (T-4820). Onset, elapsed time, prior session build at interruption and cause unknown. I deliberately tapped Reload. The following four local attempts all displayed dev@b49c218d0 (Dec 30, 2026, 7:30 PM CT) and stalled before a scene.
+
+| Requested | Action UTC | First observed stall UTC | Countdown |
+| --- | --- | --- | --- |
+| 1933 | Reload 01:40:56.8 | 01:41:06.4 | 2025 |
+| 1933 | Try Again 01:41:35.5 | 01:41:40.6 | 2026 |
+| 1812 | Play Here 01:42:56.8 | 01:43:01.7 | 2025 |
+| 1933 | Play Here 01:44:15.0 | 01:44:19.9 | 2026 |
+
+On each stall, Details for your teacher opened visibly (T-4822) and read “Could not load the scene — WebGL 2 did not report shader precision. Try again or return to the Observatory.” The countdown was separate from the requested year. After the second attempt, I deliberately closed only Dev Chicago 4D in App Switcher and reopened it at 01:42:42.2. The picker showed Ready / Light Detail before 1812. A saved banner on the 1812 stall had a copied record naming 1904, start 01:41:53.246 during App Switcher use, boot at 1 ms and graphics at 1153 ms. I did not select 1904 or observe an automatic restart in this sequence. Do not count that record as another attempt or a T-4808 recurrence.
+
+Returned to the Observatory and explicitly ran Check Again before selecting 1933. Result by 01:44:03.8 was Ready / Light Detail, graphics not reported, four cores, memory not reported, draw test 40/100 Fair, connection not measured. The phone showed low battery. Network, cache, precise input delivery and underlying reason for the missing precision result are unknown. This blocks measuring time to Home, inter-year travel and in-scene retests. Check recovery after a persistent unavailable graphics context and avoid a Ready recommendation when graphics cannot initialize.
