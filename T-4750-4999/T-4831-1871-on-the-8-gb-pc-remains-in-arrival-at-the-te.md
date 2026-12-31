@@ -66,3 +66,7 @@ One instrumented visit on dev@da9b7ce42 with the proposed T-4833 main.js, upload
 1871 passed both consecutive cold visits in 478 and 466 s. Ground took 120.2 and 126.8 s. Interaction, which includes shader preparation and first draw, took 290.9 and 268.8 s. The sampled virtual/private renderer peaks were 3,191/1,899 and 3,031/1,855 MB. The slowest arrival was 122 s inside the 600 s limit.
 
 Win32 Chrome 159.0.8154.112, Vostro 3681, 8 GB, UHD 630, plain dev@8a2006c7f on all five cold visits. Every visit entered the correct scene, held the world 30 s, and reported WebGL intact and 32-bit routing with no errors. The complete batch was 5/5. [T-4833 acceptance and disk readings](https://github.com/kevinrhaas/chicago-tickets/commit/83f0c2d04a316aaf3804e8f4a6c0ca5fbfffc13c).
+
+## Win32 Chrome on 31 December, after #3519
+
+The 8 GB Vostro ran the stock 1904x3,1871x2 sequence in Win32 Chrome 159.0.8154.112 from dev@0ce3c2da4. Five baseline samples were 98–100% idle with queue 0 and at least 2,610 MB available. 1904 passed in 302/253/225 s. Both 1871 visits lost responsiveness in arrival before the checker saw ready. Neither crashed or logged a page error. Last responses were at 509 and 569 seconds, with 200 and 220 released shaders and priming still false. Ground took 156.3 and 191.7 s. Peak renderer virtual/private MB were 3011/1811 and 2939/1750. At 07:17:35 UTC the PC had just 172 MB available and the disk had 0% idle with queue 11. T-4834 made no change in 32-bit pacing. The post-entry test from T-4833 was never reached for 1871.
