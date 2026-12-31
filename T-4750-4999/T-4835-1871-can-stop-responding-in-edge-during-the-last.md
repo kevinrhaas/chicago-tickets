@@ -57,3 +57,18 @@ The owner requested that the separate Edge session be closed. After it exited, a
 | Edge 159.0.4402.78 x64 | 2/2 | 180 | 577 | 1,811 |
 
 Win32 stayed at one job worker and one transcoder with a peak virtual size of 2,966 MB. Edge used two of each in 1904 and one of each in 1871. Maximum intervals between frame samples were 6.7 and 8.5 seconds. Idle time was zero in 7/54 disk samples during Edge and 9/97 during Chrome. The longer 1871 Edge visit finished 23 seconds inside the unchanged limit. Earlier checks with a separate high-memory Edge session open failed during paging. The clean results cover the recovered PC, and cannot establish reliability under that heavier load.
+
+## Published acceptance on 31 December 2026
+
+[PR #3520](https://github.com/kevinrhaas/chicago/pull/3520) merged as cdf8834a9 after the [gate](https://github.com/kevinrhaas/chicago/actions/runs/52969683984) and [renderer checks](https://github.com/kevinrhaas/chicago/actions/runs/52969684081) passed. The changelog build [6296a4ab2](https://github.com/kevinrhaas/chicago/commit/6296a4ab29faf3253df06645effa719cf12abe72) passed [post-merge CI](https://github.com/kevinrhaas/chicago/actions/runs/52973120202) and the [six-year cloud check](https://github.com/kevinrhaas/chicago/actions/runs/52973170827).
+
+On the Vostro 3681, 8 GB and Intel UHD 630, all seven cold visits to the published preview reported dev@6296a4ab2, with no local substitutions, forced device or saved detail setting. The separate Edge session was closed. The browsers ran one at a time. Every visit entered at spawn, held the correct world with live WebGL for 30 seconds and returned no errors or crashes.
+
+| Browser | Passed | 1904 ready (s) | 1871 ready (s) | Peak renderer private MB by visit |
+| --- | --- | --- | --- | --- |
+| Win32 Chrome 159.0.8154.112 | 5/5 | 208, 146, 179 | 329, 338 | 1563, 1533, 1482, 1540, 1563 |
+| Edge x64 159.0.4402.78 | 2/2 | 183 | 275 | 1784, 1774 |
+
+The stock Win32 checker confirmed 32-bit routing and one job and one texture worker throughout. Peak virtual memory was 2,981 MB. Edge confirmed Balanced in 1904 and Light in 1871. Its maximum gaps between sparse frame samples were 6.1 s for each year, with 3.6 and 3.3 s after entry. These intervals do not measure FPS.
+
+Before launching Chrome and Edge respectively, five disk samples showed 80–99% and 97–99% idle, no queue and at least 3,854 and 3,889 MB available. During the tests 7/89 and 3/34 readings showed 0% idle. Minimum available memory was 625 and 481 MB. The 600 s limit was unchanged. These passes cover the recovered PC. The [earlier failures](https://github.com/kevinrhaas/chicago-tickets/commit/bf49b62f7fd14902206b200e7da57acc820f099b) under heavier memory pressure are still relevant.
