@@ -32,3 +32,11 @@ On 30 Dec 2026 at 18:02 CT the physical PC began tools/pc_32bit_check.mjs --runs
 ## Acceptance
 
 Identify what blocks the post-entry response, distinguishing an evaluation error from a real stall. Re-run 1871 twice in the same physical batch with the 20 s response limit and 30 s world check unchanged. Both must remain in the 1871 world with WebGL live, no exceptions and a renderer memory sample. Record disk and memory pressure alongside the result.
+
+## Same-build isolated follow-up, 30 December 2026 CT
+
+A fresh Chrome process ran --runs 1871 after five consecutive disk readings of 97–100% idle, queue 0, 3,066–3,108 MB available. The checker from #3513 and the app's c4d.blackbox independently recorded dev@9c9a07445, the same deployment as both prior 1871 visits. The isolated visit passed with ready at 464 s, world 1871 after settling, contextLost=false, no crash or page errors and 279 renderer samples. Peak virtual/private was 3,086/1,836 MB. The result remains one failure in two 1871 visits within the prescribed batch.
+
+A passive listener recorded the page's existing localStorage frame samples, using last.t on the page clock. Samples jumped from 423,758 to 499,668 ms (75.91 s across arrival), then to 518,708 ms (19.04 s). Another gap was 13.924 s from 528,962 to 542,886 ms. The page later reduced its drawing ratio from 1 to 0.67, and samples at 561–580 s showed 801–989 calls. Slow sampling is visible even on a passing visit. These gaps do not measure the duration of a single renderer operation.
+
+The last ten disk readings again showed 0% idle, queue up to 21, with 289 MB available at 01:03:15 UTC. Both outcomes occurred under pressure. The stall is intermittent and its cause is still unknown. Keep the 20 s response check intact.
