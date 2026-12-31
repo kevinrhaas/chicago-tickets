@@ -1,7 +1,7 @@
 ---
 id: T-4835
 title: 1871 can stop responding in Edge during the last uploads when Windows is paging
-state: review
+state: done
 epic: META
 requested_by: steward
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-31
-closed: null
+closed: 2026-12-31
 pr: 3520
 claimed_by: steward/t4835-1871-uhd-arrival
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2026-12-31T13:25:32Z
 claimed_run: null
 claimed_at: 2026-12-31T09:35:56.624Z
 decision: null
