@@ -44,3 +44,19 @@ The last ten disk readings again showed 0% idle, queue up to 21, with 289 MB ava
 ## Candidate for hardware verification
 
 [PR #3514](https://github.com/kevinrhaas/chicago/pull/3514) selects the first 1871 view ahead of the first draw, limits each city upload to a 4 MiB target and shares the shadow preparation budget across static and skinned meshes. It distinguishes timeout from evaluation error at the same 20 s deadline. Physical acceptance is pending the dev deploy. Local checks passed for uploads, program preparation and the Windows checker.
+
+## Physical acceptance after #3514, 30 December 2026 CT
+
+PASS 5/5 on dev@8a2006c7f in a single session of Chrome for Testing 159.0.8154.112 Win32 on the 8 GB Vostro 3681 with UHD 630. The exact merged checker (git blob c80f0d8f7e0b39364fa4faf265290dc93b754f68) ran 1904x3,1871x2 at defaults on the plain dev URLs. The 30 s settle, 20 s final probe and 600 s arrival deadline were unchanged.
+
+| Run | Scene | Ready seconds | Sampled virtual / private MB | Samples | Final response |
+| --- | --- | ---: | ---: | ---: | --- |
+| 1 | 1904 | 240 | 2913 / 1531 | 133 | PASS |
+| 2 | 1904 | 221 | 2865 / 1461 | 123 | PASS |
+| 3 | 1904 | 214 | 2866 / 1471 | 119 | PASS |
+| 4 | 1871 | 478 | 3191 / 1899 | 296 | PASS |
+| 5 | 1871 | 466 | 3031 / 1855 | 254 | PASS |
+
+Each visit reported the correct world with contextLost=false, bitness 32, one job worker, one transcoder, no page error and no observed crash. The five prelaunch samples were 97–99% idle with queue 0. During the batch 62/152 disk samples recorded 0% idle and available memory fell as low as 196 MB. Both 1871 post-entry probes succeeded even under this pressure. The original missing response cannot retrospectively distinguish CDP error from timeout.
+
+[Full post-merge gate](https://github.com/kevinrhaas/chicago/actions/runs/52881339386) and [six-year cloud matrix](https://github.com/kevinrhaas/chicago/actions/runs/52881363254) passed. Each cloud job checked out the exact same 8a2006c7f revision in a read-only QA workflow without a promotion job.
