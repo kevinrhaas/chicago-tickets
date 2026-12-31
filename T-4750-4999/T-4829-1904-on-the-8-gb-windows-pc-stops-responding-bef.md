@@ -38,3 +38,15 @@ Resumed on the same Vostro after six readings spanning 29 seconds showed 85–99
 Cold load 1 passed at 271 s to ready. The scene finished at 40.7 s, terrain at 65.6, buildings at 141.5, ground at 203.4 and interaction at 270.5. The page read 32-bit with 1,120 MB script allowance, weak profile and low memory enabled. Correct 1904 world held for the check with WebGL intact. Virtual/private peaks 3,215/1,518 MB. A short CPU profile overlapped the welcome transition on this visit. This is the first pass, with two cold repeats still to check.
 
 The dev deployment changed between 1904 visits two and three. T-4832 tracks the missing build stamps in the release report.
+
+## Completed retest, 30 December 2026 CT
+
+| Cold visit | Page stamp | Ready | Peak virtual / private MB | Result |
+| --- | --- | ---: | ---: | --- |
+| 1 | 2f7ecf572 | 271 s | 3,215 / 1,518 | PASS |
+| 2 | 2f7ecf572 | 232 s | 2,917 / 1,482 | PASS |
+| 3 | 0a2937226 | 235 s | 2,895 / 1,475 | PASS |
+
+All three reached the 1904 world for the 30 s check with valid WebGL, no page exceptions, sampled memory and 32-bit routing. All peaks were below the 3,450 MB warning. The live preview changed after visit 2 with #3507. The first two are same-build repeats. Timing starts at navigation, excluding initial browser and sampler setup.
+
+The earlier three missed-probe failures did not recur after the disk had settled before launch, checkout had ended, and the T-4828 and T-4830 changes landed. These factors changed together. The evidence does not isolate one cause.
