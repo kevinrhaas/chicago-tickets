@@ -333,3 +333,15 @@ One iPhone 15 Pro Max Mirroring session, Ready / Light Detail. All times UTC, me
 - Separate comparison. 1933 → Navigator → Other years → Recall → Return at 17:58:40.491. Observatory → 1835 River Settlement → Play Here at 17:58:50.761. Terrain at 17:58:59.652, 6.0 MB, elapsed 0:07. By 17:59:07.751 back to Scene, 1.8 MB, elapsed 0:03. Retry footer and banner dev@233b578c2 (11:45 AM CT). Banner “Page stopped. Last record 9.6 s into the visit.” Scene 0/765 (8.7 s before), scene 412/765 (5.7 s), terrain (3.6 s), buildings (615 ms). Last read 1 draw, 12 triangles, 2 textures, 14 geometries, 9 programs, 300×150 at 1x. Home showed Chicago, summer 1835 by 18:00:00.955, within 71 s of Play Here. Banner persisted.
 
 All three interruptions recovered automatically. Returning to the picker did not reliably avoid a page stop. #3523 was present on both builds. The only source change between them folded the changelog. Locally verified release of the tracked CPU buffers and workers at pagehide in Chromium and WebKit. An aborted jump and five consecutive transfers succeeded in desktop WebKit. The six-year dry run passed at 233b578c2. These do not establish the device cause. Next compare an OS termination or WebKit diagnostic at the recorded UTC times before attributing the stops to any particular layer.
+
+### Device evidence for the three December 31 stops after #3523
+
+The owner approved a filtered log export from the paired phone. The iOS kernel reported a fatal **ActiveHard 2048 MB** limit and killed the foreground com.apple.WebKit.WebContent process for **per-process-limit** at all three times. Converted from CT to UTC.
+
+| Route | Limit event UTC | Size in kill record (KB) |
+| --- | --- | ---: |
+| 1812 → 1835 | 17:55:22.840 | 2,113,524 |
+| 1835 → 1933 | 17:57:17.044 | 2,109,491 |
+| Observatory → 1835 | 17:59:03.662 | 2,098,371 |
+
+These events align with the sampled resets above. The killed processes differed across the three attempts. This establishes the immediate termination mechanism for these samples only. It does not identify the allocations, prove a leak, establish a particular layer as the cause or explain all earlier reports. Measure WebContent across visits, including the overlap between departure and the next first view. Preserve recovery and the diagnostic banner.
