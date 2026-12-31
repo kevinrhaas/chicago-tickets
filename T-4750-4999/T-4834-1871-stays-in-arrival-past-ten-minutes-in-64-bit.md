@@ -32,3 +32,11 @@ This is a pre-entry failure in Edge. On the same release build the Win32 Chrome 
 ## Acceptance
 
 Measure ground preparation and shader progress under disk pressure. Run 1904 and 1871 consecutively with cold site data in 64-bit Edge on the same low-power PC. Record load times, frame gaps, disk pressure and exceptions. Both should reach ready within 600 s, enter at spawn and return the correct world with live WebGL after 30 s. Preserve the passing 32-bit Chrome path.
+
+## Isolated repeat and longer observation on the same build
+
+On dev@8a2006c7f a fresh 1871 Edge visit after five disk samples at 86–99% idle and queue zero also missed 600 s. Ground improved from 310.6 s to 162.8 s, yet the interaction phase was still active at the deadline. The last frame sample showed 80 programs. The longest gap in the page's samples was 8.3 s. Peak private memory was 2,212 MB, with 274 samples. No page errors or observed crash.
+
+A separate timing run after five more readings of 90–100% idle and queue zero watched past the cutoff and kept the failure verdict. Ready at 685.58 s, spawn entry acknowledged at 738.78 s, final evaluation requested at 768.79 s and returned at 782.62 s. The result was the correct 1871 world, Balanced, weak, 64-bit, WebGL live, two job workers and two transcoders, no errors and no crash. Private memory peaked at 2,117 MB across 365 samples. Ground took 180.9 s, interaction 434.6 s. The longest gap between c4d.blackbox.last.t samples was 55.27 s around arrival. These sample gaps are not direct measurements of main thread blocking. The disk returned to 0% idle under load.
+
+The same 64-bit build can reach the correct scene, but it was too slow to pass the ten-minute comparison in three attempts. Ground preparation alone does not explain the delay. Compare the time spent compiling the first view, uploading it and drawing the first frame. Separate wall-clock delay under paging from actual work before changing shader concurrency or visitor settings.
