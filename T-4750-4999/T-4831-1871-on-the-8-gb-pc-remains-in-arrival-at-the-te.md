@@ -86,3 +86,13 @@ On 31 December 2026 the owner requested that the separate Edge session be closed
 Verified the deployed storefront builder against source. The [release dry run](https://github.com/kevinrhaas/chicago/actions/runs/52989081831) passed all six browser-room scenes on 876b50fcb. Against live dev at that revision, Mac Chromium with the project’s Windows 32-bit hints, weak device profile and 960 MB old-space flag passed three 1904 visits on Balanced (ready in 69.3, 74.4, 68.6 s) and two 1871 visits on Light (90.9 and 84.3 s). Each used a fresh browser context, one job worker, one texture worker and the 96 MB transcoder cap. All five entered the requested town with WebGL live 30 seconds later and no captured page errors.
 
 These timings are from emulation on the Mac. The physical Windows comparison on 6296a4ab2 above predates #3522. A new hardware run is unverified. This check does not establish storage or paging as the cause.
+
+### Physical retest request for the existing Windows testing session · 2026-12-31
+
+On the Vostro, please use the stock checker from chicago/4d against deployed dev containing #3522 (verified live at 876b50fcb). Check the actual build throughout the five visits. If the deployment changes, distinguish the results. Keep the current machine settings and normal test thresholds.
+
+```
+node tools/pc_32bit_check.mjs --base https://dev.chicago.polecat.live/4d/dev/ --runs 1904x3,1871x2
+```
+
+Record the build, entry and 30-second hold, times, renderer memory peaks, any paging, timeout, stop or retry, and any competing load in this ticket. A long but completed visit and a failed visit are separate outcomes. No production changes requested.
