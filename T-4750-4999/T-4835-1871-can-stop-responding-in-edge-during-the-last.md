@@ -40,3 +40,9 @@ On dev@f7fd99470, selecting Light for 1871 in an isolated test profile gave 421 
 ## Automatic choice trial on 31 December
 
 The two scripts from PR #3520 over dev@f7fd99470 passed 1904 at Balanced in 416 s. The page reported ANGLE (Intel, Intel(R) UHD Graphics 630 (0x00009BC8) Direct3D11 vs_5_0 ps_5_0, D3D11). With no saved settings the 1871 visit started the scene phase at 158.9 s, took 148.2 s for ground and was still in interaction at 601 s. No crash. The last sample showed 249 geometries, 486 textures, 62 programs and 488 MB heap. Maximum sample gaps were 21.8 and 21.1 s. Five samples before launching were 96–99% idle with queue zero and 2,053–2,068 MB available. During the pair 65 of 69 disk readings had zero idle. No merge on this evidence.
+
+## Isolated automatic trial
+
+The #3520 automatic selection did not pass the physical acceptance checks. With both proposed scripts over dev@f7fd99470 and no saved preference, Edge 1904 passed at Balanced in 416 s. In 1871 the scene phase began at 159 s and the visitor was still in arrival at 601 s. 65/69 disk samples showed zero idle. A separate 1871 visit after the disk settled began the scene in 13.9 s and got as far as shader priming, then stopped answering after 568 s. Peak renderer private memory was 1,385 MB. No crash or page error. There was no post-entry read to verify the actual tier. Do not count the earlier forced Light trials as default passes.
+
+The first profile check passed and all 25 local device checks passed. The full gate and renderer workflow still need to run on a candidate that passes both physical checks. A second pre-existing Edge session was using about 2 GB on the 8 GB PC by the end of the runs. It was left open. Recheck with more memory available and trace the first world draw if it still stalls. Preserve the visitor's saved settings and the 600 s limit.
