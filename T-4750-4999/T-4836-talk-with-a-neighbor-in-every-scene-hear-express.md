@@ -1,7 +1,7 @@
 ---
 id: T-4836
 title: Talk with a neighbor in every scene, hear expressive replies and exchange trek clues
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-31
-closed: null
+closed: 2027-01-01
 pr: 3537
 claimed_by: run 12/31/2026, 3:41:00 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T07:08:40Z
 claimed_run: Era encounters
 claimed_at: 2027-01-01T03:05:53.021Z
 decision: null

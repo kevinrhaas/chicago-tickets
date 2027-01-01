@@ -232,4 +232,3 @@ T-4668 — Smooth branch and leaf transitions on Chicago trees and offer optiona
 T-4669 — Downtown Chicago of 1893 in Unreal: export the whole scene as 200 m tiles and import it, counted against the web
 T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 m tiles and import it, counted against the web
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
-T-4836 — Talk with a neighbor in every scene, hear expressive replies and exchange trek clues
