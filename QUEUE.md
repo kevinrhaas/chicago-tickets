@@ -48,6 +48,7 @@ T-4923 — Keep all four 1871 locomotive driving wheels visible until the distan
 T-4924 — Seat the winches and both stays on the 1871 dock derricks
 T-4925 — Restore waiting passengers when the 1871 depot plan finishes loading
 T-4929 — Stop extinguished 1871 gas lamps lighting passing people and horses
+T-4930 — Remove street name bands with broken lantern panes in the 1871 fire
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
