@@ -23,4 +23,6 @@ decision_answer: null
 
 Space the 1871 ballpark spectators along the foul lines and outfield ropes.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Measure all four standing areas at the fullest 4 PM game. Prevent intersecting bodies and entries in the reserved clear space, keep all positions inside the designated areas and retain stable attendance and identities.
