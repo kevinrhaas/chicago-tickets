@@ -30,3 +30,7 @@ Tried: #3406 removed the same body twice in one party (340 -> 0) and look-alikes
 Also open: two newspaper-corner workers end their walks 0.73 m apart (Node, round 12); #3434's town-1871.js part spread walk ends before the corner (Node only).
 
 **Acceptance:** State Street 1871 review frames show no visibly identical walkers together and no overlapping bodies, and the 1904 household walk stays in view.
+
+**2027-01-01 State Street follow-up**
+
+The corrected west sidewalk shot for T-4741 shows the look-alikes again. See the adjacent dark tops, tan trousers and caps in [frame 00](../evidence/T-4741/state-street-passing-1871-f00.png) and the [following frames](../evidence/T-4741/). Check independent passing households as well as members of the same party. Remote model requests were incomplete locally, so verify dress and textures on a complete build. This test did not resolve the overlapping couple.

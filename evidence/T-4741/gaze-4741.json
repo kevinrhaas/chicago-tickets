@@ -1,0 +1,63 @@
+{
+  "shot": "state-street-passing-1871",
+  "date": "1871-10-01",
+  "scene_time": "15:30",
+  "sample_interval_s": 0.5,
+  "number_of_frames": 10,
+  "scope": "Walking figures within 18 metres inside the horizontal field of view, before occlusion tests. Gaze is sampled at frame times, not continuously.",
+  "camera": {
+    "e": 826.5,
+    "n": -502,
+    "y": 5,
+    "ground_y": 3.38,
+    "yaw_deg": 356.97,
+    "pitch_deg": -0.32,
+    "fov_deg": 30,
+    "visitor_at": {
+      "e": 826.5,
+      "n": -502
+    },
+    "visitor_room": null,
+    "exposure": 0.95
+  },
+  "gaze_counts": {
+    "ahead": 15,
+    "far": 3,
+    "visitor": 1,
+    "ground": 1
+  },
+  "walkers_by_frame": {
+    "hi_inside_hh_1871_city_04_003_3": {
+      "0": "ahead",
+      "1": "ahead",
+      "2": "ahead",
+      "3": "ahead",
+      "9": "ahead"
+    },
+    "hi_inside_hh_1871_dekoven_034_3": {
+      "0": "far",
+      "1": "far",
+      "2": "far"
+    },
+    "hi_inside_hh_1871_kilgubbin_030_3": {
+      "0": "ahead",
+      "6": "ground",
+      "7": "ahead",
+      "8": "ahead",
+      "9": "ahead"
+    },
+    "walker:town:state_street_0193:35:33": {
+      "0": "ahead",
+      "1": "ahead",
+      "2": "visitor"
+    },
+    "walker:town:state_street_0193:34:22~1": {
+      "0": "ahead"
+    },
+    "hi_inside_hh_1871_city_01_006_2": {
+      "7": "ahead",
+      "8": "ahead",
+      "9": "ahead"
+    }
+  }
+}
