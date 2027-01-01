@@ -1,7 +1,7 @@
 ---
 id: T-4947
 title: Fit the slats between the corner posts of 1871 sidewalk crates
-state: open
+state: claimed
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -11,14 +11,15 @@ parent: null
 opened: 2027-01-01
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 1/1/2027, 5:48:46 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2027-01-01T23:48:47.954Z
 decision: null
 decision_answer: null
+group: T-4945,T-4946,T-4947
 ---
 
 Fit the slats between the corner posts of 1871 sidewalk crates.

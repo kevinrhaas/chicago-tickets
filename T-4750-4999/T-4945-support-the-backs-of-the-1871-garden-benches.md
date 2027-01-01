@@ -19,7 +19,7 @@ claimed_run: null
 claimed_at: 2027-01-01T23:47:38.670Z
 decision: null
 decision_answer: null
-group: T-4945,T-4946
+group: T-4945,T-4946,T-4947
 ---
 
 Support the backs of the 1871 garden benches.
