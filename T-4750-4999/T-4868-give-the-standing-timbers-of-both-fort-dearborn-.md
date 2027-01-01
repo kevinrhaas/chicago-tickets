@@ -1,7 +1,7 @@
 ---
 id: T-4868
 title: Give the standing timbers of both Fort Dearborn stockades individual grain and grounded feet
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3538
 claimed_by: Chicago fences and rails 2027-01-01T01:36:09-06:00 1/1/2027, 1:36:09 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T10:13:00Z
 claimed_run: null
 claimed_at: 2027-01-01T07:36:16.480Z
 decision: null
