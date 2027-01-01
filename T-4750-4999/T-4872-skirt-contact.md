@@ -1,7 +1,7 @@
 ---
 id: T-4872
 title: Smooth the hem where a walking leg meets a skirt
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3542
 claimed_by: Chicago close motion 2027-01-01T13:00:26.600Z
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T14:19:37Z
 claimed_run: null
 claimed_at: 2027-01-01T13:00:26.600Z
 decision: null
