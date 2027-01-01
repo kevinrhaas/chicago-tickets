@@ -29,6 +29,7 @@
 # Owner, 2026-12-11 (thread "Cut low-end PC memory and 1871 load time": "Yes"): T-4107, T-4009, T-4010 up from the queue's foot, T-4107 first; the 1871 low-end load time and freezes folded into T-4107.
 T-4809 — 1835 People search on iPhone leaves the viewport enlarged and rightmost rail controls clipped after keyboard dismissal
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
+T-4912 — 1871 interiors — bring detailed furniture in the landmark rooms within the Full triangle budget
 # Owner, 2026-12-12 (thread "List unfinished leftovers from past work": "file all these tickets ... put them in queue and start working them in parallel"): T-4163, T-4164, the speed and memory leftovers.
 
 
