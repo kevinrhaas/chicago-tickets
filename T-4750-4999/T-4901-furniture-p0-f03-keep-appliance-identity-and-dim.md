@@ -31,3 +31,11 @@ group: T-4899,T-4900,T-4901,T-4902
 - [ ] Verify that forced 404, timeout and manual simplification all show a recognizable appliance with each dimension within 5% of its approved target. Retry restores detail without a jump or overlap. Verify wall clearance and tabletop heights in context. Record sources and flag estimated dimensions.
 
 Use the [review protocol](../FURNITURE-HANDOVER.md#review-protocol). Record the build, test conditions, results, links to evidence and any unresolved gaps here. December figures are the original baseline. Recheck them before work starts.
+
+## 1 January 2027 · [PR #3548](https://github.com/kevinrhaas/chicago/pull/3548)
+
+The PR replaces the 1933 cabinet fallback at all 11 refrigerator placements. The new model has four legs, latch, raised compressor and a pale body. Its width, height and depth match the 0.731 × 1.620 × 0.793 m envelope within 1 mm in the V8 geometry test. The 1904 wooden icebox is unchanged.
+
+Recorded missing 1871 bounds from GLB POSITION maxima minus minima, in metres rounded to 1 mm. The parlor chair measures 0.500 × 1.072 × 0.668, center table 0.944 × 0.771 × 0.945, sofa 1.678 × 1.298 × 0.700 and stove 0.931 × 1.358 × 0.706. These are mesh dimensions. All 301 detailed IDs now have a size in the PR.
+
+Keep the 1904 sideboard’s current height. Its mirror and crest explain the 2.265 m overall height, and the fit formula preserves scale. Triangle sections sampled across the front give a top at 1.102–1.106 m and a clear strip of roughly 0.11 m. The 1.00 m procedural top is lower. A 0.12 m clock and 0.25 m crockery footprint would exceed the clear strip. Check actual prop and mirror conflicts in the 65 indexed rooms before revising placement. Forced failures, retry framing, surfaces and clearances still need rendered evidence.

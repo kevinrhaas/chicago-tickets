@@ -33,3 +33,9 @@ group: T-4899,T-4900,T-4901,T-4902
 - [ ] Verify that the new seat, back and spindles join without visible gaps from every angle, old links reach the new chair, legs sit on the ground plane, the crest openings survive simplification and no triangles flicker in a slow orbit. Attach close-ups at both scales, update thumbnails and content hashes and verify stable IDs and unchanged placement counts.
 
 Use the [review protocol](../FURNITURE-HANDOVER.md#review-protocol). Record the build, test conditions, results, links to evidence and any unresolved gaps here. December figures are the original baseline. Recheck them before work starts.
+
+## 1 January 2027 · [PR #3548](https://github.com/kevinrhaas/chicago/pull/3548)
+
+Compared the December index with current dev by plan, room index, quantity and room kind. All 1,172 Windsor placements across 721 rooms and 360 plans carried over to AIC 78379. The PR resolves retired bookmarks and saved reviews to this chair and explains the replacement. Verify the source comparison and the rear view on both devices.
+
+The [Meeks chair](https://www.artic.edu/artworks/36520) occurs 350 times in the Crosby auditorium and twice in the theatre saloon. Its mesh has 15,758 faces, 7,108 exact welded positions, one edge-connected component, no open edges and less than 0.8 mm variation between the feet. Preserve the pierced carving and blue fabric. Missing normals cause flat shading in the bundled loader. A 40° smoothing trial retained the corner positions and UVs, with no inverted normals, but cost about 119 ms in V8 and an extra 362,184 geometry bytes. It is excluded from this PR. Next, bake the normals offline, compare moving highlights and inspect the underside before updating media stamps and thumbnails.
