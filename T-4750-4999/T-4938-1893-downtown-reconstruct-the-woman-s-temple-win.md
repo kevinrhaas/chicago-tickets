@@ -24,4 +24,6 @@ group: T-4935,T-4936,T-4937,T-4938
 
 1893 downtown — reconstruct the Woman’s Temple wings and roof above LaSalle and Monroe.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Use the 1892 exterior, floor plan and guide dimensions. Match the two wings, round bays, recessed middle section, arch and steep roof. Provide a downtown viewpoint and Inspection record. Compare the view against the photograph, record uncertainty and run the grouped checks.

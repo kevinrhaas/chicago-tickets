@@ -24,4 +24,6 @@ group: T-4935,T-4936,T-4937,T-4938
 
 1893 downtown — restore Burnham and Root’s Montauk Block on Monroe.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Compare the Monroe Street frontage against Taylor’s 1882 photograph. Reconcile the depth with the plat. Rebuild the corner, entrance and roof line with a place to stand, Inspect evidence and walkable steps. Verify geometry at both detail levels and run the grouped checks.
