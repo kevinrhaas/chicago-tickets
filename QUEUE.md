@@ -270,3 +270,4 @@ T-4908 — Furniture P2 F10 — Give repeated rooms individual identities
 T-4909 — Furniture P2 F11 — Reuse existing models and extend earlier plans
 T-4910 — Furniture P2 F12 — Build a source-led acquisition and rejection process
 T-4911 — Furniture P2 F13 — Validate the complete visit
+T-4918 — Give Charles Nelson's 1904 story a natural recorded voice in Talk
