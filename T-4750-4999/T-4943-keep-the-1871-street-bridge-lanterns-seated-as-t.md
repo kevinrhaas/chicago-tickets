@@ -1,7 +1,7 @@
 ---
 id: T-4943
 title: Keep the 1871 street bridge lanterns seated as the span swings
-state: claimed
+state: review
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2027-01-01
 closed: null
-pr: null
+pr: 3571
 claimed_by: run 1/1/2027, 5:46:33 PM CT
 blocked_on: null
 needs_bake: false
