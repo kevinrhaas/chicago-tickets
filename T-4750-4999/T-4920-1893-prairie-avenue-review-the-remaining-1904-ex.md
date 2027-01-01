@@ -27,3 +27,6 @@ group: T-4919,T-4920
 **Acceptance**
 
 Compare the unplaced Prairie Avenue models in 1904 with records for July 1, 1893. Add supported exteriors, document exclusions or alterations, and check placement, access, model reuse and fallback behaviour without importing later occupants.
+
+## Image gate
+- `doane_house_1827_prairie_coach_house`
