@@ -24,4 +24,6 @@ group: T-4890,T-4891,T-4892,T-4893
 
 Soften the square road edge where Erie Street meets the sand in 1871.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+The Erie Street road ends in an uneven strip of sand at the beach. Let sand spread farther over the shoulders than the wheel tracks. Keep the plank walks, walking surface, road geometry and water intact. Check the effect against the mapped shore in Full and Light.

@@ -24,4 +24,6 @@ group: T-4890,T-4891,T-4892,T-4893
 
 Jump to a White Stockings home game at 4 PM from its date on the 1871 ballpark card.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+All 16 dates open the game at Lake Park at 4 PM with the right visitor and season. A single tap or keyboard activation in free roam works without Expert mode. It closes the card and stops a running clock. Keep the schedule readable in locked modes without changing their clock. Verify the compiled dates against the game data.

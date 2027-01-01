@@ -24,4 +24,6 @@ group: T-4890,T-4891,T-4892,T-4893
 
 Find the 1871 ballpark, depot, harbor and swing bridge by common names.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Search for baseball, ballpark, Lake Park, White Stockings, train station, harbor, harbour, docks or swing bridge in 1871. Find the corresponding existing views without changing their names or other years. Check both search orders.

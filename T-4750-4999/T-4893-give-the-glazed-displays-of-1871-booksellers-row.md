@@ -24,4 +24,6 @@ group: T-4890,T-4891,T-4892,T-4893
 
 Give the glazed displays of 1871 Booksellers’ Row books at street level.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Check the 1871 Booksellers’ Row against the T-4626 review. Show book displays behind the existing ground-floor glass in the shop bays in Full and Light. Keep the upper floors and entries clear and avoid invented signs or new draws.
