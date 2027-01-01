@@ -1,0 +1,29 @@
+---
+id: T-4847
+title: Ground the horse through its stride on Prairie Avenue
+state: claimed
+epic: RENDERING
+requested_by: owner
+seen: false
+effort: S
+legacy_id: null
+parent: null
+opened: 2026-12-31
+closed: null
+pr: null
+claimed_by: Chicago street motion 2027-01-01T00:15:56.457Z
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: 2027-01-01T00:15:56.457Z
+decision: null
+decision_answer: null
+group: T-4845,T-4846,T-4847
+---
+
+Ground the horse through its stride on Prairie Avenue.
+
+**Acceptance**
+
+Measure a reproducible horse contact or gait issue with the actual production code, improve the contact or motion, and compare matched strides. Include regression checks and cost. Keep independent mounted review in T-4739.

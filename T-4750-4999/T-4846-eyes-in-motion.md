@@ -1,0 +1,29 @@
+---
+id: T-4846
+title: Keep eyes readable in motion at conversation distance
+state: claimed
+epic: RENDERING
+requested_by: owner
+seen: false
+effort: S
+legacy_id: null
+parent: null
+opened: 2026-12-31
+closed: null
+pr: null
+claimed_by: Chicago street motion 2027-01-01T00:15:56.457Z
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: 2027-01-01T00:15:56.457Z
+decision: null
+decision_answer: null
+group: T-4845,T-4846,T-4847
+---
+
+Keep eyes readable in motion at conversation distance.
+
+**Acceptance**
+
+Demonstrate a measurable improvement in pupil visibility, highlights or lid motion with the real eye renderer. Check blink and level head controls, compare matched frames and measure cost. Preserve the full T-4725 and T-4726 review scope including Mac verification.
