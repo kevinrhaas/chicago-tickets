@@ -248,3 +248,4 @@ T-4884 — 1933 photo comparisons at Shedd, Havoline and Sinclair, refine lanter
 T-4885 — 1933 fair foregrounds, clear registered landmark views and refine the photographed café and rail display
 T-4886 — 1933 arrivals and shoreline, check the viaduct and dry approaches against the photographic audit
 T-4890 — Jump to a White Stockings home game at 4 PM from its date on the 1871 ballpark card
+T-4891 — Find the 1871 ballpark, depot, harbor and swing bridge by common names
