@@ -35,6 +35,9 @@ T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on th
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4504 — People review: check eleven merged people changes by eye and on devices
 T-4871 — Measure the slow recovery boot when the mobile scene-detail sweep runs before the crash test
+T-4896 — Restore missing corn stalks and close crop details in the 1812 and 1835 gardens
+T-4897 — Fit the soil around 1871 boxed street trees and 1904 Prairie Avenue tree roots to the planting space
+T-4898 — Close the 1893 flowerbeds and keep 1933 fair soil steady as the flowers change with the season and distance
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
