@@ -23,4 +23,6 @@ decision_answer: null
 
 Keep the wakes of distant 1871 ships in step with their hulls when changing detail.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Follow the existing 1.2 second fleet transition with a stationary camera at 1,900 and 2,000 metres. Verify a switch in either direction and a reversal before the first transition finishes, with no jump or added geometry.
