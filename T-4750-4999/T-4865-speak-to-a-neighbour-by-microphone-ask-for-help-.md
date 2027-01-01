@@ -1,7 +1,7 @@
 ---
 id: T-4865
 title: Speak to a neighbour by microphone, ask for help and exchange errand objects in the browser
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3540
 claimed_by: Mac street requests 1/1/2027, 1:30:49 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T08:34:41Z
 claimed_run: null
 claimed_at: 2027-01-01T07:30:50.241Z
 decision: null
