@@ -24,4 +24,6 @@ group: T-4881,T-4883
 
 1893 downtown — trace the 93 remaining parcels in directories, Sanborn sheets and street photographs.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Compare all 93 remaining frontages against historical address sources and Sanborn fire insurance mapping. Use period photographs for visible street details. Distinguish evidence for old numbers and later replacements from July occupancy. Update the scene and test every frontage in both detail settings.
