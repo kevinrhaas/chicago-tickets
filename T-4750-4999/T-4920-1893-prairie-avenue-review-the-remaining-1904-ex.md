@@ -1,7 +1,7 @@
 ---
 id: T-4920
 title: 1893 Prairie Avenue — review the remaining 1904 exteriors and fill verified gaps after the Pullman estates
-state: claimed
+state: review
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2027-01-01
 closed: null
-pr: null
+pr: 3562
 claimed_by: run 1/1/2027, 11:17:13 AM CT
 blocked_on: null
 needs_bake: false
