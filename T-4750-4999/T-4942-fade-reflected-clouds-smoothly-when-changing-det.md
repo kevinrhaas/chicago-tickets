@@ -23,4 +23,6 @@ decision_answer: null
 
 Fade reflected clouds smoothly when changing detail on the 1871 river.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Compare the Full and Light endpoints and interrupt a transition midway. Preserve the moon response and skip cloud sampling in settled Light.
