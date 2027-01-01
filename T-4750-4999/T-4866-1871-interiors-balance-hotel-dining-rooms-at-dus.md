@@ -24,3 +24,6 @@ decision_answer: null
 1871 interiors — balance hotel dining rooms at dusk and preserve detail in the shade.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+- Reproduce the orange cast at the Palmer dining room positions in [T-4844](T-4844-1871-interiors-refine-hotel-serving-dishes-their.md). Compare noon, 17:30 and after dark, including lamps on and off. Separate lamp colour, adaptation and sunlight before changing the renderer.
+- Recover distinctions between white linen, printed china and walnut without removing the warmth of period gaslight. Preserve the noon grain and street visibility, check shadow detail and avoid changing unrelated rooms. Document any limits of the town comparison.
+- Confirm matched desktop and phone-profile views, no added draws, 60 draws and 150,000 triangles maximum on Light. Add focused regression tests and pass the full dev gate.
