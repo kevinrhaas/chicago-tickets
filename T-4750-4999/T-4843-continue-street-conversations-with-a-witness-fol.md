@@ -35,3 +35,5 @@ Continue street conversations with a witness, follow-up questions and expressive
 At the Sauganash in 1835 ask Fullerton for his story and help. Take the folded paper, ask for a reminder, then choose Sheldon nearby. Show him the paper, ask him to repeat the reading and return to Fullerton. Report the answer. Try asking for directions or proposing work.
 
 Run the encounter dialogue, journal, Pack, human performance and voice tests and the browser walk with --visits, --static and --scenes. The seven-scene cast audit covers 14,142 placements. Physical phones and historical review remain separate checks. See docs/PEOPLE-ENCOUNTERS.md for the play route, reconstruction limits and extension points.
+
+Verified on 33e07e9b. The recorded 1835 witness, return and job flow passed at 1280 and 390 CSS pixels. All 17,027 tested role and follow-up combinations selected matching recordings from the dev catalog, including 74 previously unmapped responses. All 19 Mac partition failures also reproduced on the unchanged a81ce541e base. See [PR 3531](https://github.com/kevinrhaas/chicago/pull/3531) for the full Linux checks.
