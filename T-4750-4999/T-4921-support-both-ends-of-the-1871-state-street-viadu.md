@@ -23,4 +23,6 @@ decision_answer: null
 
 Support both ends of the 1871 State Street viaduct railings on Full and Light.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Fit rail runs to the viaduct end posts on both detail settings, close the beam ends and verify deck clearances against the actual profile.
