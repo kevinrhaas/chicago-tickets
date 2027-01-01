@@ -30,3 +30,12 @@ H26 acceptance asks that cabin corners do not reveal exterior holes from the pas
 No inside view of the cab has been reviewed on pictures (T-3553 P7 is owned here).
 
 **Acceptance:** passenger-view pictures inside the brougham show no exterior holes at the back corners, the lining in its own colour, and glass that can be turned on without a reflection band.
+
+## Owner decisions · 2027-01-01
+
+Kevin answered the four open people choices in the main chat on 2027-01-01 at 14:16 UTC, in his words: "Keep the glass, keel find brown and ok for now on all Others". Read as:
+- Carriage back windows: keep the glass (no drawn blind).
+- Carriage lining: keep the drab brown cloth.
+- The 1812 private, Peck and Mahoney beside their period pictures: accepted for now, not as a final standard.
+- Skin across ages and complexions: accepted for now, not as a final standard. He had not seen a skin picture set when he said this.
+Faults already ticketed (for example the 1812 belts T-4729 and Peck's heels T-4744) stay open.

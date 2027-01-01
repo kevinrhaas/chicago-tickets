@@ -160,3 +160,12 @@ Moved to new tickets:
 - T-4737: People H26 follow-up: riders are never drawn mounting or dismounting
 - T-4738: People H26 follow-up: Matrix4.fromArray error in the brougham passenger shot's log
 - T-4739: People H26 follow-up: the 1904 ridden horse floats above the road
+
+## Owner decisions · 2027-01-01
+
+Kevin answered the four open people choices in the main chat on 2027-01-01 at 14:16 UTC, in his words: "Keep the glass, keel find brown and ok for now on all Others". Read as:
+- Carriage back windows: keep the glass (no drawn blind).
+- Carriage lining: keep the drab brown cloth.
+- The 1812 private, Peck and Mahoney beside their period pictures: accepted for now, not as a final standard.
+- Skin across ages and complexions: accepted for now, not as a final standard. He had not seen a skin picture set when he said this.
+Faults already ticketed (for example the 1812 belts T-4729 and Peck's heels T-4744) stay open.
