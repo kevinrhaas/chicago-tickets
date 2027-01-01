@@ -107,6 +107,8 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 T-4887 — Let flags follow changes in wind direction
 T-4888 — Ease distant furnace smoke out of the 1871 skyline
 T-4889 — Roll the carriage wheels as the driver turns the forecarriage
+T-4913 — Keep Light smoke connected to the 1871 chimney rims
+T-4914 — Roll carriage wheels accurately across the start and end of bends
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
 # 1893 • [Handover and proposed tickets](1893-HANDOVER.md) · [Photo priorities](1893-PHOTO-REVIEW.md) · [215 sites](1893-PHOTO-SITES.csv).
 #        Keep transport follow-ups under T-4407 in its existing queue position.
