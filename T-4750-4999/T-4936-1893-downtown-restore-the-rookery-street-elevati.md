@@ -24,4 +24,8 @@ group: T-4935,T-4936
 
 1893 downtown — restore the Rookery street elevations before the Wright remodeling.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+* Use dated evidence and pre-remodel views to model the Rookery at Adams and LaSalle. Give it an identifiable entrance, masonry, bays and roofline. Register it in the downtown scene with a viewpoint and Inspect text.
+* Walk the adjoining public streets and tie Adams to the existing downtown map. Distinguish conjectural neighbors from measured features.
+* Render, compare and document remaining discrepancies. Run the focused geometry checks and the four repository suites with T-4935.
