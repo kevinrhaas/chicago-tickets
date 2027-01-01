@@ -243,3 +243,4 @@ T-4881 — 1893 downtown — trace the 93 remaining parcels in directories, Sanb
 T-4883 — 1893 Prairie Avenue — extend the dated 1904 model loans and street frontage coverage
 T-4884 — 1933 photo comparisons at Shedd, Havoline and Sinclair, refine lantern, crown and garden ledges
 T-4885 — 1933 fair foregrounds, clear registered landmark views and refine the photographed café and rail display
+T-4886 — 1933 arrivals and shoreline, check the viaduct and dry approaches against the photographic audit
