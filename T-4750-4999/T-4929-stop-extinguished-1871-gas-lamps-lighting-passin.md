@@ -23,4 +23,6 @@ decision_answer: null
 
 Stop extinguished 1871 gas lamps lighting passing people and horses.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Keep the figure lighting table in sync with the street lamps through the fire and a clock rewind. Check for stale light at the same lamp count and avoid rebuilding on an unchanged frame.
