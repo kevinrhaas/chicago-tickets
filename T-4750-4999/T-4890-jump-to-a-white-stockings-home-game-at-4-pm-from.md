@@ -27,3 +27,11 @@ Jump to a White Stockings home game at 4 PM from its date on the 1871 ballpark c
 **Acceptance**
 
 All 16 dates open the game at Lake Park at 4 PM with the right visitor and season. A single tap or keyboard activation in free roam works without Expert mode. It closes the card and stops a running clock. Keep the schedule readable in locked modes without changing their clock. Verify the compiled dates against the game data.
+
+**[PR 3545](https://github.com/kevinrhaas/chicago/pull/3545) verification**
+
+The existing in-grounds viewpoint opens at 4 PM on the selected day. The action checks both the structure and the game's date against the live game data. Fire, guided and ride views keep the read-only schedule.
+
+All 16 dates matched the simulation. Chromium activated the 16 buttons at 320 and 390 pixels by touch and at 1280 pixels by keyboard. In the full app with 3D draws paused, a July 4 tap closed Inspect and placed the visitor at E1195, N−372 with Rockford playing, summer selected and the clock held at 16:00. The black background in the phone interaction capture is due to that pause.
+
+[Card layouts and interaction](../evidence/T-4890/)

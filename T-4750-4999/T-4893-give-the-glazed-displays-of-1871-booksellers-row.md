@@ -27,3 +27,9 @@ Give the glazed displays of 1871 Booksellers’ Row books at street level.
 **Acceptance**
 
 Check the 1871 Booksellers’ Row against the T-4626 review. Show book displays behind the existing ground-floor glass in the shop bays in Full and Light. Keep the upper floors and entries clear and avoid invented signs or new draws.
+
+**[PR 3545](https://github.com/kevinrhaas/chicago/pull/3545) verification**
+
+Twelve display bays use the existing window backs. The two entrances in each group and upper floors stay clear. Contents follow the documented book trade and the existing reconstruction of shop displays. The isolated tests use the actual Full and Light GLBs. Geometry counts held steady. The renderer may use one extra material batch in the city.
+
+[Isolated WebGL comparison](../evidence/T-4893/)

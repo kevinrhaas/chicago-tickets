@@ -27,3 +27,7 @@ Find the 1871 ballpark, depot, harbor and swing bridge by common names.
 **Acceptance**
 
 Search for baseball, ballpark, Lake Park, White Stockings, train station, harbor, harbour, docks or swing bridge in 1871. Find the corresponding existing views without changing their names or other years. Check both search orders.
+
+**[PR 3545](https://github.com/kevinrhaas/chicago/pull/3545) verification**
+
+The field viewpoint and the grounds card respond to baseball and ballpark. Tests cover the actual scene, both search orders, the depot, harbor and bridge, and isolation from other years. Authored labels and locations stay unchanged.
