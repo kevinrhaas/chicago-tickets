@@ -1,7 +1,7 @@
 ---
 id: T-4883
 title: 1893 Prairie Avenue — extend the dated 1904 model loans and street frontage coverage
-state: open
+state: claimed
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -11,14 +11,15 @@ parent: null
 opened: 2027-01-01
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 1/1/2027, 7:16:17 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2027-01-01T13:16:19.001Z
 decision: null
 decision_answer: null
+group: T-4881,T-4883
 ---
 
 1893 Prairie Avenue — extend the dated 1904 model loans and street frontage coverage.
