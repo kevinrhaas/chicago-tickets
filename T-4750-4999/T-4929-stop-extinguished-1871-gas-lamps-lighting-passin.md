@@ -19,6 +19,7 @@ claimed_run: null
 claimed_at: 2027-01-01T18:18:34.412Z
 decision: null
 decision_answer: null
+group: T-4929,T-4930
 ---
 
 Stop extinguished 1871 gas lamps lighting passing people and horses.
