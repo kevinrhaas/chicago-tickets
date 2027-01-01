@@ -1,7 +1,7 @@
 ---
 id: T-4888
 title: Ease distant furnace smoke out of the 1871 skyline
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3552
 claimed_by: Chicago street motion 2027-01-01T13:26:14.195Z
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T18:10:21Z
 claimed_run: null
 claimed_at: 2027-01-01T13:26:14.195Z
 decision: null

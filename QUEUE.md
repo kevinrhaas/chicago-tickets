@@ -109,9 +109,6 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 
 
 
-T-4887 — Let flags follow changes in wind direction
-T-4888 — Ease distant furnace smoke out of the 1871 skyline
-T-4889 — Roll the carriage wheels as the driver turns the forecarriage
 T-4913 — Keep Light smoke connected to the 1871 chimney rims
 T-4914 — Roll carriage wheels accurately across the start and end of bends
 # --- 7C. WORLD’S FAIRS — separate terrain-first workstreams (owner, 2026-12-06).
@@ -250,10 +247,6 @@ T-4875 — Voice more people in every era and start two-part answers in under a 
 T-4884 — 1933 photo comparisons at Shedd, Havoline and Sinclair, refine lantern, crown and garden ledges
 T-4885 — 1933 fair foregrounds, clear registered landmark views and refine the photographed café and rail display
 T-4886 — 1933 arrivals and shoreline, check the viaduct and dry approaches against the photographic audit
-T-4890 — Jump to a White Stockings home game at 4 PM from its date on the 1871 ballpark card
-T-4893 — Give the glazed displays of 1871 Booksellers’ Row books at street level
-T-4892 — Soften the square road edge where Erie Street meets the sand in 1871
-T-4891 — Find the 1871 ballpark, depot, harbor and swing bridge by common names
 T-4894 — 1933 National Poultry Council, place the two reconstructed exhibition sheds from the local Newberry photo fit
 T-4895 — 1871 interiors — finish the material pass across all fourteen landmarks and verify the walkable rooms
 T-4899 — Furniture P0 F01 — Fix the review cameras and source comparisons

@@ -1,7 +1,7 @@
 ---
 id: T-4890
 title: Jump to a White Stockings home game at 4 PM from its date on the 1871 ballpark card
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3545
 claimed_by: run 1/1/2027, 7:29:18 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T18:09:50Z
 claimed_run: null
 claimed_at: 2027-01-01T13:29:19.956Z
 decision: null
