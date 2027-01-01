@@ -1,7 +1,7 @@
 ---
 id: T-4948
 title: Keep the 1871 yard animals and their shadows solid across distance changes
-state: open
+state: claimed
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -11,14 +11,15 @@ parent: null
 opened: 2027-01-01
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 1/1/2027, 5:49:16 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2027-01-01T23:49:17.369Z
 decision: null
 decision_answer: null
+group: T-4945,T-4946,T-4947,T-4948
 ---
 
 Keep the 1871 yard animals and their shadows solid across distance changes.
