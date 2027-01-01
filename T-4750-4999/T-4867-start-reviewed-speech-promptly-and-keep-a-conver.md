@@ -23,4 +23,9 @@ decision_answer: null
 
 Start reviewed speech promptly and keep a conversation going across follow-up questions.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+- Make a local library of reviewed speech for all 13 pilot roles and 39 topics. Explicit preparation may persist synthetic performances. Do not persist requests, conversations or generated free chat. No paid hosting.
+- Serve clear questions promptly, keep the director available for ambiguous turns, preserve delivery choices and retain ordinary gameplay when services are absent.
+- Recognize short follow-ups within the current speaker’s record and date. Decline unrelated prices and facts about other people. Check interruption and fallback when the voice library is absent.
+- Measure first audio against the original local CPU run, check actual playback in a browser and merge to dev when green.
