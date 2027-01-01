@@ -1,7 +1,7 @@
 ---
 id: T-4899
 title: Furniture P0 F01 — Fix the review cameras and source comparisons
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: null
 opened: 2027-01-01
 closed: null
 pr: null
-claimed_by: steward/furniture-p0
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2027-01-01T14:32:01.000Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4899,T-4900,T-4901,T-4902
 ---
 
 [Furniture handover](../FURNITURE-HANDOVER.md#proposed-tickets) · Art QA
@@ -41,3 +40,11 @@ The current [review tool](https://github.com/kevinrhaas/chicago/blob/0cf8cbcb565
 From `chicago/4d`, run `node tools/review_furniture.mjs /tmp/A desktop` on the baseline with the tool available, then `node tools/review_furniture.mjs /tmp/B desktop /tmp/A/capture.json` on the candidate. Repeat with mobile and fresh folders. Give the two review directories to an independent reviewer in randomized order. Keep the manifests separate until scoring. Both captures, scoring and photo sign-off remain outstanding.
 
 Recount at dev 4e183a9 and the PR, using Architecture's compressed room index, gives 532 designs and 301 detailed IDs with 300 distinct media paths. Of these, 219 IDs are placed and 82 have no placement here. The 931 plans contain 4,996 rooms, of which 646 have no detailed ID. Use these figures when revisiting F11.
+
+## Merged to dev · 1 January 2027
+
+[PR #3548](https://github.com/kevinrhaas/chicago/pull/3548) landed as [84aefa4796](https://github.com/kevinrhaas/chicago/commit/84aefa4796467f68d179fad8c28cf9016e04b214). [All eight gate parts, the 32-bit browser room and the final gate passed](https://github.com/kevinrhaas/chicago/actions/runs/53168190051) on `e6578257e5`.
+
+The review tool now records fixed cameras, source references, orbit frames and comparison sheets for the six eras. It reuses the detailed refrigerator camera for the simplified view.
+
+**Still open.** Capture matched desktop and mobile views from the baseline and candidate, then have an independent reviewer score them blind. Attach scores and the weakest view for each subject.
