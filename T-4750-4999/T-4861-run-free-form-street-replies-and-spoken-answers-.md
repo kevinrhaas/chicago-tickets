@@ -1,7 +1,7 @@
 ---
 id: T-4861
 title: Run free-form street replies and spoken answers entirely in the visitor’s browser
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-31
-closed: null
+closed: 2026-12-31
 pr: 3536
 claimed_by: Mac local conversation 12/31/2026, 7:34:27 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T03:03:48Z
 claimed_run: null
 claimed_at: 2027-01-01T01:34:29.731Z
 decision: null

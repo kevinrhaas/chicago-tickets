@@ -239,4 +239,3 @@ T-4854 — Give the early gate lanterns and lighthouse beacon a visible source a
 T-4855 — Bring out the 1871 shop displays behind the glass after dark
 T-4856 — Give the 1904 Prairie Avenue windows depth and steady room light
 T-4857 — Shape the wash of light on the 1893 and 1933 exhibition halls
-T-4861 — Run free-form street replies and spoken answers entirely in the visitor’s browser
