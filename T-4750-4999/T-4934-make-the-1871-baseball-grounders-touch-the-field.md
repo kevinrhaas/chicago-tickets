@@ -23,4 +23,6 @@ decision_answer: null
 
 Make the 1871 baseball grounders touch the field on each audible bounce.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Check both ground contacts at 4 PM against the existing bounce cues and the ball radius. Land the last hop at the planned catch height, keep a continuous trajectory and leave regular pitches, flies and game timing unchanged.
