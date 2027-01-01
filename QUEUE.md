@@ -45,6 +45,7 @@ T-4928 — Support the 1893 Midway tents and fit awnings and panels to 1933 fair
 T-4940 — Keep the wakes of distant 1871 ships in step with their hulls when changing detail
 T-4941 — Keep the 1871 moored ships’ rigging attached as their hulls rock
 T-4942 — Fade reflected clouds smoothly when changing detail on the 1871 river
+T-4943 — Keep the 1871 street bridge lanterns seated as the span swings
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
