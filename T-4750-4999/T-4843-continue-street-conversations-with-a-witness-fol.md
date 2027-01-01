@@ -1,7 +1,7 @@
 ---
 id: T-4843
 title: Continue street conversations with a witness, follow-up questions and expressive voices
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-31
-closed: null
+closed: 2026-12-31
 pr: 3531
 claimed_by: run 12/31/2026, 6:13:01 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T01:22:29Z
 claimed_run: Mac street conversations
 claimed_at: 2027-01-01T00:13:02.081Z
 decision: null
