@@ -1,7 +1,7 @@
 ---
 id: T-4877
 title: 1871 interiors — let the linen show through the hotel goblets and light their rims
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3543
 claimed_by: 1871 hotel optics 1/1/2027, 7:11:19 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T14:11:01Z
 claimed_run: null
 claimed_at: 2027-01-01T13:11:20.846Z
 decision: null
