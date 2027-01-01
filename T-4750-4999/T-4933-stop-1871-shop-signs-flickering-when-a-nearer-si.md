@@ -1,7 +1,7 @@
 ---
 id: T-4933
 title: Stop 1871 shop signs flickering when a nearer sign needs the last sharp texture
-state: open
+state: claimed
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -11,14 +11,15 @@ parent: null
 opened: 2027-01-01
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 1/1/2027, 12:22:21 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2027-01-01T18:22:23.251Z
 decision: null
 decision_answer: null
+group: T-4929,T-4930,T-4931,T-4933
 ---
 
 Stop 1871 shop signs flickering when a nearer sign needs the last sharp texture.
