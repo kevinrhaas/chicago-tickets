@@ -1,7 +1,7 @@
 ---
 id: T-4888
 title: Ease distant furnace smoke out of the 1871 skyline
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2027-01-01
 closed: null
-pr: null
+pr: 3552
 claimed_by: Chicago street motion 2027-01-01T13:26:14.195Z
 blocked_on: null
 needs_bake: false
@@ -27,3 +27,7 @@ Ease distant furnace smoke out of the 1871 skyline.
 **Acceptance**
 
 Fade only near each quality tier’s existing distance limit. Keep nearby opacity, puff counts, wind drift and culling budgets intact. Include a regression and matched before-and-after evidence.
+
+[PR #3552](https://github.com/kevinrhaas/chicago/pull/3552) · [Matched motion studies and test reports](https://github.com/kevinrhaas/chicago-evidence/tree/bb3afc5bac0be16799b8d15c5889ca4086e46f80/evidence/street-motion-4887-2027-01-01). Full gate and moving frames required before merge.
+
+Separate close-range finding. Light can leave a gap above a chimney between puffs. A trial that lengthens the newest billboard reduced visible gaps over two pixels from 260 of 441 sampled views to zero. It also increased projected area and sometimes gave thin smoke an oval base. This change stays out of the distance fix so nearby smoke is unchanged.

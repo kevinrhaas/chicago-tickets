@@ -1,7 +1,7 @@
 ---
 id: T-4889
 title: Roll the carriage wheels as the driver turns the forecarriage
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2027-01-01
 closed: null
-pr: null
+pr: 3552
 claimed_by: Chicago street motion 2027-01-01T13:26:14.195Z
 blocked_on: null
 needs_bake: false
@@ -27,3 +27,7 @@ Roll the carriage wheels as the driver turns the forecarriage.
 **Acceptance**
 
 Roll the two front wheels in opposite directions for the signed steering arc. Preserve translation, rear wheels, collision limits and horses. Include a regression and matched before-and-after evidence.
+
+[PR #3552](https://github.com/kevinrhaas/chicago/pull/3552) · [Matched motion studies and test reports](https://github.com/kevinrhaas/chicago-evidence/tree/bb3afc5bac0be16799b8d15c5889ca4086e46f80/evidence/street-motion-4887-2027-01-01). Full gate and moving frames required before merge.
+
+Separate bend finding. A 50 ms update straddling a bend can slightly misestimate tyre travel. A split-step trial changed 150 of 156,600 ordinary steps by up to 0.96 mm per step. It also changed rear rotation, so this PR confines the fix to front axle swing.
