@@ -251,3 +251,4 @@ T-4890 — Jump to a White Stockings home game at 4 PM from its date on the 1871
 T-4893 — Give the glazed displays of 1871 Booksellers’ Row books at street level
 T-4892 — Soften the square road edge where Erie Street meets the sand in 1871
 T-4891 — Find the 1871 ballpark, depot, harbor and swing bridge by common names
+T-4894 — 1933 National Poultry Council, place the two reconstructed exhibition sheds from the local Newberry photo fit
