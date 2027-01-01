@@ -1,7 +1,7 @@
 ---
 id: T-4863
 title: Match group footfalls to the speed of the walkers
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-31
-closed: null
+closed: 2026-12-31
 pr: 3535
 claimed_by: Chicago movement study 2027-01-01T01:46:08.354Z
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T02:43:44Z
 claimed_run: null
 claimed_at: 2027-01-01T01:46:08.354Z
 decision: null

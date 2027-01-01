@@ -240,6 +240,3 @@ T-4855 — Bring out the 1871 shop displays behind the glass after dark
 T-4856 — Give the 1904 Prairie Avenue windows depth and steady room light
 T-4857 — Shape the wash of light on the 1893 and 1933 exhibition halls
 T-4861 — Run free-form street replies and spoken answers entirely in the visitor’s browser
-T-4862 — Keep the swing of a skirt consistent when a walker stops
-T-4863 — Match group footfalls to the speed of the walkers
-T-4864 — Keep a seated driver breathing steadily through starts and stops
