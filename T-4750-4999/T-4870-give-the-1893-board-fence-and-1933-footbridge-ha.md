@@ -1,7 +1,7 @@
 ---
 id: T-4870
 title: Give the 1893 board fence and 1933 footbridge handrails proper supports
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2027-01-01
 closed: null
-pr: null
+pr: 3538
 claimed_by: Chicago fences and rails 2027-01-01T01:36:09-06:00 1/1/2027, 1:36:09 AM CT
 blocked_on: null
 needs_bake: false
