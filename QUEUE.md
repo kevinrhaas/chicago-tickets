@@ -238,3 +238,7 @@ T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Mid
 T-4836 — Talk with a neighbor in every scene, hear expressive replies and exchange trek clues
 T-4843 — Continue street conversations with a witness, follow-up questions and expressive voices
 T-4844 — 1871 interiors — refine hotel serving dishes, their shadows and Tremont’s oyster service
+T-4848 — Distinguish travelled earth from the shoulders of the early paths in 1812 and 1835
+T-4849 — Bring out wear and end grain in the 1871 wood block streets
+T-4850 — Show how wheels wear sheet asphalt and macadam on Prairie Avenue in 1904
+T-4851 — Show worn stone and cement underfoot at the 1893 and 1933 fairs
