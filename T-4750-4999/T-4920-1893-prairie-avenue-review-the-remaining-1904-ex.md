@@ -24,4 +24,6 @@ group: T-4919,T-4920
 
 1893 Prairie Avenue — review the remaining 1904 exteriors and fill verified gaps after the Pullman estates.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Compare the unplaced Prairie Avenue models in 1904 with records for July 1, 1893. Add supported exteriors, document exclusions or alterations, and check placement, access, model reuse and fallback behaviour without importing later occupants.

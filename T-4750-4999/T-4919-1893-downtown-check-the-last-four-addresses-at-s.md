@@ -24,4 +24,6 @@ group: T-4919,T-4920
 
 1893 downtown — check the last four addresses at South Water, Michigan, Madison and Van Buren.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+Read the original directory columns and historic maps for 45 South Water, 63 Michigan, 5 Madison and 53 Van Buren. Check the street prefixes and corners, preserve uncertainty about July occupancy, update evidence and model the supported corrections. Verify selections, access and geometry in both detail settings.
