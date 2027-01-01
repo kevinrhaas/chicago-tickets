@@ -23,4 +23,8 @@ decision_answer: null
 
 1893 Englewood — reconstruct Holmes’s 63rd and Wallace storefronts from the Sanborn sheet and corner photograph.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance**
+
+* Reach the separate Englewood corner from the 1893 navigator and return to the fair. Walk on the street and pavement, respect building footprints and inspect the principal storefronts.
+* Model both elevations, projecting bays, chamfered entrance and pharmacy sign against the northeast exposure and insurance plan. Include the crossing and street context. Keep later evidence, inferred July 1893 details and disputed folklore distinct in the records.
+* Compare a matched camera render with the period source. Record review corrections and unresolved differences. Exercise the scene and run the four repository suites.
