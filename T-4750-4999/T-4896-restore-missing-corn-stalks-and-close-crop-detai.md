@@ -1,7 +1,7 @@
 ---
 id: T-4896
 title: Restore missing corn stalks and close crop details in the 1812 and 1835 gardens
-state: claimed
+state: review
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2027-01-01
 closed: null
-pr: null
+pr: 3550
 claimed_by: Chicago garden and street planting review 1/1/2027, 8:30:58 AM CT
 blocked_on: null
 needs_bake: false
