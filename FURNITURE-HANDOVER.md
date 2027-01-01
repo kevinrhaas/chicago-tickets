@@ -55,7 +55,25 @@
 
 ## Proposed tickets
 
-These are proposals for owner review. F01–F13 are local labels. The [queue](QUEUE.md) and ticket states are unchanged. Effort is relative, with S for a localized change, M for a feature spanning several files and L for a staged investigation or rollout. P0 establishes a trustworthy baseline and repairs high-impact defects. P1 completes one excellent visitor journey. P2 extends what worked across the collection.
+Filed on 2027-01-01 in the [project queue](QUEUE.md). The numbered records below carry current scope and status. The original analysis follows for comparison.
+
+| Priority | Proposal | Ticket | Work |
+|---|---|---|---|
+| P0 | F01 | [T-4899](T-4750-4999/T-4899-furniture-p0-f01-fix-the-review-cameras-and-sour.md) | Fix the review cameras and source comparisons |
+| P0 | F02 | [T-4900](T-4750-4999/T-4900-furniture-p0-f02-repair-the-windsor-and-meeks-ch.md) | Repair the Windsor and Meeks chair geometry |
+| P0 | F03 | [T-4901](T-4750-4999/T-4901-furniture-p0-f03-keep-appliance-identity-and-dim.md) | Keep appliance identity and dimensions through fallback |
+| P0 | F04 | [T-4902](T-4750-4999/T-4902-furniture-p0-f04-establish-performance-and-loadi.md) | Establish performance and loading budgets |
+| P1 | F05 | [T-4903](T-4750-4999/T-4903-furniture-p1-f05-make-wood-upholstery-and-enamel.md) | Make wood, upholstery and enamel respond to light |
+| P1 | F06 | [T-4904](T-4750-4999/T-4904-furniture-p1-f06-light-and-furnish-two-rooms-at-.md) | Light and furnish two rooms at human scale |
+| P1 | F07 | [T-4905](T-4750-4999/T-4905-furniture-p1-f07-help-visitors-find-a-piece-by-e.md) | Help visitors find a piece by everyday language |
+| P1 | F08 | [T-4906](T-4750-4999/T-4906-furniture-p1-f08-compare-inspect-and-record-a-de.md) | Compare, inspect and record a decision |
+| P1 | F09 | [T-4907](T-4750-4999/T-4907-furniture-p1-f09-return-from-an-object-to-its-ex.md) | Return from an object to its exact place |
+| P2 | F10 | [T-4908](T-4750-4999/T-4908-furniture-p2-f10-give-repeated-rooms-individual-.md) | Give repeated rooms individual identities |
+| P2 | F11 | [T-4909](T-4750-4999/T-4909-furniture-p2-f11-reuse-existing-models-and-exten.md) | Reuse existing models and extend earlier plans |
+| P2 | F12 | [T-4910](T-4750-4999/T-4910-furniture-p2-f12-build-a-source-led-acquisition-.md) | Build a source-led acquisition and rejection process |
+| P2 | F13 | [T-4911](T-4750-4999/T-4911-furniture-p2-f13-validate-the-complete-visit.md) | Validate the complete visit |
+
+F01–F13 are the original proposal labels. Effort is relative, with S for a localized change, M for a feature spanning several files and L for a staged investigation or rollout. P0 establishes a trustworthy baseline and repairs high-impact defects. P1 completes one excellent visitor journey. P2 extends what worked across the collection.
 
 **Suggested first delivery.** Run F01 and F04 together, then F02 and F03. Bring the matched chair views, simulated network failure and phone readings to the first review. Use those results to choose the next material and room work.
 

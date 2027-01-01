@@ -255,3 +255,16 @@ T-4892 — Soften the square road edge where Erie Street meets the sand in 1871
 T-4891 — Find the 1871 ballpark, depot, harbor and swing bridge by common names
 T-4894 — 1933 National Poultry Council, place the two reconstructed exhibition sheds from the local Newberry photo fit
 T-4895 — 1871 interiors — finish the material pass across all fourteen landmarks and verify the walkable rooms
+T-4899 — Furniture P0 F01 — Fix the review cameras and source comparisons
+T-4900 — Furniture P0 F02 — Repair the Windsor and Meeks chair geometry
+T-4901 — Furniture P0 F03 — Keep appliance identity and dimensions through fallback
+T-4902 — Furniture P0 F04 — Establish performance and loading budgets
+T-4903 — Furniture P1 F05 — Make wood, upholstery and enamel respond to light
+T-4904 — Furniture P1 F06 — Light and furnish two rooms at human scale
+T-4905 — Furniture P1 F07 — Help visitors find a piece by everyday language
+T-4906 — Furniture P1 F08 — Compare, inspect and record a decision
+T-4907 — Furniture P1 F09 — Return from an object to its exact place
+T-4908 — Furniture P2 F10 — Give repeated rooms individual identities
+T-4909 — Furniture P2 F11 — Reuse existing models and extend earlier plans
+T-4910 — Furniture P2 F12 — Build a source-led acquisition and rejection process
+T-4911 — Furniture P2 F13 — Validate the complete visit
