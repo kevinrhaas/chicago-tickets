@@ -19,7 +19,7 @@ claimed_run: null
 claimed_at: 2027-01-01T18:16:28.718Z
 decision: null
 decision_answer: null
-group: T-4921,T-4922,T-4923,T-4924
+group: T-4921,T-4922,T-4923,T-4924,T-4925
 ---
 
 Keep all four 1871 locomotive driving wheels visible until the distant engine takes over.
