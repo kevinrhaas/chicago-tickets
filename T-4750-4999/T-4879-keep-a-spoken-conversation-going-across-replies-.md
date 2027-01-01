@@ -1,7 +1,7 @@
 ---
 id: T-4879
 title: Keep a spoken conversation going across replies and follow up on errands in Talk
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3547
 claimed_by: Mac conversations 1/1/2027, 7:14:42 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T17:35:20Z
 claimed_run: null
 claimed_at: 2027-01-01T13:14:43.595Z
 decision: null
