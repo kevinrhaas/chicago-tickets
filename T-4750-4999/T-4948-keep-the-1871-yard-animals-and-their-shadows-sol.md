@@ -23,4 +23,6 @@ decision_answer: null
 
 Keep the 1871 yard animals and their shadows solid across distance changes.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Measure body coverage and contact shadows on both sides of the distance transition. Test Full, Balanced and Light including the Light cow with no near mesh. Protect fire and end-of-range fades and keep the existing draw and geometry ceilings.
