@@ -1,0 +1,27 @@
+---
+id: T-4855
+title: Bring out the 1871 shop displays behind the glass after dark
+state: claimed
+epic: RENDERING
+requested_by: owner
+seen: false
+effort: S
+legacy_id: null
+parent: null
+opened: 2026-12-31
+closed: null
+pr: null
+claimed_by: Chicago after dark 12/31/2026, 6:50:02 PM CT
+blocked_on: null
+needs_bake: false
+closed_at: null
+claimed_run: null
+claimed_at: 2027-01-01T00:50:11.674Z
+decision: null
+decision_answer: null
+group: T-4854,T-4855,T-4856,T-4857
+---
+
+Bring out the 1871 shop displays behind the glass after dark.
+
+**Acceptance:** Let warm light reach merchandise behind lit 1871 shop glass. Keep occupancy, glazing, unlit displays, sash and blinds. Keep daylight intact. Record inferred details, add regression coverage and check matched moving WebGL renders for flicker and drawing cost.
