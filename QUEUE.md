@@ -270,3 +270,4 @@ T-4910 — Furniture P2 F12 — Build a source-led acquisition and rejection pro
 T-4911 — Furniture P2 F13 — Validate the complete visit
 T-4918 — Give Charles Nelson's 1904 story a natural recorded voice in Talk
 T-4919 — 1893 downtown — check the last four addresses at South Water, Michigan, Madison and Van Buren
+T-4920 — 1893 Prairie Avenue — review the remaining 1904 exteriors and fill verified gaps after the Pullman estates
