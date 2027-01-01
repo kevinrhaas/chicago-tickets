@@ -23,4 +23,6 @@ decision_answer: null
 
 Seat the 1871 dockyard dray beds on both axles and connect their shafts.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Remove the visible air gaps beneath the beds, close the underside and test the shaft and axle contacts on every detail setting.
