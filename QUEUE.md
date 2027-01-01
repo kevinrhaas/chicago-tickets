@@ -44,6 +44,7 @@ T-4916 — Keep the Illinois Central lake edge timbers full width and supported 
 T-4917 — Seat the planks and joints on the boat landings at both the 1893 and 1933 fairs
 T-4921 — Support both ends of the 1871 State Street viaduct railings on Full and Light
 T-4922 — Seat the 1871 dockyard dray beds on both axles and connect their shafts
+T-4923 — Keep all four 1871 locomotive driving wheels visible until the distant engine takes over
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
