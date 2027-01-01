@@ -1,7 +1,7 @@
 ---
 id: T-4930
 title: Remove street name bands with broken lantern panes in the 1871 fire
-state: claimed
+state: review
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2027-01-01
 closed: null
-pr: null
+pr: 3565
 claimed_by: run 1/1/2027, 12:19:14 PM CT
 blocked_on: null
 needs_bake: false
