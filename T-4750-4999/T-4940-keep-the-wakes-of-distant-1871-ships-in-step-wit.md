@@ -27,3 +27,9 @@ Keep the wakes of distant 1871 ships in step with their hulls when changing deta
 ## Acceptance
 
 Follow the existing 1.2 second fleet transition with a stationary camera at 1,900 and 2,000 metres. Verify a switch in either direction and a reversal before the first transition finishes, with no jump or added geometry.
+
+## Verification
+
+The wake test now covers 1,900 m, 2,000 m and mid-fade reversals. The first frame at 1,900 m holds 98.8% of full opacity instead of falling to 7.4%.
+
+[Matched Chromium views and measurements](https://github.com/kevinrhaas/chicago-evidence/tree/main/evidence/1871-bridges-ships-yards-2027-01-01)

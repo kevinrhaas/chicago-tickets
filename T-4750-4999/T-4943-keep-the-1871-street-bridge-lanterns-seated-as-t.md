@@ -27,3 +27,9 @@ Keep the 1871 street bridge lanterns seated as the span swings.
 ## Acceptance
 
 Match the lamp foot, glazing and cap of the stationary model on the moving span. Check all four lanterns per street bridge across all 22 bridges. Preserve bridge motion, clearance and lighting.
+
+## Verification
+
+The 22 street spans keep their 88 lantern assemblies. The bridge curves test and moving clearance test passed. Minimum clearance was 0.192 m.
+
+[Matched Chromium views and measurements](https://github.com/kevinrhaas/chicago-evidence/tree/main/evidence/1871-bridges-ships-yards-2027-01-01)

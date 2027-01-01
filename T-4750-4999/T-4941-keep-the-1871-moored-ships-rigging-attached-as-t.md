@@ -27,3 +27,9 @@ Keep the 1871 moored ships’ rigging attached as their hulls rock.
 ## Acceptance
 
 At a fixed camera, follow visible moored vessels over several seconds. The rigging must meet the moving mast and hull through roll and heave, without unbounded geometry or work on hidden ships.
+
+## Verification
+
+Over nine seconds on Green Bay, the largest measured rigging gap dropped from 47.34 cm to 0.032 mm. The Full fleet probe cost about 0.1 ms more per update at the median.
+
+[Matched Chromium views and measurements](https://github.com/kevinrhaas/chicago-evidence/tree/main/evidence/1871-bridges-ships-yards-2027-01-01)

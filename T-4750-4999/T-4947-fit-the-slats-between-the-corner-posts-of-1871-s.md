@@ -27,3 +27,9 @@ Fit the slats between the corner posts of 1871 sidewalk crates.
 ## Acceptance
 
 Remove coplanar faces that flicker at the crate corners. Check all four faces of the repeated street model, including angled views, with the same overall dimensions and triangle count.
+
+## Verification
+
+The cast fittings test checks all four sides at two angles. Each crate keeps 204 triangles with no overlapping outer faces at the joints.
+
+[Matched Chromium views and measurements](https://github.com/kevinrhaas/chicago-evidence/tree/main/evidence/1871-bridges-ships-yards-2027-01-01)

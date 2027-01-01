@@ -27,3 +27,9 @@ Fade reflected clouds smoothly when changing detail on the 1871 river.
 ## Acceptance
 
 Compare the Full and Light endpoints and interrupt a transition midway. Preserve the moon response and skip cloud sampling in settled Light.
+
+## Verification
+
+Chromium tested a frozen cloud, both endpoints and a reversal. The river test still uses one draw and two triangles. Settled Light skips the cloud sampling.
+
+[Matched Chromium views and measurements](https://github.com/kevinrhaas/chicago-evidence/tree/main/evidence/1871-bridges-ships-yards-2027-01-01)

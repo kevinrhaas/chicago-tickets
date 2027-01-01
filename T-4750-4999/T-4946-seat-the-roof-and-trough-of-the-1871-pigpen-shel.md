@@ -27,3 +27,9 @@ Seat the roof and trough of the 1871 pigpen shelters.
 ## Acceptance
 
 Fit all four walls to the sloped roof without cutting through its face or leaving the rear open. Check the trough rests on the ground, with existing pen extents and access intact.
+
+## Verification
+
+All four walls meet the sloped roof and the trough rests on the ground. The pen uses 68 triangles, down from 72.
+
+[Matched Chromium views and measurements](https://github.com/kevinrhaas/chicago-evidence/tree/main/evidence/1871-bridges-ships-yards-2027-01-01)

@@ -27,3 +27,9 @@ Support the outboard railings of the 1871 swinging railway bridges.
 ## Acceptance
 
 Close the visible gap between each outer handrail post and the railway span on both sides. Measure post support at each span without changing rail gauge, walking surface or river clearance.
+
+## Verification
+
+The railway bridge test checked all 326 posts on six spans against prefire terrain. The Kinzie span retains 2,928 triangles.
+
+[Matched Chromium views and measurements](https://github.com/kevinrhaas/chicago-evidence/tree/main/evidence/1871-bridges-ships-yards-2027-01-01)
