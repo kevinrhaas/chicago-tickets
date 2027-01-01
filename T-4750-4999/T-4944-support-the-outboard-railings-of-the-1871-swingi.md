@@ -23,4 +23,6 @@ decision_answer: null
 
 Support the outboard railings of the 1871 swinging railway bridges.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Close the visible gap between each outer handrail post and the railway span on both sides. Measure post support at each span without changing rail gauge, walking surface or river clearance.
