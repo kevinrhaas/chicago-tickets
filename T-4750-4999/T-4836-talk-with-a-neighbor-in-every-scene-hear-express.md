@@ -16,7 +16,7 @@ blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: Era encounters
-claimed_at: 2026-12-31T23:23:58.900Z
+claimed_at: 2027-01-01T01:09:50.116Z
 decision: null
 decision_answer: null
 ---
@@ -42,3 +42,5 @@ Active verification continues. In the published 1904 walk John Glessner answered
 PR #3527 landed on dev with the street dialogue, speech, actions and journal. The earlier Linux results above are for the original prototype. T-4836 now builds directly on that merged tree. There is one Talk panel. Ordinary Ask keeps all Mac actions and voice fallbacks. A separate Ask live button on explicit local rehearsal walks uses a bounded, dated pilot. Nearby now includes spectators in the Wild West, ball, Florida and Wings stands. The additional Fullerton profile brings the pilot to 13 speakers and 39 topics. Separate ambient dialogue and scripted effects remain in the game.
 
 The combined control passed live Chromium audio, stop and return to ordinary dialogue at 320, 390 and 1280 pixels. The 3D stand tests passed for all four venues. Running all gates again on the integrated changes.
+
+The published 1835 scene and actual Nearby action returned Fullerton’s line about his 1833 sign and produced a peak of 0.277 on the narration bus with drawing stubbed for a functional check. The fully drawn Linux software-rendering probe timed out. On slow cold loads, use Nearby and Talk once the actor appears if the meeting link has not opened Talk. Physical Mac validation remains requested. Running the timing-sensitive Linux checks without the extra Chromium process.
