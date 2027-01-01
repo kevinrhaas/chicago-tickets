@@ -235,3 +235,6 @@ T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Mid
 T-4865 — Speak to a neighbour by microphone, ask for help and exchange errand objects in the browser
 T-4866 — 1871 interiors — balance hotel dining rooms at dusk and preserve detail in the shade
 T-4867 — Start reviewed speech promptly and keep a conversation going across follow-up questions
+T-4868 — Give the standing timbers of both Fort Dearborn stockades individual grain and grounded feet
+T-4869 — Fit the 1871 front pickets to their rails and support the 1904 rear stoop handrails
+T-4870 — Give the 1893 board fence and 1933 footbridge handrails proper supports
