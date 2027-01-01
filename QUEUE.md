@@ -241,3 +241,4 @@ T-4877 — 1871 interiors — let the linen show through the hotel goblets and l
 T-4879 — Keep a spoken conversation going across replies and follow up on errands in Talk
 T-4881 — 1893 downtown — trace the 93 remaining parcels in directories, Sanborn sheets and street photographs
 T-4883 — 1893 Prairie Avenue — extend the dated 1904 model loans and street frontage coverage
+T-4884 — 1933 photo comparisons at Shedd, Havoline and Sinclair, refine lantern, crown and garden ledges
