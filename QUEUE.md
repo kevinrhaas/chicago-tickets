@@ -233,19 +233,12 @@ T-4669 — Downtown Chicago of 1893 in Unreal: export the whole scene as 200 m t
 T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 m tiles and import it, counted against the web
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
 T-4836 — Talk with a neighbor in every scene, hear expressive replies and exchange trek clues
-T-4848 — Distinguish travelled earth from the shoulders of the early paths in 1812 and 1835
-T-4849 — Bring out wear and end grain in the 1871 wood block streets
-T-4850 — Show how wheels wear sheet asphalt and macadam on Prairie Avenue in 1904
-T-4851 — Show worn stone and cement underfoot at the 1893 and 1933 fairs
 T-4852 — Keep the trim and weathering of a moving 1871 tug from flashing different colours
 T-4853 — Keep the red band of the 1871 tug stack clear of the iron all the way round
 T-4854 — Give the early gate lanterns and lighthouse beacon a visible source after dark
 T-4855 — Bring out the 1871 shop displays behind the glass after dark
 T-4856 — Give the 1904 Prairie Avenue windows depth and steady room light
 T-4857 — Shape the wash of light on the 1893 and 1933 exhibition halls
-T-4858 — Smooth the arm swing when a pedestrian starts walking again
-T-4859 — Preserve natural blink contact when frames arrive unevenly
-T-4860 — Give mounted horses a responsive tail at rest and in motion
 T-4861 — Run free-form street replies and spoken answers entirely in the visitor’s browser
 T-4862 — Keep the swing of a skirt consistent when a walker stops
 T-4863 — Match group footfalls to the speed of the walkers

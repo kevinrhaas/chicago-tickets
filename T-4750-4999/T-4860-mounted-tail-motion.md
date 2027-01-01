@@ -1,7 +1,7 @@
 ---
 id: T-4860
 title: Give mounted horses a responsive tail at rest and in motion
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-31
-closed: null
+closed: 2026-12-31
 pr: 3533
 claimed_by: Chicago motion study 2027-01-01T01:18:16.207Z
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T02:26:28Z
 claimed_run: null
 claimed_at: 2027-01-01T01:18:16.207Z
 decision: null

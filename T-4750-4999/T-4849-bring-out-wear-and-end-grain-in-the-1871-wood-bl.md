@@ -1,7 +1,7 @@
 ---
 id: T-4849
 title: Bring out wear and end grain in the 1871 wood block streets
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-31
-closed: null
+closed: 2026-12-31
 pr: 3529
 claimed_by: Street surfaces 12/31/2026, 6:16:29 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T02:21:59Z
 claimed_run: null
 claimed_at: 2027-01-01T00:16:36.127Z
 decision: null
