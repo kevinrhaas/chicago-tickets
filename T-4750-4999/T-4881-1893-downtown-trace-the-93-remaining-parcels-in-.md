@@ -1,7 +1,7 @@
 ---
 id: T-4881
 title: 1893 downtown — trace the 93 remaining parcels in directories, Sanborn sheets and street photographs
-state: review
+state: done
 epic: SOUTH_TIME
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3544
 claimed_by: run 1/1/2027, 7:16:17 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T16:18:16Z
 claimed_run: null
 claimed_at: 2027-01-01T13:16:19.000Z
 decision: null

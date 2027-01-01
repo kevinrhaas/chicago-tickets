@@ -246,8 +246,6 @@ T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
 T-4875 — Voice more people in every era and start two-part answers in under a second
 T-4879 — Keep a spoken conversation going across replies and follow up on errands in Talk
-T-4881 — 1893 downtown — trace the 93 remaining parcels in directories, Sanborn sheets and street photographs
-T-4883 — 1893 Prairie Avenue — extend the dated 1904 model loans and street frontage coverage
 T-4884 — 1933 photo comparisons at Shedd, Havoline and Sinclair, refine lantern, crown and garden ledges
 T-4885 — 1933 fair foregrounds, clear registered landmark views and refine the photographed café and rail display
 T-4886 — 1933 arrivals and shoreline, check the viaduct and dry approaches against the photographic audit
