@@ -247,3 +247,6 @@ T-4858 — Smooth the arm swing when a pedestrian starts walking again
 T-4859 — Preserve natural blink contact when frames arrive unevenly
 T-4860 — Give mounted horses a responsive tail at rest and in motion
 T-4861 — Run free-form street replies and spoken answers entirely in the visitor’s browser
+T-4862 — Keep the swing of a skirt consistent when a walker stops
+T-4863 — Match group footfalls to the speed of the walkers
+T-4864 — Keep a seated driver breathing steadily through starts and stops
