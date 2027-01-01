@@ -42,11 +42,6 @@ T-4898 — Close the 1893 flowerbeds and keep 1933 fair soil steady as the flowe
 T-4915 — Close the 1812 wharf planks and give the 1835 river landings fitted weathered boards
 T-4916 — Keep the Illinois Central lake edge timbers full width and supported in 1871 and 1904
 T-4917 — Seat the planks and joints on the boat landings at both the 1893 and 1933 fairs
-T-4921 — Support both ends of the 1871 State Street viaduct railings on Full and Light
-T-4922 — Seat the 1871 dockyard dray beds on both axles and connect their shafts
-T-4923 — Keep all four 1871 locomotive driving wheels visible until the distant engine takes over
-T-4924 — Seat the winches and both stays on the 1871 dock derricks
-T-4925 — Restore waiting passengers when the 1871 depot plan finishes loading
 T-4929 — Stop extinguished 1871 gas lamps lighting passing people and horses
 T-4930 — Remove street name bands with broken lantern panes in the 1871 fire
 T-4931 — Space the 1871 ballpark spectators along the foul lines and outfield ropes
@@ -270,6 +265,5 @@ T-4908 — Furniture P2 F10 — Give repeated rooms individual identities
 T-4909 — Furniture P2 F11 — Reuse existing models and extend earlier plans
 T-4910 — Furniture P2 F12 — Build a source-led acquisition and rejection process
 T-4911 — Furniture P2 F13 — Validate the complete visit
-T-4918 — Give Charles Nelson's 1904 story a natural recorded voice in Talk
 T-4919 — 1893 downtown — check the last four addresses at South Water, Michigan, Madison and Van Buren
 T-4920 — 1893 Prairie Avenue — review the remaining 1904 exteriors and fill verified gaps after the Pullman estates

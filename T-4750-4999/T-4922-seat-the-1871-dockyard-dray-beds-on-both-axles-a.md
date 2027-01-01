@@ -1,7 +1,7 @@
 ---
 id: T-4922
 title: Seat the 1871 dockyard dray beds on both axles and connect their shafts
-state: review
+state: done
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3564
 claimed_by: run 1/1/2027, 12:15:54 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T21:25:42Z
 claimed_run: null
 claimed_at: 2027-01-01T18:15:55.943Z
 decision: null

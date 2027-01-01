@@ -1,7 +1,7 @@
 ---
 id: T-4918
 title: Give Charles Nelson's 1904 story a natural recorded voice in Talk
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3563
 claimed_by: Mac Nelson reading 1/1/2027, 10:08:29 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T21:32:36Z
 claimed_run: null
 claimed_at: 2027-01-01T16:08:30.944Z
 decision: null

@@ -1,7 +1,7 @@
 ---
 id: T-4925
 title: Restore waiting passengers when the 1871 depot plan finishes loading
-state: review
+state: done
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3564
 claimed_by: run 1/1/2027, 12:17:44 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T21:25:42Z
 claimed_run: null
 claimed_at: 2027-01-01T18:17:46.529Z
 decision: null
