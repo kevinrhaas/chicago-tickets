@@ -23,4 +23,6 @@ decision_answer: null
 
 Keep the 1871 street bridge lanterns seated as the span swings.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Match the lamp foot, glazing and cap of the stationary model on the moving span. Check all four lanterns per street bridge across all 22 bridges. Preserve bridge motion, clearance and lighting.
