@@ -239,3 +239,4 @@ T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Mid
 T-4875 — Voice more people in every era and start two-part answers in under a second
 T-4877 — 1871 interiors — let the linen show through the hotel goblets and light their rims
 T-4879 — Keep a spoken conversation going across replies and follow up on errands in Talk
+T-4881 — 1893 downtown — trace the 93 remaining parcels in directories, Sanborn sheets and street photographs
