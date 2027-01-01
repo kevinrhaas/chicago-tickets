@@ -19,7 +19,7 @@ claimed_run: null
 claimed_at: 2027-01-01T23:45:39.355Z
 decision: null
 decision_answer: null
-group: T-4940,T-4941
+group: T-4940,T-4941,T-4942
 ---
 
 Keep the 1871 moored ships’ rigging attached as their hulls rock.
