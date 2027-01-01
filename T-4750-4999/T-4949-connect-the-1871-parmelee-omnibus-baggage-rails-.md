@@ -23,4 +23,6 @@ decision_answer: null
 
 Connect the 1871 Parmelee omnibus baggage rails and running gear.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Measure the gap to every baggage post on the curved roof and to both axles under the body. Seat the rails, fore carriage and rear springs on the coach without changing the wheel positions, clearance envelope, route, paint or triangle count. Compare the running and still meshes.
