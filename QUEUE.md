@@ -232,7 +232,6 @@ T-4668 — Smooth branch and leaf transitions on Chicago trees and offer optiona
 T-4669 — Downtown Chicago of 1893 in Unreal: export the whole scene as 200 m tiles and import it, counted against the web
 T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 m tiles and import it, counted against the web
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
-T-4866 — 1871 interiors — balance hotel dining rooms at dusk and preserve detail in the shade
 T-4867 — Start reviewed speech promptly and keep a conversation going across follow-up questions
 T-4868 — Give the standing timbers of both Fort Dearborn stockades individual grain and grounded feet
 T-4869 — Fit the 1871 front pickets to their rails and support the 1904 rear stoop handrails

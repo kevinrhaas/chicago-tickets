@@ -1,7 +1,7 @@
 ---
 id: T-4866
 title: 1871 interiors — balance hotel dining rooms at dusk and preserve detail in the shade
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3539
 claimed_by: 1871 hotel gaslight 1/1/2027, 1:32:07 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T08:48:39Z
 claimed_run: null
 claimed_at: 2027-01-01T07:32:08.586Z
 decision: null
