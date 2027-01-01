@@ -19,7 +19,7 @@ claimed_run: null
 claimed_at: 2027-01-01T21:53:06.163Z
 decision: null
 decision_answer: null
-group: T-4935,T-4936,T-4937
+group: T-4935,T-4936,T-4937,T-4938
 ---
 
 1893 Englewood — reconstruct Holmes’s 63rd and Wallace storefronts from the Sanborn sheet and corner photograph.
