@@ -23,4 +23,6 @@ decision_answer: null
 
 Fit the slats between the corner posts of 1871 sidewalk crates.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Remove coplanar faces that flicker at the crate corners. Check all four faces of the repeated street model, including angled views, with the same overall dimensions and triangle count.
