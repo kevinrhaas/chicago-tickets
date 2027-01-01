@@ -19,6 +19,7 @@ claimed_run: null
 claimed_at: 2027-01-01T13:29:19.956Z
 decision: null
 decision_answer: null
+group: T-4890,T-4891,T-4892,T-4893
 ---
 
 Jump to a White Stockings home game at 4 PM from its date on the 1871 ballpark card.
