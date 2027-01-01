@@ -23,4 +23,6 @@ decision_answer: null
 
 Keep all four 1871 locomotive driving wheels visible until the distant engine takes over.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+At every detail setting follow the receding train past both distance cuts. Keep the wheels while the close engine is visible, without extending the range of the small rods.
