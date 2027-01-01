@@ -1,7 +1,7 @@
 ---
 id: T-4893
 title: Give the glazed displays of 1871 Booksellers’ Row books at street level
-state: claimed
+state: review
 epic: RENDERING
 requested_by: steward
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2027-01-01
 closed: null
-pr: null
+pr: 3545
 claimed_by: run 1/1/2027, 7:30:41 AM CT
 blocked_on: null
 needs_bake: false
