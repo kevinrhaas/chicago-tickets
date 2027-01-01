@@ -23,4 +23,6 @@ decision_answer: null
 
 Remove street name bands with broken lantern panes in the 1871 fire.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Bands on destroyed panes must disappear with the glass, stay on intact lanterns and return after a rewind. Exercise the same break threshold at both levels of detail.
