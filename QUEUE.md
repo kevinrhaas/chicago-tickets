@@ -242,3 +242,5 @@ T-4848 — Distinguish travelled earth from the shoulders of the early paths in 
 T-4849 — Bring out wear and end grain in the 1871 wood block streets
 T-4850 — Show how wheels wear sheet asphalt and macadam on Prairie Avenue in 1904
 T-4851 — Show worn stone and cement underfoot at the 1893 and 1933 fairs
+T-4852 — Keep the trim and weathering of a moving 1871 tug from flashing different colours
+T-4853 — Keep the red band of the 1871 tug stack clear of the iron all the way round
