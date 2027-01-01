@@ -1,7 +1,7 @@
 ---
 id: T-4940
 title: Keep the wakes of distant 1871 ships in step with their hulls when changing detail
-state: open
+state: claimed
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2027-01-01
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 1/1/2027, 5:45:07 PM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2027-01-01T23:45:08.913Z
 decision: null
 decision_answer: null
 ---
