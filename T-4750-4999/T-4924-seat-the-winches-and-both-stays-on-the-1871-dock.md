@@ -23,4 +23,6 @@ decision_answer: null
 
 Seat the winches and both stays on the 1871 dock derricks.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Show continuous contact between drum, supports and sill in Full, Balanced and Light. Check the two diagonal stays against the sill geometry.
