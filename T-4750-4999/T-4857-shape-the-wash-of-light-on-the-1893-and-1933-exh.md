@@ -1,7 +1,7 @@
 ---
 id: T-4857
 title: Shape the wash of light on the 1893 and 1933 exhibition halls
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-31
 closed: null
-pr: null
+pr: 3534
 claimed_by: Chicago after dark 12/31/2026, 6:50:02 PM CT
 blocked_on: null
 needs_bake: false
