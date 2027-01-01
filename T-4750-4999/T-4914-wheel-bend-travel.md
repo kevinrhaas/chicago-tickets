@@ -1,7 +1,7 @@
 ---
 id: T-4914
 title: Roll carriage wheels accurately across the start and end of bends
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3556
 claimed_by: Chicago street follow-ups 2027-01-01T15:59:39.781Z
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T20:40:47Z
 claimed_run: null
 claimed_at: 2027-01-01T15:59:39.781Z
 decision: null
