@@ -257,7 +257,6 @@ T-4884 — 1933 photo comparisons at Shedd, Havoline and Sinclair, refine lanter
 T-4885 — 1933 fair foregrounds, clear registered landmark views and refine the photographed café and rail display
 T-4886 — 1933 arrivals and shoreline, check the viaduct and dry approaches against the photographic audit
 T-4894 — 1933 National Poultry Council, place the two reconstructed exhibition sheds from the local Newberry photo fit
-T-4895 — 1871 interiors — finish the material pass across all fourteen landmarks and verify the walkable rooms
 T-4899 — Furniture P0 F01 — Fix the review cameras and source comparisons
 T-4900 — Furniture P0 F02 — Repair the Windsor and Meeks chair geometry
 T-4901 — Furniture P0 F03 — Keep appliance identity and dimensions through fallback
