@@ -154,9 +154,6 @@ T-4326 — People H41 — Audit draw calls, mesh levels and memory
 # Faces, speech and hair
 T-4799 — Check the forehead band and hairline on Mac Metal and finish remaining defects
 T-4801 — Verify the backlit rim and far eye on the build server and Mac
-T-4845 — Improve pedestrian anticipation at difficult street crossings
-T-4846 — Keep eyes readable in motion at conversation distance
-T-4847 — Ground the horse through its stride on Prairie Avenue
 T-4725 — People H12 follow-up: at 3 m upper lids cover 40-50% of the eye, no catchlight, iris reads as a slot
 T-4726 — People H12 follow-up: check all nine gaze targets at 1 m and 3 m, tear line, shaded pupils, moving catchlights
 # Body, hands, costume materials and transitions

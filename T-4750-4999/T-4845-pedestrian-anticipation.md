@@ -1,7 +1,7 @@
 ---
 id: T-4845
 title: Improve pedestrian anticipation at difficult street crossings
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-31
-closed: null
+closed: 2026-12-31
 pr: 3530
 claimed_by: Chicago street motion 2027-01-01T00:15:56.457Z
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T01:17:34Z
 claimed_run: null
 claimed_at: 2027-01-01T00:15:56.457Z
 decision: null
