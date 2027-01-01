@@ -1,7 +1,7 @@
 ---
 id: T-4853
 title: Keep the red band of the 1871 tug stack clear of the iron all the way round
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-31
 closed: null
-pr: null
+pr: 3532
 claimed_by: River tug 12/31/2026, 6:34:41 PM CT
 blocked_on: null
 needs_bake: false
