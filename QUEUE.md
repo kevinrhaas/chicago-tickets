@@ -48,6 +48,7 @@ T-4942 — Fade reflected clouds smoothly when changing detail on the 1871 river
 T-4943 — Keep the 1871 street bridge lanterns seated as the span swings
 T-4944 — Support the outboard railings of the 1871 swinging railway bridges
 T-4945 — Support the backs of the 1871 garden benches
+T-4946 — Seat the roof and trough of the 1871 pigpen shelters
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
