@@ -1,7 +1,7 @@
 ---
 id: T-4844
 title: 1871 interiors — refine hotel serving dishes, their shadows and Tremont’s oyster service
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-31
-closed: null
+closed: 2026-12-31
 pr: 3528
 claimed_by: 1871 interiors service review 12/31/2026, 6:14:03 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T01:37:08Z
 claimed_run: null
 claimed_at: 2027-01-01T00:14:08.348Z
 decision: null
