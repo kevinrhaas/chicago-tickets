@@ -234,3 +234,4 @@ T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
 T-4836 — Talk with a neighbor in every scene, hear expressive replies and exchange trek clues
 T-4843 — Continue street conversations with a witness, follow-up questions and expressive voices
+T-4844 — 1871 interiors — refine hotel serving dishes, their shadows and Tremont’s oyster service
