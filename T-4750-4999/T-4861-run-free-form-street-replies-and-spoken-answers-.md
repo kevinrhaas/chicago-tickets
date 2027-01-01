@@ -23,4 +23,10 @@ decision_answer: null
 
 Run free-form street replies and spoken answers entirely in the visitor’s browser.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+- Keep all written stories, exact recordings, controls, errands and orders available. Add voluntary, open-ended dialogue in every scene with an eligible speaker.
+- Run language generation and speech in the browser using only local inference and installed English speech. Do not ask the player for a key or require an inference service.
+- Obtain an explicit choice before downloading weights. Show the size and let the player cancel or remove the cached model. An unavailable model, connection or voice must leave the written game usable.
+- Use a short, per-visit history and dated character context. Label generated lines as AI dialogue. Stream complete, screened sentences to speech. Stop on exit, replacement or mute.
+- Keep the model separate from authoritative game actions and saves. Confirm on the Mac in a real 3D conversation and run the complete repository checks before merging to dev.
