@@ -23,4 +23,6 @@ decision_answer: null
 
 Seat the roof and trough of the 1871 pigpen shelters.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Fit all four walls to the sloped roof without cutting through its face or leaving the rear open. Check the trough rests on the ground, with existing pen extents and access intact.
