@@ -1,7 +1,7 @@
 ---
 id: T-4856
 title: Give the 1904 Prairie Avenue windows depth and steady room light
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2026-12-31
-closed: null
+closed: 2026-12-31
 pr: 3534
 claimed_by: Chicago after dark 12/31/2026, 6:50:02 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T03:57:18Z
 claimed_run: null
 claimed_at: 2027-01-01T00:50:11.674Z
 decision: null
