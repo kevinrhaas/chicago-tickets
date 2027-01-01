@@ -23,4 +23,15 @@ decision_answer: null
 
 Continue street conversations with a witness, follow-up questions and expressive voices.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+- Follow a clue from its owner to an eligible person nearby and back. Accepting, showing and reporting each require the visitor’s choice and grant credit once.
+- Reopen an unfinished errand in the Pack, or continue a conversation with the same speaker and story. Repeat a line without repeating its effects.
+- Keep choices, gaze, hand position and the current speaker legible at both desktop and phone widths, with a stable voice for each character across visits.
+- Keep all seven scenes playable without a voice service. Use the available recordings for common answers and preserve captions and device speech for longer questions.
+
+## Verification
+
+At the Sauganash in 1835 ask Fullerton for his story and help. Take the folded paper, ask for a reminder, then choose Sheldon nearby. Show him the paper, ask him to repeat the reading and return to Fullerton. Report the answer. Try asking for directions or proposing work.
+
+Run the encounter dialogue, journal, Pack, human performance and voice tests and the browser walk with --visits, --static and --scenes. The seven-scene cast audit covers 14,142 placements. Physical phones and historical review remain separate checks. See docs/PEOPLE-ENCOUNTERS.md for the play route, reconstruction limits and extension points.
