@@ -129,8 +129,8 @@ T-3246 — Marble look target for Glessner: one photo-generated world beside our
 # --- 7D. INTERIORS — 1871 first, then every year (owner, 2026-12-07).
 # The general hold ended on 14 December. The original build tickets retain their evidence.
 # [1871 interiors handover and proposed tickets](1871-INTERIORS-HANDOVER.md)
-# T-4529 collects the photographic review. The active rows for Crosby's (T-4086), the bank
-# and store (T-4091) and people in changing light (T-4323) keep their existing positions.
+# T-4529, T-4086, T-4091 and T-4323 are complete. See T-4895 for the latest material
+# and walking checks across the 14 landmarks and 270 rooms, and the handover for remaining tests.
 # BLOCKED-OWNER T-4075 (opened 2026-12-07, RENDERING) — Sign off the Lake Street commercial block
 #     waits: The owner chose one fix round, then landmarks. Another Lake Street round awaits approval.
 
