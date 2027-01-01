@@ -23,4 +23,9 @@ decision_answer: null
 
 Voice more people in every era and start two-part answers in under a second.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+- Reduce the two previously measured 3–4 second compound replies to under a second to first speech where feasible. Verify cold questions, full answers, speaker continuity and browser playback as well as server packet timing. Do not mask a delay with filler.
+- Add more adult speakers with evidence-checked dialogue and distinct synthetic voices across all seven scenes and all six years. Check date and role boundaries and the routing from play.
+- Keep the opt-in pilot local. Preserve stop, follow-up, replay, delivery choices, ordinary story actions, model fallback and no saved player speech or text.
+- Verify with the real local models, run Linux and published browser checks and merge the changes to dev when green.
