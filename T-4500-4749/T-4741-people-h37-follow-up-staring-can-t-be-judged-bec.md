@@ -1,7 +1,7 @@
 ---
 id: T-4741
 title: People H37 follow-up: staring can't be judged because the State Street camera sits inside a building
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 1/1/2027, 7:32:06 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2027-01-01T13:32:07.645Z
 decision: null
 decision_answer: null
 ---
