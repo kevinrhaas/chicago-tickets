@@ -23,4 +23,6 @@ decision_answer: null
 
 Restore waiting passengers when the 1871 depot plan finishes loading.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Verify a stationary visitor with a fixed clock sees the depot passengers once the plan and entrance are available. Preserve cached walks after loading.
