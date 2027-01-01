@@ -35,3 +35,5 @@ The existing in-grounds viewpoint opens at 4 PM on the selected day. The action 
 All 16 dates matched the simulation. Chromium activated the 16 buttons at 320 and 390 pixels by touch and at 1280 pixels by keyboard. In the full app with 3D draws paused, a July 4 tap closed Inspect and placed the visitor at E1195, N−372 with Rockford playing, summer selected and the clock held at 16:00. The black background in the phone interaction capture is due to that pause.
 
 [Card layouts and interaction](../evidence/T-4890/)
+
+On the final branch I ran the full sequence of [16 phone selections](../evidence/T-4890/phone-links.txt) with the game runner advancing and WebGL drawing paused. Each tap closed Inspect, loaded the correct game and put the visitor within eight metres of the park viewpoint with the clock held at 16:00. In a second check from the Court House, the running morning clock stopped at 4 PM when Enter activated July 4. Source-only local checks had missing optional narration and reading overlays. The drawings are checked separately on published builds.
