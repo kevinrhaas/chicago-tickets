@@ -39,17 +39,9 @@ T-4871 — Measure the slow recovery boot when the mobile scene-detail sweep run
 T-4896 — Restore missing corn stalks and close crop details in the 1812 and 1835 gardens
 T-4897 — Fit the soil around 1871 boxed street trees and 1904 Prairie Avenue tree roots to the planting space
 T-4898 — Close the 1893 flowerbeds and keep 1933 fair soil steady as the flowers change with the season and distance
-T-4915 — Close the 1812 wharf planks and give the 1835 river landings fitted weathered boards
-T-4916 — Keep the Illinois Central lake edge timbers full width and supported in 1871 and 1904
-T-4917 — Seat the planks and joints on the boat landings at both the 1893 and 1933 fairs
-T-4929 — Stop extinguished 1871 gas lamps lighting passing people and horses
-T-4930 — Remove street name bands with broken lantern panes in the 1871 fire
-T-4931 — Space the 1871 ballpark spectators along the foul lines and outfield ropes
 T-4926 — Support the cordwood stacks in 1812 and 1835 yards on timber skids
 T-4927 — Fit 1871 hand pump spouts and handles and close the 1904 clothesline crossarms
 T-4928 — Support the 1893 Midway tents and fit awnings and panels to 1933 fair booths
-T-4933 — Stop 1871 shop signs flickering when a nearer sign needs the last sharp texture
-T-4934 — Make the 1871 baseball grounders touch the field on each audible bounce
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
