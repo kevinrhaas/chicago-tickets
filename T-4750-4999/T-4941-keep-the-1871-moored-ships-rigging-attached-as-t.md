@@ -23,4 +23,6 @@ decision_answer: null
 
 Keep the 1871 moored ships’ rigging attached as their hulls rock.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+At a fixed camera, follow visible moored vessels over several seconds. The rigging must meet the moving mast and hull through roll and heave, without unbounded geometry or work on hidden ships.
