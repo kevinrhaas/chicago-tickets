@@ -27,3 +27,5 @@ Support both ends of the 1871 State Street viaduct railings on Full and Light.
 ## Acceptance
 
 Fit rail runs to the viaduct end posts on both detail settings, close the beam ends and verify deck clearances against the actual profile.
+
+[Comparison and verification on January 1, 2027](https://github.com/kevinrhaas/chicago-evidence/tree/7fdb550/evidence/1871-rail-river-streets-2027-01-01#t-4921--state-street-viaduct)

@@ -27,3 +27,5 @@ Make the 1871 baseball grounders touch the field on each audible bounce.
 ## Acceptance
 
 Check both ground contacts at 4 PM against the existing bounce cues and the ball radius. Land the last hop at the planned catch height, keep a continuous trajectory and leave regular pitches, flies and game timing unchanged.
+
+[Comparison and verification on January 1, 2027](https://github.com/kevinrhaas/chicago-evidence/tree/7fdb550/evidence/1871-rail-river-streets-2027-01-01#t-4931-and-t-4934--lake-park)

@@ -27,3 +27,5 @@ Space the 1871 ballpark spectators along the foul lines and outfield ropes.
 ## Acceptance
 
 Measure all four standing areas at the fullest 4 PM game. Prevent intersecting bodies and entries in the reserved clear space, keep all positions inside the designated areas and retain stable attendance and identities.
+
+[Comparison and verification on January 1, 2027](https://github.com/kevinrhaas/chicago-evidence/tree/7fdb550/evidence/1871-rail-river-streets-2027-01-01#t-4931-and-t-4934--lake-park)

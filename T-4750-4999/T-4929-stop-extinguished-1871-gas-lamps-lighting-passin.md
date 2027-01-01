@@ -27,3 +27,5 @@ Stop extinguished 1871 gas lamps lighting passing people and horses.
 ## Acceptance
 
 Keep the figure lighting table in sync with the street lamps through the fire and a clock rewind. Check for stale light at the same lamp count and avoid rebuilding on an unchanged frame.
+
+[Comparison and verification on January 1, 2027](https://github.com/kevinrhaas/chicago-evidence/tree/7fdb550/evidence/1871-rail-river-streets-2027-01-01#t-4929-and-t-4930--gas-lamps)

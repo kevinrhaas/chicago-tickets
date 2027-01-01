@@ -27,3 +27,5 @@ Seat the winches and both stays on the 1871 dock derricks.
 ## Acceptance
 
 Show continuous contact between drum, supports and sill in Full, Balanced and Light. Check the two diagonal stays against the sill geometry.
+
+[Comparison and verification on January 1, 2027](https://github.com/kevinrhaas/chicago-evidence/tree/7fdb550/evidence/1871-rail-river-streets-2027-01-01#t-4922-and-t-4924--drays-and-derricks)

@@ -27,3 +27,5 @@ Seat the 1871 dockyard dray beds on both axles and connect their shafts.
 ## Acceptance
 
 Remove the visible air gaps beneath the beds, close the underside and test the shaft and axle contacts on every detail setting.
+
+[Comparison and verification on January 1, 2027](https://github.com/kevinrhaas/chicago-evidence/tree/7fdb550/evidence/1871-rail-river-streets-2027-01-01#t-4922-and-t-4924--drays-and-derricks)

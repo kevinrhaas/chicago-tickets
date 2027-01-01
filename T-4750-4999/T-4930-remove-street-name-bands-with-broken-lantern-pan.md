@@ -27,3 +27,5 @@ Remove street name bands with broken lantern panes in the 1871 fire.
 ## Acceptance
 
 Bands on destroyed panes must disappear with the glass, stay on intact lanterns and return after a rewind. Exercise the same break threshold at both levels of detail.
+
+[Comparison and verification on January 1, 2027](https://github.com/kevinrhaas/chicago-evidence/tree/7fdb550/evidence/1871-rail-river-streets-2027-01-01#t-4929-and-t-4930--gas-lamps)

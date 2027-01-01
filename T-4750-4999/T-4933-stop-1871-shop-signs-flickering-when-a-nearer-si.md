@@ -27,3 +27,5 @@ Stop 1871 shop signs flickering when a nearer sign needs the last sharp texture.
 ## Acceptance
 
 Reproduce the full Light sign pool with three wide boards plus a closer board. The evicted sign must finish fading and let the nearer one sharpen at a stationary camera. Preserve normal turnarounds.
+
+[Comparison and verification on January 1, 2027](https://github.com/kevinrhaas/chicago-evidence/tree/7fdb550/evidence/1871-rail-river-streets-2027-01-01#t-4933--shop-signs)

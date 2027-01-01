@@ -27,3 +27,5 @@ Keep all four 1871 locomotive driving wheels visible until the distant engine ta
 ## Acceptance
 
 At every detail setting follow the receding train past both distance cuts. Keep the wheels while the close engine is visible, without extending the range of the small rods.
+
+[Comparison and verification on January 1, 2027](https://github.com/kevinrhaas/chicago-evidence/tree/7fdb550/evidence/1871-rail-river-streets-2027-01-01#t-4923--north-water-switching-engine)

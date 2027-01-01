@@ -27,3 +27,5 @@ Restore waiting passengers when the 1871 depot plan finishes loading.
 ## Acceptance
 
 Verify a stationary visitor with a fixed clock sees the depot passengers once the plan and entrance are available. Preserve cached walks after loading.
+
+[Comparison and verification on January 1, 2027](https://github.com/kevinrhaas/chicago-evidence/tree/7fdb550/evidence/1871-rail-river-streets-2027-01-01#t-4925--stationary-arrival-at-the-depot)
