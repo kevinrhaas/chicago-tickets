@@ -1,7 +1,7 @@
 ---
 id: T-4727
 title: People H22 follow-up: nick at John Glessner's armhole and a ragged shoulder outline when he turns
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 1/1/2027, 7:24:37 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2027-01-01T13:24:38.290Z
 decision: null
 decision_answer: null
 ---
