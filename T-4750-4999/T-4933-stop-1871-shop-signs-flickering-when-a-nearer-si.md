@@ -23,4 +23,6 @@ decision_answer: null
 
 Stop 1871 shop signs flickering when a nearer sign needs the last sharp texture.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Reproduce the full Light sign pool with three wide boards plus a closer board. The evicted sign must finish fading and let the nearer one sharpen at a stationary camera. Preserve normal turnarounds.
