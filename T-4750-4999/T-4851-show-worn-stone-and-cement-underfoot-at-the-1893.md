@@ -1,7 +1,7 @@
 ---
 id: T-4851
 title: Show worn stone and cement underfoot at the 1893 and 1933 fairs
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-31
 closed: null
-pr: null
+pr: 3529
 claimed_by: Street surfaces 12/31/2026, 6:16:29 PM CT
 blocked_on: null
 needs_bake: false
