@@ -1,7 +1,7 @@
 ---
 id: T-4875
 title: Voice more people in every era and start two-part answers in under a second
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: false
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3553
 claimed_by: run 1/1/2027, 7:09:34 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-01T22:52:05Z
 claimed_run: Voices across time
 claimed_at: 2027-01-01T13:09:36.017Z
 decision: null

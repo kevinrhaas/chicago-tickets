@@ -247,7 +247,6 @@ T-4668 — Smooth branch and leaf transitions on Chicago trees and offer optiona
 T-4669 — Downtown Chicago of 1893 in Unreal: export the whole scene as 200 m tiles and import it, counted against the web
 T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 m tiles and import it, counted against the web
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
-T-4875 — Voice more people in every era and start two-part answers in under a second
 T-4884 — 1933 photo comparisons at Shedd, Havoline and Sinclair, refine lantern, crown and garden ledges
 T-4885 — 1933 fair foregrounds, clear registered landmark views and refine the photographed café and rail display
 T-4886 — 1933 arrivals and shoreline, check the viaduct and dry approaches against the photographic audit
