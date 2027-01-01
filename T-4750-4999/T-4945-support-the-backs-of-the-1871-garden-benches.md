@@ -23,4 +23,6 @@ decision_answer: null
 
 Support the backs of the 1871 garden benches.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+## Acceptance
+
+Close the 12.5 cm gap to the unsupported back on the existing bench models without changing the seat height or footprint. Check the generated geometry against the original placement.
