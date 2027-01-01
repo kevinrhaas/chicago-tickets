@@ -1,7 +1,7 @@
 ---
 id: T-4924
 title: Seat the winches and both stays on the 1871 dock derricks
-state: claimed
+state: review
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2027-01-01
 closed: null
-pr: null
+pr: 3564
 claimed_by: run 1/1/2027, 12:17:04 PM CT
 blocked_on: null
 needs_bake: false
