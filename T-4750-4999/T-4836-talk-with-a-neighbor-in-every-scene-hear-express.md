@@ -16,7 +16,7 @@ blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: Era encounters
-claimed_at: 2027-01-01T01:09:50.116Z
+claimed_at: 2027-01-01T03:05:53.021Z
 decision: null
 decision_answer: null
 ---
@@ -44,3 +44,5 @@ PR #3527 landed on dev with the street dialogue, speech, actions and journal. Th
 The combined control passed live Chromium audio, stop and return to ordinary dialogue at 320, 390 and 1280 pixels. The 3D stand tests passed for all four venues. Running all gates again on the integrated changes.
 
 The published 1835 scene and actual Nearby action returned Fullerton’s line about his 1833 sign and produced a peak of 0.277 on the narration bus with drawing stubbed for a functional check. The fully drawn Linux software-rendering probe timed out. On slow cold loads, use Nearby and Talk once the actor appears if the meeting link has not opened Talk. Physical Mac validation remains requested. Running the timing-sensitive Linux checks without the extra Chromium process.
+
+All four Linux parts passed for the first integration (31e7545917). Dev has since gained the street clues and browser Free chat in #3531 and #3536. The combined voice panel passed with audible replies, cancellation and ordinary dialogue at 320, 390 and 1280 pixels. Re-running all four parts on that combined tree, including both sets of conversation tests.
