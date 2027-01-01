@@ -167,6 +167,9 @@ T-4731 — People H22 follow-up: add bow ties, ascots, wing and turned-down coll
 T-4732 — People H24 follow-up: pinstripes jog at the lapel notch; new sleeve seam sits a little low
 T-4733 — People H24 follow-up: two-reviewer swatch test under moving light and slow-pan flicker on a real GPU
 T-4734 — People H24 follow-up: low-poly boots and shoes, dust greying black boots and silk hat, narrow silk rule
+T-4872 — Smooth the hem where a walking leg meets a skirt
+T-4873 — Keep brief lip closures visible in speech
+T-4874 — Keep hair motion consistent as a walker starts and stops
 # Handoffs, lighting, regression tests and the Prairie encounter
 T-4329 — People H44 — Automate visual and motion regression checks
 T-4330 — People H45 — Prove one complete street encounter
