@@ -644,3 +644,13 @@ Kevin answered the four open people choices in the main chat on 2027-01-01 at 14
 - The 1812 private, Peck and Mahoney beside their period pictures: accepted for now, not as a final standard.
 - Skin across ages and complexions: accepted for now, not as a final standard. He had not seen a skin picture set when he said this.
 Faults already ticketed (for example the 1812 belts T-4729 and Peck's heels T-4744) stay open.
+
+## Hair at the ears · 2027-01-02 (PR #3595)
+
+Kevin, 2027-01-02: "Looks like there is hair penetrating the ear." Strands were laid over the scalp as if the ear were not there. John Glessner and 23 of 24 other people checked (1812, 1835, 1904) had strands through an ear; none shows hair in an ear now. Strands under a hat now run up to the brim instead of stopping level at its lowest point. The thin black line at John's temple is the arm of his spectacles and stays. Before and after, test pictures:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/69bbd99b139af4c3dc8f4ea156151c868e286085/evidence/T-3553-ears/jo.png?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/69bbd99b139af4c3dc8f4ea156151c868e286085/evidence/T-3553-ears/ot.png?raw=true" width="900">
+
+Left: a small skin-coloured chip behind the ear on a few short-haired men, there before.
