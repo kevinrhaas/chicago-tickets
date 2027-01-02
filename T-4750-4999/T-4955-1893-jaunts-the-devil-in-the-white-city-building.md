@@ -24,4 +24,13 @@ group: T-4954,T-4955
 
 1893 jaunts — The Devil in the White City, Building the Impossible, The Last Days of the Fair.
 
-**Acceptance:** (state it before working — the definition of done, never weakened to pass)
+**Acceptance:** the three stories play to the end on a phone, every claim names its source, and Holmes's interiors are told as reported, never drawn.
+
+## Completion
+
+In review in kevinrhaas/chicago#3581. Three stories in five outings, all new, so there is no before picture. Each was played to the end at 390 by 780, and every quotation was checked against its source.
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/79f920fe7a137f36af7d3f7351fac9a464617fa8/evidence/T-4954/s1.png?raw=true" alt="Stops of The Devil in the White City" width="800">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/79f920fe7a137f36af7d3f7351fac9a464617fa8/evidence/T-4954/s2.png?raw=true" alt="Stops of Building the Impossible" width="800">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/79f920fe7a137f36af7d3f7351fac9a464617fa8/evidence/T-4954/s3.png?raw=true" alt="Stops of Three Shots on Ashland Boulevard" width="800">
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/79f920fe7a137f36af7d3f7351fac9a464617fa8/evidence/T-4954/f1.png?raw=true" alt="Finish cards on a phone" width="800">
