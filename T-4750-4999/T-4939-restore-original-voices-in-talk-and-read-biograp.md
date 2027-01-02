@@ -1,7 +1,7 @@
 ---
 id: T-4939
 title: Restore original voices in Talk and read biographies in every year with one speaker per conversation
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2027-01-01
 closed: null
-pr: null
+pr: 3573
 claimed_by: Codex original voices 1/1/2027, 5:09:59 PM CT
 blocked_on: null
 needs_bake: false
