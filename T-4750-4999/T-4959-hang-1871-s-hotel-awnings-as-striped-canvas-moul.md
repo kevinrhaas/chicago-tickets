@@ -1,7 +1,7 @@
 ---
 id: T-4959
 title: Hang 1871's hotel awnings as striped canvas, mould their porches, and bed 1933's paved-in trees
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2027-01-02
 closed: null
-pr: null
+pr: 3598
 claimed_by: run 1/2/2027, 9:18:38 AM CT
 blocked_on: null
 needs_bake: false
