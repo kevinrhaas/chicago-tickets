@@ -1,7 +1,7 @@
 ---
 id: T-4727
 title: People H22 follow-up: nick at John Glessner's armhole and a ragged shoulder outline when he turns
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: run 1/2/2027, 4:20:47 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2027-01-02T10:20:48.192Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -42,3 +42,5 @@ Draft PR #3560 (claude/people-t4727-t4728-r14, head 29afe24be6), held by me, but
 PR #3593, in batch PR #3597. Node: seam-end slits 69 -> 25; armhole pocket unchanged (21.1/27.5 mm). Pictures (independent review REVIEW-2027-01-02-r15.md): armhole pocket (john-turn-f01..f04), shoulder-seam slits and f05 kink (f05, f06) NOT FIXED, identical to dev at review size.
 
 Batch PR #3597 merged into dev 2027-01-02 (the seam-end slits 69 -> 25 in Node; not visible on pictures). Released, not fixed.
+
+**Released 2027-01-02** (claim of run 1/2/2027, 4:20:47 AM CT): no reason given
