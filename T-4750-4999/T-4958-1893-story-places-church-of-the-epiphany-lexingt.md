@@ -1,7 +1,7 @@
 ---
 id: T-4958
 title: 1893 story places — Church of the Epiphany, Lexington Hotel, Criminal Court House and County Jail, University Club
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2027-01-02
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 1/2/2027, 8:32:28 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2027-01-02T14:32:29.683Z
 decision: null
 decision_answer: null
 ---
