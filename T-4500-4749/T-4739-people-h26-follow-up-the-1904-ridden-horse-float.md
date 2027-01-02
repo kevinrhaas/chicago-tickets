@@ -1,7 +1,7 @@
 ---
 id: T-4739
 title: People H26 follow-up: the 1904 ridden horse floats above the road
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-28
 closed: null
-pr: null
+pr: 3597
 claimed_by: run 1/2/2027, 4:20:59 AM CT
 blocked_on: null
 needs_bake: false
