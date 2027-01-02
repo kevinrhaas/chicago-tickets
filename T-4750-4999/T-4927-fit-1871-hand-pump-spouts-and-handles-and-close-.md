@@ -11,12 +11,12 @@ parent: null
 opened: 2027-01-01
 closed: null
 pr: null
-claimed_by: Chicago 4D yard and Midway 1/1/2027, 12:20:32 PM CT
+claimed_by: Finish external sources improvements 1/2/2027, 5:19:49 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2027-01-01T18:20:39.807Z
+claimed_at: 2027-01-02T11:19:50.695Z
 decision: null
 decision_answer: null
 group: T-4926,T-4927,T-4928
