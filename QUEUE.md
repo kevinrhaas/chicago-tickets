@@ -35,9 +35,6 @@ T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on th
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4504 — People review: check eleven merged people changes by eye and on devices
 T-4871 — Measure the slow recovery boot when the mobile scene-detail sweep runs before the crash test
-T-4926 — Support the cordwood stacks in 1812 and 1835 yards on timber skids
-T-4927 — Fit 1871 hand pump spouts and handles and close the 1904 clothesline crossarms
-T-4928 — Support the 1893 Midway tents and fit awnings and panels to 1933 fair booths
 T-4951 — Generated interiors — verify all kit plans and restore missing routes in narrow roofs
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 

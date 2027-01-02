@@ -1,7 +1,7 @@
 ---
 id: T-4927
 title: Fit 1871 hand pump spouts and handles and close the 1904 clothesline crossarms
-state: review
+state: done
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-02
 pr: 3589
 claimed_by: Finish external sources improvements 1/2/2027, 5:19:49 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-02T13:21:38Z
 claimed_run: null
 claimed_at: 2027-01-02T11:19:50.695Z
 decision: null
