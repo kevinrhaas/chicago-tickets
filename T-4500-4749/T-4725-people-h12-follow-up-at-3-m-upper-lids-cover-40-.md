@@ -35,3 +35,7 @@ Tried: #3433's eye change (lids open further at 3 m glancing down, head pitch fo
 #3555, merged into dev 2027-01-02 in batch PR #3577: human-life.js EYE_DOWN, a glance at the ground lands a few metres ahead (standing 12-22 deg, walking 9-19 deg). Pictures (r14-h12r14b-1p vs 53145111678), two independent reviews: the lids no longer cover the eye and the iris and pupil are round; mid-blink frame front-on again; heads level in peck-walk. Still no catchlight in eyes/3m-open (the downward glance's cornea reflects ground, not sky); the level-gaze frames have one. Not fixed: the catchlight needs a shader change or the owner accepting level frames as the acceptance frames.
 
 **Released 2027-01-01** (claim of run 1/1/2027, 7:24:34 AM CT): no reason given
+
+## Round 15 · 2027-01-02
+
+No change shipped. At the pictured moment the look is about 25 deg down (head 10 deg); the stage sun is 17 deg up, so its reflection sits about 33 deg up the cornea, just above the lid edge (~31 deg): in sight in 2-3 of 6 of Mary's eyes at the lid edge, none of John's. The mirrored sky strip is 2-5 rows in the frame and at most 0.04 x 0.44 bright. A deliberately generous test render (run 53285057552: full sky, lids not dimming reflections) still showed no catchlight in eyes/3m-open, only a faint grey strip and a 3 px speck at the lid line. Real eyes also lose it at a 25 deg downward look under a light 17 deg up. Owner decision needed: accept no catchlight in a downward glance and judge on eyes/3m-open-level (which has one), or change the review light or how far down the glance goes.

@@ -35,3 +35,7 @@ Recheck on current dev; if it belongs to a horse or transport ticket, move it th
 In dev via #3551: saddle_horses.json / riding.js place every ridden horse's planted hooves on the ground; new test_saddle_hoof_ground.mjs. Node (1812/1835/1904): lowest hoof clear 2.3/9.3/0.8 -> 2.0/4.5/0.2 mm; 1904 hoof spots off the carriageway 276 -> 0. 1835's planted-hoof gap on uneven ground is still 37.5 mm. Pictures (run 53148716948): the reviewer could not judge, since the horse casts no contact shadow and the before frames already looked grounded. Needs a road-level side frame with a contact shadow before this can close.
 
 **Released 2027-01-01** (claim of run 1/1/2027, 7:24:49 AM CT): no reason given
+
+## Round 15 · 2027-01-02
+
+PR #3594 (shots only), in batch PR #3597: the review shot tool's riders group now draws each ridden horse's hooves at road level from both sides, low, and alone from above, in 1812, 1835 and 1904, printing each hoof's gap to the drawn ground. Runs 53292785957, 53298085423, 53302857419, 53306177940 on unchanged dev 1962d787d1. Independent review (REVIEW-2027-01-02-r15.md): planted hooves meet the ground in 1904 (within 2.4 mm, the horse's shadow meets them), 1812 (within 4 mm) and 1835 (farmer within 1 cm); the worst 1835 cross-fall spot sinks one fore hoof up to ~3 cm, not visible at review size. The 1904 horse does cast a shadow; round 14's "no shadow" was street-tree shade. FIXED on pictures.

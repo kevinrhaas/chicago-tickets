@@ -36,3 +36,7 @@ Also open from Node: his far-side neck clips up to 2.5 mm on a wide left turn (r
 Draft PR #3560 (claude/people-t4727-t4728-r14, head 29afe24be6), held by me, but merged into dev on 2027-01-02 by the batch PR #3577 (merge thread, on Kevin's ask). human-pits.js eases the outer sleeve in the sampled pose and takes armpit normals from the posed cloth; human-trim.js layStrap. Pictures (runs up to r14-h22r14b-1 vs 53145111678), two independent reviews: the jagged armhole notch is gone in john-turn-f01..f06, but a soft dark pocket remains at the front armhole; the black slits on top of the shoulder (f04-f06) and the step in the f05 outline are unchanged. Held because the same PR's strap change is not fixed and darkens a seam line (see T-4728).
 
 **Released 2027-01-01** (claim of run 1/1/2027, 7:24:37 AM CT): no reason given
+
+## Round 15 · 2027-01-02
+
+PR #3593, in batch PR #3597. Node: seam-end slits 69 -> 25; armhole pocket unchanged (21.1/27.5 mm). Pictures (independent review REVIEW-2027-01-02-r15.md): armhole pocket (john-turn-f01..f04), shoulder-seam slits and f05 kink (f05, f06) NOT FIXED, identical to dev at review size.
