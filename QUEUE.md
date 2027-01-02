@@ -36,9 +36,6 @@ T-4912 — 1871 interiors — bring detailed furniture in the landmark rooms wit
 # --- 9. LOOP IMPROVEMENTS — operations: the loop's own tooling (lap, claims, merge, gates, tickets). Owner, 2026-10-20: right under
 T-4504 — People review: check eleven merged people changes by eye and on devices
 T-4871 — Measure the slow recovery boot when the mobile scene-detail sweep runs before the crash test
-T-4896 — Restore missing corn stalks and close crop details in the 1812 and 1835 gardens
-T-4897 — Fit the soil around 1871 boxed street trees and 1904 Prairie Avenue tree roots to the planting space
-T-4898 — Close the 1893 flowerbeds and keep 1933 fair soil steady as the flowers change with the season and distance
 T-4926 — Support the cordwood stacks in 1812 and 1835 yards on timber skids
 T-4927 — Fit 1871 hand pump spouts and handles and close the 1904 clothesline crossarms
 T-4928 — Support the 1893 Midway tents and fit awnings and panels to 1933 fair booths

@@ -1,7 +1,7 @@
 ---
 id: T-4898
 title: Close the 1893 flowerbeds and keep 1933 fair soil steady as the flowers change with the season and distance
-state: review
+state: done
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3550
 claimed_by: Chicago garden and street planting review 1/1/2027, 8:30:58 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-02T02:46:26Z
 claimed_run: null
 claimed_at: 2027-01-01T14:31:07.717Z
 decision: null

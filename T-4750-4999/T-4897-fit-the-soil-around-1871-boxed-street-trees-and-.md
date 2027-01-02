@@ -1,7 +1,7 @@
 ---
 id: T-4897
 title: Fit the soil around 1871 boxed street trees and 1904 Prairie Avenue tree roots to the planting space
-state: review
+state: done
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3550
 claimed_by: Chicago garden and street planting review 1/1/2027, 8:30:58 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-02T02:46:26Z
 claimed_run: null
 claimed_at: 2027-01-01T14:31:07.717Z
 decision: null
