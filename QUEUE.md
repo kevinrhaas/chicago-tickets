@@ -270,4 +270,3 @@ T-4935 — 1893 Englewood — reconstruct Holmes’s 63rd and Wallace storefront
 T-4936 — 1893 downtown — restore the Rookery street elevations before the Wright remodeling
 T-4937 — 1893 downtown — restore Burnham and Root’s Montauk Block on Monroe
 T-4938 — 1893 downtown — reconstruct the Woman’s Temple wings and roof above LaSalle and Monroe
-T-4939 — Restore original voices in Talk and read biographies in every year with one speaker per conversation
