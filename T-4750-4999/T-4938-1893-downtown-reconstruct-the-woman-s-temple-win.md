@@ -1,7 +1,7 @@
 ---
 id: T-4938
 title: 1893 downtown — reconstruct the Woman’s Temple wings and roof above LaSalle and Monroe
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-02
 pr: 3591
 claimed_by: run 1/1/2027, 7:03:09 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-02T14:07:44Z
 claimed_run: null
 claimed_at: 2027-01-02T01:03:23.045Z
 decision: null

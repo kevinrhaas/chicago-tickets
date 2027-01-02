@@ -244,10 +244,6 @@ T-4908 — Furniture P2 F10 — Give repeated rooms individual identities
 T-4909 — Furniture P2 F11 — Reuse existing models and extend earlier plans
 T-4910 — Furniture P2 F12 — Build a source-led acquisition and rejection process
 T-4911 — Furniture P2 F13 — Validate the complete visit
-T-4935 — 1893 Englewood — reconstruct Holmes’s 63rd and Wallace storefronts from the Sanborn sheet and corner photograph
-T-4936 — 1893 downtown — restore the Rookery street elevations before the Wright remodeling
-T-4937 — 1893 downtown — restore Burnham and Root’s Montauk Block on Monroe
-T-4938 — 1893 downtown — reconstruct the Woman’s Temple wings and roof above LaSalle and Monroe
 T-4952 — Keep a resident's voice through in-browser free speech with approved VoxCPM references
 T-4953 — 1893 landmarks matched to their photographs: Court of Honor, Ferris Wheel, Cairo Street, Wooded Island, Palmer House, Masonic Temple, Monadnock and 2100 Prairie
 T-4956 — Hear your own footsteps by surface and carriages passing, in every year
