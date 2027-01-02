@@ -1,7 +1,7 @@
 ---
 id: T-4729
 title: People H22 follow-up: 1812 crossbelts ragged at the shoulder and ending square at the waist and back
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: run 1/2/2027, 4:20:53 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2027-01-02T10:20:54.044Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -41,3 +41,5 @@ In dev via #3554 (merged 21:53 UTC): fairOuterSteps' sign corrected for the 1812
 PR #3587, in batch PR #3597. Cause: about a third of the belt points' casts onto the coat missed, so neighbours moved apart when the arms came down. human-layover.js rideNearest gives each belt point the nearest coat cloth's weights (human-regulars.js, levels 0-2); human-collar.js STRAP_FAIR/fairEdges smooths the strap edges, kept in the belt's plane at the crossing. New gated tools/test_human_h22_belt_shoulders.mjs. Node (L0/1/2): drift off the coat 27.2/18.3/38.0 -> 4.8/6.6/3.9 mm; sharp edge turns 31/29/17 -> 4/4/3. Pictures (runs 53287239194, 53312296536 vs 53284093298), two independent reviews (REVIEW-2027-01-02-r15.md, -r15b.md): shoulder shards, jagged edge by the collar, flap corners and shoulder-top jaggies FIXED; first version's crease at the crossing fixed. Still open: hooked tips at the belt ends at mid-back (soldier-crossbelts-1812-back, hip-back-140/220); the worker found they are the belt's turn round the hip and need its lower run reshaped.
 
 Batch PR #3597 merged into dev 2027-01-02. Its full gate found that the strap fairing left the belt 1.2 mm over the coat's neckline rim by the collar's front-left foot, which exposed an old tuckUnder fault (a flipped normal) and let the coat come out through the red collar (test_human_collar 1.55% vs 1%). Fixed in the batch (human-collar.js `asCut` on the collar-over-coat layer): 0.02%. Pictures (run 53334399259), independent review: no new fault vs the approved belts rework; the hooked tips remain. Released.
+
+**Released 2027-01-02** (claim of run 1/2/2027, 4:20:53 AM CT): no reason given
