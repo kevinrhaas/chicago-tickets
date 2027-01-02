@@ -1,7 +1,7 @@
 ---
 id: T-4738
 title: People H26 follow-up: Matrix4.fromArray error in the brougham passenger shot's log
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-28
-closed: null
+closed: 2027-01-01
 pr: 3551
 claimed_by: run 1/1/2027, 7:24:46 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-02T00:34:23Z
 claimed_run: null
 claimed_at: 2027-01-01T13:24:46.791Z
 decision: null

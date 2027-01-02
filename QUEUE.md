@@ -198,7 +198,6 @@ T-4749 — People H23 follow-up: 1812 battle: other warriors unpainted; signal a
 T-4735 — People H26 follow-up: recheck seat contact, stirrups, reins and the side-saddle habit on riders in motion
 T-4736 — People H26 follow-up: brougham from inside: corners, lining and clear glass
 T-4737 — People H26 follow-up: riders are never drawn mounting or dismounting
-T-4738 — People H26 follow-up: Matrix4.fromArray error in the brougham passenger shot's log
 T-4739 — People H26 follow-up: the 1904 ridden horse floats above the road
 # Terrain, tasks, distant movement and interactions
 T-4320 — People H35 — Anticipate other people and transport
