@@ -29,7 +29,6 @@
 # Owner, 2026-12-11 (thread "Cut low-end PC memory and 1871 load time": "Yes"): T-4107, T-4009, T-4010 up from the queue's foot, T-4107 first; the 1871 low-end load time and freezes folded into T-4107.
 T-4809 — 1835 People search on iPhone leaves the viewport enlarged and rightmost rail controls clipped after keyboard dismissal
 T-4009 — Bring the 1871 downtown natural phone memory walk below 900 MiB on the public-facilities build
-T-4912 — 1871 interiors — bring detailed furniture in the landmark rooms within the Full triangle budget
 # Owner, 2026-12-12 (thread "List unfinished leftovers from past work": "file all these tickets ... put them in queue and start working them in parallel"): T-4163, T-4164, the speed and memory leftovers.
 
 
@@ -39,7 +38,6 @@ T-4871 — Measure the slow recovery boot when the mobile scene-detail sweep run
 T-4926 — Support the cordwood stacks in 1812 and 1835 yards on timber skids
 T-4927 — Fit 1871 hand pump spouts and handles and close the 1904 clothesline crossarms
 T-4928 — Support the 1893 Midway tents and fit awnings and panels to 1933 fair booths
-T-4950 — Shop planner — keep garret doors reachable past stairwells in the Sanborn half-storey forms
 T-4951 — Generated interiors — verify all kit plans and restore missing routes in narrow roofs
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 

@@ -1,7 +1,7 @@
 ---
 id: T-4745
 title: People H23 follow-up: Potawatomi woman's calico shirt still through her blanket in the fit-layer test
-state: review
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,13 +10,13 @@ legacy_id: null
 parent: null
 opened: 2026-12-28
 closed: null
-pr: 3578
-claimed_by: run 1/1/2027, 7:24:54 AM CT
+pr: null
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2027-01-01T13:24:55.298Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -33,3 +33,5 @@ Blender note: in the town the blanket was clear at 1280x800 but at 390x780 only 
 ## Round 14 · 2027-01-01/02
 
 Batch PR #3578 (from #3559): human-actions.js, a woman wearing a wrap clasps with her elbows down under it; new test_wrap_clasp_t4745.mjs (sleeve in front of the blanket 8.8/9.3/7.0/5.3 -> 2.6/1.9/1.9/1.3 cm2). test_human_fit_layers passes. Pictures (r14-cloth14b-3 close-ups, r14-cloth14b-2 town phone frames), independent review: FIXED: the blanket edge runs unbroken over her arm in front, three-quarter and blanket-close, and in town the sleeve no longer rises into the blanket. Minor: a small crumple at the blanket's front edge in the side view.
+
+**Reopened 2027-01-01:** PR #3578 was closed without merging.
