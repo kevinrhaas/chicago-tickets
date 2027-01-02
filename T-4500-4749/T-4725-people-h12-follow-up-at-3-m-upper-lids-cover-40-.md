@@ -1,7 +1,7 @@
 ---
 id: T-4725
 title: People H12 follow-up: at 3 m upper lids cover 40-50% of the eye, no catchlight, iris reads as a slot
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 1/2/2027, 4:20:44 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2027-01-02T10:20:45.033Z
 decision: null
 decision_answer: null
 ---
