@@ -1,7 +1,7 @@
 ---
 id: T-4728
 title: People H22 follow-up: Mary's apron strap frill corner stands out past her shoulder from the front
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: run 1/1/2027, 7:24:40 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2027-01-01T13:24:41.132Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -34,3 +34,5 @@ Also open from Node: bib lift at LOD2 still 9.1% (round 8).
 ## Round 14 · 2027-01-01/02
 
 Draft PR #3560, not merged. Pictures: the frill outline is within 1-3 px of dev in mary-apron-bib-front and -three-quarter, so the corners still stand past the shoulders. The first version's dashed seam line is gone, but in mary-apron-bib-three-quarter the near strap's seam line is longer and darker than dev's. Not fixed; PR held.
+
+**Released 2027-01-01** (claim of run 1/1/2027, 7:24:40 AM CT): no reason given
