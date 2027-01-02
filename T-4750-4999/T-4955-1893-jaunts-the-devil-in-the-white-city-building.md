@@ -1,7 +1,7 @@
 ---
 id: T-4955
 title: 1893 jaunts — The Devil in the White City, Building the Impossible, The Last Days of the Fair
-state: claimed
+state: review
 epic: META
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2027-01-02
 closed: null
-pr: null
+pr: 3581
 claimed_by: run 1/2/2027, 12:51:39 AM CT
 blocked_on: null
 needs_bake: false
