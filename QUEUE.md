@@ -239,6 +239,4 @@ T-4911 — Furniture P2 F13 — Validate the complete visit
 T-4952 — Keep a resident's voice through in-browser free speech with approved VoxCPM references
 T-4953 — 1893 landmarks matched to their photographs: Court of Honor, Ferris Wheel, Cairo Street, Wooded Island, Palmer House, Masonic Temple, Monadnock and 2100 Prairie
 T-4960 — Fill what the 1893 photographs show around the Ferris Wheel and along the Midway
-T-4958 — 1893 story places — Church of the Epiphany, Lexington Hotel, Criminal Court House and County Jail, University Club
-T-4959 — Hang 1871's hotel awnings as striped canvas, mould their porches, and bed 1933's paved-in trees
 T-4961 — 1893 gondolas row themselves: gondoliers, launch pilots and riders aboard
