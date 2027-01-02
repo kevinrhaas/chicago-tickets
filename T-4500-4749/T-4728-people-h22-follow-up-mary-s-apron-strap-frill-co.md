@@ -1,7 +1,7 @@
 ---
 id: T-4728
 title: People H22 follow-up: Mary's apron strap frill corner stands out past her shoulder from the front
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: run 1/2/2027, 4:20:50 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2027-01-02T10:20:51.142Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -44,3 +44,5 @@ So dev now shows the longer, darker near-strap seam line in mary-apron-bib-three
 PR #3593 (human-trim.js: the strap narrowed over the shoulder; round 14's weight hold taken out; new tools/test_human_h22_round15.mjs), in batch PR #3597. Node (dev -> now, Mary LOD0): strap out 157.1 -> 121.6 mm, frill out 166.3 -> 140.2 mm (shoulder joint 159), corner 44 -> 17.6 mm, bodice through frill 6 -> 0. Pictures (runs 53291590322, 53297072373 vs dev 53284093298), two independent reviews (REVIEW-2027-01-02-r15.md): front corners FIXED (mary-apron-bib-front); near corner in mary-apron-bib-three-quarter smaller, a small grey nub left, NOT FIXED; the seam line is as on dev (round 14's darker line never reached dev). New: a barely visible ~8x25 px grey sliver at the strap's inner edge by the collar (mary-r15-shoulders-front), judged acceptable; far strap edge a little wavier in three-quarter view.
 
 Batch PR #3597 merged into dev 2027-01-02. Released with the three-quarter nub and the collar sliver open.
+
+**Released 2027-01-02** (claim of run 1/2/2027, 4:20:50 AM CT): no reason given
