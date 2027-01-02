@@ -254,3 +254,4 @@ T-4938 — 1893 downtown — reconstruct the Woman’s Temple wings and roof abo
 T-4952 — Keep a resident's voice through in-browser free speech with approved VoxCPM references
 T-4953 — 1893 landmarks matched to their photographs: Court of Honor, Ferris Wheel, Cairo Street, Wooded Island, Palmer House, Masonic Temple, Monadnock and 2100 Prairie
 T-4954 — 1893 Devil in the White City — the World's Congress building, Dearborn Station, the Van Buren viaduct and the Service Building from their photographs
+T-4955 — 1893 jaunts — The Devil in the White City, Building the Impossible, The Last Days of the Fair
