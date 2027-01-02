@@ -1,7 +1,7 @@
 ---
 id: T-4954
 title: 1893 Devil in the White City — the World's Congress building, Dearborn Station, the Van Buren viaduct and the Service Building from their photographs
-state: review
+state: done
 epic: META
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2027-01-02
-closed: null
+closed: 2027-01-02
 pr: 3581
 claimed_by: run 1/2/2027, 12:51:39 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-02T11:20:24Z
 claimed_run: null
 claimed_at: 2027-01-02T06:51:40.448Z
 decision: null
