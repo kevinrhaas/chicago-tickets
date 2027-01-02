@@ -39,11 +39,6 @@ T-4871 — Measure the slow recovery boot when the mobile scene-detail sweep run
 T-4926 — Support the cordwood stacks in 1812 and 1835 yards on timber skids
 T-4927 — Fit 1871 hand pump spouts and handles and close the 1904 clothesline crossarms
 T-4928 — Support the 1893 Midway tents and fit awnings and panels to 1933 fair booths
-T-4940 — Keep the wakes of distant 1871 ships in step with their hulls when changing detail
-T-4941 — Keep the 1871 moored ships’ rigging attached as their hulls rock
-T-4942 — Fade reflected clouds smoothly when changing detail on the 1871 river
-T-4943 — Keep the 1871 street bridge lanterns seated as the span swings
-T-4944 — Support the outboard railings of the 1871 swinging railway bridges
 T-4945 — Support the backs of the 1871 garden benches
 T-4946 — Seat the roof and trough of the 1871 pigpen shelters
 T-4947 — Fit the slats between the corner posts of 1871 sidewalk crates

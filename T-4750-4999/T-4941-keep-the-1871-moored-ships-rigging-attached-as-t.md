@@ -1,7 +1,7 @@
 ---
 id: T-4941
 title: Keep the 1871 moored ships’ rigging attached as their hulls rock
-state: review
+state: done
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3571
 claimed_by: run 1/1/2027, 5:45:37 PM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-02T02:48:53Z
 claimed_run: null
 claimed_at: 2027-01-01T23:45:39.355Z
 decision: null
