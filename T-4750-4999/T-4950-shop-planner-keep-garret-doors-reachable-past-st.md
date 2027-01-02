@@ -37,3 +37,11 @@ The same roof planner also serves homes. The existing six-per-kit walk test foun
 - `context1871_curve_0265_r_070`, timber house, room `r2`
 - `context1871_core_0096_024_s_04`, brick cottage, room `r1`
 - `context1871_core_0224_012_n_02`, brick cottage, room `r1`
+
+## Extended entrance and stair checks
+
+Keep the original acceptance criteria. The 24-per-kit comparison found three more stranded garrets and an unrelated blocked pair of stairs in the same generated shop sample. Include them in the same walk regression and PR. The wider comparison must reach all rooms and flights in the 408 plans and retain the original room sets.
+
+- Check each entrance independently where the bare plan connects both. A hall chair in `context1871_core_0654_005_s_09` split the route despite every room being accessible from one entrance or the other. Keep the hall passable with both furniture layouts. Preserve intentionally separate entrances in multi-part plans.
+- Check the other split garrets at `context1871_core_0157_014_s_14` and `context1871_core_0598_021_n_12`.
+- In the five-storey shop at `context1871_core_0033_001_s_r04`, restore the route to the eleven rooms served by flights `s2` and `s3`. Keep the same shop, levels and exterior. Check the furnished route and the return.
