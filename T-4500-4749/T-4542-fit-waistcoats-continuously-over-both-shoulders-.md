@@ -25,3 +25,11 @@ group: T-4524,T-4539,T-4540,T-4541,T-4542
 Fit waistcoats continuously over both shoulders in town and character preview.
 
 **Acceptance:** Compare with period references. Bridge each exposed waistcoat from chest to back over both shoulders, preserving armholes, shirt and collar, both when moving and in the editor. Check representative models at all distance levels and prevent changes to other clothing.
+
+## Follow-up note, January 1, 2027 (PR 3568)
+
+The owner saw that waistcoats still did not connect over the shoulders. [PR 3568](https://github.com/kevinrhaas/chicago/pull/3568) cuts them again after photographs of waistcoats from the 1830s in the V&A and LACMA collections: each waistcoat now runs over the shoulder as a strap between collar and armhole, joined from front to back. It is on dev; the live site follows at its next update.
+
+Before and after:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/2828ed80de213bc2aad2e5422fe21d18d3790887/evidence/unreal-2026-12-26/waistcoats-2027-01-01/waistcoats-before-now.jpg?raw=true" width="900" alt="Four men before and after: the waistcoat's shoulder and armhole from the front, quarter, side and back">
