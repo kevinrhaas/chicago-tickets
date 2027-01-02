@@ -29,3 +29,11 @@ Shop planner — keep garret doors reachable past stairwells in the Sanborn half
 - Run the full sheet-form walk check. Add a regression for the furnished rooms. Lower the permitted count of stranded plans where verified. Keep collision and headroom checks in force. Merge to dev only after the GitHub gate passes.
 
 The [T-4183 record](../T-4000-4249/T-4183-1871-drawn-to-the-traced-1868-9-sanborn-sheets-f.md) noted two plans with unreachable roof rooms. The first reproduced case has only 0.35 m between the partition and the well. Turning the flight around still leaves a 0.20 m clearance requirement on both sides.
+
+## Shared planner check
+
+The same roof planner also serves homes. The existing six-per-kit walk test found three more unreachable roof rooms. Extend the fix and regression to include those three while retaining every planned room, stair and exterior opening. Test the 102-plan sample and both furniture modes for the affected homes. Keep the original acceptance criteria for the shops.
+
+- `context1871_curve_0265_r_070`, timber house, room `r2`
+- `context1871_core_0096_024_s_04`, brick cottage, room `r1`
+- `context1871_core_0224_012_n_02`, brick cottage, room `r1`
