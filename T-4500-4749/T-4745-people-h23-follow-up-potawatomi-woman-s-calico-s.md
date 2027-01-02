@@ -1,7 +1,7 @@
 ---
 id: T-4745
 title: People H23 follow-up: Potawatomi woman's calico shirt still through her blanket in the fit-layer test
-state: claimed
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2026-12-28
 closed: null
-pr: null
+pr: 3578
 claimed_by: run 1/1/2027, 7:24:54 AM CT
 blocked_on: null
 needs_bake: false
