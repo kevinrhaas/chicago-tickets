@@ -1,7 +1,7 @@
 ---
 id: T-4726
 title: People H12 follow-up: check all nine gaze targets at 1 m and 3 m, tear line, shaded pupils, moving catchlights
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: null
+claimed_by: thread Finish street realism for people and horses 1/2/2027, 5:11:12 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2027-01-02T11:11:13.680Z
 decision: null
 decision_answer: null
 ---
