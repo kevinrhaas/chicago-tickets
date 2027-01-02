@@ -27,3 +27,7 @@ group: T-4935,T-4936,T-4937,T-4938
 **Acceptance**
 
 Compare the Monroe Street frontage against Taylor’s 1882 photograph. Reconcile the depth with the plat. Rebuild the corner, entrance and roof line with a place to stand, Inspect evidence and walkable steps. Verify geometry at both detail levels and run the grouped checks.
+
+**Progress note, 1 January 2027 (10 PM CT)**
+
+The owner named this place again tonight in Priority 1 of the 1893 "Devil in the White City" list, so it is being built with the other missing 1893 places on branch `claude/project-thread-2xfh6r`, starting with the Holmes corner. The 7:03 PM claim above is left as it stands: a search of the open branches and pull requests and of the owner's Mac found no work from it. If that run pushes a branch or opens a pull request for this ticket, this work will leave the place to it.
