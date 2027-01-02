@@ -159,6 +159,7 @@ T-4725 — People H12 follow-up: at 3 m upper lids cover 40-50% of the eye, no c
 T-4306 — People H20 — Improve shoulders, wrists and weight-bearing joints
 T-4727 — People H22 follow-up: nick at John Glessner's armhole and a ragged shoulder outline when he turns
 T-4728 — People H22 follow-up: Mary's apron strap frill corner stands out past her shoulder from the front
+T-4962 — People: the maid's bodice neckline is pushed out through her apron strap by a later collar tuck (tuckUnder keeps a flipped normal)
 T-4729 — People H22 follow-up: 1812 crossbelts ragged at the shoulder and ending square at the waist and back
 T-4730 — People H22 follow-up: confirm Kate's bib-to-skirt join, her strap ends, and John's tie on pictures
 T-4731 — People H22 follow-up: add bow ties, ascots, wing and turned-down collars and diagonal tie stripes
