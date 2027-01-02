@@ -40,3 +40,5 @@ In dev via batch #3570: human-trim.js holdChest/CHEST_HELD keeps the lapel on th
 ## Round 15 · 2027-01-02
 
 PR #3590, in batch PR #3597. Cause: the chest beside the armhole moves partly with the upper arm, so stripes laid arms-out bent at triangle edges once the arms came down. fabric.js now lays lined cloth (stripes, checks, plaids, pinstripes, herringbone, windowpane) on arms-down points at near levels (LAY.down); figured prints stay on the bind pose (LAY.figured), which removed the first version's streak on Kate Ryan's bodice. New tools/test_fabric_t4732_chest_lay.mjs. Node (John's coat, 90th pct stripe turn): 13.4 -> 6.2 deg; lapel views 15.3 -> 7.9 and 14.5 -> 7.8. Pictures (runs 53292543424, 53311818034 vs 53284093298), two independent reviews: lapel chevrons (wool-r14-lapel) and left-notch kink (wool-r14-lapel-yawm16) FIXED, one short stub left; sleeve seam improved at yaw60/yawm60, NOT FIXED in side-yaw90. Charles coat re-pinned in the batch.
+
+Batch PR #3597 merged into dev 2027-01-02, with the Charles coat study re-pinned (his plain coat unchanged). Released with the side-yaw90 sleeve seam open.

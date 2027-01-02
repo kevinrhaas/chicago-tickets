@@ -40,3 +40,5 @@ Draft PR #3560 (claude/people-t4727-t4728-r14, head 29afe24be6), held by me, but
 ## Round 15 · 2027-01-02
 
 PR #3593, in batch PR #3597. Node: seam-end slits 69 -> 25; armhole pocket unchanged (21.1/27.5 mm). Pictures (independent review REVIEW-2027-01-02-r15.md): armhole pocket (john-turn-f01..f04), shoulder-seam slits and f05 kink (f05, f06) NOT FIXED, identical to dev at review size.
+
+Batch PR #3597 merged into dev 2027-01-02 (the seam-end slits 69 -> 25 in Node; not visible on pictures). Released, not fixed.
