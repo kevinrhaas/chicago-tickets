@@ -1,7 +1,7 @@
 ---
 id: T-4743
 title: People H23 follow-up: Frances Glessner keeps her standing front silhouette when seated
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: run 1/2/2027, 4:21:02 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2027-01-02T10:21:03.384Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -39,3 +39,5 @@ Tried: #3370 seat drape, #3395 lap lowered onto the thighs, #3404 pressed the dr
 ## Round 15 · 2027-01-02
 
 Draft PR #3585 (human-skirt.js SEAT_ROUND: the skirt rounds over the seat's edge and keeps 0.35 of its own widening), HELD, not merged. Runs 53285713150, 53312819992, 53316572108. The first version's full flare made the bell below the knees wider and flared Mary into a trapezoid; the rework removed that. Second independent review (REVIEW-2027-01-02-r15b.md) on the final version: box stays hidden; bell, left block, rectangular back, hatch and Mary's apron slit all about as on dev, so the PR gains nothing. Still open: squared block at her left side at seat height, rectangular from behind, bell below the knees, faint hatch (frances-close), Mary's apron slit (frances-side-close).
+
+**Released 2027-01-02** (claim of run 1/2/2027, 4:21:02 AM CT): no reason given
