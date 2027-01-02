@@ -1,7 +1,7 @@
 ---
 id: T-4801
 title: Verify the backlit rim and far eye on the build server and Mac
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,14 +11,15 @@ parent: T-4723
 opened: 2026-12-29
 closed: null
 pr: null
-claimed_by: null
+claimed_by: Finish street realism 1/2/2027, 7:05:43 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2027-01-02T13:05:44.290Z
 decision: null
 decision_answer: null
+group: T-4799,T-4801
 ---
 
 Verify the backlit rim and far eye on the build server and Mac.
