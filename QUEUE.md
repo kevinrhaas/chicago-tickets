@@ -177,7 +177,6 @@ T-4330 — People H45 — Prove one complete street encounter
 # Extend the approved approach to the wider cast
 T-4743 — People H23 follow-up: Frances Glessner keeps her standing front silhouette when seated
 T-4744 — People H23 follow-up: Peck's heel line and white strap sliver; small nicks at the 1812 private's heel
-T-4745 — People H23 follow-up: Potawatomi woman's calico shirt still through her blanket in the fit-layer test
 T-4746 — People H23 follow-up: re-review the six catalogue roles beside dated plates, front, side, back and seated
 T-4747 — People H23 follow-up: Potawatomi breechcloth and leggings, sleeve trim, 1835 women's garments (P10)
 T-4748 — People H23 follow-up: desktop and phone before/after pairs in the real scenes, and phone memory
