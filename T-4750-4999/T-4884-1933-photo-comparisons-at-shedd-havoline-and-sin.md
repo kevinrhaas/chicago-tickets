@@ -1,7 +1,7 @@
 ---
 id: T-4884
 title: 1933 photo comparisons at Shedd, Havoline and Sinclair, refine lantern, crown and garden ledges
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2027-01-01
-closed: null
+closed: 2027-01-01
 pr: 3569
 claimed_by: run 1/1/2027, 7:16:46 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-02T04:18:48Z
 claimed_run: null
 claimed_at: 2027-01-01T13:16:49.233Z
 decision: null

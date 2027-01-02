@@ -39,11 +39,6 @@ T-4871 — Measure the slow recovery boot when the mobile scene-detail sweep run
 T-4926 — Support the cordwood stacks in 1812 and 1835 yards on timber skids
 T-4927 — Fit 1871 hand pump spouts and handles and close the 1904 clothesline crossarms
 T-4928 — Support the 1893 Midway tents and fit awnings and panels to 1933 fair booths
-T-4945 — Support the backs of the 1871 garden benches
-T-4946 — Seat the roof and trough of the 1871 pigpen shelters
-T-4947 — Fit the slats between the corner posts of 1871 sidewalk crates
-T-4948 — Keep the 1871 yard animals and their shadows solid across distance changes
-T-4949 — Connect the 1871 Parmelee omnibus baggage rails and running gear
 T-4950 — Shop planner — keep garret doors reachable past stairwells in the Sanborn half-storey forms
 T-4951 — Generated interiors — verify all kit plans and restore missing routes in narrow roofs
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
@@ -242,10 +237,6 @@ T-4668 — Smooth branch and leaf transitions on Chicago trees and offer optiona
 T-4669 — Downtown Chicago of 1893 in Unreal: export the whole scene as 200 m tiles and import it, counted against the web
 T-4670 — The 1933 Century of Progress in Unreal: export the whole fair as 200 m tiles and import it, counted against the web
 T-4676 — The 1893 World's Fair in Unreal: export the whole fairgrounds and Midway as 200 m tiles and import them, counted against the web
-T-4884 — 1933 photo comparisons at Shedd, Havoline and Sinclair, refine lantern, crown and garden ledges
-T-4885 — 1933 fair foregrounds, clear registered landmark views and refine the photographed café and rail display
-T-4886 — 1933 arrivals and shoreline, check the viaduct and dry approaches against the photographic audit
-T-4894 — 1933 National Poultry Council, place the two reconstructed exhibition sheds from the local Newberry photo fit
 T-4899 — Furniture P0 F01 — Fix the review cameras and source comparisons
 T-4900 — Furniture P0 F02 — Repair the Windsor and Meeks chair geometry
 T-4901 — Furniture P0 F03 — Keep appliance identity and dimensions through fallback
