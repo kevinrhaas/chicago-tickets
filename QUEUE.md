@@ -266,8 +266,6 @@ T-4908 — Furniture P2 F10 — Give repeated rooms individual identities
 T-4909 — Furniture P2 F11 — Reuse existing models and extend earlier plans
 T-4910 — Furniture P2 F12 — Build a source-led acquisition and rejection process
 T-4911 — Furniture P2 F13 — Validate the complete visit
-T-4919 — 1893 downtown — check the last four addresses at South Water, Michigan, Madison and Van Buren
-T-4920 — 1893 Prairie Avenue — review the remaining 1904 exteriors and fill verified gaps after the Pullman estates
 T-4935 — 1893 Englewood — reconstruct Holmes’s 63rd and Wallace storefronts from the Sanborn sheet and corner photograph
 T-4936 — 1893 downtown — restore the Rookery street elevations before the Wright remodeling
 T-4937 — 1893 downtown — restore Burnham and Root’s Montauk Block on Monroe
