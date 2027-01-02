@@ -1,7 +1,7 @@
 ---
 id: T-4725
 title: People H12 follow-up: at 3 m upper lids cover 40-50% of the eye, no catchlight, iris reads as a slot
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: run 1/1/2027, 7:24:34 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2027-01-01T13:24:35.350Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -33,3 +33,5 @@ Tried: #3433's eye change (lids open further at 3 m glancing down, head pitch fo
 ## Round 14 · 2027-01-01/02
 
 #3555, merged into dev 2027-01-02 in batch PR #3577: human-life.js EYE_DOWN, a glance at the ground lands a few metres ahead (standing 12-22 deg, walking 9-19 deg). Pictures (r14-h12r14b-1p vs 53145111678), two independent reviews: the lids no longer cover the eye and the iris and pupil are round; mid-blink frame front-on again; heads level in peck-walk. Still no catchlight in eyes/3m-open (the downward glance's cornea reflects ground, not sky); the level-gaze frames have one. Not fixed: the catchlight needs a shader change or the owner accepting level frames as the acceptance frames.
+
+**Released 2027-01-01** (claim of run 1/1/2027, 7:24:34 AM CT): no reason given
