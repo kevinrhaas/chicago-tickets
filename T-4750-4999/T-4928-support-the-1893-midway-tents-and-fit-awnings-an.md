@@ -1,7 +1,7 @@
 ---
 id: T-4928
 title: Support the 1893 Midway tents and fit awnings and panels to 1933 fair booths
-state: claimed
+state: review
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2027-01-01
 closed: null
-pr: null
+pr: 3589
 claimed_by: Finish external sources improvements 1/2/2027, 5:19:49 AM CT
 blocked_on: null
 needs_bake: false
