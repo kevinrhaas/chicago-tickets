@@ -24,3 +24,8 @@ decision_answer: null
 Shop planner — keep garret doors reachable past stairwells in the Sanborn half-storey forms.
 
 **Acceptance:** (state it before working — the definition of done, never weakened to pass)
+- Reproduce the cut-off roof room at `context1871_sanborn_s6_t0914` and check every 1871 shop selected by a sheet’s half-storey form.
+- Keep a walkable path from the street up the stairs and through the garret doorway in each failing shop, with and without detailed furniture. Retain both rooms, usable headroom, stair dimensions, envelope, exterior openings and historical evidence.
+- Run the full sheet-form walk check. Add a regression for the furnished rooms. Lower the permitted count of stranded plans where verified. Keep collision and headroom checks in force. Merge to dev only after the GitHub gate passes.
+
+The [T-4183 record](../T-4000-4249/T-4183-1871-drawn-to-the-traced-1868-9-sanborn-sheets-f.md) noted two plans with unreachable roof rooms. The first reproduced case has only 0.35 m between the partition and the well. Turning the flight around still leaves a 0.20 m clearance requirement on both sides.
