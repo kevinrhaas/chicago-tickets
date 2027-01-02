@@ -1,7 +1,7 @@
 ---
 id: T-4961
 title: 1893 gondolas row themselves: gondoliers, launch pilots and riders aboard
-state: open
+state: claimed
 epic: META
 requested_by: owner
 seen: false
@@ -11,12 +11,12 @@ parent: null
 opened: 2027-01-02
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 1/2/2027, 11:20:11 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2027-01-02T17:20:12.818Z
 decision: null
 decision_answer: null
 ---
