@@ -175,7 +175,6 @@ T-4746 — People H23 follow-up: re-review the six catalogue roles beside dated 
 T-4747 — People H23 follow-up: Potawatomi breechcloth and leggings, sleeve trim, 1835 women's garments (P10)
 T-4748 — People H23 follow-up: desktop and phone before/after pairs in the real scenes, and phone memory
 T-4749 — People H23 follow-up: 1812 battle: other warriors unpainted; signal and magazine cannons have no gun
-T-4739 — People H26 follow-up: the 1904 ridden horse floats above the road
 # Terrain, tasks, distant movement and interactions
 T-4320 — People H35 — Anticipate other people and transport
 # Temporal quality and performance under load
