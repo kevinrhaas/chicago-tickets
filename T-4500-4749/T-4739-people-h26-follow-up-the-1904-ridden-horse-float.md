@@ -29,3 +29,7 @@ Round 10 review (run 52060776579) saw the 1904 horse floating above the road and
 Recheck on current dev; if it belongs to a horse or transport ticket, move it there.
 
 **Acceptance:** in the riders review shots the 1904 horse's hooves meet the road through its gait.
+
+## Round 14 · 2027-01-01
+
+In dev via #3551: saddle_horses.json / riding.js place every ridden horse's planted hooves on the ground; new test_saddle_hoof_ground.mjs. Node (1812/1835/1904): lowest hoof clear 2.3/9.3/0.8 -> 2.0/4.5/0.2 mm; 1904 hoof spots off the carriageway 276 -> 0. 1835's planted-hoof gap on uneven ground is still 37.5 mm. Pictures (run 53148716948): the reviewer could not judge, since the horse casts no contact shadow and the before frames already looked grounded. Needs a road-level side frame with a contact shadow before this can close.

@@ -30,3 +30,7 @@ Tried: #3392 ran stripes along lapel roll lines and sleeves; #3405 carried the s
 Also confirm on pictures that striped shirt sleeves now run along the arm (H22 measured 98% running round the arm before #3392).
 
 **Acceptance:** pinstripe close-ups on John and a striped shirt sleeve show stripes continuous across the lapel notch and along the sleeve, with the seam at the shoulder line.
+
+## Round 14 · 2027-01-01
+
+In dev via batch #3570: human-trim.js holdChest/CHEST_HELD keeps the lapel on the chest as the arms lower; fabric.js LAY.lean .45. Node: notch shear 22.5 -> 2.3 mm (collar), 25.9 -> 3.7 mm (facing); seam lean at the shoulder top 62 -> 45 deg. Pictures (run 53173961331 vs 53145111678), independent review: the big zigzag in materials/wool is gone and the seam reads at the shoulder point; lapel close-ups (wool-r14-lapel, -yawm16) still show stepped stripes at the notch, and the chest stripes wobble slightly. Not fixed yet. Charles coat study re-pinned in #3570 (his coat has no stripe).
