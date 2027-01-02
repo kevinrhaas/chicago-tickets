@@ -1,7 +1,7 @@
 ---
 id: T-4799
 title: Check the forehead band and hairline on Mac Metal and finish remaining defects
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: S
 legacy_id: null
 parent: T-4722
 opened: 2026-12-29
-closed: null
+closed: 2027-01-02
 pr: 3592
 claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-02T14:20:29Z
 claimed_run: null
 claimed_at: null
 decision: null
