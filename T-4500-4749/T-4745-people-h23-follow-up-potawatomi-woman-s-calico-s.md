@@ -32,6 +32,6 @@ Blender note: in the town the blanket was clear at 1280x800 but at 390x780 only 
 
 ## Round 14 · 2027-01-01/02
 
-Batch PR #3578 (from #3559): human-actions.js, a woman wearing a wrap clasps with her elbows down under it; new test_wrap_clasp_t4745.mjs (sleeve in front of the blanket 8.8/9.3/7.0/5.3 -> 2.6/1.9/1.9/1.3 cm2). test_human_fit_layers passes. Pictures (r14-cloth14b-3 close-ups, r14-cloth14b-2 town phone frames), independent review: FIXED: the blanket edge runs unbroken over her arm in front, three-quarter and blanket-close, and in town the sleeve no longer rises into the blanket. Minor: a small crumple at the blanket's front edge in the side view.
+#3559, merged into dev 2027-01-02 in batch PR #3577: human-actions.js, a woman wearing a wrap clasps with her elbows down under it; new test_wrap_clasp_t4745.mjs (sleeve in front of the blanket 8.8/9.3/7.0/5.3 -> 2.6/1.9/1.9/1.3 cm2). test_human_fit_layers passes. Pictures (r14-cloth14b-3 close-ups, r14-cloth14b-2 town phone frames), independent review: FIXED: the blanket edge runs unbroken over her arm in front, three-quarter and blanket-close, and in town the sleeve no longer rises into the blanket. Minor: a small crumple at the blanket's front edge in the side view.
 
 **Reopened 2027-01-01:** PR #3578 was closed without merging.

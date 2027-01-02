@@ -33,6 +33,8 @@ Also open from Node: bib lift at LOD2 still 9.1% (round 8).
 
 ## Round 14 · 2027-01-01/02
 
-Draft PR #3560, not merged. Pictures: the frill outline is within 1-3 px of dev in mary-apron-bib-front and -three-quarter, so the corners still stand past the shoulders. The first version's dashed seam line is gone, but in mary-apron-bib-three-quarter the near strap's seam line is longer and darker than dev's. Not fixed; PR held.
+Draft PR #3560, held by me, but merged into dev on 2027-01-02 by the batch PR #3577 (merge thread, on Kevin's ask). Pictures: the frill outline is within 1-3 px of dev in mary-apron-bib-front and -three-quarter, so the corners still stand past the shoulders. The first version's dashed seam line is gone, but in mary-apron-bib-three-quarter the near strap's seam line is longer and darker than dev's. Not fixed; PR held.
 
 **Released 2027-01-01** (claim of run 1/1/2027, 7:24:40 AM CT): no reason given
+
+So dev now shows the longer, darker near-strap seam line in mary-apron-bib-three-quarter; the next round should fix it with the frill.
