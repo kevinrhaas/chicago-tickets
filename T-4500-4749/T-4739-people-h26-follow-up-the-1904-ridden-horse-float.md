@@ -1,7 +1,7 @@
 ---
 id: T-4739
 title: People H26 follow-up: the 1904 ridden horse floats above the road
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: run 1/1/2027, 7:24:49 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2027-01-01T13:24:49.616Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -33,3 +33,5 @@ Recheck on current dev; if it belongs to a horse or transport ticket, move it th
 ## Round 14 · 2027-01-01
 
 In dev via #3551: saddle_horses.json / riding.js place every ridden horse's planted hooves on the ground; new test_saddle_hoof_ground.mjs. Node (1812/1835/1904): lowest hoof clear 2.3/9.3/0.8 -> 2.0/4.5/0.2 mm; 1904 hoof spots off the carriageway 276 -> 0. 1835's planted-hoof gap on uneven ground is still 37.5 mm. Pictures (run 53148716948): the reviewer could not judge, since the horse casts no contact shadow and the before frames already looked grounded. Needs a road-level side frame with a contact shadow before this can close.
+
+**Released 2027-01-01** (claim of run 1/1/2027, 7:24:49 AM CT): no reason given
