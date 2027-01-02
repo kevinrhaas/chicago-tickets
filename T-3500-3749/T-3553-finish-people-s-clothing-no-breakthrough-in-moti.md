@@ -654,3 +654,13 @@ Kevin, 2027-01-02: "Looks like there is hair penetrating the ear." Strands were 
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/69bbd99b139af4c3dc8f4ea156151c868e286085/evidence/T-3553-ears/ot.png?raw=true" width="900">
 
 Left: a small skin-coloured chip behind the ear on a few short-haired men, there before.
+
+## Nobody fades in ahead on the 1893 walks · 2027-01-02 (PR #3605)
+
+Kevin, 2027-01-02: "when i walk in 1893 you can still see people dissolve materialize in front of me in the distance." The far figures were other people at other places, and the real ones dissolved in as he came nearer. Now everyone is already there in the distance, in their own clothes and on their own walk. Counted on his Mac in the real app, 30 seconds each, people who appeared in view: Court of Honor 61 before and 0 after, the big plaza 245 and 1 (beyond 300 m), a phone-sized window 34 and 0. Before above, after below; the speckled figures are people dissolving in:
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/9506580ba3be49e982782f9dd5fa9cc1c427d4a3/evidence/T-3553-walk/plaza.jpg?raw=true" width="900">
+
+<img src="https://github.com/kevinrhaas/chicago-evidence/blob/9506580ba3be49e982782f9dd5fa9cc1c427d4a3/evidence/T-3553-walk/court.jpg?raw=true" width="900">
+
+Left: in 1933 on a phone, groups still appear 70 to 105 m ahead (about 290 m on a computer), and in 1871 beyond 230 m. Some people change hat, collar or face at about 10 m, some women's faces look bearded, and some blouse hems are ragged; those were there before. A real iPhone has not been tried.
