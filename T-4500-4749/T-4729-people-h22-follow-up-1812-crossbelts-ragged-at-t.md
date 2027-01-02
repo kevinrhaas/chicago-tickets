@@ -1,7 +1,7 @@
 ---
 id: T-4729
 title: People H22 follow-up: 1812 crossbelts ragged at the shoulder and ending square at the waist and back
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: run 1/1/2027, 7:28:55 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2027-01-01T13:28:56.179Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -33,3 +33,5 @@ Tried: #3228 holds coat cloth under the belts (Node only, back 3.2-4.2 mm -> 0);
 ## Round 14 · 2027-01-01 (owner chose "Redo them")
 
 In dev via #3554 (merged 21:53 UTC): fairOuterSteps' sign corrected for the 1812 regulars' coat only (human-fair.js, human-regulars.js); ends taper at LOD0-2. Node: belts off the coat median 7.1 -> 3.6 mm, waist ends 8.2 -> 3.6 mm, shoulder p90 12.5 -> 8.5 mm. Pictures (runs 53148394057, 53155659880 vs 53145111678), independent review: the white rim standing off the coat is gone and the square ends now taper (soldier-crossbelts-1812-front/-back/-hip-back-*); the cartridge box sits properly. Not fixed: torn white shards at the shoulder with the arm raised (shoulders-front), and the back ends stop mid-back in a slight hooked tip. The 1835 garrison and other garments keep the old sign; extending it moved Mary's straps and Peck's lapels through their garments, so it needs its own work. Changelog v4474's first line was corrected in #3570 to claim only what the pictures show.
+
+**Released 2027-01-01** (claim of run 1/1/2027, 7:28:55 AM CT): no reason given
