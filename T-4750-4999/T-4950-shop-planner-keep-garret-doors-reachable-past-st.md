@@ -1,7 +1,7 @@
 ---
 id: T-4950
 title: Shop planner — keep garret doors reachable past stairwells in the Sanborn half-storey forms
-state: claimed
+state: review
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2027-01-01
 closed: null
-pr: null
+pr: 3575
 claimed_by: run 1/1/2027, 7:48:08 PM CT
 blocked_on: null
 needs_bake: false
