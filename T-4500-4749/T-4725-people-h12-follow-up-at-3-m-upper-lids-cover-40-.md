@@ -29,3 +29,7 @@ Seen in reviews rounds 11-13 (eyes/3m-open): half a pupil shows since round 12, 
 Tried: #3433's eye change (lids open further at 3 m glancing down, head pitch following, human-life.js) was taken back in #3436 before merge because on the batch pictures it tipped heads down (hair/peck-walk-*, eyes/3m-open). Nothing for H12 landed in round 13.
 
 **Acceptance:** eyes/3m-open shows a full round pupil and iris with a catchlight, and heads stay level in hair/peck-walk-*, on build-server and Mac pictures.
+
+## Round 14 · 2027-01-01/02
+
+Batch PR #3578 (from #3555): human-life.js EYE_DOWN, a glance at the ground lands a few metres ahead (standing 12-22 deg, walking 9-19 deg). Pictures (r14-h12r14b-1p vs 53145111678), two independent reviews: the lids no longer cover the eye and the iris and pupil are round; mid-blink frame front-on again; heads level in peck-walk. Still no catchlight in eyes/3m-open (the downward glance's cornea reflects ground, not sky); the level-gaze frames have one. Not fixed: the catchlight needs a shader change or the owner accepting level frames as the acceptance frames.

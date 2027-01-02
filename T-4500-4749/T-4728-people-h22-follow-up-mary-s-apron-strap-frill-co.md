@@ -30,3 +30,7 @@ Tried: #3375 built the frills 4 mm out instead of 12; #3397 brought them from 47
 Also open from Node: bib lift at LOD2 still 9.1% (round 8).
 
 **Acceptance:** front and three-quarter review shots of Mary, and a Mac render with her arm raised, show the frill lying along the strap with no corner past the shoulder line.
+
+## Round 14 · 2027-01-01/02
+
+Draft PR #3560, not merged. Pictures: the frill outline is within 1-3 px of dev in mary-apron-bib-front and -three-quarter, so the corners still stand past the shoulders. The first version's dashed seam line is gone, but in mary-apron-bib-three-quarter the near strap's seam line is longer and darker than dev's. Not fixed; PR held.

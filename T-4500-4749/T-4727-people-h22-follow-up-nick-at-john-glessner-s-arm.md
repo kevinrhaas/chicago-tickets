@@ -30,3 +30,7 @@ Tried: #3409 cut seam edges 437 -> 103; #3428 stopped the shoulder seams at the 
 Also open from Node: his far-side neck clips up to 2.5 mm on a wide left turn (round 8); recheck the collar edge at the neck that looked jagged in round 9 (john-turn-f02, f04).
 
 **Acceptance:** collars/john-turn-* frames and a Mac Metal render through a wide turn show a smooth shoulder outline and no nick at the armhole.
+
+## Round 14 · 2027-01-01/02
+
+Draft PR #3560 (claude/people-t4727-t4728-r14, head 29afe24be6), not merged. human-pits.js eases the outer sleeve in the sampled pose and takes armpit normals from the posed cloth; human-trim.js layStrap. Pictures (runs up to r14-h22r14b-1 vs 53145111678), two independent reviews: the jagged armhole notch is gone in john-turn-f01..f06, but a soft dark pocket remains at the front armhole; the black slits on top of the shoulder (f04-f06) and the step in the f05 outline are unchanged. Held because the same PR's strap change is not fixed and darkens a seam line (see T-4728).
