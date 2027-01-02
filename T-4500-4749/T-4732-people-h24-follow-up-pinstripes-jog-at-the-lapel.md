@@ -1,7 +1,7 @@
 ---
 id: T-4732
 title: People H24 follow-up: pinstripes jog at the lapel notch; new sleeve seam sits a little low
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: run 1/1/2027, 7:24:43 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2027-01-01T13:24:43.945Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -34,3 +34,5 @@ Also confirm on pictures that striped shirt sleeves now run along the arm (H22 m
 ## Round 14 · 2027-01-01
 
 In dev via batch #3570: human-trim.js holdChest/CHEST_HELD keeps the lapel on the chest as the arms lower; fabric.js LAY.lean .45. Node: notch shear 22.5 -> 2.3 mm (collar), 25.9 -> 3.7 mm (facing); seam lean at the shoulder top 62 -> 45 deg. Pictures (run 53173961331 vs 53145111678), independent review: the big zigzag in materials/wool is gone and the seam reads at the shoulder point; lapel close-ups (wool-r14-lapel, -yawm16) still show stepped stripes at the notch, and the chest stripes wobble slightly. Not fixed yet. Charles coat study re-pinned in #3570 (his coat has no stripe).
+
+**Released 2027-01-01** (claim of run 1/1/2027, 7:24:43 AM CT): no reason given
