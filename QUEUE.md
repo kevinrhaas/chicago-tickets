@@ -155,9 +155,7 @@ T-4325 — People H40 — Reduce animation stalls on busy streets
 T-4326 — People H41 — Audit draw calls, mesh levels and memory
 # Faces, speech and hair
 T-4799 — Check the forehead band and hairline on Mac Metal and finish remaining defects
-T-4801 — Verify the backlit rim and far eye on the build server and Mac
 T-4725 — People H12 follow-up: at 3 m upper lids cover 40-50% of the eye, no catchlight, iris reads as a slot
-T-4726 — People H12 follow-up: check all nine gaze targets at 1 m and 3 m, tear line, shaded pupils, moving catchlights
 # Body, hands, costume materials and transitions
 T-4306 — People H20 — Improve shoulders, wrists and weight-bearing joints
 T-4727 — People H22 follow-up: nick at John Glessner's armhole and a ragged shoulder outline when he turns
@@ -178,16 +176,11 @@ T-4746 — People H23 follow-up: re-review the six catalogue roles beside dated 
 T-4747 — People H23 follow-up: Potawatomi breechcloth and leggings, sleeve trim, 1835 women's garments (P10)
 T-4748 — People H23 follow-up: desktop and phone before/after pairs in the real scenes, and phone memory
 T-4749 — People H23 follow-up: 1812 battle: other warriors unpainted; signal and magazine cannons have no gun
-T-4735 — People H26 follow-up: recheck seat contact, stirrups, reins and the side-saddle habit on riders in motion
-T-4736 — People H26 follow-up: brougham from inside: corners, lining and clear glass
-T-4737 — People H26 follow-up: riders are never drawn mounting or dismounting
 T-4739 — People H26 follow-up: the 1904 ridden horse floats above the road
 # Terrain, tasks, distant movement and interactions
 T-4320 — People H35 — Anticipate other people and transport
 # Temporal quality and performance under load
 # Groups, weather and final certification
-T-4740 — People H37 follow-up: look-alike walkers in a pack and an overlapping couple on 1871 State Street
-T-4742 — People H37 follow-up: 60 s reviews of children at play, queue being served, 1835/1871 door talk and parties
 T-4331 — People H46 — Roll out and certify all four scenes
 
 # --- 8D. PERIOD CARRIAGES AND WAGONS — the Glessner carriage ride first (owner, 2026-11-09), then the photographic vehicles (epic T-2791)
@@ -246,5 +239,3 @@ T-4910 — Furniture P2 F12 — Build a source-led acquisition and rejection pro
 T-4911 — Furniture P2 F13 — Validate the complete visit
 T-4952 — Keep a resident's voice through in-browser free speech with approved VoxCPM references
 T-4953 — 1893 landmarks matched to their photographs: Court of Honor, Ferris Wheel, Cairo Street, Wooded Island, Palmer House, Masonic Temple, Monadnock and 2100 Prairie
-T-4956 — Hear your own footsteps by surface and carriages passing, in every year
-T-4957 — Hoof dust, puddle splashes and distance haze in every year

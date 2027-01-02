@@ -1,7 +1,7 @@
 ---
 id: T-4957
 title: Hoof dust, puddle splashes and distance haze in every year
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2027-01-02
-closed: null
+closed: 2027-01-02
 pr: 3592
 claimed_by: null
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-02T14:20:29Z
 claimed_run: null
 claimed_at: null
 decision: null

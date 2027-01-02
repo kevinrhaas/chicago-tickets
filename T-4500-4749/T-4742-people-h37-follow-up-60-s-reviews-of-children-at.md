@@ -1,7 +1,7 @@
 ---
 id: T-4742
 title: People H37 follow-up: 60 s reviews of children at play, queue being served, 1835/1871 door talk and parties
-state: review
+state: done
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -9,12 +9,12 @@ effort: M
 legacy_id: null
 parent: null
 opened: 2026-12-28
-closed: null
+closed: 2027-01-02
 pr: 3592
 claimed_by: thread Finish street realism for people and horses 1/2/2027, 5:11:00 AM CT
 blocked_on: null
 needs_bake: false
-closed_at: null
+closed_at: 2027-01-02T14:20:29Z
 claimed_run: null
 claimed_at: 2027-01-02T11:11:01.212Z
 decision: null
