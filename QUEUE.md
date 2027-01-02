@@ -256,3 +256,4 @@ T-4953 — 1893 landmarks matched to their photographs: Court of Honor, Ferris W
 T-4954 — 1893 Devil in the White City — the World's Congress building, Dearborn Station, the Van Buren viaduct and the Service Building from their photographs
 T-4955 — 1893 jaunts — The Devil in the White City, Building the Impossible, The Last Days of the Fair
 T-4956 — Hear your own footsteps by surface and carriages passing, in every year
+T-4957 — Hoof dust, puddle splashes and distance haze in every year
