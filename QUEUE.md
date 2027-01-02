@@ -253,3 +253,4 @@ T-4937 — 1893 downtown — restore Burnham and Root’s Montauk Block on Monro
 T-4938 — 1893 downtown — reconstruct the Woman’s Temple wings and roof above LaSalle and Monroe
 T-4952 — Keep a resident's voice through in-browser free speech with approved VoxCPM references
 T-4953 — 1893 landmarks matched to their photographs: Court of Honor, Ferris Wheel, Cairo Street, Wooded Island, Palmer House, Masonic Temple, Monadnock and 2100 Prairie
+T-4954 — 1893 Devil in the White City — the World's Congress building, Dearborn Station, the Van Buren viaduct and the Service Building from their photographs
