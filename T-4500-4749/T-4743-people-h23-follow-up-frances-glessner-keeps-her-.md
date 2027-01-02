@@ -1,7 +1,7 @@
 ---
 id: T-4743
 title: People H23 follow-up: Frances Glessner keeps her standing front silhouette when seated
-state: open
+state: claimed
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: null
+claimed_by: run 1/2/2027, 4:21:02 AM CT
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: null
+claimed_at: 2027-01-02T10:21:03.384Z
 decision: null
 decision_answer: null
 ---
