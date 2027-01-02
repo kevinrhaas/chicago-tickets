@@ -19,7 +19,6 @@ claimed_run: null
 claimed_at: 2027-01-02T13:05:44.290Z
 decision: null
 decision_answer: null
-group: T-4799,T-4801
 ---
 
 Verify the backlit rim and far eye on the build server and Mac.

@@ -1,7 +1,7 @@
 ---
 id: T-4799
 title: Check the forehead band and hairline on Mac Metal and finish remaining defects
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,15 +11,14 @@ parent: T-4722
 opened: 2026-12-29
 closed: null
 pr: null
-claimed_by: Finish street realism 1/2/2027, 7:05:43 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2027-01-02T13:05:44.289Z
+claimed_at: null
 decision: null
 decision_answer: null
-group: T-4799,T-4801
 ---
 
 Check the forehead band and hairline on Mac Metal and finish remaining defects.
@@ -39,3 +38,5 @@ Before (left) and after (right), John's sideburn above and Isabella's brow below
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/8e4f08bc45845212669575bb140915fbe06a7365/evidence/T-4799/aa.png?raw=true" width="840">
 
 Still open: repeat the Mac pictures once the fix is on dev. The pale band under John's hat brim is not skin colour. It is the part of the brow that the hat's shadow misses, and no more time is being spent on shadows.
+
+**Released 2027-01-02** (claim of Finish street realism 1/2/2027, 7:05:43 AM CT): fix is in PR 3592; the Mac pictures repeat once it is on dev
