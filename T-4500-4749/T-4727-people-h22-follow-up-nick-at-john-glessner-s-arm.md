@@ -1,7 +1,7 @@
 ---
 id: T-4727
 title: People H22 follow-up: nick at John Glessner's armhole and a ragged shoulder outline when he turns
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: run 1/1/2027, 7:24:37 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2027-01-01T13:24:38.290Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -34,3 +34,5 @@ Also open from Node: his far-side neck clips up to 2.5 mm on a wide left turn (r
 ## Round 14 · 2027-01-01/02
 
 Draft PR #3560 (claude/people-t4727-t4728-r14, head 29afe24be6), not merged. human-pits.js eases the outer sleeve in the sampled pose and takes armpit normals from the posed cloth; human-trim.js layStrap. Pictures (runs up to r14-h22r14b-1 vs 53145111678), two independent reviews: the jagged armhole notch is gone in john-turn-f01..f06, but a soft dark pocket remains at the front armhole; the black slits on top of the shoulder (f04-f06) and the step in the f05 outline are unchanged. Held because the same PR's strap change is not fixed and darkens a seam line (see T-4728).
+
+**Released 2027-01-01** (claim of run 1/1/2027, 7:24:37 AM CT): no reason given
