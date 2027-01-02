@@ -1,7 +1,7 @@
 ---
 id: T-4725
 title: People H12 follow-up: at 3 m upper lids cover 40-50% of the eye, no catchlight, iris reads as a slot
-state: claimed
+state: open
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -11,12 +11,12 @@ parent: null
 opened: 2026-12-28
 closed: null
 pr: null
-claimed_by: run 1/2/2027, 4:20:44 AM CT
+claimed_by: null
 blocked_on: null
 needs_bake: false
 closed_at: null
 claimed_run: null
-claimed_at: 2027-01-02T10:20:45.033Z
+claimed_at: null
 decision: null
 decision_answer: null
 ---
@@ -39,3 +39,5 @@ Tried: #3433's eye change (lids open further at 3 m glancing down, head pitch fo
 ## Round 15 · 2027-01-02
 
 No change shipped. At the pictured moment the look is about 25 deg down (head 10 deg); the stage sun is 17 deg up, so its reflection sits about 33 deg up the cornea, just above the lid edge (~31 deg): in sight in 2-3 of 6 of Mary's eyes at the lid edge, none of John's. The mirrored sky strip is 2-5 rows in the frame and at most 0.04 x 0.44 bright. A deliberately generous test render (run 53285057552: full sky, lids not dimming reflections) still showed no catchlight in eyes/3m-open, only a faint grey strip and a 3 px speck at the lid line. Real eyes also lose it at a 25 deg downward look under a light 17 deg up. Owner decision needed: accept no catchlight in a downward glance and judge on eyes/3m-open-level (which has one), or change the review light or how far down the glance goes.
+
+**Released 2027-01-02** (claim of run 1/2/2027, 4:20:44 AM CT): no reason given
