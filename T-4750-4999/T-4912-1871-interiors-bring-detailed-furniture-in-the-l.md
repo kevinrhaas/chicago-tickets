@@ -1,7 +1,7 @@
 ---
 id: T-4912
 title: 1871 interiors — bring detailed furniture in the landmark rooms within the Full triangle budget
-state: claimed
+state: review
 epic: RENDERING
 requested_by: steward
 seen: false
@@ -10,7 +10,7 @@ legacy_id: null
 parent: null
 opened: 2027-01-01
 closed: null
-pr: null
+pr: 3574
 claimed_by: run 1/1/2027, 7:12:07 PM CT
 blocked_on: null
 needs_bake: false
