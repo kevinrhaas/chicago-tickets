@@ -52,6 +52,7 @@ T-4946 — Seat the roof and trough of the 1871 pigpen shelters
 T-4947 — Fit the slats between the corner posts of 1871 sidewalk crates
 T-4948 — Keep the 1871 yard animals and their shadows solid across distance changes
 T-4949 — Connect the 1871 Parmelee omnibus baggage rails and running gear
+T-4950 — Shop planner — keep garret doors reachable past stairwells in the Sanborn half-storey forms
 # ---    the performance band, and GPU or performance follow-ups go to band 1, a building's to its own band, not here.
 
 # --- 2. PRAIRIE AVENUE 1904 IN PROGRESS — every Prairie Avenue house already begun, finished next (owner, 2026-10-16: "finish any
