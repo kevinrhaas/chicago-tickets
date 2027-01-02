@@ -1,7 +1,7 @@
 ---
 id: T-4799
 title: Check the forehead band and hairline on Mac Metal and finish remaining defects
-state: open
+state: review
 epic: RENDERING
 requested_by: owner
 seen: true
@@ -10,7 +10,7 @@ legacy_id: null
 parent: T-4722
 opened: 2026-12-29
 closed: null
-pr: null
+pr: 3592
 claimed_by: null
 blocked_on: null
 needs_bake: false
@@ -55,3 +55,7 @@ Same tool, poses and lenses as the morning run, 46 shots, 0 failures. In each pi
 <img src="https://github.com/kevinrhaas/chicago-evidence/blob/c01bf3c3d630bc25c6535c025f793de298f91193/evidence/unreal-2026-12-26/faces-4799-after-3592/2-isabella-hairline-close-view.jpg?raw=true" width="840">
 
 Also seen, both older than this fix: very dark hair looks flatter, because its grey streaks were the page showing through, and Isabella's hairline has a hard, cap-like edge. Not checked: the live town and movement.
+
+## Closed with one part not fixed, 2027-01-02
+
+The pale dots are fixed and confirmed on the Mac (PR 3592). **The pale band under John's hat brim is not fixed.** It is a thin gap in the hat's shadow, seen only very close up. Leaving it was the project coordinator's choice, not a ruling by Kevin. Reopen this ticket if the band should be fixed. Before and after pictures are in the section above.
